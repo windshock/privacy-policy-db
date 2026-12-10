@@ -1,0 +1,81 @@
+"""레거시 원문 텍스트의 헤더 해석과 문서 품질 휴리스틱."""
+import re
+
+QUALITY_VERSION = "heuristic-v2"
+
+# 개인정보처리방침의 필수 기재 항목에 대응하는 표현.
+POLICY_TERMS = {
+    "title": r"개인정보\s*처리\s*방침|개인정보\s*취급\s*방침",
+    "purpose": r"처리\s*(하는\s*)?목적|수집\s*(및\s*)?이용\s*목적",
+    "retention": r"보유\s*(및\s*)?이용\s*기간|보유\s*기간",
+    "destruction": r"파기",
+    "outsourcing": r"위탁",
+    "third_party": r"제\s*3\s*자",
+    "subject_rights": r"정보\s*주체",
+    "officer": r"보호\s*책임자",
+}
+ERROR_PATTERNS = (r"403\s*Forbidden|404\s*Not\s*Found|Access\s*Denied|Request\s*blocked|"
+                  r"페이지를\s*찾을\s*수\s*없|요청하신\s*페이지|접근이\s*(차단|거부)|"
+                  r"Just\s*a\s*moment|Error\s*50\d|서비스\s*점검")
+# 수탁사 목록 발췌: "- 회사: 업무" 또는 탭 구분 행. 전체 방침은 아니지만 관계 근거로 쓸 수 있다.
+LIST_LINE = re.compile(r"^\s*(?:[-•·*]\s*\S.{0,60}:\s*\S|\S[^\t\n]{0,60}\t\S)", re.M)
+REDIRECT_HOSTS = ("vertexaisearch.cloud.google.com",)
+
+
+def parse_header(text: str) -> dict:
+    """첫 10줄에서 COMPANY/DOMAIN/SOURCE URL 또는 Title/Source 형식 헤더를 읽는다."""
+    header = {}
+    for line in text.splitlines()[:10]:
+        for key, label in (("company", "COMPANY:"), ("domain", "DOMAIN:"),
+                           ("source_url", "SOURCE URL:"), ("source", "Source:")):
+            if line.startswith(label) and key not in header:
+                header[key] = line[len(label):].strip()
+    return header
+
+
+def source_url(header: dict):
+    """(url, url_basis). 검색 그라운딩 리디렉트 주소는 원 출처가 아니므로 URL로 쓰지 않는다."""
+    url = header.get("source_url") or header.get("source")
+    if not url:
+        return None, "unknown"
+    if any(host in url for host in REDIRECT_HOSTS):
+        return None, "header_redirect"
+    return url, "header"
+
+
+def classify(text: str):
+    """(doc_quality, quality_basis). wrong_company와 policy_with_noise는 수동 판정으로만 붙인다."""
+    hits = sorted(name for name, pattern in POLICY_TERMS.items() if re.search(pattern, text))
+    error = re.search(ERROR_PATTERNS, text) if len(text) < 3000 else None
+    if error and len(hits) < 3:
+        quality = "error_page"
+    elif len(hits) >= 5:
+        quality = "policy"
+    elif len(hits) >= 3:
+        quality = "unknown"
+    else:
+        quality = "not_policy"
+    list_lines = len(LIST_LINE.findall(text))
+    excerpt = quality == "not_policy" and "outsourcing" in hits and list_lines >= 5
+    if excerpt:
+        quality = "unknown"
+    basis = f"{QUALITY_VERSION}: terms={','.join(hits) or '-'}"
+    if excerpt:
+        basis += f"; trustee_list_excerpt lines={list_lines}"
+    if error:
+        basis += f"; error={error.group(0)!r}"
+    return quality, basis
+
+
+EFFECTIVE_HINT = re.compile(r"(시행\s*일자?|시행일|적용\s*일자?|공고\s*일자?)[^\n]{0,40}?"
+                            r"(\d{4})\s*[.\-년/]\s*(\d{1,2})\s*[.\-월/]\s*(\d{1,2})")
+
+
+def effective_candidates(text: str):
+    """시행일 후보 (YYYY-MM-DD, 문자 위치) 목록. 확정값이 아니다."""
+    out = []
+    for m in EFFECTIVE_HINT.finditer(text):
+        y, mo, d = int(m.group(2)), int(m.group(3)), int(m.group(4))
+        if 1990 <= y <= 2100 and 1 <= mo <= 12 and 1 <= d <= 31:
+            out.append((f"{y:04d}-{mo:02d}-{d:02d}", m.start()))
+    return out
