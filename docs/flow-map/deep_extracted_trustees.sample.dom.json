@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-06-23T12:30:30.103Z",
+  "type": "dom",
+  "target_count": 1,
+  "results": [
+    {
+      "company": "(주)제주은행",
+      "source_file": "(주)제주은행.txt",
+      "source_urls": [
+        "https://www.jejubank.co.kr",
+        "https://www.jejubank.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 3,
+      "trustees": [
+        {
+          "trustee": "주식회사국제",
+          "task": "카드배송",
+          "method": "clicked-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.jejubank.co.kr/hmpg/prdGdnc/prdGuide/crdGuide/alncCo.do table#1: 카드배송 | 주식회사국제, 비씨카드 배송 계약업체 | 성명, 전화번호, 수령지주소, 주민번호(일부 마스킹) | 데이터 인수한 뒤 90일"
+        },
+        {
+          "trustee": "비씨카드 배송 계약업체",
+          "task": "카드배송",
+          "method": "clicked-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.jejubank.co.kr/hmpg/prdGdnc/prdGuide/crdGuide/alncCo.do table#1: 카드배송 | 주식회사국제, 비씨카드 배송 계약업체 | 성명, 전화번호, 수령지주소, 주민번호(일부 마스킹) | 데이터 인수한 뒤 90일"
+        },
+        {
+          "trustee": "비씨카드 계약업체",
+          "task": "명세서 등 발송",
+          "method": "clicked-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.jejubank.co.kr/hmpg/prdGdnc/prdGuide/crdGuide/alncCo.do table#1: 명세서 등 발송 | 비씨카드 계약업체 | 성명, 수령지주소, 전화번호, 이용대금청구내역 | 발송작업 완료 후 2영업일내"
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문 내용 바로가기",
+          "href": "https://www.jejubank.co.kr/hmpg/csct/secuCenr/ptctPlcy/procsPlcy/ctnt.do#skipContent",
+          "changed": true
+        },
+        {
+          "text": "주 메뉴 바로가기",
+          "href": "https://www.jejubank.co.kr/hmpg/csct/secuCenr/ptctPlcy/procsPlcy/ctnt.do#gnb",
+          "changed": false
+        },
+        {
+          "text": "제휴·위탁업체",
+          "href": "https://www.jejubank.co.kr/hmpg/prdGdnc/prdGuide/crdGuide/alncCo.do",
+          "changed": true
+        },
+        {
+          "text": "개인정보보호정책",
+          "href": "https://www.jejubank.co.kr/hmpg/csct/secuCenr/ptctPlcy.do",
+          "changed": true
+        },
+        {
+          "text": "고객정보보호제도",
+          "href": "https://www.jejubank.co.kr/hmpg/csct/secuCenr/ptctPlcy/ptctIst.do",
+          "changed": true
+        },
+        {
+          "text": "고객센터",
+          "href": "",
+          "changed": true
+        },
+        {
+          "text": "보안센터",
+          "href": "",
+          "changed": true
+        },
+        {
+          "text": "개인정보보호정책",
+          "href": "",
+          "changed": true
+        },
+        {
+          "text": "개인정보보호정책",
+          "href": "https://www.jejubank.co.kr/hmpg/csct/secuCenr/ptctPlcy.do",
+          "changed": true
+        },
+        {
+          "text": "개인정보처리방침",
+          "href": "",
+          "changed": true
+        },
+        {
+          "text": "고객정보보호제도",
+          "href": "https://www.jejubank.co.kr/hmpg/csct/secuCenr/ptctPlcy/ptctIst.do",
+          "changed": true
+        },
+        {
+          "text": "확대보기",
+          "href": "",
+          "changed": true
+        }
+      ]
+    }
+  ]
+}

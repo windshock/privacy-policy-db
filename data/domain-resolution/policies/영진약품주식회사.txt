@@ -1,0 +1,376 @@
+본문 바로가기
+About
+Products
+R&D
+Investors
+Careers
+Contact Us
+EN
+
+Website Privacy Policy
+
+The Yungjin Pharm Co., Ltd. (hereinafter referred to as “the Company”) website protects the rights and freedoms of data subjects by complying with the provisions of the Personal Information Protection Act and related laws and regulations, processing personal information lawfully, and managing it securely. In accordance with Article 30 of the “Personal Information Protection Act,” the Company has established and hereby discloses the following Privacy Policy to inform data subjects of the procedures and standards for personal information processing and to ensure that related complaints are handled promptly and smoothly.
+
+Key Personal Information Processing Labels
+
+General Personal
+Information Collection
+
+- Name, email address,
+contact information, etc.
+
+※ See Privacy Policy text for details
+
+Purpose of Personal
+Information Collection
+
+- Customer inquiry responses
+
+- Adverse event report processing
+
+- Ethics violation report responses
+
+- Safety and health consultation responses
+
+Retention Period and Deletion
+
+- Customer inquiry responses | 3 months from inquiry date
+
+- Adverse event reports | 5 years after completion of report-related actions
+
+- Ethics violation reports | 3 years after conclusion of report-related actions
+
+- Safety and health proposals | 3 months after completion of consultation-related actions
+
+Personal Information
+Processing Outsourcing
+
+- Outsourcing | EASYMEDIA
+
+※ See Privacy Policy text for details
+
+Disclosure of
+Personal Information
+
+- Not disclosed
+
+※ See Privacy Policy text for details
+
+Personal Information Access Requests
+
+- IT Team
+
+- 02-2041-8184
+
+- ghe@yungjin.co.kr
+
+※ For details, please refer to the “Privacy Policy” below.
+
+Table of Contents
+
+Article 1
+Purpose of Personal Information Processing, Information Processed, Retention, and Use Period
+Article 2
+Processing of Personal Information of Children Under 14
+Article 3
+Processing and Retention Period of Personal Information
+Article 4
+Procedures and Methods for Deletion of Personal Information
+Article 5
+Third-Party Disclosure of Personal Information
+Article 6
+Outsourcing of Personal Information Processing
+Article 7
+Measures to Ensure Safety of Personal Information
+Article 8
+Installation, Operation, and Refusal of Automatic Personal Information Collection Devices
+Article 9
+Rights and Obligations of Data Subjects and Methods of Exercise
+Article 10
+Personal Information Protection Officer and Complaint Handling Department
+Article 11
+Remedies for Infringement of Rights
+Article 12
+Operation and Management of Fixed Video Information Processing Devices
+Article 13
+Changes to Privacy Policy
+
+Article 1 Purpose of Personal Information Processing, Information Processed, Retention, and Use Period
+
+The Company collects and processes the minimum amount of personal information necessary for the following purposes. Personal information processed is used only for the purposes stated below. If the purpose changes, the Company will implement the necessary measures, such as obtaining separate consent in accordance with the “Personal Information Protection Act”.
+
+①
+
+Personal Information Processed Without Obtaining Consent from Data Subjects
+The Company processes the following personal information without obtaining consent from data subjects.
+
+정보주체의 동의를 받지 않고 처리하는 개인정보 항목 정보 제공
+Category	Legal Basis	Purpose of Processing	Information Processed	Retention and Use Period
+Customer Inquiries	“Personal Information Protection Act” Article 15, Paragraph 1, Item 4 (Contract execution and performance)	Verification of inquirer	Name, contact information, email address, inquiry details (subject, body)	3 months from inquiry date
+Adverse Event Reports	“Personal Information Protection Act” Article 15, Paragraph 1, Item 2 (Compliance with legal obligations)	Verification of details, report processing/handling/response	Name, date of birth, gender, symptom information, product information, disability information, medical history/surgical history	5 years after completion of report-related actions
+Complaints and Suggestions	“Personal Information Protection Act” Article 15, Paragraph 1, Item 4 (Contract execution and performance)	Verification of details, submission processing/handling/response	Name, contact information, email address, submission details (subject, body) Contact information, email address, height/weight, medical history, and medication use history	5 years after completion of consultation-related actions
+Ethics Violation Reports	“Personal Information Protection Act” Article 15, Paragraph 1, Item 6 (Legitimate interests of the processor)	Verification of details, report processing/handling/response	Report details (subject, body)	3 years after conclusion of report-related actions
+Safety and Health Proposals	“Personal Information Protection Act” Article 15, Paragraph 1, Item 2 (Compliance with legal obligations)	Verification of details, submission processing/handling/response	Contact information, email address, proposal details (subject, body)	3 months after completion of consultation-related actions
+Contract Execution and Performance	“Personal Information Protection Act” Article 15, Paragraph 1, Item 6 (Legitimate interests of the processor)	Verification of contracting party identity, execution of contract performance	Name, business name, business registration number, (for corporations) names of affiliated officers and employees, address (including workplace), contact information, email address address, account number, resident registration number (when required by applicable tax laws)	5 years after contract performance
+Consulting and Lectures	“Personal Information Protection Act” Article 15, Paragraph 1, Item 4 (Contract execution and performance)	Payment of consulting fees and lecture fees / Verification of lecture participant information	Name, contact information, email address, resident registration number (when required by applicable tax laws), account number	5 years after completion of consulting/lecture
+Research Activities	“Personal Information Protection Act” Article 15, Paragraph 1, Item 4 (Contract execution and performance)	Verification of information for conducting clinical trials, post-marketing surveillance, and other clinical activities	Name, date of birth, contact information, address, biometric information, account number, medical certificates, medical examination records, and resident registration number	3 years after completion of trial
+
+②
+
+Personal Information Processed With Consent from Data Subjects
+The Company processes the following personal information with consent from data subjects in accordance with Article 15, Paragraph 1, Item 1 of the “Personal Information Protection Act”.
+
+정보주체의 동의를 받아 처리하는 개인정보 항목 정보 제공
+Category	Legal Basis	Purpose of Processing	Information Processed	Retention and Use Period
+Customer Inquiries	“Personal Information Protection Act” Article 15, Paragraph 1, Item 1 (Data subject consent)	Registration of reference materials	Attached files	3 months from inquiry date
+Complaints and Suggestions	“Personal Information Protection Act” Article 15, Paragraph 1, Item 4 (Contract execution and performance)	Verification of details of submissions	Attached files	5 years after completion of consultation-related actions
+Ethics Violation Reports	“Personal Information Protection Act” Article 15, Paragraph 1, Item 6 (Legitimate interests of the processor)	Prompt and accurate verification of facts and action	Attached files	3 years after conclusion of report-related actions
+Safety and Health Proposals	“Personal Information Protection Act” Article 15, Paragraph 1, Item 2 (Compliance with legal obligations)	Verification of details of proposals	Attached files	3 months after completion of consultation-related actions
+Research Activities	“Personal Information Protection Act” Article 15, Paragraph 1, Item 4 (Contract execution and performance)	Verification of detailed information for research activities	Attached files	3 years after completion of rese
+
+③
+
+The following information may be automatically generated and collected during service use or service processing.
+
+정보주체의 동의를 받아 처리하는 개인정보 항목 정보 제공
+Purpose of Processing	Information Processed
+Provision of customized services (maintaining user environment settings)	Cookies
+
+Article 2 Processing of Personal Information of Children Under 14
+
+The Company does not process personal information of children under 14 years of age,for whom the collection and use requires consent from a legal guardian.
+
+Article 3 Processing and Retention Period of Personal Information
+
+The Company processes and retains personal information for the retention and use period prescribed by law or consented to by data subjects at the time of personal information collection
+
+①
+
+The retention period of personal information collected for each processing purpose and service can be found in detail in
+
+.
+
+②
+
+Retention periods of personal information under applicable laws and regulations are as follows.
+
+관련 법령에 따른 개인정보 보유기간 정보 제공
+Law	Subject	Retention Period
+Act on Consumer Protection in Electronic Commerce, Etc.	Customer inquiries/Ethics violation reports/Contract execution and performance	3 years from the date of implementing actions
+Pharmaceutical Affairs Act Article 37-3	Adverse event reports/Consulting and lectures	Until product approval is maintained
+Enforcement Rules of the Bioethics and Safety Act Article 15	Research activities	3 years after completion of research activities
+
+Article 4 Procedures and Methods for Deletion of Personal Information
+
+The Company deletes personal information in accordance with the following procedures and methods.
+
+①
+
+The Company shall delete personal information without delay when personal information becomes unnecessary, such as when the retention period has elapsed, or the purpose of processing has been achieved. However, if retention is required under other laws and regulations, the information shall be stored separately, either physically or logically, from other personal information.
+
+②
+
+The Company deletes personal information recorded and stored in electronic file format so that the records cannot be reproduced, and personal information recorded and stored in paper documents is deleted by shredding or incineration.
+
+Article 5 Third-Party Disclosure of Personal Information
+
+①
+
+The Company processes data subjects’ personal information only within the scope specified in Article 1 (Purpose of Personal Information Processing). It discloses personal information to third parties only in cases covered by Articles 17 and 18 of the Personal Information Protection Act, such as when data subjects consent or when special provisions of law apply. Otherwise, the Company does not disclose personal information about data subjects to third parties.
+
+②
+
+In accordance with the “Guidelines for Personal Information Processing and Protection in Emergency Situations” jointly announced by relevant government ministries, the Company may provide personal information to related agencies without consent from data subjects in the event of emergencies such as disasters, infectious diseases, incidents, or accidents causing imminent danger to life or body, or imminent property loss. For details, please click here*.
+
+Article 6 Outsourcing of Personal Information Processing
+
+①
+
+The Company may outsource personal information processing tasks to provide smooth services, and when outsourcing, the Company discloses this information in this Privacy Policy so that data subjects can easily verify it at any time.
+
+②
+
+The Company outsources personal information processing tasks as follows:
+
+개인정보 처리업무 위탁 정보 제공
+Processor	Outsourced Tasks and Purpose	Personal Information Items	Retention and Use Period
+EASYMEDIA	Website maintenance	Name, contact information (home/mobile), email address, address	Not separately retained
+JB Global	Product delivery	Name, contact information, email address, and address	1 month after delivery completion
+Lotte Global Logistics	Product delivery	Name, contact information, email address, and address	1 month after delivery completion
+WISE BEE	Symposium organization	Name, contact information	Immediate deletion after purpose achievement
+Doctorville	Symposium organization	Name, contact information	Immediate deletion after purpose achievement
+Qualisoft	Sales system maintenance	Name, contact information	Not separately retained
+CRScube	Adverse event data storage and backup/Support for MFDS reporting intermediary tool	Name, date of birth, gender, health information, disability information, medical history/surgical history	Not separately retained
+Medical Times	Propacetamol website maintenance	Name, date of birth, gender, health information, disability information, medical history/surgical history	Not separately retained
+Olive Square	Propacetamol call center maintenance	Name, date of birth, gender, health information, disability information, medical history/surgical history	Not separately retained
+
+③
+
+When entering into outsourcing contracts, the Company specifies in written documents such as contracts matters concerning prohibition of personal information processing other than for the purpose of performing outsourced tasks, technical and administrative protective measures, restrictions on re-outsourcing, management and supervision of processors, and liability for damages in accordance with Article 26 of the “Personal Information Protection Act,” and supervises whether processors process personal information securely.
+
+④
+
+In accordance with Article 26, Paragraph 6 of the “Personal Information Protection Act,” when a processor re-outsources the Company’s personal information processing tasks, the processor obtains consent from the Company.
+
+⑤
+
+If the processor or outsourced tasks change, the Company will disclose this information without delay through this “Privacy Policy”.
+
+Article 7 Measures to Ensure Safety of Personal Information
+
+The Company takes the following measures to ensure the safety of personal information:
+
+A.
+
+Administrative measures:
+Establishment and implementation of internal management plans, regular employee training, etc.
+
+B.
+
+Technical measures:
+Access control management for personal information processing systems, installation of access control systems
+
+C.
+
+Physical measures:
+Access control for server rooms, data storage rooms, etc.
+
+Article 8 Installation, Operation, and Refusal of Automatic Personal Information Collection Devices
+
+①
+
+A ‘cookie’ is a small amount of information sent by a server used to operate a website to a data subject’s browser and is stored on the data subject’s device.
+
+②
+
+The Company uses cookies to analyze website visit statistics and improve user convenience and service quality.
+
+③
+
+Data subjects may set cookie permissions, blocking, etc., through web/mobile browser option settings. However, if you refuse to accept cookies, you may experience difficulties using customized services.
+
+1. Methods to Allow/Block Cookies in Web Browsers
+
+A. Chrome: Select ‘⋮’ icon at the top right of the web browser → New Incognito Window (Shortcut: Ctrl+Shift+N)
+
+B. Edge: Select ‘…’ icon at the top right of the web browser → New InPrivate Window (Shortcut: Ctrl+Shift+N)
+
+2. Methods to Allow/Block Cookies in Mobile Browsers
+
+A. Chrome: Select ‘⋮’ icon at the top right of the mobile browser → New Incognito Tab
+
+B. Safari: Mobile device Settings → Safari → Advanced → Block All Cookies
+
+C. Samsung Internet: Select ‘Tab’ icon at the bottom of the mobile browser → Turn on Secret Mode → Start
+
+Article 9 Rights and Obligations of Data Subjects and Methods of Exercise
+
+①
+
+Data subjects may exercise the following rights related to personal information protection with the Company at any time:
+A. Access to personal information
+B. Correction of personal information
+C. Deletion of personal information
+D. Suspension of personal information processing
+E. Withdrawal of consent to personal information
+F. Refusal of notification regarding use, disclosure, and history of personal information
+
+②
+
+Rights under Paragraph 1 may be exercised in writing, by email address, etc., and the Company will take action without delay.
+1. The Company verifies whether the person exercising rights is the data subject or a legitimate representative. If making a request through a representative, a power of attorney must be submitted.
+2. You may inquire and make requests to the department below according to the ‘Rights Exercise Request Form’.
+
+Download Request Form
+Download Power of Attorney
+개인정보 처리업무 위탁 정보 제공
+Personal Information Rights Exercise Reception and Processing Department
+Contact Person/Department	Haeun Ko/IT Team
+Contact Information	T: 02-2041-8184, F: 02-2041-8201
+Email address	ghe@yungjin.co.kr
+
+③
+
+Requests for access to personal information and suspension of processing may be restricted under Article 35, Paragraph 4, and Article 37, Paragraph 2 of the “Personal Information Protection Act”
+
+④
+
+Requests for correction and deletion of personal information cannot be made for deletion if the personal information is specified as a collection target in other laws and regulations.
+
+Article 10 Personal Information Protection Officer and Complaint Handling Department
+
+①
+
+The Company designates a Personal Information Protection Officer as follows to take overall responsibility for personal information processing tasks and to handle complaints from data subjects and provide remedies for damages related to personal information processing.
+
+개인정보보호책임자 및 고충처리 담당부서 정보 제공
+Category	Personal Information Protection Officer	Personal Information Protection Manager
+Name	Heekook Lee	Haeun Ko
+Title/Department	IT Team Leader	IT Team
+Contact	02-2041-8181	02-2041-8184
+Email address	leehk@yungjin.co.kr	ghe@yungjin.co.kr
+
+②
+
+You may inquire about complaints related to personal information that arise while using our services, and the Company will provide prompt and thorough responses to your inquiries.
+
+Article 11 Remedies for Infringement of Rights
+
+Data subjects may inquire about remedies for damages, consultation, etc., regarding personal information infringement with the following organizations. The organizations below are separate from the Company, and if you are not satisfied with the Company’s own personal information complaint handling or remedy results, or if you need more detailed assistance, please contact them.
+
+1.
+
+Personal Information Dispute Mediation Committee: (Toll-free) 1833-6972 (www.kopico.go.kr)
+
+2.
+
+Personal Information Infringement Report Center: (Toll-free) 118 (privacy.kisa.or.kr)
+
+3.
+
+Supreme Prosecutors’ Office: (Toll-free) 1301 (www.spo.go.kr)
+
+4.
+
+Korean National Police Agency: (Toll-free) 182 (ecrm.police.go.kr)
+
+Article 12 Operation and Management of Fixed Video Information Processing Devices
+
+The Company installs and operates fixed video information processing devices at some business sites for purposes such as facility safety and management, and fire prevention. Detailed operational and management policies are available on the website below.
+
+-
+
+View “Operation and Management Policy for Fixed Video Information Processing Devices”
+
+Article 13 Changes to Privacy Policy
+
+①
+
+“Privacy Policy” Announcement Date: [January 23, 2026]
+
+②
+
+“Privacy Policy” Effective Date: [January 23, 2026]
+
+③
+
+Previous versions of the “Privacy Policy” can be found below.
+
+Current
+View
+
+From inquiries to careers,
+Yungjin Pharm maintains open communication.
+
+Privacy Policy
+Terms of Use
+Disclosure Information Management Regulations
+
+13 Olympic-ro 35da-gil, Songpa-gu, Seoul
+
+Tel : 82 2 2041 8200 | Fax : 82 2 2041 8202
+
+©2026 YUNGJIN PHARMACEUTICAL CO., LTD. ALL RIGHTS RESERVED.
+
+Careers
+Customer Support

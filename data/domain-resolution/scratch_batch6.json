@@ -1,0 +1,158 @@
+[
+  {
+    "company": "에이치엠엠(주)",
+    "domain": "hmm21.com",
+    "email": [
+      "privacy@hmm21.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 휴스틸",
+    "domain": "husteel.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "줌인터넷",
+    "domain": "zuminternet.com",
+    "email": [
+      "privacy@zum.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "지에스건설(주)",
+    "domain": "gsenc.com",
+    "email": [
+      "contactau@gsenc.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "케이씨텍",
+    "domain": "kctech.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "케이지모빌리티주식회사",
+    "domain": "kg-mobility.com",
+    "email": [
+      "kgm.privacy@kg-mobility.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "케이티지디에이치 주식회사",
+    "domain": "ktgdh.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "코리아에프티",
+    "domain": "kftec.com",
+    "email": [
+      "tweom@kftec.com",
+      "jhpark4@kftec.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "쿠쿠홈시스 주식회사",
+    "domain": "cuckoo-homesys.com",
+    "email": [
+      "rentalcuckoo@cuckoo.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "큐셀네트웍스",
+    "domain": "qcellnetworks.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "태림포장(주)",
+    "domain": "taelimpkg.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "토비스",
+    "domain": "tovism.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "토파스여행정보",
+    "domain": "topasweb.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "팍스넷",
+    "domain": "paxnet.co.kr",
+    "email": [
+      "webmaster@paxnet.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "코어닥스",
+    "domain": "coredax.com",
+    "email": [
+      "privacy@coredax.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "하나머티리얼즈(주)",
+    "domain": "hanamts.com",
+    "email": [
+      "jhlee02@hanamts.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "한국단자공업(주)",
+    "domain": "ket.com",
+    "email": [
+      "webmaster@ket.com",
+      "security@ket.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "하나투어",
+    "domain": "hanatour.com",
+    "email": [
+      "15771233@hanatour.com",
+      "webmaster@hanatour.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 골프존",
+    "domain": "golfzon.com",
+    "email": [
+      "privacy@golfzon.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "한국쉘석유 주식회사",
+    "domain": "shell.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "한국아이비엠(주)",
+    "domain": "ibm.com",
+    "email": [
+      "mktg@kr.ibm.com",
+      "ChiefPrivacyOffice@ibm.com"
+    ],
+    "email_found": true
+  }
+]

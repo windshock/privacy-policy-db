@@ -1,0 +1,164 @@
+[
+  {
+    "company": "에스케이렌터카 주식회사",
+    "domain": "skcarrental.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "주식회사 디비아이엔씨(DB Inc.)",
+    "domain": "db-inc.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "주식회사 메쉬코리아",
+    "domain": "meshkorea.net",
+    "email": [
+      "privacy@meshkorea.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에어부산(주)",
+    "domain": "airbusan.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "주식회사 무신사",
+    "domain": "musinsa.com",
+    "email": [
+      "privacy@musinsa.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 선진",
+    "domain": "sunjin.com",
+    "email": [
+      "privacy@sunjin.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 숲",
+    "domain": "afreecatv.com",
+    "email": [
+      "AfreecaTV@afreecatv.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 에치에프알",
+    "domain": "hfrnet.com",
+    "email": [
+      "resonant@hfrnet.com",
+      "hsham@hfrnet.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "일성건설(주)",
+    "domain": "ilsungconst.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "주식회사 우아한형제들",
+    "domain": "woowahan.com",
+    "email": [
+      "privacy@woowahan.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 원익큐엔씨",
+    "domain": "wonikqnc.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "주식회사 엘엑스세미콘",
+    "domain": "lxsemicon.com",
+    "email": [
+      "jeongdo@lxsemicon.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 이녹스첨단소재",
+    "domain": "inoxmaterials.com",
+    "email": [
+      "attrcy@innoxcorp.com",
+      "ecom@innoxcorp.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 원익아이피에스",
+    "domain": "wonik-ips.com",
+    "email": [
+      "ips.esg@wonik.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 케이씨씨건설",
+    "domain": "kccenc.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "주식회사 컴투스플랫폼",
+    "domain": "com2usplatform.com",
+    "email": [
+      "CSplatform_privacy@com2us.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 케이티샛",
+    "domain": "ktsat.com",
+    "email": [
+      "ksnes@kt.com",
+      "ksnes-teleport@kt.com",
+      "kumsan_es@kt.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 케이씨씨글라스",
+    "domain": "kccglass.co.kr",
+    "email": [
+      "jekim9617@homecc.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 티빙",
+    "domain": "tving.com",
+    "email": [
+      "tving@cj.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 포스코인터내셔널",
+    "domain": "poscointl.com",
+    "email": [
+      "nr0216@poscointl.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 하이브",
+    "domain": "hybecorp.com",
+    "email": [
+      "careers_privacy@hybecorp.com",
+      "protect_privacy@hybecorp.com",
+      "haas_master@hybecorp.com"
+    ],
+    "email_found": true
+  }
+]

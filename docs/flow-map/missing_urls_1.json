@@ -1,0 +1,86 @@
+[
+  {
+    "company": "NICE평가정보",
+    "policy_urls": [
+      "https://www.niceinfo.co.kr"
+    ]
+  },
+  {
+    "company": "코리아크레딧뷰로",
+    "policy_urls": [
+      "https://www.koreacb.com"
+    ]
+  },
+  {
+    "company": "한국모바일인증",
+    "policy_urls": [
+      "https://www.kmcert.com"
+    ]
+  },
+  {
+    "company": "CJ대한통운",
+    "policy_urls": [
+      "https://www.cjlogistics.com"
+    ]
+  },
+  {
+    "company": "한국정보통신",
+    "policy_urls": [
+      "https://www.kicc.co.kr"
+    ]
+  },
+  {
+    "company": "AWS",
+    "policy_urls": [
+      "https://aws.amazon.com/ko/legal/"
+    ]
+  },
+  {
+    "company": "비즈톡",
+    "policy_urls": [
+      "https://www.biztalk.co.kr"
+    ]
+  },
+  {
+    "company": "KG이니시스",
+    "policy_urls": [
+      "https://www.inicis.com"
+    ]
+  },
+  {
+    "company": "우체국",
+    "policy_urls": [
+      "https://www.epost.go.kr"
+    ]
+  },
+  {
+    "company": "NHN KCP",
+    "policy_urls": [
+      "https://www.kcp.co.kr"
+    ]
+  },
+  {
+    "company": "모빌리언스",
+    "policy_urls": [
+      "https://www.mobilians.co.kr"
+    ]
+  },
+  {
+    "company": "LG유플러스",
+    "policy_urls": [
+      "https://privacy.lguplus.com"
+    ]
+  },
+  {
+    "company": "한진택배",
+    "policy_urls": [
+      "https://www.hanjin.co.kr"
+    ]
+  },
+  {
+    "company": "로젠택배",
+    "policy_urls": [
+      "https://www.ilogen.com"
+    ]
+  }
+]

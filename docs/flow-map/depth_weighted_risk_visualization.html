@@ -1,0 +1,1437 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Depth-Weighted 재수탁 위험도</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --ink: #17202c;
+      --muted: #637083;
+      --line: #d9e0ea;
+      --blue: #2568b8;
+      --blue-soft: #e4effc;
+      --orange: #cf5a33;
+      --orange-soft: #fde5dc;
+      --green: #16836e;
+      --green-soft: #e0f3ee;
+      --gray-soft: #eef2f6;
+      --amber: #b7791f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: 0;
+    }
+
+    main {
+      width: min(1480px, calc(100vw - 48px));
+      margin: 0 auto;
+      padding: 32px 0 46px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 430px;
+      gap: 22px;
+      align-items: end;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      line-height: 1.12;
+      font-weight: 780;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 920px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 13px 14px;
+    }
+
+    .metric span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 24px;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .scatter-panel {
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .section-head p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 5px 9px;
+      background: #fbfcfe;
+      white-space: nowrap;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot.orange { background: var(--orange); }
+    .dot.blue { background: var(--blue); }
+    .dot.green { background: var(--green); }
+
+    .scatter-wrap {
+      overflow-x: auto;
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+    }
+
+    svg {
+      display: block;
+      width: 100%;
+      min-width: 1060px;
+      height: auto;
+    }
+
+    .quad { stroke: none; }
+    .quad-tail { fill: #fff0e9; }
+    .quad-systemic { fill: #ffe9df; }
+    .quad-managed { fill: #eaf2fe; }
+    .quad-low { fill: #f3f5f8; }
+
+    .plot-border {
+      fill: none;
+      stroke: #8fa0b4;
+      stroke-width: 1;
+    }
+
+    .cut-line {
+      stroke: #9ca9b8;
+      stroke-width: 1;
+      stroke-dasharray: 6 6;
+    }
+
+    .quadrant-label .q-title {
+      fill: #253244;
+      font-size: 13px;
+      font-weight: 760;
+    }
+
+    .quadrant-label .q-sub {
+      fill: var(--muted);
+      font-size: 11px;
+    }
+
+    .tick line {
+      stroke: #8fa0b4;
+      stroke-width: 1;
+    }
+
+    .tick text {
+      fill: var(--muted);
+      font-size: 11px;
+      text-anchor: middle;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .axis-title {
+      fill: #3a4657;
+      font-size: 13px;
+      font-weight: 720;
+      text-anchor: middle;
+    }
+
+    .point circle {
+      stroke: #ffffff;
+      stroke-width: 1.6;
+      opacity: 0.88;
+    }
+
+    .point-code {
+      fill: #ffffff;
+      font-size: 9px;
+      font-weight: 820;
+      text-anchor: middle;
+      pointer-events: none;
+      paint-order: stroke;
+      stroke: rgba(0, 0, 0, 0.18);
+      stroke-width: 1.4px;
+      stroke-linejoin: round;
+    }
+
+    .point.hidden-tail circle { fill: var(--orange); }
+    .point.systemic-deep circle { fill: #9b3f28; }
+    .point.managed-hub circle { fill: var(--blue); }
+    .point.watchlist circle { fill: #8792a2; }
+
+    .label-rail .rail-box {
+      fill: rgba(255, 255, 255, 0.9);
+      stroke: var(--line);
+      stroke-width: 1;
+    }
+
+    .rail-title {
+      fill: #253244;
+      font-size: 12px;
+      font-weight: 780;
+    }
+
+    .rail-code {
+      stroke: none;
+    }
+
+    .code-systemic { fill: var(--blue); }
+    .code-tail { fill: var(--orange); }
+
+    .rail-code-text {
+      fill: #ffffff;
+      font-size: 9px;
+      font-weight: 820;
+      text-anchor: middle;
+    }
+
+    .rail-name {
+      fill: #202a38;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .rail-score {
+      fill: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      text-anchor: end;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lower-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: start;
+      margin-bottom: 18px;
+    }
+
+    .table-panel {
+      overflow: hidden;
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 15px 17px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .panel-head h2 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.2;
+    }
+
+    .panel-head span {
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    th, td {
+      border-bottom: 1px solid #edf1f5;
+      padding: 10px;
+      font-size: 13px;
+      vertical-align: middle;
+    }
+
+    th {
+      color: var(--muted);
+      background: #fbfcfe;
+      font-size: 11px;
+      text-align: right;
+      font-weight: 740;
+    }
+
+    th:first-child, td:first-child { width: 42px; text-align: center; }
+    th:nth-child(2), td:nth-child(2) { width: 42%; text-align: left; }
+    th:nth-child(3), td:nth-child(3) { width: 78px; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    .rank {
+      color: var(--muted);
+      font-weight: 760;
+    }
+
+    .name {
+      font-weight: 760;
+      line-height: 1.15;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .micro {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .bar-track {
+      height: 7px;
+      border-radius: 999px;
+      background: #edf1f5;
+      overflow: hidden;
+    }
+
+    .bar {
+      display: block;
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .bar.hub { background: var(--blue); }
+    .bar.tail { background: var(--orange); }
+
+    .breakdown-panel {
+      padding: 17px;
+      margin-bottom: 18px;
+    }
+
+    .breakdown-layout {
+      display: grid;
+      grid-template-columns: 1fr 390px;
+      gap: 18px;
+      align-items: stretch;
+      margin-top: 12px;
+    }
+
+    .break-row {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr) 170px;
+      gap: 12px;
+      align-items: center;
+      padding: 9px 0;
+      border-bottom: 1px solid #edf1f5;
+    }
+
+    .break-label strong {
+      display: block;
+      font-size: 13px;
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .break-label span, .break-values span {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .break-values {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stack {
+      display: flex;
+      height: 13px;
+      background: #edf1f5;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .stack .base { background: var(--blue); }
+    .stack .premium { background: var(--orange); }
+
+    .ladder {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 9px;
+    }
+
+    .ladder-step {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 10px;
+      align-items: start;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px;
+      background: #fbfcfe;
+    }
+
+    .step-index {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--orange);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 780;
+      font-size: 13px;
+    }
+
+    .ladder-step strong {
+      display: inline-block;
+      font-size: 13px;
+      margin-right: 8px;
+    }
+
+    .ladder-step span {
+      color: var(--orange);
+      font-weight: 780;
+      font-size: 13px;
+    }
+
+    .ladder-step p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.35;
+    }
+
+    .notes {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+    }
+
+    .note {
+      padding: 16px 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .note strong {
+      color: var(--ink);
+    }
+
+    .sensitivity span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 760;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .sensitivity strong {
+      display: block;
+      color: var(--ink);
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .sensitivity p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    @media (max-width: 1120px) {
+      main { width: min(100vw - 28px, 920px); }
+      .hero, .lower-grid, .breakdown-layout, .notes { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 680px) {
+      main { width: calc(100vw - 20px); padding-top: 22px; }
+      h1 { font-size: 27px; }
+      .metrics { grid-template-columns: 1fr; }
+      .section-head { display: block; }
+      .legend { justify-content: flex-start; margin-top: 10px; }
+      .break-row { grid-template-columns: 1fr; gap: 7px; }
+      th:nth-child(4), td:nth-child(4) { display: none; }
+      th:nth-child(2), td:nth-child(2) { width: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Depth-Weighted 재수탁 위험도</h1>
+        <p class="subtitle">네트워크가 얼마나 복잡한지를 넘어서, 직접 관리되는 허브와 깊은 곳의 숨은 꼬리 위험을 분리해 본다. X축은 직접계약 원청 수, Y축은 N차 깊이 때문에 추가된 위험 프리미엄이다.</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><span>원청 노드</span><strong>341</strong></div>
+        <div class="metric"><span>위탁 엣지</span><strong>2596</strong></div>
+        <div class="metric"><span>최고 점수</span><strong>345.50</strong></div>
+      </div>
+    </section>
+
+    <section class="panel scatter-panel">
+      <div class="section-head">
+        <div>
+          <h2>사분면 산점도</h2>
+          <p>버블 크기는 상위원청 수, 색상은 위험군을 나타낸다. 결론용 기준은 위탁-only 데이터다.</p>
+        </div>
+        <div class="legend">
+          <span><i class="dot orange"></i>Hidden Tail</span>
+          <span><i class="dot blue"></i>Managed Hub</span>
+          <span><i class="dot green"></i>오른쪽 코드 목록으로 라벨 분리</span>
+        </div>
+      </div>
+      <div class="scatter-wrap">
+        
+  <svg viewBox="0 0 1000 560" role="img" aria-label="Depth-weighted subcontracting risk quadrant scatter plot">
+    <rect class="quad quad-tail" x="86" y="54" width="178.66666666666663" height="406.412213740458"></rect>
+    <rect class="quad quad-systemic" x="264.66666666666663" y="54" width="491.33333333333337" height="406.412213740458"></rect>
+    <rect class="quad quad-low" x="86" y="460.412213740458" width="178.66666666666663" height="33.587786259541986"></rect>
+    <rect class="quad quad-managed" x="264.66666666666663" y="460.412213740458" width="491.33333333333337" height="33.587786259541986"></rect>
+    <line class="cut-line" x1="264.66666666666663" y1="54" x2="264.66666666666663" y2="494"></line>
+    <line class="cut-line" x1="86" y1="460.412213740458" x2="756" y2="460.412213740458"></line>
+    <rect class="plot-border" x="86" y="54" width="670" height="440"></rect>
+    
+    <g class="quadrant-label" transform="translate(104, 82)">
+      <text class="q-title" x="0" y="0">Hidden Tail Risk</text>
+      <text class="q-sub" x="0" y="18">직접계약은 적고 깊이 프리미엄은 큼</text>
+    </g>
+    
+    <g class="quadrant-label" transform="translate(282.66666666666663, 82)">
+      <text class="q-title" x="0" y="0">Systemic + Deep Risk</text>
+      <text class="q-sub" x="0" y="18">직접 영향권도 크고 N차 노출도 큼</text>
+    </g>
+    
+    <g class="tick"><line x1="86" y1="494" x2="86" y2="500"></line><text x="86" y="518">0</text></g><g class="tick"><line x1="175.33333333333331" y1="494" x2="175.33333333333331" y2="500"></line><text x="175.33333333333331" y="518">10</text></g><g class="tick"><line x1="264.66666666666663" y1="494" x2="264.66666666666663" y2="500"></line><text x="264.66666666666663" y="518">20</text></g><g class="tick"><line x1="443.3333333333333" y1="494" x2="443.3333333333333" y2="500"></line><text x="443.3333333333333" y="518">40</text></g><g class="tick"><line x1="622" y1="494" x2="622" y2="500"></line><text x="622" y="518">60</text></g><g class="tick"><line x1="756" y1="494" x2="756" y2="500"></line><text x="756" y="518">75</text></g>
+    <g class="tick"><line x1="80" y1="494" x2="86" y2="494"></line><text x="74" y="498" text-anchor="end">0</text></g><g class="tick"><line x1="80" y1="471.6081424936387" x2="86" y2="471.6081424936387"></line><text x="74" y="475.6081424936387" text-anchor="end">10</text></g><g class="tick"><line x1="80" y1="449.21628498727733" x2="86" y2="449.21628498727733"></line><text x="74" y="453.21628498727733" text-anchor="end">20</text></g><g class="tick"><line x1="80" y1="426.82442748091603" x2="86" y2="426.82442748091603"></line><text x="74" y="430.82442748091603" text-anchor="end">30</text></g><g class="tick"><line x1="80" y1="404.4325699745547" x2="86" y2="404.4325699745547"></line><text x="74" y="408.4325699745547" text-anchor="end">40</text></g>
+    <text class="axis-title x-axis" x="421" y="542">직접계약 원청 수</text>
+    <text class="axis-title y-axis" transform="translate(24 274) rotate(-90)">깊이 프리미엄</text>
+    
+    <g class="point systemic-deep">
+      <circle cx="735.00" cy="75.00" r="19.00">
+        <title>카카오 | score 345.50 | upstream 149 | direct 74 | premium 196.50</title>
+      </circle>
+      <text class="point-code" x="735.00" y="78.50">S1</text>
+    </g>
+    <g class="point watchlist">
+      <circle cx="202.13" cy="73.59" r="17.14">
+        <title>인포뱅크 | score 299.75 | upstream 112 | direct 13 | premium 187.75</title>
+      </circle>
+      <text class="point-code" x="202.13" y="77.09">S2</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="108.03" cy="73.08" r="17.08">
+        <title>NITSoft | score 298.75 | upstream 111 | direct 1 | premium 187.75</title>
+      </circle>
+      <text class="point-code" x="108.03" y="76.58">T1</text>
+    </g>
+    <g class="point watchlist">
+      <circle cx="246.80" cy="150.28" r="17.03">
+        <title>비즈톡 | score 263.50 | upstream 110 | direct 18 | premium 153.50</title>
+      </circle>
+      <text class="point-code" x="246.80" y="153.78">S3</text>
+    </g>
+    <g class="point watchlist">
+      <circle cx="171.64" cy="110.97" r="16.30">
+        <title>헥토파이낸셜 | score 253.50 | upstream 97 | direct 7 | premium 156.50</title>
+      </circle>
+      <text class="point-code" x="171.64" y="114.47">S4</text>
+    </g>
+    <g class="point watchlist">
+      <circle cx="172.07" cy="150.33" r="16.06">
+        <title>한국모바일인증 | score 239.25 | upstream 93 | direct 5 | premium 146.25</title>
+      </circle>
+      <text class="point-code" x="172.07" y="153.83">S5</text>
+    </g>
+    <g class="point watchlist">
+      <circle cx="234.53" cy="201.88" r="15.64">
+        <title>다날 | score 217.00 | upstream 86 | direct 15 | premium 131.00</title>
+      </circle>
+      <text class="point-code" x="234.53" y="205.38">S6</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="201.55" cy="220.55" r="15.26">
+        <title>미디어로그 | score 210.50 | upstream 80 | direct 4 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="201.55" y="224.05">T2</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="103.26" cy="112.04" r="15.26">
+        <title>미래신용정보 | score 210.50 | upstream 80 | direct 3 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="103.26" y="115.54">T3</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="103.26" cy="261.60" r="15.26">
+        <title>씽크에이티 | score 210.50 | upstream 80 | direct 2 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="103.26" y="265.10">T4</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="169.52" cy="188.56" r="15.26">
+        <title>토스씨엑스 | score 210.50 | upstream 80 | direct 3 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="169.52" y="192.06">T5</text>
+    </g>
+    <g class="point watchlist">
+      <circle cx="205.38" cy="177.77" r="15.19">
+        <title>쿠콘 | score 209.50 | upstream 79 | direct 8 | premium 130.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="103.19" cy="186.83" r="15.19">
+        <title>금융결제원 | score 209.50 | upstream 79 | direct 1 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="103.19" y="190.33">T6</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="188.59" cy="255.77" r="15.19">
+        <title>리드워크 | score 209.50 | upstream 79 | direct 1 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="188.59" y="259.27">T7</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="136.93" cy="128.47" r="15.19">
+        <title>애버커스 | score 209.50 | upstream 79 | direct 3 | premium 130.50</title>
+      </circle>
+      <text class="point-code" x="136.93" y="131.97">T8</text>
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="103.19" cy="224.18" r="15.19">
+        <title>에스엠신용정보(주) | score 209.50 | upstream 79 | direct 1 | premium 130.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="103.19" cy="149.45" r="15.19">
+        <title>인비즈넷(주) | score 209.50 | upstream 79 | direct 1 | premium 130.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="164.68" cy="227.05" r="15.19">
+        <title>코밴 | score 209.50 | upstream 79 | direct 1 | premium 130.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="136.64" cy="166.15" r="15.19">
+        <title>Amazon Web Services Inc. | score 209.50 | upstream 79 | direct 1 | premium 130.50</title>
+      </circle>
+      
+    </g>
+    <g class="point systemic-deep">
+      <circle cx="354.00" cy="239.29" r="15.13">
+        <title>토스페이먼츠 | score 191.75 | upstream 78 | direct 30 | premium 113.75</title>
+      </circle>
+      
+    </g>
+    <g class="point systemic-deep">
+      <circle cx="324.00" cy="346.88" r="14.93">
+        <title>KCB | score 137.75 | upstream 75 | direct 27 | premium 62.75</title>
+      </circle>
+      
+    </g>
+    <g class="point systemic-deep">
+      <circle cx="354.00" cy="310.39" r="14.87">
+        <title>네이버 | score 156.00 | upstream 74 | direct 30 | premium 82.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="135.88" cy="203.93" r="14.73">
+        <title>메타엠 | score 194.00 | upstream 72 | direct 5 | premium 122.00</title>
+      </circle>
+      
+    </g>
+    <g class="point systemic-deep">
+      <circle cx="273.60" cy="243.21" r="14.66">
+        <title>다우기술 | score 183.00 | upstream 71 | direct 21 | premium 112.00</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="234.69" cy="292.25" r="14.60">
+        <title>KG모빌리언스 | score 163.50 | upstream 70 | direct 16 | premium 93.50</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="224.58" cy="258.24" r="13.88">
+        <title>메가존클라우드 | score 162.00 | upstream 60 | direct 8 | premium 102.00</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="163.87" cy="281.29" r="13.35">
+        <title>코스콤 | score 137.00 | upstream 53 | direct 3 | premium 84.00</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="196.29" cy="290.46" r="13.35">
+        <title>케이티디에스 | score 136.00 | upstream 53 | direct 6 | premium 83.00</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="209.46" cy="321.47" r="13.35">
+        <title>케이티아이에스 | score 136.00 | upstream 53 | direct 8 | premium 83.00</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="101.36" cy="333.63" r="13.35">
+        <title>서울신용평가 | score 133.00 | upstream 53 | direct 1 | premium 80.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="131.88" cy="350.44" r="13.35">
+        <title>다이얼그로스페이스 | score 133.00 | upstream 53 | direct 1 | premium 80.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="164.30" cy="314.99" r="13.35">
+        <title>라온시큐어 | score 133.00 | upstream 53 | direct 3 | premium 80.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="101.35" cy="367.32" r="13.35">
+        <title>제이예스 | score 133.00 | upstream 53 | direct 2 | premium 80.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="137.72" cy="250.36" r="13.35">
+        <title>짚코드 | score 133.00 | upstream 53 | direct 1 | premium 80.00</title>
+      </circle>
+      
+    </g>
+    <g class="point systemic-deep">
+      <circle cx="339.33" cy="378.57" r="13.27">
+        <title>케이티 | score 106.50 | upstream 52 | direct 28 | premium 54.50</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="198.65" cy="372.94" r="13.27">
+        <title>KT알파 | score 104.75 | upstream 52 | direct 13 | premium 52.75</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="101.27" cy="300.00" r="13.27">
+        <title>심플키 | score 136.00 | upstream 52 | direct 1 | premium 84.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="101.27" cy="400.94" r="13.27">
+        <title>한맥소프트웨어 | score 136.00 | upstream 52 | direct 1 | premium 84.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="130.73" cy="316.86" r="13.27">
+        <title>비즈니스온커뮤니케이션 | score 131.00 | upstream 52 | direct 2 | premium 79.00</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="159.64" cy="400.03" r="13.19">
+        <title>네이버클라우드 | score 104.50 | upstream 51 | direct 6 | premium 53.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="183.40" cy="342.46" r="13.11">
+        <title>써머스플랫폼 | score 127.50 | upstream 50 | direct 4 | premium 77.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="160.95" cy="366.84" r="13.03">
+        <title>CJ텔레닉스 | score 127.00 | upstream 49 | direct 5 | premium 78.00</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="130.66" cy="383.80" r="13.03">
+        <title>이니텍 | score 126.50 | upstream 49 | direct 2 | premium 77.50</title>
+      </circle>
+      
+    </g>
+    <g class="point hidden-tail">
+      <circle cx="130.68" cy="283.64" r="12.95">
+        <title>메가선불카드란 | score 125.50 | upstream 48 | direct 1 | premium 77.50</title>
+      </circle>
+      
+    </g>
+    <g class="point systemic-deep">
+      <circle cx="371.87" cy="414.51" r="12.86">
+        <title>CJ대한통운 | score 82.50 | upstream 47 | direct 32 | premium 35.50</title>
+      </circle>
+      
+    </g>
+    <g class="point watchlist">
+      <circle cx="223.48" cy="393.94" r="12.25">
+        <title>우체국 | score 86.00 | upstream 40 | direct 15 | premium 46.00</title>
+      </circle>
+      
+    </g>
+    
+    <g class="label-rail" transform="translate(780 72)">
+      <rect class="rail-box" x="0" y="0" width="206" height="166" rx="8"></rect>
+      <text class="rail-title" x="12" y="19">Systemic Hubs</text>
+      
+      <g class="rail-entry" transform="translate(12 30)">
+        <rect class="rail-code code-systemic" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">S1</text>
+        <text class="rail-name" x="36" y="0">카카오</text>
+        <text class="rail-score" x="184" y="0">345.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 52)">
+        <rect class="rail-code code-systemic" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">S2</text>
+        <text class="rail-name" x="36" y="0">인포뱅크</text>
+        <text class="rail-score" x="184" y="0">299.75</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 74)">
+        <rect class="rail-code code-systemic" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">S3</text>
+        <text class="rail-name" x="36" y="0">비즈톡</text>
+        <text class="rail-score" x="184" y="0">263.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 96)">
+        <rect class="rail-code code-systemic" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">S4</text>
+        <text class="rail-name" x="36" y="0">헥토파이낸셜</text>
+        <text class="rail-score" x="184" y="0">253.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 118)">
+        <rect class="rail-code code-systemic" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">S5</text>
+        <text class="rail-name" x="36" y="0">한국모바일인증</text>
+        <text class="rail-score" x="184" y="0">239.25</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 140)">
+        <rect class="rail-code code-systemic" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">S6</text>
+        <text class="rail-name" x="36" y="0">다날</text>
+        <text class="rail-score" x="184" y="0">217.00</text>
+      </g>
+    </g>
+    
+    <g class="label-rail" transform="translate(780 262)">
+      <rect class="rail-box" x="0" y="0" width="206" height="210" rx="8"></rect>
+      <text class="rail-title" x="12" y="19">Hidden Tail Risk</text>
+      
+      <g class="rail-entry" transform="translate(12 30)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T1</text>
+        <text class="rail-name" x="36" y="0">NITSoft</text>
+        <text class="rail-score" x="184" y="0">298.75</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 52)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T2</text>
+        <text class="rail-name" x="36" y="0">미디어로그</text>
+        <text class="rail-score" x="184" y="0">210.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 74)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T3</text>
+        <text class="rail-name" x="36" y="0">미래신용정보</text>
+        <text class="rail-score" x="184" y="0">210.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 96)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T4</text>
+        <text class="rail-name" x="36" y="0">씽크에이티</text>
+        <text class="rail-score" x="184" y="0">210.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 118)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T5</text>
+        <text class="rail-name" x="36" y="0">토스씨엑스</text>
+        <text class="rail-score" x="184" y="0">210.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 140)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T6</text>
+        <text class="rail-name" x="36" y="0">금융결제원</text>
+        <text class="rail-score" x="184" y="0">209.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 162)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T7</text>
+        <text class="rail-name" x="36" y="0">리드워크</text>
+        <text class="rail-score" x="184" y="0">209.50</text>
+      </g>
+      <g class="rail-entry" transform="translate(12 184)">
+        <rect class="rail-code code-tail" x="0" y="-13" width="28" height="17" rx="5"></rect>
+        <text class="rail-code-text" x="14" y="0">T8</text>
+        <text class="rail-name" x="36" y="0">애버커스</text>
+        <text class="rail-score" x="184" y="0">209.50</text>
+      </g>
+    </g>
+  </svg>
+      </div>
+    </section>
+
+    <section class="lower-grid">
+      <div class="panel table-panel">
+        <div class="panel-head">
+          <h2>Systemic Hubs</h2>
+          <span>전체 가중 점수</span>
+        </div>
+        <table>
+          <thead><tr><th>#</th><th>업체</th><th>점수</th><th>상대 크기</th></tr></thead>
+          <tbody>
+      <tr>
+        <td class="rank">1</td>
+        <td>
+          <div class="name">카카오</div>
+          <div class="micro">149 upstream · 74 direct · 123 N-tier</div>
+        </td>
+        <td class="num">345.50</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:100.00%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">2</td>
+        <td>
+          <div class="name">인포뱅크</div>
+          <div class="micro">112 upstream · 13 direct · 110 N-tier</div>
+        </td>
+        <td class="num">299.75</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:86.76%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">3</td>
+        <td>
+          <div class="name">비즈톡</div>
+          <div class="micro">110 upstream · 18 direct · 100 N-tier</div>
+        </td>
+        <td class="num">263.50</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:76.27%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">4</td>
+        <td>
+          <div class="name">헥토파이낸셜</div>
+          <div class="micro">97 upstream · 7 direct · 94 N-tier</div>
+        </td>
+        <td class="num">253.50</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:73.37%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td>
+          <div class="name">한국모바일인증</div>
+          <div class="micro">93 upstream · 5 direct · 90 N-tier</div>
+        </td>
+        <td class="num">239.25</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:69.25%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">6</td>
+        <td>
+          <div class="name">다날</div>
+          <div class="micro">86 upstream · 15 direct · 79 N-tier</div>
+        </td>
+        <td class="num">217.00</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:62.81%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">7</td>
+        <td>
+          <div class="name">쿠콘</div>
+          <div class="micro">79 upstream · 8 direct · 78 N-tier</div>
+        </td>
+        <td class="num">209.50</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:60.64%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">8</td>
+        <td>
+          <div class="name">토스페이먼츠</div>
+          <div class="micro">78 upstream · 30 direct · 64 N-tier</div>
+        </td>
+        <td class="num">191.75</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:55.50%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">9</td>
+        <td>
+          <div class="name">다우기술</div>
+          <div class="micro">71 upstream · 21 direct · 62 N-tier</div>
+        </td>
+        <td class="num">183.00</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:52.97%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">10</td>
+        <td>
+          <div class="name">KG모빌리언스</div>
+          <div class="micro">70 upstream · 16 direct · 64 N-tier</div>
+        </td>
+        <td class="num">163.50</td>
+        <td>
+          <div class="bar-track"><span class="bar hub" style="width:47.32%"></span></div>
+        </td>
+      </tr></tbody>
+        </table>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="panel-head">
+          <h2>Hidden Tail Risk</h2>
+          <span>직접계약 5곳 이하</span>
+        </div>
+        <table>
+          <thead><tr><th>#</th><th>업체</th><th>점수</th><th>상대 크기</th></tr></thead>
+          <tbody>
+      <tr>
+        <td class="rank">1</td>
+        <td>
+          <div class="name">NITSoft</div>
+          <div class="micro">111 upstream · 1 direct · 110 N-tier</div>
+        </td>
+        <td class="num">298.75</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:100.00%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">2</td>
+        <td>
+          <div class="name">미디어로그</div>
+          <div class="micro">80 upstream · 4 direct · 78 N-tier</div>
+        </td>
+        <td class="num">210.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.46%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">3</td>
+        <td>
+          <div class="name">미래신용정보</div>
+          <div class="micro">80 upstream · 3 direct · 78 N-tier</div>
+        </td>
+        <td class="num">210.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.46%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">4</td>
+        <td>
+          <div class="name">씽크에이티</div>
+          <div class="micro">80 upstream · 2 direct · 78 N-tier</div>
+        </td>
+        <td class="num">210.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.46%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">5</td>
+        <td>
+          <div class="name">토스씨엑스</div>
+          <div class="micro">80 upstream · 3 direct · 78 N-tier</div>
+        </td>
+        <td class="num">210.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.46%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">6</td>
+        <td>
+          <div class="name">금융결제원</div>
+          <div class="micro">79 upstream · 1 direct · 78 N-tier</div>
+        </td>
+        <td class="num">209.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.13%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">7</td>
+        <td>
+          <div class="name">리드워크</div>
+          <div class="micro">79 upstream · 1 direct · 78 N-tier</div>
+        </td>
+        <td class="num">209.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.13%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">8</td>
+        <td>
+          <div class="name">애버커스</div>
+          <div class="micro">79 upstream · 3 direct · 78 N-tier</div>
+        </td>
+        <td class="num">209.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.13%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">9</td>
+        <td>
+          <div class="name">에스엠신용정보(주)</div>
+          <div class="micro">79 upstream · 1 direct · 78 N-tier</div>
+        </td>
+        <td class="num">209.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.13%"></span></div>
+        </td>
+      </tr>
+      <tr>
+        <td class="rank">10</td>
+        <td>
+          <div class="name">인비즈넷(주)</div>
+          <div class="micro">79 upstream · 1 direct · 78 N-tier</div>
+        </td>
+        <td class="num">209.50</td>
+        <td>
+          <div class="bar-track"><span class="bar tail" style="width:70.13%"></span></div>
+        </td>
+      </tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel breakdown-panel">
+      <div class="section-head">
+        <div>
+          <h2>점수 분해와 깊이 사다리</h2>
+          <p>총점은 기본 영향권과 깊이 프리미엄으로 분해된다. 깊어질수록 원청의 실질 통제와 사고 추적이 어려워진다는 가정을 반영한다.</p>
+        </div>
+        <div class="legend">
+          <span><i class="dot blue"></i>기본 영향권</span>
+          <span><i class="dot orange"></i>깊이 프리미엄</span>
+        </div>
+      </div>
+      <div class="breakdown-layout">
+        <div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>카카오</strong>
+          <span>345.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:43.13%"></span>
+          <span class="premium" style="width:56.87%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 149</span>
+          <span>프리미엄 196.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>인포뱅크</strong>
+          <span>299.75 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:32.42%"></span>
+          <span class="premium" style="width:54.34%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 112</span>
+          <span>프리미엄 187.75</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>비즈톡</strong>
+          <span>263.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:31.84%"></span>
+          <span class="premium" style="width:44.43%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 110</span>
+          <span>프리미엄 153.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>헥토파이낸셜</strong>
+          <span>253.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:28.08%"></span>
+          <span class="premium" style="width:45.30%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 97</span>
+          <span>프리미엄 156.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>한국모바일인증</strong>
+          <span>239.25 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:26.92%"></span>
+          <span class="premium" style="width:42.33%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 93</span>
+          <span>프리미엄 146.25</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>다날</strong>
+          <span>217.00 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:24.89%"></span>
+          <span class="premium" style="width:37.92%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 86</span>
+          <span>프리미엄 131.00</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>NITSoft</strong>
+          <span>298.75 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:32.13%"></span>
+          <span class="premium" style="width:54.34%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 111</span>
+          <span>프리미엄 187.75</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>미디어로그</strong>
+          <span>210.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:23.15%"></span>
+          <span class="premium" style="width:37.77%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 80</span>
+          <span>프리미엄 130.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>미래신용정보</strong>
+          <span>210.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:23.15%"></span>
+          <span class="premium" style="width:37.77%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 80</span>
+          <span>프리미엄 130.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>씽크에이티</strong>
+          <span>210.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:23.15%"></span>
+          <span class="premium" style="width:37.77%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 80</span>
+          <span>프리미엄 130.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>토스씨엑스</strong>
+          <span>210.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:23.15%"></span>
+          <span class="premium" style="width:37.77%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 80</span>
+          <span>프리미엄 130.50</span>
+        </div>
+      </div>
+      <div class="break-row">
+        <div class="break-label">
+          <strong>금융결제원</strong>
+          <span>209.50 total</span>
+        </div>
+        <div class="stack">
+          <span class="base" style="width:22.87%"></span>
+          <span class="premium" style="width:37.77%"></span>
+        </div>
+        <div class="break-values">
+          <span>기본 79</span>
+          <span>프리미엄 130.50</span>
+        </div>
+      </div></div>
+        <div class="ladder">
+    <div class="ladder-step">
+      <div class="step-index">1</div>
+      <div>
+        <strong>1차 수탁사</strong>
+        <span>1.0x</span>
+        <p>직접 관리 가능성이 상대적으로 높음</p>
+      </div>
+    </div>
+    <div class="ladder-step">
+      <div class="step-index">2</div>
+      <div>
+        <strong>2차 재수탁사</strong>
+        <span>1.5x</span>
+        <p>계약/감사 가시성 약화 시작</p>
+      </div>
+    </div>
+    <div class="ladder-step">
+      <div class="step-index">3</div>
+      <div>
+        <strong>3차 재수탁사</strong>
+        <span>2.25x</span>
+        <p>운영 통제와 사고 추적 난도 상승</p>
+      </div>
+    </div>
+    <div class="ladder-step">
+      <div class="step-index">4</div>
+      <div>
+        <strong>4차 이상</strong>
+        <span>3.0x cap</span>
+        <p>숨은 꼬리 위험 구간</p>
+      </div>
+    </div></div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <div class="panel note">
+        <strong>핵심 해석:</strong> 많이 연결된 업체는 systemic hub이고, 직접계약은 적지만 깊은 경로에서 반복 등장하는 업체는 hidden tail risk다. 이 점수는 실제 취약점 확정이 아니라, N차 위탁 구조에서 관리/감독/검증 가시성이 약해진다는 가정을 수치화한 노출 위험도다.
+      </div>
+      <div class="panel note">
+        
+  <div class="sensitivity">
+    <span>민감도 분석</span>
+    <strong>위탁 + 제3자 제공</strong>
+    <p>원청 360, 엣지 3217, 최고점 431.75. 범위는 넓어지지만 파싱 잡음도 같이 증가하므로 결론 지표는 위탁-only를 우선 사용한다.</p>
+  </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

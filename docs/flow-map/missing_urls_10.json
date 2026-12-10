@@ -1,0 +1,45 @@
+[
+  {
+    "company": "(주)지에스아이티엠",
+    "policy_urls": [
+      "https://www.gsitm.com"
+    ]
+  },
+  {
+    "company": "(주)하나카드",
+    "policy_urls": [
+      "https://www.hanacard.co.kr"
+    ]
+  },
+  {
+    "company": "(주)신한카드",
+    "policy_urls": [
+      "https://www.shinhancard.com"
+    ]
+  },
+  {
+    "company": "(주)롯데카드",
+    "policy_urls": [
+      "https://www.lottecard.co.kr"
+    ]
+  },
+  {
+    "company": "(주)KB국민카드",
+    "policy_urls": [
+      "https://card.kbcard.com"
+    ]
+  },
+  {
+    "company": "(주)미디어로그",
+    "policy_urls": [
+      "https://www.umobile.co.kr",
+      "https://www.sello.co.kr"
+    ]
+  },
+  {
+    "company": "(주)카카오뱅크",
+    "policy_urls": [
+      "https://www.kakaobank.com"
+    ]
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "company": "KC코트렐㈜",
+    "domain": "kc-cottrell.com",
+    "email": [
+      "narae@green-kc.com",
+      "dayoung@kc-cottrell.com",
+      "ilwoong@kc-cottrell.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "SK C&C 본사(분당)",
+    "domain": "sk.co.kr",
+    "email": [
+      "ethics@sk.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "SK(주)",
+    "domain": "sk.co.kr",
+    "email": [
+      "skiroperation@sk.com",
+      "ethics@sk.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "SK오션플랜트",
+    "domain": "skoceanplant.com",
+    "email": [
+      "sungmin.kim@skoceanplant.com",
+      "ethics@skoceanplant.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)농협정보시스템",
+    "domain": "nonghyupit.com",
+    "email": [
+      "nhis-cooper@nonghyup.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "SK트레이딩 인터내셔널 주식회사",
+    "domain": "sktradinginternational.com",
+    "email": [
+      "skinnovation.ethics@sk.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)아이즈비전",
+    "domain": "eyesvision.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "고려대학교구로병원",
+    "domain": "guro.kumc.or.kr",
+    "email": [
+      "privacyguro@kumc.or.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "그린케미칼",
+    "domain": "korgc.com",
+    "email": [
+      "recruit@korgc.com",
+      "eskim@korgc.com",
+      "gryi@korgc.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "금호건설",
+    "domain": "kumhoenc.com",
+    "email": [
+      "mkchoi2@kumhoenc.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "남인천방송(주)",
+    "domain": "nib-tv.co.kr",
+    "email": [
+      "email@nibtv.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "나이스평가정보 주식회사",
+    "domain": "niceinfo.co.kr",
+    "email": [
+      "niceaudit@nice.co.kr",
+      "niceid@nice.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "네이버제트",
+    "domain": "zepeto.me",
+    "email": [
+      "z_service_privacy@naverz-corp.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "넥스틸",
+    "domain": "nexteel.co.kr",
+    "email": [
+      "yimhb123@nexteel.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "Meta Platforms,Inc.",
+    "domain": "meta.com",
+    "email": [
+      "privacy@meta.com",
+      "dpfinquiry@support.facebook.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "다원시스",
+    "domain": "dawonsys.com",
+    "email": [
+      "compliance@dawonsys.com",
+      "dawonsys@dawonsys.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "대원강업(주)",
+    "domain": "dwku.com",
+    "email": [
+      "hongta@dwku.com",
+      "janghohur@dwku.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "TCC스틸",
+    "domain": "tccsteel.com",
+    "email": [
+      "tccinfo@tccsteel.com",
+      "ir@tccsteel.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "더블유씨피 주식회사",
+    "domain": "wcp.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "동아에스티(주)",
+    "domain": "donga-st.com",
+    "email": [
+      "st_ciso@donga.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "X Corp.",
+    "domain": "x.com",
+    "email": [
+      "dpo@twitter.com"
+    ],
+    "email_found": true
+  }
+]

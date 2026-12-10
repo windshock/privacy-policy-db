@@ -1,0 +1,2082 @@
+Title: Live Content
+
+Description: Fetched live
+
+Source: https://www.schmc.ac.kr/bucheon/contents.do?key=589
+
+---
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+
+
+	
+
+
+
+
+
+
+	<head>
+		<meta charset="UTF-8">
+		
+<!-- Google Tag Manager 
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WN9R6QF7');</script>
+
+ End Google Tag Manager -->
+
+<meta property="og:title" content="순천향대학병원">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/images/sch_share4.png">
+<meta property="og:description" content="하늘의 뜻을 받들어 인술을 펼쳐나가는 고향, 최신 의학지식을 갖춘 교수진과 첨단의료시설, 쾌적한 환경, 환자를 주인으로 모시는 고객감동">
+<meta name="description" content="하늘의 뜻을 받들어 인술을 펼쳐나가는 고향, 최신 의학지식을 갖춘 교수진과 첨단의료시설, 쾌적한 환경, 환자를 주인으로 모시는 고객감동">
+
+		
+			<meta content="width=device-wizdth,user-scalable=no,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0" name="Viewport" />
+		
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="decorator" content="bucheon" />
+		<meta name="twitter:card" content="summary_large_image">
+		<link rel="shortcut icon" href="/site/bucheon/images/favicon.ico?180828">
+		<link rel="stylesheet" type="text/css" href="/common/css/common.css?ver=20250530" />
+		<link rel="stylesheet" type="text/css" href="/common/css/main.css?ver=20250429" />
+		<link rel="stylesheet" type="text/css" href="/common/css/jquery-ui.css" />
+		<script type="text/javascript" src="/common/js/jquery-1.12.4.min.js"></script>
+		<script type="text/javascript" src="/common/js/jquery-ui.js"></script>
+		<script type="text/javascript" src="/common/js/jquery.easing.1.3.js"></script>
+		<script type="text/javascript" src="/common/js/jquery.rwdImageMaps.min.js"></script>
+		<script type="text/javascript" src="/common/js/TweenMax.min.js"></script>
+		<script type="text/javascript" src="/common/js/slick.min.js"></script>
+		<script type="text/javascript" src="/common/js/swiper.min.js"></script>
+		<script type="text/javascript" src="/common/js/simplebar.js"></script>
+		<script type="text/javascript" src="/common/js/jquery.flexslider-min.js"></script>
+		<script type="text/javascript" src="/common/js/printThis.js"></script>
+		<script type="text/javascript" src="/common/js/datatables.min.js"></script>
+		<script type="text/javascript" src="/common/js/dataTables.rowsGroup.js"></script>
+		<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=e61bd757de39a76e09a1039d33c7fd9e&libraries=services,clusterer,drawing"></script>
+		<script type="text/javascript" src="//developers.kakao.com/sdk/js/kakao.min.js"></script>
+		<script type="text/javascript" src="/common/js/masonry.pkgd.min.js"></script>
+		<script type="text/javascript" src="/common/js/common.js?ver=1.4"></script>
+		<script type="text/javascript" src="/common/js/main.js?ver=1.1"></script>
+		<script type="text/javascript" src="/common/js/sub_ws.js?ver=1.5"></script>
+		<script type="text/javascript" src="/common/js/schJs.js?ver=1.3"></script>
+		<script type="text/javascript" src="/common/js/default.js"></script>
+
+		<title>
+			
+			     
+			     
+			     
+			     
+			    
+			    
+			
+			
+			개인정보처리방침>기타&gt;순천향대학교 부속 부천병원
+		</title>
+
+	</head>
+
+
+	<body>
+		
+
+
+
+
+
+
+	<script>
+	/*GUB sub funtion*/
+	function headerOpen(){
+		TweenMax.killAll();
+		$("header").addClass("on");
+		TweenMax.to($("header"), 1, {
+			height: 677,
+			ease:'easeOutExpo'
+		});
+	 $(".depth2").show();
+	//  setTimeout(function() {
+//	 	TweenMax.to($(".depth2"), .4, {
+//	 		css: {opacity: 1},
+//	 		ease:'easeOutExpo'
+//	 	});
+//	 	}, 200);
+		$(".gnb_banner_item").slick("slickPlay");
+	}
+	</script>
+
+
+
+	 <script>
+    function main_menu() {
+    	document.getElementById('main_top1').focus();
+    	
+    }
+</script>
+<input type="hidden" id="_commSiteInfoLang" value="kor"/>
+<input type="hidden" id="_commSiteInfoSiteSe" value="bucheon"/>
+
+
+	<div id="skipnavigation">
+	
+		<ul>
+		    <!--
+			<li><a href="#mainCnt1">본문 바로가기</a></li>
+			-->
+			<li><a href="#home2026">본문 바로가기</a></li>
+			<li><a href="#gnb">주 메뉴 바로가기</a></li>
+			
+		</ul>	
+		
+	</div>
+	
+	<!--end::id::skipnavigation-->
+	
+	<header>
+		<div class="header_wrap">
+			<div class="inner">
+				<div class="top_menu">
+					<div class="left_menu">
+						
+						<a href="/bucheonLibrary/index.do" >의학도서관</a>
+						<a href="/hmrc/index.do">향설의학연구소</a>
+						<a href="http://www.e-irb.com/index.jsp?irbcd=dc625b44f35a18664f3e225b74b5a89e" target="_blank" title="새 창 열림">IRB</a>
+						<a href="https://sites.google.com/view/schbc-biobank" target="_blank"  title="새 창 열림">인체자원은행</a>
+						<a href="/bucheon/contents.do?key=976">주요전화번호</a>
+					</div>
+					<div class="center_menu">
+						<a href="/bucheon/contents.do?key=2883" class="shortcut y-green">진료예약</a>
+						<a href="javascript:void(0)" class="shortcut green _commBucheonGoGumjin">검진예약</a>
+					</div>
+					<div class="right_menu">
+						<div class="login_info">
+							
+							
+						</div>
+						<div class="sns_link">
+							<a class="youtube" href="https://www.youtube.com/channel/UCT9AKprx94Qpd19yW0qL9Tg" target="_blank" title="youtube 바로가기 새창열림">유튜브채널 바로가기</a>
+							<a class="kakao" href="https://pf.kakao.com/_ixeRxixl" target="_blank" title="카카오톡 바로가기 새창열림">카카오톡 채널 바로가기</a>
+							<a class="blog"  href="https://blog.naver.com/prologue/PrologueList.naver?blogId=schpr91" target="_blank" title="블로그 바로가기 새창열림" alt="블로그"></a>
+							<a class="facebook" href="https://www.facebook.com/schbucheon01" target="_blank" title="facebook 바로가기 새 창 열림" alt="facebook "> </a>
+						</div>
+						<div class="lang_wrap">
+							<a href="#" class="select_lang">Languages</a>
+							<ul>
+								<li><a href="/bucheon/index.do">KOREAN</a></li>
+								 <li><a href="http://international.schmc.ac.kr/bucheonEng/index.do" target="_blank" title="영문홈페이지 바로가기 새 창 열림">ENGLISH</a></li>
+								<li><a href="http://international.schmc.ac.kr/bucheonRus/index.do" target="_blank" title="러시아어홈페이지 바로가기 새 창 열림">RUSSIAN</a></li>
+								
+							</ul>
+						</div>
+					</div>
+					<h1 class="logo"><a href="/bucheon/index.do"><img src="/common/images/bucheon/logo.png" alt="순천향대학교 부천병원"></a></h1>
+				</div><!--end::class::top_menu-->
+					<div class="gnb_wrap">
+						<div class="gnb_area">
+							<ul id="gnb">
+															<li><a href="#" target="_self">진료과/의료진</a>
+									<ul class="depth2">
+										<li><a href="/bucheon/dept/list.do?key=115" target="_self" >진료과</a>
+										</li>
+										<li><a href="/bucheon/doctr/list.do?key=951" target="_self" >의료진</a>
+										</li>
+										<li><a href="/bucheon/clinic/list_all.do?key=134" target="_self" >클리닉</a>
+										</li>
+										<li><a href="/bucheon/cnter/list.do?key=954" target="_self" >전문진료센터</a>
+										</li>
+										<li><a href="/bucheon/instlm/list.do?key=956" target="_self" >부설기관/연구소</a>
+										</li>
+										<li><a href="/bucheonHealth/index.do" target="_self" >일반검진센터</a>
+										</li>
+										<li><a href="/bucheonSrc/index.do" target="_self" >진료협력센터</a>
+										</li>
+										<li><a href="/bucheonCphshealth/index.do" target="_self" >건강증진센터</a>
+										</li>
+										<li><a href="/bucheon/sport/list.do?key=959" target="_self" >진료지원부서</a>
+										</li>
+										<li><a href="/bucheonLibrary/index.do" target="_self" >의학도서관</a>
+										</li>
+									</ul>
+								</li>
+								<li><a href="#" target="_self">이용안내</a>
+									<ul class="depth2">
+										<li><a href="/bucheon/contents.do?key=1229" target="_self" >위치 안내</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/contents.do?key=1229" target="_self" >찾아오시는길</a></li>
+												<li><a href="/bucheon/contents.do?key=13545" target="_self" >병원시설안내</a></li>
+												<li><a href="/bucheon/contents.do?key=981" target="_self" >주차안내</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheon/contents.do?key=982" target="_self" >외래진료 안내</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/contents.do?key=982" target="_self" >외래진료 절차안내</a></li>
+												<li><a href="/bucheon/doctr/scheduleList.do?key=983" target="_self" >진료일정표</a></li>
+												<li><a href="/bucheon/ntslrMcchrg/list.do?key=985&first_cnt=1" target="_self" >비급여수가조회</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheonCphshealth/index.do" target="_self" >건강검진 안내</a>
+											<ul class="depth3">
+												<li><a href="/bucheonCphshealth/index.do" target="_self" >종합검진안내</a></li>
+												<li><a href="/bucheonHealth/index.do" target="_self" >일반검진안내</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheon/contents.do?key=970" target="_self" >입퇴원 안내</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=971" target="_self" >응급진료 안내</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=13409" target="_self" >채혈실 이용안내</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=973" target="_self" >병문안 안내</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=15711" target="_self" >간호간병통합서비스</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=13190" target="_self" >수납창구 안내</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=13497" target="_self" >서류발급 안내</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/contents.do?key=13497" target="_self" >서류발급 신청시 구비서류 안내</a></li>
+												<li><a href="/bucheon/contents.do?key=13498" target="_self" >의무기록 안내</a></li>
+												<li><a href="/bucheon/contents.do?key=15606" target="_self" >보험사 사전팩스 신청제도</a></li>
+												<li><a href="/bucheon/contents.do?key=13499" target="_self" >제증명 발급 안내</a></li>
+												<li><a href="/bucheon/contents.do?key=13500" target="_self" >영상 CD복사 안내</a></li>
+												<li><a href="/bucheon/contents.do?key=15070" target="_self" >온라인 서류발급 안내</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheon/contents.do?key=976" target="_self" >전화번호 안내</a>
+										</li>
+										<li><a href="/bucheon/fnrl/fnrlInfo.do?key=978" target="_self" >장례식장 안내</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=13193" target="_self" >모바일 앱</a>
+										</li>
+									</ul>
+								</li>
+								<li><a href="#" target="_self">건강정보</a>
+									<ul class="depth2">
+										<li><a href="/bucheon/selectBbsNttList.do?bbsNo=203&key=1006" target="_self" >건강정보</a>
+										</li>
+										<li><a href="/bucheon/addBbsNttView.do?key=1007&bbsNo=204" target="_self" >건강상담</a>
+										</li>
+										<li><a href="/bucheon/selectQestnarList.do?key=1012&qestnarSe=seminar&trgetSe=1" target="_self" >세미나/강좌안내</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/selectQestnarList.do?key=1012&qestnarSe=seminar&trgetSe=1" target="_self" >일반인 대상</a></li>
+												<li><a href="/bucheon/selectQestnarList.do?key=15906&qestnarSe=seminar&trgetSe=2" target="_self" >의료진 대상</a></li>
+											</ul>
+										</li>
+										<li><a href="/center/selectBbsNttList.do?bbsNo=155&key=539" target="_blank" title="새창" >의료원보</a>
+										</li>
+									</ul>
+								</li>
+								<li><a href="#" target="_self">진료차트</a>
+									<ul class="depth2">
+										<li><a href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self" >예약내역</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self" >진료예약 내역</a></li>
+												<li><a href="/bucheon/mdexmn/list.do?key=1023" target="_self" >검진예약 내역</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheon/medicalChart/medicalhistory.do?key=1018" target="_self" >진료 내역</a>
+										</li>
+										<li><a href="/bucheon/medicalChart/medicationHistory.do?key=1019" target="_self" >투약 내역</a>
+										</li>
+										<li><a href="/bucheon/medicalChart/inspectionHistory_app.do?key=15414" target="_self" >검사결과조회</a>
+										</li>
+										<li><a href="/bucheon/mdexnm/resultList_api.do?key=16392" target="_self" >검진 결과 내역</a>
+										</li>
+										<li><a href="/bucheon/selectBbsNttMyList.do?key=13635&bbsNo=204" target="_self" >건강상담 내역조회</a>
+										</li>
+										<li><a href="/bucheon/selectBbsNttMyList.do?key=3086&bbsNo=343" target="_self" >칭찬사연 내역</a>
+										</li>
+										<li><a href="/bucheon/selectBbsNttMyList.do?key=14528&bbsNo=362" target="_self" >불편/건의 접수 내역</a>
+										</li>
+									</ul>
+								</li>
+								<li><a href="#" target="_self">병원소개</a>
+									<ul class="depth2">
+										<li><a href="/bucheon/contents.do?key=1026" target="_self" >병원개요</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1027" target="_self" >설립자</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1028" target="_self" >연혁</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1029" target="_self" >비전/미션/핵심가치</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=14527" target="_self" >안전보건경영방침</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1030" target="_self" >병원장 인사말</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1040" target="_self" >사회공헌</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/contents.do?key=1040" target="_self" >의료봉사</a></li>
+												<li><a href="/bucheon/contents.do?key=1043" target="_self" >함께 나누는 사회(기부)</a></li>
+												<li><a href="/bucheon/contents.do?key=4236" target="_self" >자원봉사</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheon/selectBbsNttList.do?bbsNo=205&key=1032" target="_self" >공지사항</a>
+										</li>
+										<li><a href="/bucheon/selectBbsNttList.do?bbsNo=206&key=1033" target="_self" >언론보도</a>
+										</li>
+										<li><a href="/bucheon/selectBbsNttList.do?bbsNo=1499&key=16206" target="_self" >희망을 찾는 사람들</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=3605" target="_self" >인재채용</a>
+											<ul class="depth3">
+												<li><a href="/bucheon/contents.do?key=3605" target="_self" >인재상</a></li>
+												<li><a href="/bucheon/contents.do?key=3606" target="_self" >채용절차</a></li>
+												<li><a href="/bucheon/contents.do?key=3607" target="_self" >복리후생</a></li>
+											</ul>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1036" target="_self" >병원HI</a>
+										</li>
+										<li><a href="/bucheon/contents.do?key=1037" target="_self" >순천향 네트워크</a>
+										</li>
+										<li><a href="/bucheon/selectBbsNttList.do?bbsNo=343&key=3777" target="_self" >고객 행복글</a>
+										</li>
+										<li><a href="/bucheon/ntslrMcchrg/bid_list.do?key=16126" target="_self" >입찰공고</a>
+										</li>
+									</ul>
+								</li>
+							</ul>
+							<div class="gnb_hover_bar"></div>
+						</div>
+						<span class="right_btn_wrap">
+							<button type="button" class="ico_btn search" id="main_search">찾기</button>
+
+							<div class="totalSearching">
+									<div class="input_area">
+										<div class="inner">
+											<div class="btn_closer">
+												<a href="javascript:void(0)" class="_commTotalSearchingClose" title="통합검색 닫기버튼"><span></span></a>
+											</div>
+											<h5>통합검색</h5>
+											<div class="search_form_wrap">
+									          <form onsubmit="return false;">
+									            <fieldset>
+									              <legend>search form</legend>
+									              <input id="_commTotalSearchTxt" type="text" title="순천향대학병원 통합검색" placeholder="순천향대학병원 통합검색">
+									              <span class="submit"><input id="_commTotalSearchBtn" type="image" src="/common/images/common/search_icon.png" alt="통합검색 아이콘"  title="통합검색 버튼"></span>
+									            </fieldset>
+									          </form>
+									        </div>
+									        <p class="recommend_word">추천검색어</p>
+									          <div class="reco_search" id="_commTotalSearchRecommendCont"></div>
+										</div>
+									</div>
+								</div><!--end::class:totalSearching-->
+
+							<button type="button" class="ico_btn menu" id="main_all">전체메뉴보기</button>
+						</span>
+					</div><!--end::class::gnb_wrap-->
+				</div><!--end::class::inner-->
+		</div><!--end::class::header_wrap-->
+		<div class="gnb_banner_wrap">
+			<div class="inner">
+			<img src="/bucheon/downloadBannerFile.do?type=pc&amp;bannerZoneIemNo=132" alt="연명의료결정제도 사전연명의료의향서 소중한 나, 아름다운 마무리를 위한 나의 결정! 당신의 선택을 존중합니다. 등록 및 문의 연명의료관리실 032-621-5806,6815" width="220px">
+			<!--
+				
+					<ul class="gnb_banner_item">
+					
+						<li>
+							<a href="https://www.schmc.ac.kr/bucheon/selectBbsNttView.do?key=1032&bbsNo=205&nttNo=240969&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=" target="_self" >
+								<img src="/bucheon/downloadBannerFile.do?type=pc&bannerZoneIemNo=1104" alt="건강상태확인서">
+							</a>
+						</li>
+					
+						<li>
+							<a href="https://www.schmc.ac.kr/bucheon/selectBbsNttView.do?key=1032&bbsNo=205&nttNo=261061" target="_self" >
+								<img src="/bucheon/downloadBannerFile.do?type=pc&bannerZoneIemNo=132" alt="사전연명의료의향서 등록기관 지정">
+							</a>
+						</li>
+					
+						<li>
+							<a href="/bucheon/contents.do?key=13193" target="_self" >
+								<img src="/bucheon/downloadBannerFile.do?type=pc&bannerZoneIemNo=787" alt="순천향대학교병원 환자용 모바일 서비스 오픈 다운로드받기">
+							</a>
+						</li>
+					
+					</ul>
+				
+				-->
+					<div class="banner_cnt">
+						<p class="letter_spacing">
+							<span>순천향대학교 부속 부천병원</span><br>
+							1899-5700
+						</p>
+					</div>
+			</div>
+		</div><!--end::class::gnb_banner_wrap-->
+		<div class="mobile_wrap">
+			<div class="mobile_menu">
+				<div class="util_wrap">
+					<button type="button" class="btn_close"><span class="first"></span><span class="second"></span></button>
+					
+					
+					<div class="mo_lang_wrap">
+						<button class="btn_lang">LANGUAGES</button>
+						<ul class="list_lang">
+							<li><a href="/bucheon/index.do">KOREAN</a></li>
+							<li><a href="http://international.schmc.ac.kr/bucheonEng/index.do" target="_blank"  title="영문홈페이지 바로가기 새 창 열림">ENGLISH</a></li>
+							<li><a href="http://international.schmc.ac.kr/bucheonRus/index.do" target="_blank"  title="러시아어홈페이지 바로가기 새 창 열림">RUSSIAN</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="reserve">
+					<a href="/bucheon/contents.do?key=2883" class="medi_reserve">
+						<img src="/common/images/icon/icon_clock.png" alt="" />
+						<p>진료예약</p>
+					</a>
+					<a href="javascript:void(0)" class="check_reserve _commBucheonGoGumjin">
+						<img src="/common/images/icon/icon_medikit.png" alt="" />
+						<p>검진예약</p>
+					</a>
+				</div>
+				<div class="left_menu">
+					<a href="/bucheonLibrary/index.do">의학도서관</a>
+					<a href="/bucheonSrc/index.do">진료협력센터</a>
+					<a href="/hmrc/index.do">향설의학연구소</a>
+					<a href="http://www.e-irb.com/index.jsp?irbcd=dc625b44f35a18664f3e225b74b5a89e" target="_blank"  title="IRB홈페이지 바로가기 새 창 열림">IRB</a>
+					<a href="https://sites.google.com/view/schbc-biobank" target="_blank"  title="인체자원은행 홈페이지 바로가기 새 창 열림">인체자원은행</a>
+				</div>
+				<div class="sns_link">
+
+					<a class="kakao" href="https://pf.kakao.com/_ixeRxixl" target="_blank" title="카카오톡 바로가기 새창열림">  </a>
+					<a class="youtube" href="https://www.youtube.com/channel/UCT9AKprx94Qpd19yW0qL9Tg" target="_blank" title="youtube 바로가기 새창열림"> </a>
+				</div>
+				<div class="mo_list">
+					<div>
+						<a href="javascript:void(0);" target="_self">
+							진료과/의료진
+						</a>
+						<ul>
+							<li>
+								<a href="/bucheon/dept/list.do?key=115" target="_self" >진료과</a>
+							</li>
+							<li>
+								<a href="/bucheon/doctr/list.do?key=951" target="_self" >의료진</a>
+							</li>
+							<li>
+								<a href="/bucheon/clinic/list_all.do?key=134" target="_self" >클리닉</a>
+							</li>
+							<li>
+								<a href="/bucheon/cnter/list.do?key=954" target="_self" >전문진료센터</a>
+							</li>
+							<li>
+								<a href="/bucheon/instlm/list.do?key=956" target="_self" >부설기관/연구소</a>
+							</li>
+							<li>
+								<a href="/bucheonHealth/index.do" target="_self" >일반검진센터</a>
+							</li>
+							<li>
+								<a href="/bucheonSrc/index.do" target="_self" >진료협력센터</a>
+							</li>
+							<li>
+								<a href="/bucheonCphshealth/index.do" target="_self" >건강증진센터</a>
+							</li>
+							<li>
+								<a href="/bucheon/sport/list.do?key=959" target="_self" >진료지원부서</a>
+							</li>
+							<li>
+								<a href="/bucheonLibrary/index.do" target="_self" >의학도서관</a>
+							</li>
+						</ul>
+					</div>
+					<div>
+						<a href="javascript:void(0);" target="_self">
+							이용안내
+						</a>
+						<ul>
+							<li>
+								<a href="/bucheon/contents.do?key=1229" target="_self" >위치 안내</a>
+								<div class="deep3">
+									<a href="/bucheon/contents.do?key=1229" target="_self" >찾아오시는길</a>
+									<a href="/bucheon/contents.do?key=13545" target="_self" >병원시설안내</a>
+									<a href="/bucheon/contents.do?key=981" target="_self" >주차안내</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=982" target="_self" >외래진료 안내</a>
+								<div class="deep3">
+									<a href="/bucheon/contents.do?key=982" target="_self" >외래진료 절차안내</a>
+									<a href="/bucheon/doctr/scheduleList.do?key=983" target="_self" >진료일정표</a>
+									<a href="/bucheon/ntslrMcchrg/list.do?key=985&first_cnt=1" target="_self" >비급여수가조회</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheonCphshealth/index.do" target="_self" >건강검진 안내</a>
+								<div class="deep3">
+									<a href="/bucheonCphshealth/index.do" target="_self" >종합검진안내</a>
+									<a href="/bucheonHealth/index.do" target="_self" >일반검진안내</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=970" target="_self" >입퇴원 안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=971" target="_self" >응급진료 안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=13409" target="_self" >채혈실 이용안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=973" target="_self" >병문안 안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=15711" target="_self" >간호간병통합서비스</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=13190" target="_self" >수납창구 안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=13497" target="_self" >서류발급 안내</a>
+								<div class="deep3">
+									<a href="/bucheon/contents.do?key=13497" target="_self" >서류발급 신청시 구비서류 안내</a>
+									<a href="/bucheon/contents.do?key=13498" target="_self" >의무기록 안내</a>
+									<a href="/bucheon/contents.do?key=15606" target="_self" >보험사 사전팩스 신청제도</a>
+									<a href="/bucheon/contents.do?key=13499" target="_self" >제증명 발급 안내</a>
+									<a href="/bucheon/contents.do?key=13500" target="_self" >영상 CD복사 안내</a>
+									<a href="/bucheon/contents.do?key=15070" target="_self" >온라인 서류발급 안내</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=976" target="_self" >전화번호 안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/fnrl/fnrlInfo.do?key=978" target="_self" >장례식장 안내</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=13193" target="_self" >모바일 앱</a>
+							</li>
+						</ul>
+					</div>
+					<div>
+						<a href="javascript:void(0);" target="_self">
+							건강정보
+						</a>
+						<ul>
+							<li>
+								<a href="/bucheon/selectBbsNttList.do?bbsNo=203&key=1006" target="_self" >건강정보</a>
+							</li>
+							<li>
+								<a href="/bucheon/addBbsNttView.do?key=1007&bbsNo=204" target="_self" >건강상담</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectQestnarList.do?key=1012&qestnarSe=seminar&trgetSe=1" target="_self" >세미나/강좌안내</a>
+								<div class="deep3">
+									<a href="/bucheon/selectQestnarList.do?key=1012&qestnarSe=seminar&trgetSe=1" target="_self" >일반인 대상</a>
+									<a href="/bucheon/selectQestnarList.do?key=15906&qestnarSe=seminar&trgetSe=2" target="_self" >의료진 대상</a>
+								</div>
+							</li>
+							<li>
+								<a href="/center/selectBbsNttList.do?bbsNo=155&key=539" target="_blank" title="새창" >의료원보</a>
+							</li>
+						</ul>
+					</div>
+					<div>
+						<a href="javascript:void(0);" target="_self">
+							진료차트
+						</a>
+						<ul>
+							<li>
+								<a href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self" >예약내역</a>
+								<div class="deep3">
+									<a href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self" >진료예약 내역</a>
+									<a href="/bucheon/mdexmn/list.do?key=1023" target="_self" >검진예약 내역</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheon/medicalChart/medicalhistory.do?key=1018" target="_self" >진료 내역</a>
+							</li>
+							<li>
+								<a href="/bucheon/medicalChart/medicationHistory.do?key=1019" target="_self" >투약 내역</a>
+							</li>
+							<li>
+								<a href="/bucheon/medicalChart/inspectionHistory_app.do?key=15414" target="_self" >검사결과조회</a>
+							</li>
+							<li>
+								<a href="/bucheon/mdexnm/resultList_api.do?key=16392" target="_self" >검진 결과 내역</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttMyList.do?key=13635&bbsNo=204" target="_self" >건강상담 내역조회</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttMyList.do?key=3086&bbsNo=343" target="_self" >칭찬사연 내역</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttMyList.do?key=14528&bbsNo=362" target="_self" >불편/건의 접수 내역</a>
+							</li>
+						</ul>
+					</div>
+					<div>
+						<a href="javascript:void(0);" target="_self">
+							병원소개
+						</a>
+						<ul>
+							<li>
+								<a href="/bucheon/contents.do?key=1026" target="_self" >병원개요</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1027" target="_self" >설립자</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1028" target="_self" >연혁</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1029" target="_self" >비전/미션/핵심가치</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=14527" target="_self" >안전보건경영방침</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1030" target="_self" >병원장 인사말</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1040" target="_self" >사회공헌</a>
+								<div class="deep3">
+									<a href="/bucheon/contents.do?key=1040" target="_self" >의료봉사</a>
+									<a href="/bucheon/contents.do?key=1043" target="_self" >함께 나누는 사회(기부)</a>
+									<a href="/bucheon/contents.do?key=4236" target="_self" >자원봉사</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttList.do?bbsNo=205&key=1032" target="_self" >공지사항</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttList.do?bbsNo=206&key=1033" target="_self" >언론보도</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttList.do?bbsNo=1499&key=16206" target="_self" >희망을 찾는 사람들</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=3605" target="_self" >인재채용</a>
+								<div class="deep3">
+									<a href="/bucheon/contents.do?key=3605" target="_self" >인재상</a>
+									<a href="/bucheon/contents.do?key=3606" target="_self" >채용절차</a>
+									<a href="/bucheon/contents.do?key=3607" target="_self" >복리후생</a>
+								</div>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1036" target="_self" >병원HI</a>
+							</li>
+							<li>
+								<a href="/bucheon/contents.do?key=1037" target="_self" >순천향 네트워크</a>
+							</li>
+							<li>
+								<a href="/bucheon/selectBbsNttList.do?bbsNo=343&key=3777" target="_self" >고객 행복글</a>
+							</li>
+							<li>
+								<a href="/bucheon/ntslrMcchrg/bid_list.do?key=16126" target="_self" >입찰공고</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="mobile_bg"></div>
+		</div><!--end::class::mobile_wrap-->
+	</header>
+
+	
+	
+	<div id="location">
+		<div class="inner">
+			<div class="locaiton_item">
+					<span class="home"  id="home2026"><a href="/bucheon/index.do" title="메인페이지로">HOME</a></span>
+					<div class="depth dep1">
+						
+													
+								<button style="color:#ffffff;" title="닫힘">기타</button>
+							
+						
+							
+						
+						<ul>
+						
+							
+							<li><a data-menuNo="94" href="/bucheon/dept/list.do?key=115" target="_self">진료과/의료진</a></li>
+							
+						
+							
+							<li><a data-menuNo="966" href="/bucheon/contents.do?key=1229" target="_self">이용안내</a></li>
+							
+						
+							
+							<li><a data-menuNo="1005" href="/bucheon/selectBbsNttList.do?bbsNo=203&key=1006" target="_self">건강정보</a></li>
+							
+						
+							
+							<li><a data-menuNo="1016" href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self">진료차트</a></li>
+							
+						
+							
+							<li><a data-menuNo="1025" href="/bucheon/contents.do?key=1026" target="_self">병원소개</a></li>
+							
+						
+						</ul>
+					</div>
+					<div class="depth dep2">
+						
+							
+						
+							
+						<button title="닫힘">개인정보처리방침</button>
+							
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</div>
+					<div class="depth dep3">
+						
+							
+						
+							
+						
+						<ul>
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+							
+						
+						</ul>
+					</div>
+			</div>
+		</div>
+	</div><!--end::id::location-->
+	
+
+	<div class="site_map_wrap">
+		<ul>
+			<li><a href="#" target="_self">진료과/의료진</a>
+				<ul class="depth2">
+					<li><a href="/bucheon/dept/list.do?key=115" target="_self" >진료과</a>
+					</li>
+					<li><a href="/bucheon/doctr/list.do?key=951" target="_self" >의료진</a>
+					</li>
+					<li><a href="/bucheon/clinic/list_all.do?key=134" target="_self" >클리닉</a>
+					</li>
+					<li><a href="/bucheon/cnter/list.do?key=954" target="_self" >전문진료센터</a>
+					</li>
+					<li><a href="/bucheon/instlm/list.do?key=956" target="_self" >부설기관/연구소</a>
+					</li>
+					<li><a href="/bucheonHealth/index.do" target="_self" >일반검진센터</a>
+					</li>
+					<li><a href="/bucheonSrc/index.do" target="_self" >진료협력센터</a>
+					</li>
+					<li><a href="/bucheonCphshealth/index.do" target="_self" >건강증진센터</a>
+					</li>
+					<li><a href="/bucheon/sport/list.do?key=959" target="_self" >진료지원부서</a>
+					</li>
+					<li><a href="/bucheonLibrary/index.do" target="_self" >의학도서관</a>
+					</li>
+				</ul>
+			</li>
+			<li><a href="#" target="_self">이용안내</a>
+				<ul class="depth2">
+					<li><a href="/bucheon/contents.do?key=1229" target="_self" >위치 안내</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/contents.do?key=1229" target="_self" >찾아오시는길</a></li>
+							<li><a href="/bucheon/contents.do?key=13545" target="_self" >병원시설안내</a></li>
+							<li><a href="/bucheon/contents.do?key=981" target="_self" >주차안내</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheon/contents.do?key=982" target="_self" >외래진료 안내</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/contents.do?key=982" target="_self" >외래진료 절차안내</a></li>
+							<li><a href="/bucheon/doctr/scheduleList.do?key=983" target="_self" >진료일정표</a></li>
+							<li><a href="/bucheon/ntslrMcchrg/list.do?key=985&first_cnt=1" target="_self" >비급여수가조회</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheonCphshealth/index.do" target="_self" >건강검진 안내</a>
+						<ul class="depth3">
+							<li><a href="/bucheonCphshealth/index.do" target="_self" >종합검진안내</a></li>
+							<li><a href="/bucheonHealth/index.do" target="_self" >일반검진안내</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheon/contents.do?key=970" target="_self" >입퇴원 안내</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=971" target="_self" >응급진료 안내</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=13409" target="_self" >채혈실 이용안내</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=973" target="_self" >병문안 안내</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=15711" target="_self" >간호간병통합서비스</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=13190" target="_self" >수납창구 안내</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=13497" target="_self" >서류발급 안내</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/contents.do?key=13497" target="_self" >서류발급 신청시 구비서류 안내</a></li>
+							<li><a href="/bucheon/contents.do?key=13498" target="_self" >의무기록 안내</a></li>
+							<li><a href="/bucheon/contents.do?key=15606" target="_self" >보험사 사전팩스 신청제도</a></li>
+							<li><a href="/bucheon/contents.do?key=13499" target="_self" >제증명 발급 안내</a></li>
+							<li><a href="/bucheon/contents.do?key=13500" target="_self" >영상 CD복사 안내</a></li>
+							<li><a href="/bucheon/contents.do?key=15070" target="_self" >온라인 서류발급 안내</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheon/contents.do?key=976" target="_self" >전화번호 안내</a>
+					</li>
+					<li><a href="/bucheon/fnrl/fnrlInfo.do?key=978" target="_self" >장례식장 안내</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=13193" target="_self" >모바일 앱</a>
+					</li>
+				</ul>
+			</li>
+			<li><a href="#" target="_self">건강정보</a>
+				<ul class="depth2">
+					<li><a href="/bucheon/selectBbsNttList.do?bbsNo=203&key=1006" target="_self" >건강정보</a>
+					</li>
+					<li><a href="/bucheon/addBbsNttView.do?key=1007&bbsNo=204" target="_self" >건강상담</a>
+					</li>
+					<li><a href="/bucheon/selectQestnarList.do?key=1012&qestnarSe=seminar&trgetSe=1" target="_self" >세미나/강좌안내</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/selectQestnarList.do?key=1012&qestnarSe=seminar&trgetSe=1" target="_self" >일반인 대상</a></li>
+							<li><a href="/bucheon/selectQestnarList.do?key=15906&qestnarSe=seminar&trgetSe=2" target="_self" >의료진 대상</a></li>
+						</ul>
+					</li>
+					<li><a href="/center/selectBbsNttList.do?bbsNo=155&key=539" target="_blank" title="새창" >의료원보</a>
+					</li>
+				</ul>
+			</li>
+			<li><a href="#" target="_self">진료차트</a>
+				<ul class="depth2">
+					<li><a href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self" >예약내역</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/medicalChart/reservationhistory.do?key=3012" target="_self" >진료예약 내역</a></li>
+							<li><a href="/bucheon/mdexmn/list.do?key=1023" target="_self" >검진예약 내역</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheon/medicalChart/medicalhistory.do?key=1018" target="_self" >진료 내역</a>
+					</li>
+					<li><a href="/bucheon/medicalChart/medicationHistory.do?key=1019" target="_self" >투약 내역</a>
+					</li>
+					<li><a href="/bucheon/medicalChart/inspectionHistory_app.do?key=15414" target="_self" >검사결과조회</a>
+					</li>
+					<li><a href="/bucheon/mdexnm/resultList_api.do?key=16392" target="_self" >검진 결과 내역</a>
+					</li>
+					<li><a href="/bucheon/selectBbsNttMyList.do?key=13635&bbsNo=204" target="_self" >건강상담 내역조회</a>
+					</li>
+					<li><a href="/bucheon/selectBbsNttMyList.do?key=3086&bbsNo=343" target="_self" >칭찬사연 내역</a>
+					</li>
+					<li><a href="/bucheon/selectBbsNttMyList.do?key=14528&bbsNo=362" target="_self" >불편/건의 접수 내역</a>
+					</li>
+				</ul>
+			</li>
+			<li><a href="#" target="_self">병원소개</a>
+				<ul class="depth2">
+					<li><a href="/bucheon/contents.do?key=1026" target="_self" >병원개요</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1027" target="_self" >설립자</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1028" target="_self" >연혁</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1029" target="_self" >비전/미션/핵심가치</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=14527" target="_self" >안전보건경영방침</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1030" target="_self" >병원장 인사말</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1040" target="_self" >사회공헌</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/contents.do?key=1040" target="_self" >의료봉사</a></li>
+							<li><a href="/bucheon/contents.do?key=1043" target="_self" >함께 나누는 사회(기부)</a></li>
+							<li><a href="/bucheon/contents.do?key=4236" target="_self" >자원봉사</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheon/selectBbsNttList.do?bbsNo=205&key=1032" target="_self" >공지사항</a>
+					</li>
+					<li><a href="/bucheon/selectBbsNttList.do?bbsNo=206&key=1033" target="_self" >언론보도</a>
+					</li>
+					<li><a href="/bucheon/selectBbsNttList.do?bbsNo=1499&key=16206" target="_self" >희망을 찾는 사람들</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=3605" target="_self" >인재채용</a>
+						<ul class="depth3">
+							<li><a href="/bucheon/contents.do?key=3605" target="_self" >인재상</a></li>
+							<li><a href="/bucheon/contents.do?key=3606" target="_self" >채용절차</a></li>
+							<li><a href="/bucheon/contents.do?key=3607" target="_self" >복리후생</a></li>
+						</ul>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1036" target="_self" >병원HI</a>
+					</li>
+					<li><a href="/bucheon/contents.do?key=1037" target="_self" >순천향 네트워크</a>
+					</li>
+					<li><a href="/bucheon/selectBbsNttList.do?bbsNo=343&key=3777" target="_self" >고객 행복글</a>
+					</li>
+					<li><a href="/bucheon/ntslrMcchrg/bid_list.do?key=16126" target="_self" >입찰공고</a>
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</div><!--end::class::site_map_wrap-->
+
+	<script type="text/javascript" src="/js/bucheon/top.js"></script>
+
+
+		<div id="container" class="sub">
+			<div class="inner" id="mainCnt1">
+				<h2 class="sub_tit">
+					
+					
+						
+							
+							
+							개인정보처리방침
+							
+						
+					
+					
+				</h2>
+				<div class="contents">
+					
+					
+					
+					<div class="sub_util_menu">
+						<button type="button" class="sns_pc _facebookSharePc" id="facebookSharePc" title="새 창 열림">페이스북 공유</button>
+						<button type="button" class="sns_pc _kakaoTalkSharePc" id="kakaoTalkSharePc" title="새 창 열림">카카오톡 공유</button>
+						<button type="button" class="sns_pc _urlSharepc">URL 공유</button>
+						<button type="button" class="sns_mo _facebookShareMo" title="새 창 열림">페이스북 공유</button>
+						<button type="button" class="sns_mo _kakaoTalkShareMo" title="새 창 열림">카카오톡 공유</button>
+						<button type="button" class="sns_mo _urlShareMo">URL 공유</button>
+						<button type="button" class="zoomout">화면축소</button>
+						<button type="button" class="zoomin">화면확대</button>
+					</div>
+					
+					
+
+					
+
+
+
+
+
+
+
+
+
+	
+	
+	
+	
+	
+	
+		
+	
+
+
+
+
+<script>
+</script>
+
+
+					<style> .textType1 > div { margin-bottom: 15px; } .tableBox { margin: 10px 0; border-top: 2px solid #0075bf; } .tableBox table { width: 100%; border-collapse: collapse; border-spacing: 0; table-layout: fixed; min-width: 700px; } .hide { position: absolute; display: block; overflow: hidden; border: 0; width: 1px; height: 1px; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); } .type1 th:last-child, .type1 td:last-child { border-right: none; } .type1 th, .type1 td { border-bottom: 1px solid #c3d0d4; border-right: 1px solid #c3d0d4; padding: 15px 3px; line-height: 24px; text-align: center; vertical-align: middle; font-size: 16px; } .type1 th { background: #f2f3f7; font-weight: bold; } img { max-width: 100%; border: 0 none; font-size: 0; vertical-align: middle; } .table-02 { padding: 30px; background: #f6f6f6; border: 1px solid #ddd; } .NamoSE_border_show { padding: 10px; } 
+</style>
+<p class="txt">순천향대학교 부속 부천병원은 정보주체의 자유와 권리 보호를 위해 「개인정보보호법」 및 관계 법령이 정한 바를 준수하여, 적법하게 개인정보를 처리하고 안전하게 관리하고 있습니다. 이에 「개인정보보호법」 제30조에 따라 정보주체에게 개인정보 처리에 관한 절차 및 기준을 안내하고, 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보처리방침을 수립ㆍ공개합니다.</p>
+<h3 class="cont_tit">개인정보 수집과 이용에 대한 안내는 아래와 같습니다.</h3>
+<table class="table-02"> 
+<colgroup> 
+<col style="width: 50%;" /> 
+<col style="width: auto;" /> 
+</colgroup> 
+<tbody> 
+<tr> 
+<th class="NamoSE_border_show" align="left">1. 개인정보 수집 목적, 수집 항목, 보유 및 이용기간</th> 
+<th class="NamoSE_border_show" align="left">2. 개인정보의 수집 및 이용목적</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">3. 수집한 개인정보의 이용 및 제3자 제공</th> 
+<th class="NamoSE_border_show" align="left">4. 개인정보의 추가적인 이용&middot;제공 판단 기준</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">5. 개인정보 처리 위탁</th> 
+<th class="NamoSE_border_show" align="left">6. 개인정보의 보유 및 이용기간</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">7. 가명정보의 처리</th> 
+<th class="NamoSE_border_show" align="left">8. 개인정보의 파기절차 및 그 방법</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">9. 이용자 및 법정대리인의 권리와 그 행사방법</th> 
+<th class="NamoSE_border_show" align="left">10. 아동의 개인정보보호</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">11. 고정형 영상정보 처리기기 운영&middot;관리 방침</th> 
+<th class="NamoSE_border_show" align="left">12. 개인정보의 자동 수집 장치의 설치, 운영 및 그 거부에 관한 사항</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">13. 개인정보보호책임자</th> 
+<th class="NamoSE_border_show" align="left">14. 정보주체의 권익침해에 대한 구제방법</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">15. 개인정보의 안전성 확보 조치</th> 
+<th class="NamoSE_border_show" align="left">16. 개인정보처리자가 개인정보 처리 기준 및 보호조치 등에 관하여 자율적으로 개인정보 처리방침에 포함하여 정한 사항</th> 
+</tr> 
+<tr> 
+<th class="NamoSE_border_show" align="left">17. 개인정보 처리방침 변경에 관한 사항</th> 
+<th class="NamoSE_border_show" align="left"></th> 
+</tr> 
+</tbody> 
+</table>
+<div class="tableBox" style="margin-top: 30px;"> 
+<table class="type1" style="min-width: 100% !important;"> 
+<caption class="hide">주요 개인정보 처리 표시</caption> 
+<colgroup> 
+<col style="width: 25%;" /> 
+<col style="width: 25%;" /> 
+<col style="width: 25%;" /> 
+<col style="width: 25%;" /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th scope="col" colspan="4" class="NamoSE_border_show">【주요 개인정보 처리 표시(라벨링)】</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td> 
+<p style="text-align: center;"><img src="https://www.schmc.ac.kr/attach/DATA/crosseditor/uploadfile/images/000055/personInfo2.png" title="" alt="" style="vertical-align: baseline; border: 0px solid rgb(0, 0, 0);" /></p> 
+<p style="font-weight: 900; margin-bottom: 10px;">개인정보</p> </td> 
+<td> 
+<p style="text-align: center;"><img src="https://www.schmc.ac.kr/attach/DATA/crosseditor/uploadfile/images/000056/personInfo1_1.png" title="" alt="" style="vertical-align: baseline; border: 0px solid rgb(0, 0, 0);" /></p> 
+<p style="font-weight: 900; margin-bottom: 10px;">개인정보 처리목적</p> </td> 
+<td> 
+<p style="text-align: center;"><img src="https://www.schmc.ac.kr/attach/DATA/crosseditor/uploadfile/images/000056/personInfo5.png" title="" alt="" style="vertical-align: baseline; border: 0px solid rgb(0, 0, 0);" /></p> 
+<p style="font-weight: 900; margin-bottom: 10px;">개인정보 제3자 제공</p> </td> 
+<td> 
+<p style="text-align: center;"><img src="https://www.schmc.ac.kr/attach/DATA/crosseditor/uploadfile/images/000056/personInfo12.png" title="" alt="" style="vertical-align: baseline; border: 0px solid rgb(0, 0, 0);" /></p> 
+<p style="font-weight: 900; margin-bottom: 10px;">고충처리 부서</p> </td> 
+</tr> 
+<tr> 
+<td valign="top"> 
+<p style="font-size: 14px; text-align: left; vertical-align: top; padding-left: 10px;">- 예약 : 이름, 생년월일, 연락처 등<br />
+ - 진료 : 이름,등록번호,연락처, 주민등록번호 등<br />
+ - 진료 외 : 이름,등록번호,생년월일, 성별,주소,<br /></p> 
+<p style="font-size: 14px; text-align: left; vertical-align: top; padding-left: 70px;">연락처 등</p> </td> 
+<td valign="top"> 
+<p style="font-size: 14px; text-align: left; vertical-align: top; padding-left: 10px;">- 예약 : 진료 및 건강검진을 위한 예약<br />
+ - 진료 : 의료법에 근거한 진료 행위 등<br />
+ - 진료외 : 수납,고객의소리, 건강상담 등<br />
+ <br /></p> </td> 
+<td valign="top"> 
+<p style="font-size: 14px; text-align: left; vertical-align: top; padding-left: 10px;">- 건강보험심사평가원<br />
+ - 보건의료관련 공공기관(보건복지부 등)<br />
+ - 한국정보인증(주), 인터넷 제증명 발급<br />
+ <br /></p> </td> 
+<td valign="top"> 
+<p style="font-size: 14px; text-align: left; vertical-align: top; padding-left: 10px;">- 처리부서 : 고객지원팀<br />
+ <br />
+ <br />
+ <br /></p> </td> 
+</tr> 
+</tbody> 
+</table> 
+<p class="txt" style="text-align: right;">※ 세부 항목은 개인정보 처리방침 본문 확인</p> </div>
+<h3 class="cont_tit">1. 개인정보 수집 목적, 수집 항목, 보유 및 이용기간</h3>
+<p class="txt">&#9312; 순천향대학교 부속 부천병원은 병원의 서비스 이용을 위해 필요한 최소한의 개인정보만을 수집합니다.</p>
+<h4 class="cont_sub_tit">■ 정보주체의 동의를 받지 않고 처리하는 개인정보</h4>
+<p class="txt">병원은 개인정보 보호법 제15조제1항제2호(법률에 특별한 규정) 및 개인정보 보호법 제15조제1항제4호(계약의 이행)의 목적으로 다음의 개인정보 항목을 정보주체 동의 없이 아래의 근거에 따라 처리할 수 있습니다.</p>
+<div class="tb_scroll_wrap private"> 
+<table class="content" style="left: 7px; top: 200.484px; width: 1194px; height: 309px;"> 
+<caption>정보주체의 동의를 받지 않고 처리하는 개인정보를 나타낸 표</caption> 
+<colgroup> 
+<col style="width: 20%;" /> 
+<col style="width: 40%;" /> 
+<col style="width: auto;" /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th class="NamoSE_border_show" scope="col" style="height: 47px;">수집 목적</th> 
+<th class="NamoSE_border_show" scope="col" style="height: 47px;">수집 항목</th> 
+<th class="NamoSE_border_show" scope="col" style="height: 47px;">보유 &middot; 이용기간 및 법적 근거</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td scope="col">진료서비스</td> 
+<td scope="col">성명, 등록번호, 주소, 연락처</td> 
+<td scope="col" style="word-break: keep-all; text-align: left;"> 
+<p>진료정보의료법 제22조(진료기록부 등)<br />
+ 의료법 시행규칙 제15조(진료기록부 등의 보존)의 보관기간<br />
+ 1. 환자 명부 : 5년<br />
+ 2. 진료기록부 : 10년<br />
+ 3. 처방전 : 2년<br />
+ 4. 수술기록 : 10년<br />
+ 5. 검사내용 및 검사소견기록 : 5년<br />
+ 6. 방사선 사진(영상물을 포함한다) 및 그 소견서 : 5년<br />
+ 7. 간호기록부 : 5년<br />
+ 8. 조산기록부: 5년<br /> 9. 진단서 등의 부본 : 3년</p></td> 
+</tr> 
+<tr> 
+<td scope="col">원무서비스</td> 
+<td scope="col" style="word-break: keep-all;">카드 결제 승인 정보(성명, 카드사명, 카드 종류, 카드번호, 유효기간)</td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">전자상거래법 제6조(거래기록의 보존 등), 국민건강보험요양급여의 기준에 관한 규칙 제7조(요양급여비용 계산서ㆍ영수증의 발급 및 보존)에 따라 5년 </td> 
+</tr> 
+<tr> 
+<td scope="col">의약품 조제 및 처방전 관리 </td> 
+<td scope="col" style="word-break: keep-all;">성명, 주민등록번호, 의료기관 명칭과 전화번호 및 팩스번호, 질병분류기호, 의료인의 성명 및 면허종류 및 면허번호, 처방의약품, 발급연월일, 사용기간</td> 
+<td scope="col" style="word-break: keep-all; text-align: left;"> 약사법 제29조(처방전의 보존)에 따라 2년<br /> (국민건강보험법 제96조의4(서류의 보존)에 해당하는 경우 3년) </td> 
+</tr> 
+<tr> 
+<td scope="col">조제 기록부 관리</td> 
+<td scope="col" style="word-break: keep-all;">가입자 성명, 건강보험증 번호, 환자성명, 주민등록번호, 질병명, 요양급여비용의 내용, 본인부담금 및 비용청구액, 처방전 내용</td> 
+<td scope="col" style="word-break: keep-all; text-align: left;"> 약사법 제30조(조제기록부)에 따라 5년<br />
+ (건강보험 가입자 또는 피부양자에게 요양급여를 한 경우 해당<br />
+ 서류는 국민건강보험법제96조의2 (금융정보등의 제공 등)및 동법<br /> 시행규칙 제58조(서류의 보존)에 따라 요양급여종료일로부터 5년) </td> 
+</tr> 
+</tbody> 
+</table> </div>
+<h4 class="cont_sub_tit">■ 정보주체의 동의를 받고 처리하는 개인정보</h4>
+<div class="tb_scroll_wrap private"> 
+<table class="content" style="left: 7px; top: 200.484px; width: 1194px; height: 309px;"> 
+<caption>정보주체의 동의를 받고 처리하는 개인정보를 나타낸 표</caption> 
+<colgroup> 
+<col style="width: 10%;" /> 
+<col style="width: 10%;" /> 
+<col style="width: 40%;" /> 
+<col style="width: auto;" /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th class="NamoSE_border_show" colspan="2" scope="col" style="height: 47px;">수집 목적</th> 
+<th class="NamoSE_border_show" scope="col" style="height: 47px;">수집 항목</th> 
+<th class="NamoSE_border_show" scope="col" style="height: 47px;">보유 &middot; 이용기간 및 법적 근거</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td scope="col" rowspan="4" style="word-break: keep-all;">인터넷 진료 예약 </td> 
+<td scope="col" style="word-break: keep-all;">휴대폰 인증 시 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">(필수항목) 이름, 생년월일, 성별, 중복가입확인정보(DI), 암호화된 동일인 식별정보(CI), 휴대전화번호, 통신사(휴대전화 인증시), 내/외국인 정보 </td> 
+<td scope="col" rowspan="5" style="word-break: keep-all; text-align: left;">의료법 제22조(진료기록부 등) 의료법 시행규칙 제15조(진료기록부 등의 보존)의 보관기간 </td> 
+</tr> 
+<tr> 
+<td scope="col" style="word-break: keep-all;">공동인증서 인증 시 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 이름, 생년월일, 성별, 내/외국인 정보, 중복가입확인정보(DI), 암호화된 동일인 식별정보(CI) </td> 
+</tr> 
+<tr> 
+<td scope="col" style="word-break: keep-all;">대리인 예약 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 대리인 이름, 대리인 생년월일, 대리인 성별, 대리인 중복가입 확인정보(DI), 대리인 암호화된 동일인 식별정보(CI), 대리인 휴대전화 번호 및 통신사(휴대전화 인증 시), 대리인 내/외국인 정보 </td> 
+</tr> 
+<tr> 
+<td scope="col" style="word-break: keep-all;">간편 예약 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 이름, 연락처 (선택항목) 기타 요청사항 </td> 
+</tr> 
+<tr> 
+<td scope="col" colspan="2" style="word-break: keep-all;">건강검진 예약 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 이름, 연락처, 성별, 생년월일,이메일, 주소, 검진희망일 </td> 
+</tr> 
+<tr> 
+<td scope="col" colspan="2">고객의 소리 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">(필수항목) 이름, 연락처, 제목, 내용 (선택항목) 환자이름, 환자와의 관계, 환자 생년월일 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">정보 주체 요청 시 폐기 </td> 
+</tr> 
+<tr> 
+<td scope="col" colspan="2">채용 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">(필수항목) 이름, 생년월일, 성별, 비밀번호, 전화번호, 휴대폰번호, 국적, 이메일, 사진, 주소, 종교, 취미, 특기, 장애여부, 수상경력, 학력 사항, 성적, 가족사항, 자격사항, 경력사항, 병역사항 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">채용 절차 종료 후 즉시 파기 </td> 
+</tr> 
+<tr> 
+<td scope="col" rowspan="4" style="word-break: keep-all;">모바일 앱 회원가입 </td> 
+<td scope="col" style="word-break: keep-all;">일반 회원가입 시 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left;">(필수항목) ID, 비밀번호, 이름, 성별, 생년월일, 중복가입 확인정보(DI), 암호화된 동일인식별정보(CI), 접속로그, 이용기록 (선택항목) , 환자번호, 자택주소, 휴대전화번호, 차량번호 </td> 
+<td scope="col" rowspan="4" style="word-break: keep-all; text-align: left;">회원 탈퇴 후 즉시 파기<br />
+ (1년 이상 미이용 시 개인정보 분리 보관 1년 후 파기)<br />
+ 단, 중복가입 방지를 위해 ID는 영구 보유<br /> </td> 
+</tr> 
+<tr> 
+<td scope="col" style="word-break: keep-all;">14세 미만 회원가입 시 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 필수법정대리인 이름 CI, DI </td> 
+</tr> 
+<tr> 
+<td scope="col" style="word-break: keep-all;">본인 인증 시 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 이름, 성별, 생년월일, 휴대폰번호, 통신사업자, 내/외국인 여부, 암호화된 이용자 확인값(CI), 중복가입 확인정보(DI) </td> 
+</tr> 
+<tr> 
+<td scope="col" style="word-break: keep-all;">법정대리인 동의 시 </td> 
+<td scope="col" style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">(필수항목) 법정대리인 정보(이름, 성별, 생년월일, 휴대폰번호, 통신사업자, 내/외국인 여부, 암호화된 이용자 확인 값(CI), 중복가입 확인정보(DI)) (선택항목) 특화 서비스 제공 목적 정보 </td> 
+</tr> 
+</tbody> 
+</table> </div>
+<h3 class="cont_tit">2.개인정보의 수집 및 이용목적</h3>
+<p class="txt">순천향대학교 부속 부천병원은 수집된 개인정보를 아래의 목적으로 이용합니다. 수집된 모든 정보는 아래의 이용 목적이외에는 사용되지 않으며, 사용목적 변경 시 사전 동의를 구할 것입니다.<br />
+ <br /></p>
+<table class="content"> 
+<caption>개인정보의 수집 및 이용목적을 나타낸 표</caption> 
+<colgroup> 
+<col style="width: 30%;" /> 
+<col style="width: 30%;" /> 
+<col style="width: 30%;" /> 
+<col style="width: auto;" /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th class="NamoSE_border_show" scope="col">구분</th> 
+<th class="NamoSE_border_show" scope="col">개인정보 항목</th> 
+<th class="NamoSE_border_show" scope="col">처리 근거</th> 
+<th class="NamoSE_border_show" scope="col">보유 및 이용기간</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">진료 및 건강검진의 예약, 진단, 치료, 수납&middot;환불, 진료회신 및 수탁검사 등 진료 서비스 제공과 관련된 제반 업무 </td> 
+<td style="word-break: keep-all; text-align: left;">성명, 등록번호, 주소, 연락처, 이메일, 주민등록번호, 건강정보, 진료신청서 내 기재 항목 </td> 
+<td style="word-break: keep-all; text-align: left;">개인정보보호법 제15조 제1항, 제22조 1항, 의료법 제22조, 제19조, 국민건강보험법 제 43조 </td> 
+<td rowspan="6">의료법 제22조(진료기록부 등), 의료법 시행규칙 제15조(진료기록부 등의 보존)의 보관기간에 따름 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">환자 상태 설명, 복지 상담 및 민원 대응을 위한 보호자&middot;가족 등과의 의사소통 </td> 
+<td style="word-break: keep-all; text-align: left;">성명, 생년월일, 주소, 연락처, 대리인 정보 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">개인정보보호법 제15제1항, 의료법 제19조, 21조 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">건강검진 관련 사전&middot;사후 관리 및 결과 제공 </td> 
+<td style="word-break: keep-all; text-align: left;">성명, 등록번호, 주소, 연락처, 이메일, 주민등록번호, 건강정보, 진료신청서 내 기재 항목 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">개인정보보호법 제 15조제1항, 건강검진기본법 제 14조, 의료법 제 22조 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">병원 운영, 질 관리, 법적&middot;행정적 대응을 위한 업무 수행 </td> 
+<td style="word-break: keep-all; text-align: left;">환자등록번호, 진료일시, 주민등록번호, 진료정보, 건강정보, 병력 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">개인정보보호법 제15조 제1항, 의료법 제22조,제23조, 감염병 예방법 제11조 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">교육 및 연구 목적의 최소한의 분석 자료 활용 </td> 
+<td style="word-break: keep-all; text-align: left;">가명정보, 건강정보, 비식별화된 통계자료 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">개인정보보호법 제28조, 의료법 제21조</td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">병원 이용 안내, 서비스 홍보 및 고객 만족도 조사 </td> 
+<td style="word-break: keep-all; text-align: left;">성명, 생년월일, 주소, 연락처, 이메일 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">개인정보보호법 제15조제1항, 정보통신망법 제50조</td> 
+</tr> 
+</tbody> 
+</table>
+<p><br /></p>
+<h3 class="cont_tit">3. 수집한 개인정보의 이용 및 제3자 제공</h3>
+<ul class="bullet_list bar"> 
+<li>순천향대학교 부속 부천병원은 정보주체의 개인정보를 명시한 범위 내에서만 처리하며, 정보주체의 동의, 법률의 특별한 규정 등 「개인정보 보호법」 제17조 및 제18조에 해당하는 경우에만 개인정보를 제3자에게 제공하고 그 이외에는 정보주체의 개인정보를 제3자에게 제공하지 않습니다.</li> 
+<li style="margin-top: 10px; word-break: keep-all;">병원은 응급의료에 관한 법률 제11조에 따라 응급환자를 다른 의료기관으로 이송할 경우 이송받는 의료기관에 진료에 필요한 의무기록을 제공할 수 있습니다.</li> 
+<li style="margin-top: 10px; word-break: keep-all;">병원은 의료법 제21조 제3항 각 호에 해당하는 경우 환자에 관한 기록을 열람하게 하거나 사본을 내주는 등 내용을 확인할 수 있도록 하고 있습니다.</li> 
+<li style="margin-top: 10px; word-break: keep-all;">병원은 생명윤리 및 안전에 관한 법률 제18조에 따라 인간대상연구를 수행하는 경우 정보주체의 서면동의와 동법에 따른 기관위원회의 심의를 거쳐 참여자의 개인정보를 제3자에게 제공할 수 있습니다.</li> 
+<li style="margin-top: 10px; word-break: keep-all;">병원은 개인정보 보호법 제17조 제1항에 따라 제3자에게 개인정보를 제공하는 경우, 정보주체의 동의를 받거나 제15조제1항제2호(법률 규정 또는 법령 상 의무 준수), 제3호(공공기관 소관업무 수행), 제5호(급박한 생명&middot;신체&middot;재산상 이익), 제6호(개인정보처리자의 명백히 정당한 이익 달성), 제7호(공중위생 등 공공의 안전과 안녕을 위하여 긴급한 필요)에 따라 개인정보를 수집한 목적 범위 내에서 동의 없이 제3자에게 제공할 수 있습니다.</li> 
+</ul>
+<table class="content"> 
+<caption>인터넷 진료예약시 개인정보의 수집항목 및 수집방법을 나타낸 표</caption> 
+<colgroup> 
+<col style="width: 20%;" /> 
+<col style="width: 23%;" /> 
+<col style="width: 23%;" /> 
+<col style="width: 23%;" /> 
+<col style="width: 11%;" /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th class="NamoSE_border_show" scope="col">개인정보를 제공받는 자 </th> 
+<th class="NamoSE_border_show" scope="col">제공받는 자의 개인정보 이용목적 </th> 
+<th class="NamoSE_border_show" scope="col">제공 목적</th> 
+<th class="NamoSE_border_show" scope="col">제공하는 개인정보 </th> 
+<th class="NamoSE_border_show" scope="col">제공받는 자의 보유&middot;이용기간 </th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">국민건강보험공단 건강보험심사평가원 </td> 
+<td style="word-break: keep-all; text-align: left;">급여비용 심사&middot;지급&middot;대상여부 확인 </td> 
+<td style="word-break: keep-all; text-align: left;">국민건강보험법 제13조, 제43조, 제56조<br /> 의료급여법 제5조, 제11조, 제33조 </td> 
+<td style="word-break: keep-all; text-align: left;">성명, 주민등록번호, 진단명, 진료내역 </td> 
+<td rowspan="5">제공목적에 따름</td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">근로복지공단 </td> 
+<td style="word-break: keep-all; text-align: left;">급여비용 심사&middot;지급&middot;대상여부 확인 </td> 
+<td style="word-break: keep-all; text-align: left;">산업재해보상보험법 제31조 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">성명, 주민등록번호, 진단명, 진료내역 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;"> 중앙암등록본부 </td> 
+<td style="word-break: keep-all; text-align: left;"> 국가암환자 통계 산출 </td> 
+<td style="word-break: keep-all; text-align: left;">암관리법 제14조 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">성명, 주민등록번호, 원발부위, 진단방법, 치료방법, 생존기간 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">질병관리본부 </td> 
+<td style="word-break: keep-all; text-align: left;"> 법정 감염병 보고, 퇴원손상 심층조사 및 심정지 조사 </td> 
+<td style="word-break: keep-all; text-align: left;">보건의료기본법 제 41조, 53조, 54조, 57조<br /> 건강증진법 제25조 통계법 제18조, 23조 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">성명, 주민등록번호,주소, 진단명, 진료내역 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">통계청 </td> 
+<td style="word-break: keep-all; text-align: left;">보건정책마련 기초자료 생성 </td> 
+<td style="word-break: keep-all; text-align: left;">통계법 제 18조, 23조 </td> 
+<td style="word-break: keep-all; text-align: left; border-right: 1px solid rgb(228, 228, 228);">성명, 주소, 생년월일, 진단명, 진료정보 </td> 
+</tr> 
+<tr> 
+<td style="word-break: keep-all; text-align: left;">보험개발원 </td> 
+<td style="word-break: keep-all; text-align: left;">보험 청구 및 지급 관련 업무 </td> 
+<td style="word-break: keep-all; text-align: left;">보험업법 제102조,<br /> 보험업법 시행령 제48조의 5 </td> 
+<td style="word-break: keep-all; text-align: left;">성명, 전화번호, 주민등록번호, 이메일, 주소 </td> 
+<td style="word-break: keep-all; text-align: left;">1년 </td> 
+</tr> 
+</tbody> 
+</table>
+<p><br /></p>
+<h3 class="cont_tit"> 4. 개인정보의 추가적인 이용&middot;제공 판단 기준</h3>
+<p class="txt">※ 개인정보의 추가적 이용&middot;제공이 지속적으로 발생하는 경우, 아래와 같은 사항을 고려한 판단기준을 개인정보 처리방침에 공개하도록 하겠습니다.</p>
+<p class="txt">&#9312; 당초 수집 목적과 관련성이 있는지 여부</p>
+<p class="txt">&#9313; 개인정보를 수집한 정황 또는 처리 관행에 비추어 볼 때 개인정보의 추가적인 이용 또는 제공에 대한 예측 가능성이 있는지 여부</p>
+<p class="txt">&#9314; 정보주체의 이익을 부당하게 침해하는지 여부</p>
+<p class="txt">&#9313; 가명처리 또는 암호화 등 안전성 확보에 필요한 조치를 하였는지 여부</p>
+<h3 class="cont_tit">5. 개인정보 처리 위탁</h3>
+<p class="txt">&#9312; 순천향대학교 부속 부천병원은 보다 나은 서비스 제공, 고객편의 제공 등 원활한 업무 수행을 위하여 다음과 같이 개인정보 처리 업무를 외부 전문 업체에 위탁하여 운영하고 있습니다.</p>
+<p class="txt">&#9313; 순천향대학교 부속 부천병원은 위탁계약 체결 시 「개인정보보호법」에 따라 위탁업무 수행목적 외 개인정보 처리금지, 기술적&middot;관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리&middot;감독, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다.</p>
+<p class="txt">&#9314; 위탁업무의 내용이나 수탁자가 변경될 경우에는 지체없이 본 개인정보 처리방침을 통하여 공개하도록 하겠습니다.</p>
+<p class="txt"><br /></p>
+<div class="tb_scroll_wrap private"> 
+<table class="content"> 
+<caption>개인정보취급 업무의 위탁에 따른 내용을 나타낸 표</caption> 
+<thead> 
+<tr> 
+<th class="NamoSE_border_show" scope="col">위탁업체명</th> 
+<th class="NamoSE_border_show" scope="col">위탁업무내용</th> 
+<th class="NamoSE_border_show" scope="col">위탁하는 개인정보 항목</th> 
+<th class="NamoSE_border_show" scope="col">개인정보 보유기간</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td rowspan="2">동은정보기술주식회사</td> 
+<td>병원 전산 시스템의 개발, 유지, 보수 및 개인정보의 기술 관리적 보안</td> 
+<td>등록번호, 성명, 주민등록번호, 외국인등록번호, 주소, 연락처, 이메일, 건강정보 등</td> 
+<td rowspan="15">위탁계약 종료 시 까지</td> 
+</tr> 
+<tr> 
+<td>홈페이지 유지 운영관리</td> 
+<td class="border-right">등록번호, 성명, CI/DI, 연락처, 생년월일, 주소, 연락처, 이메일, 건강정보 등</td> 
+</tr> 
+<tr> 
+<td rowspan="2">나이스평가정보㈜</td> 
+<td rowspan="2">홈페이지 본인인증</td> 
+<td class="border-right">(휴대전화)<br />
+ 성명, 생년월일, 휴대폰번호, 성별<br /> 암호화된 동일인 식별정보(CI)</td> 
+</tr> 
+<tr> 
+<td class="border-right"> (아이핀)<br />
+ 성명, 생년월일, 성별<br /> 암호화된 동일인 식별정보(CI)</td> 
+</tr> 
+<tr> 
+<td>㈜레몬헬스케어</td> 
+<td>병원 모바일 앱 운영 및 유지보수</td> 
+<td class="border-right">(회원가입 시) ID, 비밀번호, 성명, 성별, 생년월일, CI, 대리인CI 등<br /> (환자번호 등록 시) 주민등록번호 </td> 
+</tr> 
+<tr> 
+<td>한국정보인증(주)</td> 
+<td>인터넷증명서 발급</td> 
+<td class="border-right">등록번호, 성명, 주소, 연락처, 주민등록번호, 외국인등록번호, 진료기록, 출생기록, 입원기록, 수납기록</td> 
+</tr> 
+<tr> 
+<td>나이스정보통신(주) </td> 
+<td>환자 신용카드 승인 및 전송 </td> 
+<td class="border-right">환자성명, 등록번호, 신용카드번호 </td> 
+</tr> 
+<tr> 
+<td> 한국신용카드결제(주)</td> 
+<td>환자 신용카드 승인 및 전송 </td> 
+<td class="border-right">환자성명, 등록번호, 신용카드번호 </td> 
+</tr> 
+<tr> 
+<td>제니엘</td> 
+<td>약제/검체 전달, 환자이송</td> 
+<td class="border-right">등록번호, 성명, 성별 등 환자 검사 및 이송에 필요한 사항</td> 
+</tr> 
+<tr> 
+<td>유니에스</td> 
+<td>환자 확인 및 안내, 약제/검체 전달, 환자이송</td> 
+<td class="border-right">등록번호, 성명, 병실 등 환자 안내 및 약제/검체 전달, 환자 이송에 필요한 사항</td> 
+</tr> 
+<tr> 
+<td>순천향 부천 장례식장</td> 
+<td>환자장례 이송</td> 
+<td class="border-right">등록번호, 성명, 성별, 병실 등 환자의 장례절차에 필요한 사항</td> 
+</tr> 
+<tr> 
+<td>에스텍시스템</td> 
+<td>병원 보안 및 면회객 안내</td> 
+<td class="border-right">등록번호, 성명, 병실 등 병원 보안 및 안내에 필요한 사항</td> 
+</tr> 
+<tr> 
+<td>동하산업</td> 
+<td>주차관리</td> 
+<td class="border-right">등록번호, 성명, 병실 등 주차 정산에 필요한 사항</td> 
+</tr> 
+<tr> 
+<td>KICC 정보통신주식회사</td> 
+<td>환자 신용카드 승인 및 전송</td> 
+<td class="border-right">등록번호, 성명, 신용카드번호</td> 
+</tr> 
+<tr> 
+<td>KIS 정보통신주식회사</td> 
+<td>환자 신용카드 승인 및 전송</td> 
+<td class="border-right">등록번호, 성명, 신용카드번호</td> 
+</tr> 
+<tr> 
+<td>서울신용평가정보㈜</td> 
+<td>미수납 진료비 청구</td> 
+<td>성명, 주소, 연락처, 주민등록번호(외국인등록번호)</td> 
+<td>진료비 완납시까지</td> 
+</tr> 
+<tr> 
+<td>동원홈푸드</td> 
+<td>입원환자 식사 제공 및 환자확인, 식이 프로그램 운영 및 조언 등에 관한 업무 처리를 위함</td> 
+<td>등록번호, 성명, 병실 등 식사 및 조언 등에 필요한 사항</td> 
+<td rowspan="28">위탁계약 종료 시 까지</td> 
+</tr> 
+<tr> 
+<td>휴넥트</td> 
+<td>전화 교환 업무, 환자 전화상담 및 예약</td> 
+<td class="border-right">등록번호, 성명, 주민등록번호, 연락처, 주소 등 전화예약 업무에 필요한 사항</td> 
+</tr> 
+<tr> 
+<td>㈜정성디앤엠</td> 
+<td>병원 환경 청소</td> 
+<td class="border-right">등록번호, 성명, 성별, 병실 등 개인정보 폐기와 관련된 사항</td> 
+</tr> 
+<tr> 
+<td>(주)엔에스스마트</td> 
+<td>처방전발급/무인수납</td> 
+<td class="border-right">등록번호, 성명, 주민등록번호, 외국인등록번호, 주소, 처방기록</td> 
+</tr> 
+<tr> 
+<td>모르페우스</td> 
+<td>3차 가상수술 분석 대행</td> 
+<td class="border-right">등록번호, 성명, 생년월일, 성별, 나이 등 의료정보</td> 
+</tr> 
+<tr> 
+<td>베리브레인</td> 
+<td>신경심리검사 위탁</td> 
+<td class="border-right">등록번호, 성명, 생년월일, 진료정보</td> 
+</tr> 
+<tr> 
+<td>㈜뷰노</td> 
+<td>신의료기술 Deep CARS</td> 
+<td class="border-right">성명, 생년월일, 성별, 전화번호, 진료정보, 의료기기 사용 내역</td> 
+</tr> 
+<tr> 
+<td>㈜메디컬에이아이</td> 
+<td>혁신의료기술 AI-EKG</td> 
+<td class="border-right">성명, 생년월일, 성별, 연락처, 진료정보, 의료기기 사용 내역</td> 
+</tr> 
+<tr> 
+<td class="border-right">대한의료영상의학과의원</td> 
+<td>영상판독</td> 
+<td class="border-right">등록번호, 성명, 성별, 생년월일, 나이, 검사명, 의료영상</td> 
+</tr> 
+<tr> 
+<td>강남영상의학과의원</td> 
+<td>영상의학검사 외주판독</td> 
+<td class="border-right">등록번호, 성명, 성별, 생년월일, 나이, 검사명, 의료영상</td> 
+</tr> 
+<tr> 
+<td>한국의료영상품질관리원</td> 
+<td>정밀검사 임상영상평가 외부 제출</td> 
+<td class="border-right">등록번호, 성명, 성별, 생년월일, 나이, 검사명, 의료영상, 시리즈 넘버, 영상 넘버, 스캔파라미터</td> 
+</tr> 
+<tr> 
+<td class="border-right">㈜씨어스테크놀로지</td> 
+<td>심전도감시, 홀터기록검사</td> 
+<td class="border-right">등록번호, 성명, 검사결과</td> 
+</tr> 
+<tr> 
+<td class="border-right">하트비트분석센터의원</td> 
+<td>심전도 데이터 분석</td> 
+<td class="border-right">등록번호, 성명, 검사결과</td> 
+</tr> 
+<tr> 
+<td>녹십자의료재단</td> 
+<td rowspan="10">위탁검체물의 검사업무</td> 
+<td class="border-right" rowspan="10">등록번호, 성명, 생년월일, 성별, 나이</td> 
+</tr> 
+<tr> 
+<td class="border-right">대한결핵협회 인천시 지부</td> 
+</tr> 
+<tr> 
+<td class="border-right">HJ 협진</td> 
+</tr> 
+<tr> 
+<td class="border-right">서울의과학연구소</td> 
+</tr> 
+<tr> 
+<td class="border-right">㈜비엠에스</td> 
+</tr> 
+<tr> 
+<td class="border-right">㈜필코리아</td> 
+</tr> 
+<tr> 
+<td class="border-right">인천혈액원</td> 
+</tr> 
+<tr> 
+<td class="border-right">지씨지놈</td> 
+</tr> 
+<tr> 
+<td class="border-right">순천향대학교부속서울병원</td> 
+</tr> 
+<tr> 
+<td class="border-right">이원의료재단</td> 
+</tr> 
+<tr> 
+<td class="border-right">이원의료재단</td> 
+<td>면역글로블린검사</td> 
+<td class="border-right">등록번호, 성명, 생년월일, 검사코드, 검사명, 검체정보, 검사결과</td> 
+</tr> 
+<tr> 
+<td class="border-right">올윈에듀</td> 
+<td>교육관리</td> 
+<td class="border-right">성명, 소속, 생년월일, 성별, 사번, 연락처</td> 
+</tr> 
+<tr> 
+<td class="border-right">다니엘병원</td> 
+<td>직원 건강검진</td> 
+<td class="border-right">성명, 주민등록번호, 소속, 건강검진 사전/사후 서비스 관련 정보제공</td> 
+</tr> 
+<tr> 
+<td class="border-right">(사)한국EAP 협회</td> 
+<td>직원 직무스트레스 및 우울증 검사, 심리 상담</td> 
+<td class="border-right">사번, 소속, 성별, 직군, 직종, 직위, 직무, 직급, 입사일자, 휴대폰번호</td> 
+</tr> 
+<tr> 
+<td class="border-right">라토즈이앤지</td> 
+<td>직원 방사선 피폭 측정</td> 
+<td class="border-right">성명, 주민등록번호, 소속</td> 
+</tr> 
+<tr> 
+<td class="border-right">(주)플랜잇스퀘어</td> 
+<td>임상데이터 연구 검색 시스템 구축</td> 
+<td class="border-right">등록번호, 성명, 주민등록번호, 외국인등록번호, 주소, 연락처, 이메일, 건강정보 등</td> 
+<td>2026년 2월 28일</td> 
+</tr> 
+</tbody> 
+</table> </div>
+<p class="txt">&#9313; 순천향대학교 부속 부천병원은 위탁업무계약서 등을 통하여 개인정보보호 관련 법규의 준수, 개인정보에 관한 비밀유지, 제3자 제공에 대한 금지, 사고시의 책임부담, 위탁기간, 처리 종료 후의 개인정보의 반환 또는 파기 의무 등을 규정하고, 이를 준수 하도록 관리하고 있습니다.</p>
+<h3 class="cont_tit">6. 개인정보의 보유 및 이용기간</h3>
+<p class="txt">순천향대학교 부속 부천병원은 개인정보의 처리목적 및 제공받은 목적이 달성될 때까지 개인정보를 보유합니다.</p>
+<ul class="bullet_list bar"> 
+<li>설문조사, 행사 등의 목적을 위하여 수집된 경우 : 설문조사, 행사 등이 종료 된 때</li> 
+<li>진료서비스의 제공을 위하여 수집된 경우 : 의료법 시행규칙 제15조(진료기록부 등의 보존)에 준함</li> 
+<li>민원처리(불편/건의, 칭찬합니다) : 1년</li> 
+<li>건강상담 : 3년</li> 
+</ul> 다만, 수집목적 또는 제공받는 목적이 달성된 경우에도 상법 등 법령의 규정에 따라 보존할 필요성이 있는 경우에는 개인정보를 보유할 수 있습니다. 
+<h3 class="cont_tit">7. 가명정보의 처리</h3>
+<p class="txt">&#9312; 순천향대학교 부속 부천병원은 통계 작성, 과학적 연구, 공익적 기록보존 등을 위하여 개인정보를 가명처리하여 활용할 수 있습니다.</p>
+<p class="txt">&#9313; 활용된 가명정보는 목적달성 시 지체없이 파기합니다.</p>
+<p class="txt">&#9314; 처리항목은 데이터심의위원회에서 승인된 항목에 따릅니다.</p>
+<p class="txt">&#9315; 가명정보처리 업무를 위탁하지 않습니다.</p>
+<p class="txt">&#9316; 적정한 가명정보 활용을 위해 「가명정보처리 가이드라인」, 「보건의료 데이터 활용 가이드라인」 등 국가에서 권장하는 방법을 통해 가명정보의 안정성을 확보합니다.</p>
+<h3 class="cont_tit">8. 개인정보의 파기절차 및 그 방법</h3>
+<p class="txt">순천향대학교 부속 부천병원은 수집한 개인정보의 이용목적이 달성된 후에는 보관기관 및 이용기간에 따라 해당 정보를 지체 없이 파기합니다. 파기절차 및 방법은 다음과 같습니다.<br />
+ <br />
+ - 파기절차 : 고객이 서비스 이용 등을 위해 기재한 개인정보는 이용 목적이 달성된 후 내부방침 및 기타 관련 법령에 의해 정보보호 사유에 따라 삭제되거나 파기합니다.<br /> - 파기방법 : 전자적 파일 형태의 개인정보는 기록을 재생할 수 없는 기술적 방법을 사용하여 삭제합니다. 종이에 출력된 개인정보는 분쇄하거나 소각 또는 용해하여 파기합니다.</p>
+<h3 class="cont_tit">9. 이용자 및 법정대리인의 권리와 그 행사방법</h3>
+<p class="txt">&#9312; 순천향대학교 부속 부천병원은 고객이 개인정보에 대한 열람ㆍ증명 또는 정정을 요구하는 경우에는 고객의 요구에 성실하게 대응하고, 해당 개인정보에 오류가 있거나 보존 기간을 경과한 것이 판명되는 등 정정ㆍ삭제를 할 필요가 있다고 인정되는 경우에는 지체 없이 정정ㆍ삭제를 합니다.</p>
+<p class="txt">&#9313; 고객은 개인정보에 대한 열람&middot;정정&middot;삭제 등의 처리를 서면, 전자우편, FAX 등을 통하여 요청할 수 있으며 병원은 이에 대해 지체없이 조치합니다.</p>
+<p class="txt">&#9314; 고객이 본인의 개인정보에 대한 열람ㆍ증명을 요구하는 경우, 개인정보 열람&middot;정정&middot;삭제 등 요구서와 고객의 신분을 나타내는 주민등록증, 여권, 운전면허증 등의 신분증명서를 제시 받아 본인 여부를 확인합니다.</p>
+<p class="txt">&#9315; 고객의 대리인이 방문하여 열람ㆍ증명을 요구하는 경우에는 대리관계를 나타내는 위임장 및 명의 고객의 인감증명서와 대리인의 신분증명서 등을 확인하여 정당한 대리인인지 여부를 확인합니다.</p>
+<ul class="bullet_list bar"> 
+<li style="font-size: 17.3333px;">환자가 자필 서명한 위임장</li> 
+<li><span style="font-size: 13pt;">기록열람이나 사본발급을 요청하는 자의 신분증 사본</span></li> 
+<li>가족관계증명서 등 법정대리인임을 증명할 수 있는 서류</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9316; 순천향대학교 부속 부천병원은 개인정보의 전부 또는 일부에 대하여 열람ㆍ증명 또는 정정을 거절한 정당한 이유가 있는 경우에는 고객에게 이를 통지하고 그 이유를 설명합니다.<br /></p>
+<p class="txt">&#9317; 고객은 다음과 같이 개인정보 수집/이용 또는 제공에 대한 동의철회(가입/해지)를 요구할 수 있고 순천향대학교 부속 부천병원은 지체 없이 필요한 조치를 취합니다.<br /></p>
+<ul class="bullet_list bar"> 
+<li>고객은 순천향대학교 부속 부천병원에 개인정보의 수집, 이용 또는 제공에 대한 동의를 철회할 수 있습니다.</li> 
+<li>순천향대학교 부속 부천병원은 고객이 방문하여 개인정보의 수집, 이용 또는 제공에 대한 동의를 철회하는 경우에는 본인 여부를 확인하고, 법령에 다르게 규정하고 있는 경우를 제외하고는 해당 개인정보를 파기하는 등 지체 없이 필요한 조치를 취합니다.</li> 
+<li>법정대리인은 만 14세 미만 아동의 개인정보 수집ㆍ이용 또는 제공에 대한 동의를 철회할 수 있으며, 만 14세미만 아동이 제공한 개인정보에 대한 열람 또는 오류의 정정을 요구할 수 있습니다.</li> 
+</ul>
+<p><br /></p>
+<h3 class="cont_tit">10. 아동의 개인정보보호</h3>
+<p class="txt">&#9312; 순천향대학교 부속 부천병원은 만 14세 미만 아동이 제공한 개인정보로 인하여 아동 및 법정 대리인이 불이익을 입지 않도록 보호 조치를 취하고 있습니다.</p>
+<p class="txt">&#9313; 순천향대학교 부속 부천병원은 아동의 개인정보에 대하여 아래의 행위를 하는 경우에나 해당 아동의 법정대리인의 동의를 얻도록 하고 있습니다.<br /></p>
+<ul class="bullet_list bar"> 
+<li>아동의 서비스가입을 위한 개인정보 수집하거나 서비스 가입 시 고지한 범위 또는 서비스이용약관에 명시한 범위를 넘어 이동의 개인정보를 이용하거나 제3자에게 제공하고자 하는 경우</li> 
+<li>아동의 개인정보를 제공받은 자가 개인정보를 제공받은 목적 외의 용도로 이용하거나 제3자에게 제공 하는 경우</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9314; 순천향대학교 부속 부천병원은 법정대리인의 동의를 얻기 위하여 법정대리인의 성명, 연락처 등 필요한 최소한의 정보를 요구할 수 있습니다. 이 경우 개인정보의 수집&middot;이용 또는 제공 목적 및 법정대리인의 동의가 필요하다는 취지를 아동이 쉽게 이해할 수 있는 평이한 표현으로 아동에게 고지합니다.</p>
+<p class="txt">&#9315; 법정대리인의 동의를 얻기 위하여 수집한 법정대리인의 개인정보를 해당 법정대리인의 동의 여부를 확인하는 목적 외의 용도로 이를 이용하거나 제3자에게 제공하지 않습니다.</p>
+<h3 class="cont_tit">11. 고정형 영상정보 처리기기 운영&middot;관리 방침</h3>
+<p class="txt">순천향대학교 부속 부천병원(이하 병원)은 영상정보처리기기 운영 및 관리 방침을 통해 본 사에서 처리하는 영상정보가 어떠한 용도와 방식으로 이용․관리되고 있는지 알려드립니다.</p>
+<p class="txt">&#9312; 영상정보처리기기의 설치 근거 및 설치 목적 병원은「개인정보 보호법」제25조 제1항에 따라 다음과 같은 목적으로 영상정보처리기기를 설치 운영 합니다.<br /></p>
+<ul class="bullet_list bar"> 
+<li>시설안전 및 화재 예방</li> 
+<li>고객의 안전을 위한 범죄 예방</li> 
+<li>차량도난 및 파손방지</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9313; 설치 대수 및 설치 위치<br /></p>
+<ul class="bullet_list bar"> 
+<li>설치대수 : 570대</li> 
+<li>설치위치 : 로비, 복도, 주차장, 도로, 승강기 등</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9314; 관리책임자 및 업무담당자<br /></p>
+<ul class="bullet_list bar"> 
+<li>담당 부서 : 총무팀</li> 
+<li>관리책임자 : 총무팀장</li> 
+<li>운영책임자 : 총무팀 파트장, 보안팀장</li> 
+<li>032-621-5644</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9315; 영상정보의 촬영시간, 보관기간, 보관장소, 처리방법</p>
+<ul class="bullet_list bar"> 
+<li>촬영시간 : 24시간</li> 
+<li>보관기간 : 녹화일로부터 14일 (단, 주차장 사고 및 범죄예방 등 불가피한 사정으로 최대 120일까지 보관할 수 있음)</li> 
+</ul>
+<p class="txt">&#9316; 개인영상정보의 확인 방법 및 장소에 관한 사항<br /></p>
+<ul class="bullet_list bar"> 
+<li>확인 방법 : 영상정보 관리책임자에게 미리 연락하고 병원을 방문하시면 확인 가능합니다.</li> 
+<li>확인 장소 : 보안팀</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9317; 정보주체의 영상정보 열람 등 요구에 대한 조치<br />
+ 귀하는 개인영상정보에 관하여 열람 또는 존재확인․삭제를 원하는 경우 언제든지 영상정보처리기기 운영자에게 요구하실 수 있습니다.<br />
+ 단, 귀하가 촬영된 개인영상정보 및 명백히 정보주체의 급박한 생명, 신체, 재산의 이익을 위하여 필요한 개인영상정보에 한정됩니다.<br /></p>
+<ul class="bullet_list bar"> 
+<li>병원은 개인영상정보에 관하여 열람 또는 존재확인․삭제를 요구한 경우 지체 없이 필요한 조치를 하겠습니다.</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9318; 영상정보의 안전성 확보조치<br />
+ 병원은 영상정보에 대하여 암호화 조치 등을 통해 안전하게 관리하고 있습니다.<br />
+ 또한 병원은 개인영상정보보호를 위한 관리적 대책으로서 개인정보에 대한 접근 권한을 차등부여하고 있고,<br />
+ 개인영상정보의 위․변조 방지를 위하여 개인영상정보의 생성 일시, 열람 시 열람 목적․열람자․열람 일시 등을 기록하여 관리 하고 있습니다.<br /> 이 외에도 개인영상정보의 안전한 물리적 보관을 위하여 잠금장치를 설치하고 있습니다.</p>
+<h3 class="cont_tit">12. 개인정보의 자동 수집 장치의 설치, 운영 및 그 거부에 관한 사항</h3>
+<p class="txt">&#9312; 순천향대학교 부속 부천병원은 이용자에게 특화된 맞춤서비스를 제공하기 위해 이용자들의 정보를 수시로 저장하고 불러오는 &lsquo;쿠키(cookie)&rsquo;를 운용합니다. 쿠키란 웹 서버가 웹 브라우저에 보내어 저장했다가 서버의 부가적인 요청이 있을 때 다시 서버로 보내주는 문자열 정보를 말합니다. 쿠키를 통해 수집하는 정보는 IP, 접속시간, 접속메뉴이며, 이외의 개인정보는 수집하지 않습니다.</p>
+<p class="txt">&#9313; 쿠키의 사용 목적<br /> 웹 사이트에 접속하면 고객님의 웹 브라우저에 있는 쿠키의 내용을 읽고, 추가정보를 찾아 접속에 따른 성명 등의 추가 입력 없이 서비스를 제공할 수 있습니다. 따라서 웹 브라우저에서 옵션을 설정함으로써 모든 쿠키를 허용하거나, 쿠키가 저장될 때마다 확인을 거치거나, 아니면 모든 쿠키의 저장을 거부할 수 있습니다. 단, 쿠키 설치를 거부하였을 경우 일부 서비스 이용에 어려움이 있을 수 있습니다.</p>
+<p class="txt">&#9314; 쿠키의 설정 거부 방법<br />
+ - 웹 브라우저에서 쿠키 허용/차단<br />
+ Microsoft Edge : 우측 상단의 설정 메뉴 &gt; 개인 정보, 검색 및 서비스 &gt; 쿠키<br />
+ Chrome : 우측 상단의 설정 메뉴 &gt; 개인 정보 보호 및 보안 &gt; 인터넷 사용 기록 삭제<br />
+ - 모바일 브라우저에서 쿠키 허용/차단<br />
+ 삼성 인터넷 : 우측 하단의 설정 메뉴 &gt; 설정 &gt; 사이트 및 다운로드 &gt; 사이트 권한 &gt; 쿠키<br /> Chrome : 우측 상단의 설정 메뉴 &gt; 개인 정보 보호 및 보안 &gt; 인터넷 사용 기록 삭제</p>
+<h3 class="cont_tit">13. 개인정보 보호책임자</h3>
+<p class="txt">순천향대학교 부속 부천병원은 개인정보 처리에 관한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만처리 및 피해구제 등을 위하여 아래와 같이 개인정보보호 책임자를 지정하고 있습니다.<br />
+ 개인정보 관련 문의사항은 개인정보보호 책임자 혹은 담당자에게 연락 주시기 바랍니다.<br /> 귀하의 문의 사항에 신속하고 성실하게 답변해드리겠습니다.</p>
+<div class="tb_scroll_wrap private"> 
+<table class="content"> 
+<caption>구분, 직위, 소속, 연락처에 따른 내용을 나타낸 표</caption> 
+<thead> 
+<tr> 
+<th class="NamoSE_border_show" scope="col">구분</th> 
+<th class="NamoSE_border_show" scope="col">담당부서</th> 
+<th class="NamoSE_border_show" scope="col">연락처</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td>개인정보 보호책임자</td> 
+<td>개인정보보호팀</td> 
+<td>032-621-6191</td> 
+</tr> 
+<tr> 
+<td>개인정보 보호담당자</td> 
+<td>개인정보보호팀</td> 
+<td>032-621-6193</td> 
+</tr> 
+<tr> 
+<td>홈페이지관리 담당자</td> 
+<td>홍보팀</td> 
+<td>032-621-5687</td> 
+</tr> 
+<tr> 
+<td>고객지원 담당자</td> 
+<td>고객지원팀</td> 
+<td>032-621-5517</td> 
+</tr> 
+</tbody> 
+</table> </div>
+<h3 class="cont_tit">14. 정보주체의 권익침해에 대한 구제방법</h3>
+<p class="txt">정보주체는 개인정보침해로 인한 구제를 받기 위하여 개인정보분쟁조정위원회, 한국인터넷진흥원 개인정보침해신고센터 등에 분쟁해결이나 상담 등을 신청할 수 있습니다. 이 밖에 기타 개인정보침해의 신고, 상담에 대하여는 아래의 기관에 문의하시기 바랍니다.</p>
+<ul class="bullet_list bar"> 
+<li>개인정보 분쟁조정위원회 : (국번없이) 1833-6972(https://www.kopico.go.kr )</li> 
+<li>개인정보침해신고센터 : (국번없이) 118 (https://privacy.kisa.or.kr)</li> 
+<li>대검찰청 : (국번없이) 1301 (http://spo.go.kr)</li> 
+<li>경찰청 : (국번없이) 182 (https://ecrm.police.go.kr) </li> 
+</ul>
+<p><br /></p>
+<h3 class="cont_tit">15. 개인정보의 안전성 확보 조치</h3>
+<p class="txt">병원은 개인정보가 분실, 도난, 누출, 변조 또는 훼손되지 않도록 안전성 확보를 위하여 다음과 같은 기술적, 관리적 대책을 마련하고 있습니다.</p>
+<p class="txt">&#9312; 관리적 조치<br /></p>
+<ul class="bullet_list bar"> 
+<li>개인건강정보 취급방침의 고지</li> 
+<li>개인식별정보의 보호 처리</li> 
+<li>개인건강정보의 접근권한 관리 및 모니터링 실시</li> 
+<li>비밀번호 관리</li> 
+<li>개인건강정보의 접근로그 관리</li> 
+<li>용업업체의 보호조치</li> 
+<li>외부 연구자의 보호조치</li> 
+<li>직원 서약서 관리 및 정보보호 교육 실시</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9313; 기술적 조치<br /></p>
+<ul class="bullet_list bar"> 
+<li>정보시스템 보안관리</li> 
+<li>계정 및 비밀번호 통제</li> 
+<li>정보시스템 및 서버 접근 통제</li> 
+<li>네트워크 및 데이터베이스 접근 통제</li> 
+<li>악성 소프트웨어 관리</li> 
+<li>백업 및 로그관리</li> 
+</ul>
+<p><br /></p>
+<p class="txt">&#9314; 물리적 조치<br /></p>
+<ul class="bullet_list bar"> 
+<li>보호구역 설정 및 관리</li> 
+<li>데이터센터 보안관리</li> 
+<li>장비 및 단말기 보안</li> 
+<li>진료실 및 사무실 보안</li> 
+</ul>
+<p><br /></p>
+<h3 class="cont_tit">16. 개인정보처리자가 개인정보 처리 기준 및 보호조치 등에 관하여 자율적으로 개인정보 처리방침에 포함하여 정한 사항</h3>
+<p class="txt">순천향대학교 부속 부천병원은 개인정보의 안전성을 확보하기 위하여 법령에서 규정하고 있는 사항 이외에도 다음과 같은 활동을 시행하고 있습니다.</p>
+<p class="txt">개인정보보호 활동<br /></p>
+<ul class="bullet_list bar"> 
+<li> 정보보호 상벌제 운영</li> 
+<li> 정보보호의 날 : 월 1회</li> 
+<li> 사이버보안 진단의 날 : 월 1회</li> 
+<li> 정보보호 위원회 : 연 2회</li> 
+<li> 침해사고 대응훈련 실시 : 연 1회</li> 
+<li> 홈페이지 모의해킹 실시 : 연 1회</li> 
+<li> 정보보호 공시: 연 1회</li> 
+<li> 휴면고객 정책 운영: 미접속일로부터 1년 경과된 경우 휴면계정으로 전환, 전환 후 1년 이내 로그인 기록 없을 경우 파기</li> 
+<li> 국내외 정보보호 인증 획득<br />
+ &middot;인증서 명칭 : ISMS<br />
+ &middot;인증유효기간 : 2023-07-15 ~ 2026-07-14<br /> &middot;인증기관 : 한국인터넷진흥원(KISA)</li> 
+</ul>
+<h3 class="cont_tit">17. 개인정보 처리방침 변경에 관한 사항</h3>
+<p class="txt">이 개인정보처리방침은 2011년 7월 11일에 제정되었으며, 법령ㆍ정책 또는 보안기술의 변경에 따라 내용의 추가, 삭제 및 수정이 있을 시에는 변경되는 개인정보처리방침을 시행하기 최소 7일전에 병원 홈페이지를 통해 변경이유 및 내용을 공지하도록 하겠습니다.<br />
+ <br />
+ * 공고일자 : 2025년 06월 19일<br />
+ * 시행일자 : 2025년 06월 19일<br />
+ <br />
+ * 개인정보처리방침 이전 버전<br />
+ - <a href="/bucheon/contents.do?key=13243" target="_blank">2012년 09월 17일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13244" target="_blank">2015년 12월 30일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13245" target="_blank">2016년 05월 26일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13246" target="_blank">2016년 08월 10일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13247" target="_blank">2016년 10월 04일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13248" target="_blank">2017년 11월 21일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13249" target="_blank">2017년 12월 20일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13250" target="_blank">2018년 10월 08일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13251" target="_blank">2019년 04월 23일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=13472" target="_blank">2020년 02월 14일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=14126" target="_blank">2021년 07월 28일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=14506" target="_blank">2022년 03월 23일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=14686" target="_blank">2022년 06월 21일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=14966" target="_blank">2022년 10월 06일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=15326" target="_blank">2023년 04월 19일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=15411" target="_blank">2023년 06월 25일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=15540" target="_blank">2023년 08월 17일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=15667" target="_blank">2023년 01월 04일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=16146" target="_blank">2023년 04월 19일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=16286" target="_blank">2025년 06월 19일 이전</a><br />
+ - <a href="/bucheon/contents.do?key=16626" target="_blank">2026년 06월 15일 이전</a><br /> </p>
+<p><br /></p>
+
+				</div><!--end::clss::contents-->
+			</div><!--end::clss::inner-->
+		</div><!--end::id::container-->
+
+		
+
+
+<div class="popup" id="_commPopBucheonGumjin">
+	<div class="outer_wrap width600">
+		<div class="inner_wrap">
+			<div class="pop_tit">
+				<h1>검진센터 안내</h1>
+				<button type="button" class="close_this_pop">팝업 닫기</button>
+			</div>
+			<div class="pop_cont">
+				<p class="tit">국민건강보험공단에서 실시하는 일반검진, 암검진을 받으시려는 </p>
+				<p class="tit">고객께서는 일반검진센터를 이용해 주십시오.</p>
+				<div class="btn btn_wrap btn_line">
+					<button type="button" class="sky close_this_pop" data-commGoOther="/bucheonHealth/index.do">일반검진센터 바로가기</button>
+					<button type="button" class="sky close_this_pop" data-commGoOther="/bucheonCphshealth/index.do">건강증진센터 바로가기</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="over_layer"></div>
+</div>
+
+<div class="popup" id="_commPopBucheonVocAndPrise">
+	<div class="outer_wrap width600">
+		<div class="inner_wrap">
+			<div class="pop_tit">
+				<h1>고객의 소리 안내</h1>
+				<button type="button" class="close_this_pop">팝업 닫기</button>
+			</div>
+			<div class="pop_cont">
+				<p class="tit">불편/건의 접수</p>
+				&nbsp;&nbsp;- 담당자들에 의해 성심성의껏 답변드릴 것을 약속 드립니다.<br/>
+				&nbsp;&nbsp;- 신속한 답변을 위해 최선을 다하겠습니다.
+				<br/><br/>불편/건의사항, 칭찬합니다와 관련없는 내용이나 같은 내용을 중복하여 등록할 경우 삭제합니다.
+				<br/><br/>
+				고객님께서 작성하신  글은 작성 후에도 인증을 통하여 지속적으로 작성 내역을 확인
+    			하실 수 있습니다.
+				<div class="btn btn_wrap">
+					<button type="button" class="sky close_this_pop" onclick="location.href='/bucheon/addBbsNttView.do?key=14528&bbsNo=362'">불편/건의사항 바로가기</button>
+					<button type="button" class="sky close_this_pop" onclick="location.href='/bucheon/selectBbsNttList.do?bbsNo=343&key=3777'">칭찬합니다 바로가기</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="over_layer"></div>
+</div>
+
+<footer>
+
+        <div class="direct_link">
+			<div class="inner">
+				<ul>
+					<li style="width: 19%; ">
+					<a href="/bucheon/cnter/intrcn.do?key=3127" title="장기이식센터 이동버튼" target="_self" style="background:#3175A1; font-weight: 500; font-family: 'Nanum SquareB'; font-size: 17px; color:#ffffff;">장기이식센터</a>    </li>
+					<li style="width: 19%; "><a href="/bucheon/cnter/intrcn.do?key=16549" title="심뇌혈관질환센터 이동버튼"  target="_self"  style="background:#3175A1; font-weight: 500;  font-family: 'Nanum SquareB'; font-size: 17px;  color:#ffffff;">심뇌혈관질환센터</a></li>
+					<li style="width: 19%; "><a href="/bucheon/cnter/intrcn.do?key=3385" title="로봇수술센터 이동버튼" target="_self"  style="background:#3175A1; font-weight: 500;  font-family: 'Nanum SquareB'; font-size: 17px;  color:#ffffff;">로봇수술센터</a></li>
+					<li style="width: 19%; "><a href="/bucheon/cnter/intrcn.do?key=16552" title="여성암센터 이동버튼" target="_self"  style="background:#3175A1; font-weight: 500;  font-family: 'Nanum SquareB'; font-size: 17px;  color:#ffffff;">여성암센터</a></li>
+					<li style="width: 19%; "><a href="/bucheon/cnter/list.do?key=954" title="전문진료센터 이동버튼" target="_self"  style="background:#004469;   font-weight: 500;  font-family: 'Nanum SquareB'; font-size: 17px;  color:#ffffff;">전문진료센터</a></li>
+					
+				</ul>
+			</div>
+		</div>
+
+
+	<div class="ft_menu">
+		<div class="inner">
+			
+			<div class="menu_scroll">
+				<ul class="menu_list">
+					<li><a href="/bucheon/ntslrMcchrg/list.do?key=587&first_cnt=1" title="비급여수가조회">비급여수가조회</a></li>
+					<li><a href="#" title="사이트맵" class="footer_site_map">사이트맵</a></li>
+					<li><a href="/bucheon/contents.do?key=588" title="환자 권리와 의무">환자 권리와 의무</a></li>
+					<li style="font-weight:bold"><a href="/bucheon/contents.do?key=589" title="개인정보처리방침">개인정보처리방침</a></li>
+					<li><a href="/bucheon/contents.do?key=591" title="이메일 무단수집거부">이메일 무단수집거부</a></li>
+					<li><a href="/bucheon/contents.do?key=13193" title="모바일 앱">모바일 앱</a></li>
+					
+				</ul>
+			</div>
+			<!-- 20240528 coco 주석 
+			<button type="button" class="ico_btn top_btn">상단으로 이동 버튼</button>
+			-->
+		</div>
+	</div><!--end::class::ft_menu-->
+	<!--
+	<div class="ft_banner">
+		<div class="inner">
+			<a href="#" class="banner"><img src="/common/images/common/footer_logo01.png" alt="교육부"><span>2018년 진로체험교육 유공<br> 교육부장관 표창</span></a>
+			<a href="#" class="banner"><img src="/common/images/common/footer_logo02.png" alt="보건복지부"><span>2018년 생명시스템학과<br> 보건복지부장관 표창 </span></a>
+			<a href="#" class="banner"><img src="/common/images/common/footer_logo03.png" alt="대한암학회"><span>대한암학회 <br> '로슈 암학술상' 수상</span></a>
+			<a href="#" class="banner"><img src="/common/images/common/footer_logo04.png" alt="한국관광의료협회"><span>한국관광의료협회인증<br> 대상 수상</span></a>
+			<a href="#" class="banner"><img src="/common/images/common/footer_logo05.png" alt="평가"><span>2018년 급성뇌졸증 적정성 평가<br> 7년 연속 1등급</span></a>
+		</div>
+	</div>
+	 -->
+	<!--end::class::ft_banner-->
+	<div class="ft_wrap">
+		<div class="inner">
+			<div class="ft_info">
+				<h5><img src="/common/images/bucheon/footer_logo.png" alt="SCH 순천향대학교 부속 부천병원"></h5>
+				<p class="address">주소 : 14584 경기도 부천시 조마루로 170</p>
+				<p class="copyright">ⓒ 2019 BY SOONCHUNHYANG UNIVERSITY HOSPITAL. ALL RIGHTS RESERVED.</p>
+			</div>
+			<div class="ft_relative">
+				<p class="call"><span>안내전화</span> 032-621-5114</p>
+				<div class="select_wrap center">
+					<button type="button"  title="펼치기" id="center_foot">센터 홈페이지 바로가기</button>
+					<ul>
+						<li><a href="/bucheonLibrary/index.do" title="새창열림">의학도서관</a></li>
+						<li><a href="/hmrc/index.do" title="새창열림">향설의학연구소</a></li>
+						<li><a href="http://www.gcsunflower.or.kr" title="새창열림">해바라기센터</a></li>
+						<li><a href="/bucheonHealth/index.do" target="_blank" title="새창열림">일반검진센터</a></li>
+						<li><a href="/bucheonCphshealth/index.do" target="_blank" title="새창열림">건강증진센터</a></li>
+						<li><a href="/bucheonSrc/index.do" target="_blank" title="새창열림">진료협력센터</a></li>
+					</ul>
+				</div>
+				<div class="select_wrap family">
+					<button type="button"  title="펼치기" id="family_foot">FAMILY SITE 바로가기</button>
+					<ul>
+						<li><a href="https://home.sch.ac.kr" target="_blank" title="새창열림">순천향대학교</a></li>
+						<li><a href="/gumi/index.do" target="_blank" title="새창열림">순천향대학교 부속 구미병원</a></li>
+						<li><a href="/cheonan/index.do" target="_blank" title="새창열림">순천향대학교 부속 천안병원</a></li>
+						<li><a href="/seoul/index.do" target="_blank" title="새창열림">순천향대학교 부속 서울병원</a></li>
+						<li><a href="/center/index.do" target="_blank" title="새창열림">순천향대학교 중앙의료원</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="ft_award">
+				<ul>
+				    <li><img src="/common/images/bucheon/bucheon_f4.png" alt="보건복지부인증 의료기관"></li>
+					<li><img src="/common/images/bucheon/bucheon_f1.png" alt="국가공인 웹접근성 품질인증마크"></li>					
+					<li><img src="/common/images/bucheon/bucheon_f2.png" alt="정보보호관리 체계 인증"></li>
+					<li><img src="/common/images/bucheon/bucheon_f3.png" alt="인증의범위 의료정보시스템(EMR) 및 홈페이지 서비스 운영 2023년 7월 15일 부터 2026년 7월 14일"></li>
+					<li><img src="/common/images/bucheon/emr_f5_bucheon.png" alt="전자의무기록시스템 유형3 인증 인증기간 2024.12.16~2027.12.15"></li>				</ul>	
+			</div>
+		</div>
+	</div><!--end::class::ft_wrap-->
+</footer>
+
+	</body>
+
+
+
+</html>
+
+

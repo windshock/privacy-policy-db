@@ -1,0 +1,2568 @@
+{
+  "generated_at": "2026-06-29T04:50:30.811Z",
+  "type": "dom",
+  "target_count": 73,
+  "results": [
+    {
+      "company": "(주)가온인터내셔날",
+      "source_file": "(주)가온인터내셔날.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)넥센_2",
+      "source_file": "(주)넥센_2.txt",
+      "source_urls": [
+        "https://www.nexentire.com",
+        "https://www.nexen-nextlevel.com",
+        "https://www.nexentire-rental.co.kr",
+        "https://www.nexenlive.com",
+        "https://www.nexencorp.com",
+        "https://www.nexencorp.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "(주)넥센_4",
+      "source_file": "(주)넥센_4.txt",
+      "source_urls": [
+        "https://www.nexentire.com",
+        "https://www.nexen-nextlevel.com",
+        "https://www.nexentire-rental.co.kr",
+        "https://www.nexenlive.com",
+        "https://www.nexencorp.com",
+        "https://www.nexencorp.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "(주)대교_2",
+      "source_file": "(주)대교_2.txt",
+      "source_urls": [
+        "https://www.daekyo.com",
+        "https://macadamia.daekyo.com",
+        "https://recruit.daekyo.com",
+        "https://holdings.daekyo.com",
+        "https://culture.daekyo.or.kr",
+        "https://hamil.daekyo.or.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "3. 개인정보의 처리 위탁에 관한 사항",
+          "href": "https://macadamia.daekyo.com/policy/privacy#3-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%9D%98-%EC%B2%98%EB%A6%AC-%EC%9C%84%ED%83%81%EC%97%90-%EA%B4%80%ED%95%9C-%EC%82%AC%ED%95%AD",
+          "changed": false
+        },
+        {
+          "text": "※ 개인정보 관련 문의 및 신고 바로가기",
+          "href": "https://macadamia.daekyo.com/privacy-inquiry",
+          "changed": true
+        },
+        {
+          "text": "위탁 받은 업체 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(30)\u001b[22m\n"
+        },
+        {
+          "text": "재위탁 받은 업체 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(31)\u001b[22m\n"
+        },
+        {
+          "text": "쿠키 항목 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(33)\u001b[22m\n"
+        },
+        {
+          "text": "온라인 맞춤형 광고를 위한 제3자 행태정보 처리 현황 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(34)\u001b[22m\n"
+        },
+        {
+          "text": "영상정보처리기기 운영방침 바로가기",
+          "href": "https://www.daekyo.com/kr/legal/video_policy",
+          "changed": true
+        },
+        {
+          "text": "※ 개인정보 관련 문의 및 신고 바로가기",
+          "href": "https://macadamia.daekyo.com/privacy-inquiry",
+          "changed": true
+        },
+        {
+          "text": "사업자 정보 보기",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(49)\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)대교_3",
+      "source_file": "(주)대교_3.txt",
+      "source_urls": [
+        "https://www.daekyo.com",
+        "https://macadamia.daekyo.com",
+        "https://recruit.daekyo.com",
+        "https://holdings.daekyo.com",
+        "https://culture.daekyo.or.kr",
+        "https://hamil.daekyo.or.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "3. 개인정보의 처리 위탁에 관한 사항",
+          "href": "https://macadamia.daekyo.com/policy/privacy#3-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%9D%98-%EC%B2%98%EB%A6%AC-%EC%9C%84%ED%83%81%EC%97%90-%EA%B4%80%ED%95%9C-%EC%82%AC%ED%95%AD",
+          "changed": false
+        },
+        {
+          "text": "※ 개인정보 관련 문의 및 신고 바로가기",
+          "href": "https://macadamia.daekyo.com/privacy-inquiry",
+          "changed": true
+        },
+        {
+          "text": "위탁 받은 업체 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(30)\u001b[22m\n"
+        },
+        {
+          "text": "재위탁 받은 업체 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(31)\u001b[22m\n"
+        },
+        {
+          "text": "쿠키 항목 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(33)\u001b[22m\n"
+        },
+        {
+          "text": "온라인 맞춤형 광고를 위한 제3자 행태정보 처리 현황 자세히 보기 >",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(34)\u001b[22m\n"
+        },
+        {
+          "text": "영상정보처리기기 운영방침 바로가기",
+          "href": "https://www.daekyo.com/kr/legal/video_policy",
+          "changed": true
+        },
+        {
+          "text": "※ 개인정보 관련 문의 및 신고 바로가기",
+          "href": "https://macadamia.daekyo.com/privacy-inquiry",
+          "changed": true
+        },
+        {
+          "text": "사업자 정보 보기",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(49)\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)대원",
+      "source_file": "(주)대원.txt",
+      "source_urls": [
+        "https://www.daewon.co.kr/html/etc/etc_01_001.html",
+        "https://www.daewon.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "대원 패밀리사이트 보기",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(94)\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"\" type=\"button\" class=\"btn-family\">대원 패밀리사이트 보기</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)더존비즈온",
+      "source_file": "(주)더존비즈온.txt",
+      "source_urls": [
+        "https://www.douzone.com/member/privacy.jsp",
+        "https://www.douzone.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "전체메뉴보기",
+          "href": "https://www.douzone.com/member/privacy.jsp#none",
+          "changed": false
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(33)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(76)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(113)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(121)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(132)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "솔루션 바로가기",
+          "href": "",
+          "changed": true
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:void(0);",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(146)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:void(0);\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - element is outside of the viewport\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - element is outside of the viewport\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - element is outside of the viewport\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "https://www.douzone.com/member/privacy.jsp#none",
+          "changed": false
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(265)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(307)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "전체메뉴보기",
+          "href": "javascript:;",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(343)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"all\" href=\"javascript:;\">전체메뉴보기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)딜라이브강남케이블티브이",
+      "source_file": "(주)딜라이브강남케이블티브이.txt",
+      "source_urls": [
+        "https://www.dlive.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "고객센터바로가기",
+          "href": "https://www.dlive.kr/front/helpdesk/helpdesk/MainAction.do?method=view",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "(주)딜라이브경기동부케이블티브이",
+      "source_file": "(주)딜라이브경기동부케이블티브이.txt",
+      "source_urls": [
+        "https://www.dlive.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "(주)마이다스인",
+      "source_file": "(주)마이다스인.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)센텀인터넷",
+      "source_file": "(주)센텀인터넷.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)신세계아이앤씨",
+      "source_file": "(주)신세계아이앤씨.txt",
+      "source_urls": [
+        "https://shinsegae-inc.com/etc/privacy/homepage.do",
+        "https://www.shinsegae-inc.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문 바로가기",
+          "href": "https://shinsegae-inc.com/etc/privacy/homepage.do#sinc_contents",
+          "changed": false
+        },
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://shinsegae-inc.com/etc/privacy/homepage.do#sinc_nav",
+          "changed": false
+        },
+        {
+          "text": "● 개인정보 처리업무의 위탁에 관한 사항",
+          "href": "https://shinsegae-inc.com/etc/privacy/homepage.do#page4",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "(주)쓰리웨",
+      "source_file": "(주)쓰리웨.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)에스원",
+      "source_file": "(주)에스원.txt",
+      "source_urls": [
+        "https://www.s1.co.kr",
+        "https://www.s1.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 57,
+      "trustees": [
+        {
+          "trustee": "에스엠피에스",
+          "task": "영상정보 처리 업무",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 에스엠피에스, 제일엠엔이, ITX, IDIS | 영상정보 처리 업무",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "제일엠엔이",
+          "task": "영상정보 처리 업무",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 에스엠피에스, 제일엠엔이, ITX, IDIS | 영상정보 처리 업무",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "ITX",
+          "task": "영상정보 처리 업무",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 에스엠피에스, 제일엠엔이, ITX, IDIS | 영상정보 처리 업무",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "IDIS",
+          "task": "영상정보 처리 업무",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 에스엠피에스, 제일엠엔이, ITX, IDIS | 영상정보 처리 업무",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "나이스 신용정보",
+          "task": "고객 신용정보 확인, 채권 추심",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 나이스 신용정보, 에스엠 신용정보 | 고객 신용정보 확인, 채권 추심",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "에스엠 신용정보",
+          "task": "고객 신용정보 확인, 채권 추심",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 나이스 신용정보, 에스엠 신용정보 | 고객 신용정보 확인, 채권 추심",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "성모개발",
+          "task": "HDD 완전삭제를 통한 영상 정보 삭제",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 성모개발, 인터아이코리아(주) | HDD 완전삭제를 통한 영상 정보 삭제",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "인터아이코리아(주)",
+          "task": "HDD 완전삭제를 통한 영상 정보 삭제",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 성모개발, 인터아이코리아(주) | HDD 완전삭제를 통한 영상 정보 삭제",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "대명ITS",
+          "task": "정기분 우편물 인쇄 및 발송",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 대명ITS | 정기분 우편물 인쇄 및 발송",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "한국기업 데이터",
+          "task": "채무불이행 등록",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 한국기업 데이터 | 채무불이행 등록",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)파워텍",
+          "task": "통합보안, GOP과학화 경계시스템 유지보수",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)파워텍, (주)이피씨 | 통합보안, GOP과학화 경계시스템 유지보수",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)이피씨",
+          "task": "통합보안, GOP과학화 경계시스템 유지보수",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)파워텍, (주)이피씨 | 통합보안, GOP과학화 경계시스템 유지보수",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)신흥테크티앤씨",
+          "task": "고객 사원증 제작",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)신흥테크티앤씨, 금아데이타테크, (주)투인테크, 멘티스, (주)오승이에스, (주)윈백소프트 | 고객 사원증 제작",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "금아데이타테크",
+          "task": "고객 사원증 제작",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)신흥테크티앤씨, 금아데이타테크, (주)투인테크, 멘티스, (주)오승이에스, (주)윈백소프트 | 고객 사원증 제작",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)투인테크",
+          "task": "고객 사원증 제작",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)신흥테크티앤씨, 금아데이타테크, (주)투인테크, 멘티스, (주)오승이에스, (주)윈백소프트 | 고객 사원증 제작",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "멘티스",
+          "task": "고객 사원증 제작",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)신흥테크티앤씨, 금아데이타테크, (주)투인테크, 멘티스, (주)오승이에스, (주)윈백소프트 | 고객 사원증 제작",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)오승이에스",
+          "task": "고객 사원증 제작",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)신흥테크티앤씨, 금아데이타테크, (주)투인테크, 멘티스, (주)오승이에스, (주)윈백소프트 | 고객 사원증 제작",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)윈백소프트",
+          "task": "고객 사원증 제작",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)신흥테크티앤씨, 금아데이타테크, (주)투인테크, 멘티스, (주)오승이에스, (주)윈백소프트 | 고객 사원증 제작",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)효성ITX",
+          "task": "아웃바운드TM센터 운영 및 고객 관리 업무",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)효성ITX | 아웃바운드TM센터 운영 및 고객 관리 업무",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "다우기술",
+          "task": "비즈 메시지 발송",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 다우기술 | 비즈 메시지 발송",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "코리아이플랫폼(주)",
+          "task": "MRO 물품공급 업무 수행",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 코리아이플랫폼(주) | MRO 물품공급 업무 수행",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "삼성SDS",
+          "task": "ERP 등 정보시스템 구축 및 유지보수",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 삼성SDS | ERP 등 정보시스템 구축 및 유지보수",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "엠비아이솔루션 주식회사",
+          "task": "실시간 고객 채팅 상담을 위한 IT시스템 운영관리",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 엠비아이솔루션 주식회사, 카카오 | 실시간 고객 채팅 상담을 위한 IT시스템 운영관리",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "카카오",
+          "task": "실시간 고객 채팅 상담을 위한 IT시스템 운영관리",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 엠비아이솔루션 주식회사, 카카오 | 실시간 고객 채팅 상담을 위한 IT시스템 운영관리",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "온오프링크 주식회사",
+          "task": "주주총회 온라인 중계 업무",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 온오프링크 주식회사 | 주주총회 온라인 중계 업무",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)씨유메디칼시스템",
+          "task": "AED온라인모니터링 서비스 운영",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)씨유메디칼시스템 | AED온라인모니터링 서비스 운영",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "LG유플러스",
+          "task": "LGU+ 인터넷 설치 및 AS 대응 위탁",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: LG유플러스 | LGU+ 인터넷 설치 및 AS 대응 위탁",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "더존비즈온",
+          "task": "전자세금계산서 발행",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 더존비즈온 | 전자세금계산서 발행",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)베스핀글로벌",
+          "task": "클라우드 인프라 유지보수 업무 대응",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)베스핀글로벌, (주)클루커스 | 클라우드 인프라 유지보수 업무 대응",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)클루커스",
+          "task": "클라우드 인프라 유지보수 업무 대응",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: (주)베스핀글로벌, (주)클루커스 | 클라우드 인프라 유지보수 업무 대응",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "하나금융티아이",
+          "task": "계약서 전자 문서화",
+          "method": "initial-dom",
+          "confidence": 0.94,
+          "evidence": "https://www.s1.co.kr/privacy-policy table#7: 하나금융티아이 | 계약서 전자 문서화",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        },
+        {
+          "trustee": "(주)바른이엔씨",
+          "task": "링크 복사하기",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 링크 복사하기 / 위탁업무: 보안시스템 설치 / (주)바른이엔씨 / (주)가은정보통신 / 한국안전기술네트(주)"
+        },
+        {
+          "trustee": "(주)가은정보통신",
+          "task": "위탁업무: 보안시스템 설치",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 위탁업무: 보안시스템 설치 / (주)바른이엔씨 / (주)가은정보통신 / 한국안전기술네트(주) / (주)희원정보통신"
+        },
+        {
+          "trustee": "한국안전기술네트(주)",
+          "task": "(주)바른이엔씨",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)바른이엔씨 / (주)가은정보통신 / 한국안전기술네트(주) / (주)희원정보통신 / (주)한신기전통신"
+        },
+        {
+          "trustee": "(주)희원정보통신",
+          "task": "(주)가은정보통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)가은정보통신 / 한국안전기술네트(주) / (주)희원정보통신 / (주)한신기전통신 / (주)원신정보통신"
+        },
+        {
+          "trustee": "(주)한신기전통신",
+          "task": "한국안전기술네트(주)",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 한국안전기술네트(주) / (주)희원정보통신 / (주)한신기전통신 / (주)원신정보통신 / (주)예성시스템"
+        },
+        {
+          "trustee": "(주)원신정보통신",
+          "task": "(주)희원정보통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)희원정보통신 / (주)한신기전통신 / (주)원신정보통신 / (주)예성시스템 / (주)에이치비통신"
+        },
+        {
+          "trustee": "(주)예성시스템",
+          "task": "(주)한신기전통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)한신기전통신 / (주)원신정보통신 / (주)예성시스템 / (주)에이치비통신 / (주)동서전기통신"
+        },
+        {
+          "trustee": "(주)에이치비통신",
+          "task": "(주)원신정보통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)원신정보통신 / (주)예성시스템 / (주)에이치비통신 / (주)동서전기통신 / 주식회사디에스텔레콤"
+        },
+        {
+          "trustee": "(주)동서전기통신",
+          "task": "(주)예성시스템",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)예성시스템 / (주)에이치비통신 / (주)동서전기통신 / 주식회사디에스텔레콤 / (유)수호안전"
+        },
+        {
+          "trustee": "주식회사디에스텔레콤",
+          "task": "(주)에이치비통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)에이치비통신 / (주)동서전기통신 / 주식회사디에스텔레콤 / (유)수호안전 / (주)황주"
+        },
+        {
+          "trustee": "(유)수호안전",
+          "task": "(주)동서전기통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)동서전기통신 / 주식회사디에스텔레콤 / (유)수호안전 / (주)황주 / (주)경동텔레콤"
+        },
+        {
+          "trustee": "(주)황주",
+          "task": "주식회사디에스텔레콤",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 주식회사디에스텔레콤 / (유)수호안전 / (주)황주 / (주)경동텔레콤 / 평화텔레콤(주)"
+        },
+        {
+          "trustee": "(주)경동텔레콤",
+          "task": "(유)수호안전",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (유)수호안전 / (주)황주 / (주)경동텔레콤 / 평화텔레콤(주) / (주)신한이엔씨"
+        },
+        {
+          "trustee": "평화텔레콤(주)",
+          "task": "(주)황주",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)황주 / (주)경동텔레콤 / 평화텔레콤(주) / (주)신한이엔씨 / 동산통신"
+        },
+        {
+          "trustee": "(주)신한이엔씨",
+          "task": "(주)경동텔레콤",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)경동텔레콤 / 평화텔레콤(주) / (주)신한이엔씨 / 동산통신 / (주)대광시스템"
+        },
+        {
+          "trustee": "(주)대광시스템",
+          "task": "(주)신한이엔씨",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)신한이엔씨 / 동산통신 / (주)대광시스템 / (주)덕성전기통신소방공사 / 주식회사성신이앤씨"
+        },
+        {
+          "trustee": "(주)덕성전기통신소방공사",
+          "task": "동산통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 동산통신 / (주)대광시스템 / (주)덕성전기통신소방공사 / 주식회사성신이앤씨 / (주)이안네트워크"
+        },
+        {
+          "trustee": "주식회사성신이앤씨",
+          "task": "(주)대광시스템",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)대광시스템 / (주)덕성전기통신소방공사 / 주식회사성신이앤씨 / (주)이안네트워크 / (유)서원정보통신"
+        },
+        {
+          "trustee": "(주)이안네트워크",
+          "task": "(주)덕성전기통신소방공사",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)덕성전기통신소방공사 / 주식회사성신이앤씨 / (주)이안네트워크 / (유)서원정보통신 / (주)호경에스엔씨"
+        },
+        {
+          "trustee": "(유)서원정보통신",
+          "task": "주식회사성신이앤씨",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 주식회사성신이앤씨 / (주)이안네트워크 / (유)서원정보통신 / (주)호경에스엔씨 / 주식회사 세원씨앤에스"
+        },
+        {
+          "trustee": "(주)호경에스엔씨",
+          "task": "(주)이안네트워크",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)이안네트워크 / (유)서원정보통신 / (주)호경에스엔씨 / 주식회사 세원씨앤에스 / (주)시온"
+        },
+        {
+          "trustee": "주식회사 세원씨앤에스",
+          "task": "(유)서원정보통신",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (유)서원정보통신 / (주)호경에스엔씨 / 주식회사 세원씨앤에스 / (주)시온"
+        },
+        {
+          "trustee": "(주)시온",
+          "task": "(주)호경에스엔씨",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: (주)호경에스엔씨 / 주식회사 세원씨앤에스 / (주)시온"
+        },
+        {
+          "trustee": "㈜케이원정보통신",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.86,
+          "evidence": "https://www.s1.co.kr/partners: ㈜케이원정보통신 / 주식회사 서린 / 위탁업무: 건물관리 용역서비스"
+        },
+        {
+          "trustee": "주식회사 서린",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.86,
+          "evidence": "https://www.s1.co.kr/partners: ㈜케이원정보통신 / 주식회사 서린 / 위탁업무: 건물관리 용역서비스 / 경신"
+        },
+        {
+          "trustee": "코오롱엘에스아이주식회사",
+          "task": "제일엠앤이",
+          "method": "clicked-dom",
+          "confidence": 0.9,
+          "evidence": "https://www.s1.co.kr/partners: 제일엠앤이 / 진양MTS / 코오롱엘에스아이주식회사 / 태진자산관리 / 평강엔지니어링"
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "주 메뉴 바로가기",
+          "href": "https://www.s1.co.kr/privacy-policy#gnb_menu_box",
+          "changed": false
+        },
+        {
+          "text": "본문 컨텐츠 바로가기",
+          "href": "https://www.s1.co.kr/privacy-policy#container",
+          "changed": false
+        },
+        {
+          "text": "5.개인정보 처리업무의 위탁",
+          "href": "https://www.s1.co.kr/privacy-policy#sc05",
+          "changed": false
+        },
+        {
+          "text": "바로가기",
+          "href": "https://www.s1.co.kr/partners",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "(주)에스티아이_2",
+      "source_file": "(주)에스티아이_2.txt",
+      "source_urls": [
+        "https://www.sti.co.kr",
+        "https://www.goodsti.com",
+        "https://www.stikiln.com",
+        "https://www.sti.kr",
+        "https://www.stiecosys.com",
+        "http://www.sti.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "(주)에스티아이_3",
+      "source_file": "(주)에스티아이_3.txt",
+      "source_urls": [
+        "https://www.sti.co.kr",
+        "https://www.goodsti.com",
+        "https://www.stikiln.com",
+        "https://www.sti.kr",
+        "https://www.stiecosys.com",
+        "http://www.sti.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "(주)에스티아이_5",
+      "source_file": "(주)에스티아이_5.txt",
+      "source_urls": [
+        "https://www.sti.co.kr",
+        "https://www.goodsti.com",
+        "https://www.stikiln.com",
+        "https://www.sti.kr",
+        "https://www.stiecosys.com",
+        "http://www.sti.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "(주)웰크론한텍",
+      "source_file": "(주)웰크론한텍.txt",
+      "source_urls": [
+        "https://www.hantec.co.kr/dh/privacy",
+        "http://www.hantec.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "(주)유니드",
+      "source_file": "(주)유니드.txt",
+      "source_urls": [
+        "https://unid.co.kr/kr/etc/privacy.php",
+        "http://www.unid.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "(주)이지네트웍스",
+      "source_file": "(주)이지네트웍스.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)제네시스랩",
+      "source_file": "(주)제네시스랩.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)케이지이니시스",
+      "source_file": "(주)케이지이니시스.txt",
+      "source_urls": [
+        "https://www.inicis.com/privacy",
+        "https://www.inicis.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 9,
+      "trustees": [
+        {
+          "trustee": "위탁 목적",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 위탁 목적\t수탁사\t재위탁"
+        },
+        {
+          "trustee": "고객지원 및 고객 고충처리",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 고객지원 및 고객 고충처리, 전자결제 과정의 기술지원\t㈜KS한국고용정보\tX"
+        },
+        {
+          "trustee": "전자결제 과정의 기술지원",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 고객지원 및 고객 고충처리, 전자결제 과정의 기술지원\t㈜KS한국고용정보\tX"
+        },
+        {
+          "trustee": "카카오톡 비즈메시지 서비스",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 카카오톡 비즈메시지 서비스\t(주)카카오\tX"
+        },
+        {
+          "trustee": "문자(SMS/LMS) 발송 서비스",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 문자(SMS/LMS) 발송 서비스\t(주)엘지헬로비전, ㈜다우기술, LGU+\tX"
+        },
+        {
+          "trustee": "배송정보 안내서비스 제공",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 배송정보 안내서비스 제공\t㈜굿스플로\tX"
+        },
+        {
+          "trustee": "고객확인 검증업무",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 고객확인 검증업무\tNICE신용정보㈜\tX"
+        },
+        {
+          "trustee": "기업 신용정보 조회",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 기업 신용정보 조회\t㈜NICE디앤비\tX"
+        },
+        {
+          "trustee": "전자계약 서비스",
+          "task": "",
+          "method": "clicked-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.inicis.com/privacy-consignee: 전자계약 서비스\t이랜드이노플\tX"
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "제 6조 개인정보 처리 업무의 위탁 >",
+          "href": "https://www.inicis.com/privacy#privacy06",
+          "changed": false
+        },
+        {
+          "text": "☞ 제3자 제공업체 현황 자세히 보기",
+          "href": "https://www.inicis.com/privacy-3rd",
+          "changed": true
+        },
+        {
+          "text": "☞ 개인정보 위탁 업체 현황 자세히 보기",
+          "href": "https://www.inicis.com/privacy-consignee",
+          "changed": true
+        },
+        {
+          "text": "이전 개인정보처리방침 보기 >",
+          "href": "https://www.inicis.com/privacy-bf-20241218",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "(주)케이티_1",
+      "source_file": "(주)케이티_1.txt",
+      "source_urls": [
+        "https://www.kt.com",
+        "https://www.ktmoving.com",
+        "https://www.ktcloud.com",
+        "https://www.olleh.com",
+        "https://www.ktalpha.com",
+        "https://www.kt.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "한눈에보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^GNB^%EC%83%81%ED%92%88^%EB%A1%9C%EB%B0%8D^%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0','_self','BCA000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(152)\u001b[22m\n\u001b[2m    - locator resolved to <a data-menucd=\"BCA000\" data-menudispcnt=\"0\" data-gnbmenuid=\"G000000313\" data-statinfo=\"^KT-개인_공통^GNB^상품^로밍^한눈에보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-개인_공통^GNB^상품^로밍^한눈에보기','_self','BCA000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "더보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^GNB^%ED%98%9C%ED%83%9D^%EB%A9%A4%EB%B2%84%EC%8B%AD%EC%95%88%EB%82%B4^%EB%8D%94%EB%B3%B4%EA%B8%B0','_self','CF0000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(166)\u001b[22m\n\u001b[2m    - locator resolved to <a title=\"펼치기\" class=\"is-depth4\" data-menucd=\"CF0000\" data-menudispcnt=\"2\" data-gnbmenuid=\"G000006811\" data-statinfo=\"^KT-개인_공통^GNB^혜택^멤버십안내^더보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-개인_공통^GNB^혜택^멤버십안내^더보기','_self','CF0000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "한눈에보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^%EC%A0%84%EC%B2%B4%EB%A9%94%EB%89%B4^%EC%83%81%ED%92%88^%EB%A1%9C%EB%B0%8D^%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0','_self','BCA000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(459)\u001b[22m\n\u001b[2m    - locator resolved to <a data-depth=\"3\" data-showcnt=\"0\" data-menucd=\"BCA000\" data-gnbmenuid=\"G000000313\" data-statinfo=\"^KT-개인_공통^GNB^상품^로밍^한눈에보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-개인_공통^전체메뉴^상품^로밍^한눈에보기','_self','BCA000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "더보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^%EC%A0%84%EC%B2%B4%EB%A9%94%EB%89%B4^%ED%98%9C%ED%83%9D^%EB%A9%A4%EB%B2%84%EC%8B%AD%EC%95%88%EB%82%B4^%EB%8D%94%EB%B3%B4%EA%B8%B0','_self','CF0000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(473)\u001b[22m\n\u001b[2m    - locator resolved to <a title=\"펼치기\" data-depth=\"3\" data-showcnt=\"2\" class=\"is-depth4\" data-menucd=\"CF0000\" data-gnbmenuid=\"G000006811\" data-statinfo=\"^KT-개인_공통^GNB^혜택^멤버십안내^더보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-개인_공통^전체메뉴^혜택^멤버십안내^더보기','_self','CF0000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)케이티_2",
+      "source_file": "(주)케이티_2.txt",
+      "source_urls": [
+        "https://www.kt.com",
+        "https://www.ktmoving.com",
+        "https://www.ktcloud.com",
+        "https://www.olleh.com",
+        "https://www.ktalpha.com",
+        "https://www.kt.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "한눈에보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^GNB^%EC%83%81%ED%92%88^%EB%A1%9C%EB%B0%8D^%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0','_self','BCA000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(152)\u001b[22m\n\u001b[2m    - locator resolved to <a data-menucd=\"BCA000\" data-menudispcnt=\"0\" data-gnbmenuid=\"G000000313\" data-statinfo=\"^KT-개인_공통^GNB^상품^로밍^한눈에보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-개인_공통^GNB^상품^로밍^한눈에보기','_self','BCA000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "더보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^GNB^%ED%98%9C%ED%83%9D^%EB%A9%A4%EB%B2%84%EC%8B%AD%EC%95%88%EB%82%B4^%EB%8D%94%EB%B3%B4%EA%B8%B0','_self','CF0000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(166)\u001b[22m\n\u001b[2m    - locator resolved to <a title=\"펼치기\" class=\"is-depth4\" data-menucd=\"CF0000\" data-menudispcnt=\"2\" data-gnbmenuid=\"G000006811\" data-statinfo=\"^KT-개인_공통^GNB^혜택^멤버십안내^더보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-개인_공통^GNB^혜택^멤버십안내^더보기','_self','CF0000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "한눈에보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^%EC%A0%84%EC%B2%B4%EB%A9%94%EB%89%B4^%EC%83%81%ED%92%88^%EB%A1%9C%EB%B0%8D^%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0','_self','BCA000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(459)\u001b[22m\n\u001b[2m    - locator resolved to <a data-depth=\"3\" data-showcnt=\"0\" data-menucd=\"BCA000\" data-gnbmenuid=\"G000000313\" data-statinfo=\"^KT-개인_공통^GNB^상품^로밍^한눈에보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-개인_공통^전체메뉴^상품^로밍^한눈에보기','_self','BCA000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "더보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^%EC%A0%84%EC%B2%B4%EB%A9%94%EB%89%B4^%ED%98%9C%ED%83%9D^%EB%A9%A4%EB%B2%84%EC%8B%AD%EC%95%88%EB%82%B4^%EB%8D%94%EB%B3%B4%EA%B8%B0','_self','CF0000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(473)\u001b[22m\n\u001b[2m    - locator resolved to <a title=\"펼치기\" data-depth=\"3\" data-showcnt=\"2\" class=\"is-depth4\" data-menucd=\"CF0000\" data-gnbmenuid=\"G000006811\" data-statinfo=\"^KT-개인_공통^GNB^혜택^멤버십안내^더보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-개인_공통^전체메뉴^혜택^멤버십안내^더보기','_self','CF0000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)케이티_3",
+      "source_file": "(주)케이티_3.txt",
+      "source_urls": [
+        "https://www.kt.com",
+        "https://www.ktmoving.com",
+        "https://www.ktcloud.com",
+        "https://www.olleh.com",
+        "https://www.ktalpha.com",
+        "https://www.kt.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "한눈에보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^GNB^%EC%83%81%ED%92%88^%EB%A1%9C%EB%B0%8D^%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0','_self','BCA000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(152)\u001b[22m\n\u001b[2m    - locator resolved to <a data-menucd=\"BCA000\" data-menudispcnt=\"0\" data-gnbmenuid=\"G000000313\" data-statinfo=\"^KT-개인_공통^GNB^상품^로밍^한눈에보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-개인_공통^GNB^상품^로밍^한눈에보기','_self','BCA000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "더보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^GNB^%ED%98%9C%ED%83%9D^%EB%A9%A4%EB%B2%84%EC%8B%AD%EC%95%88%EB%82%B4^%EB%8D%94%EB%B3%B4%EA%B8%B0','_self','CF0000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(166)\u001b[22m\n\u001b[2m    - locator resolved to <a title=\"펼치기\" class=\"is-depth4\" data-menucd=\"CF0000\" data-menudispcnt=\"2\" data-gnbmenuid=\"G000006811\" data-statinfo=\"^KT-개인_공통^GNB^혜택^멤버십안내^더보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-개인_공통^GNB^혜택^멤버십안내^더보기','_self','CF0000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "한눈에보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^%EC%A0%84%EC%B2%B4%EB%A9%94%EB%89%B4^%EC%83%81%ED%92%88^%EB%A1%9C%EB%B0%8D^%ED%95%9C%EB%88%88%EC%97%90%EB%B3%B4%EA%B8%B0','_self','BCA000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(459)\u001b[22m\n\u001b[2m    - locator resolved to <a data-depth=\"3\" data-showcnt=\"0\" data-menucd=\"BCA000\" data-gnbmenuid=\"G000000313\" data-statinfo=\"^KT-개인_공통^GNB^상품^로밍^한눈에보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://globalroaming.kt.com/main','^KT-개인_공통^전체메뉴^상품^로밍^한눈에보기','_self','BCA000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "더보기",
+          "href": "javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-%EA%B0%9C%EC%9D%B8_%EA%B3%B5%ED%86%B5^%EC%A0%84%EC%B2%B4%EB%A9%94%EB%89%B4^%ED%98%9C%ED%83%9D^%EB%A9%A4%EB%B2%84%EC%8B%AD%EC%95%88%EB%82%B4^%EB%8D%94%EB%B3%B4%EA%B8%B0','_self','CF0000');",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(473)\u001b[22m\n\u001b[2m    - locator resolved to <a title=\"펼치기\" data-depth=\"3\" data-showcnt=\"2\" class=\"is-depth4\" data-menucd=\"CF0000\" data-gnbmenuid=\"G000006811\" data-statinfo=\"^KT-개인_공통^GNB^혜택^멤버십안내^더보기\" href=\"javascript:kt_common.ktMenuLinkStat('https://membership.kt.com/more/BizMembershipInfo.do','^KT-개인_공통^전체메뉴^혜택^멤버십안내^더보기','_self','CF0000');\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "(주)쿠프마케팅",
+      "source_file": "(주)쿠프마케팅.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    },
+    {
+      "company": "(주)한국특강",
+      "source_file": "(주)한국특강.txt",
+      "source_urls": [
+        "http://www.ekosco.com/",
+        "http://www.hksteel.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "(주)한화",
+      "source_file": "(주)한화.txt",
+      "source_urls": [
+        "https://www.hanwhacorp.co.kr/hanwha/footer/perfonal_v4-9.jsp",
+        "https://www.hanwhacorp.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문 바로가기",
+          "href": "javascript:void(0);",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(1)\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"skip-contents\" href=\"javascript:void(0);\">본문 바로가기</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h1>…</h1> from <div id=\"wrap\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h1>…</h1> from <div id=\"wrap\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <h1>…</h1> from <div id=\"wrap\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "이전버전 보기",
+          "href": "https://www.hanwhacorp.co.kr/hanwha/footer/perfonal_v4-8.jsp",
+          "changed": true
+        },
+        {
+          "text": "주요계열사 바로가기",
+          "href": "javascript:void(0)",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "가온그룹(주)",
+      "source_file": "가온그룹(주).txt",
+      "source_urls": [
+        "https://www.kaongroup.com/ko/sub/information/privacy.php",
+        "https://www.kaongroup.com/ko/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "계열사 바로가기",
+          "href": "javascript:void(0);",
+          "changed": false
+        },
+        {
+          "text": "홈페이지 바로가기",
+          "href": "https://www.kaonmedia.co.kr/",
+          "changed": true
+        },
+        {
+          "text": "홈페이지 바로가기",
+          "href": "http://www.kaonbroadband.com/home.do?lang=ko",
+          "changed": true
+        },
+        {
+          "text": "홈페이지 바로가기",
+          "href": "http://www.kaonrobotics.com/",
+          "changed": true
+        },
+        {
+          "text": "이전 개인정보처리방침 보기",
+          "href": "http://www.kaonmedia.co.kr/utility/privacy_policy_pre.asp",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "네이블",
+      "source_file": "네이블.txt",
+      "source_urls": [
+        "https://www.nablecomm.com/privacy.php",
+        "https://www.nablecomm.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.nablecomm.com/privacy.php#main",
+          "changed": false
+        },
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://www.nablecomm.com/privacy.php#gnb",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "동방",
+      "source_file": "동방.txt",
+      "source_urls": [
+        "https://www.dongbang.co.kr/rules/privacy.php?date=250601",
+        "https://www.dongbang.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문바로가기",
+          "href": "https://www.dongbang.co.kr/rules/privacy.php?date=250601#mainVisual",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "롯데이노베이트(주)_1",
+      "source_file": "롯데이노베이트(주)_1.txt",
+      "source_urls": [
+        "https://www.lotteinnovate.com",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWv3DvqWTSfNUqL_aS8f_GlpX9PdAtYOizOJMo-7-5Q7eAQZeySA3Ym3L4hqJnbGEWSkx1Eqkm3KGKKu_fU-ZZrgl8wMF5s18w6cyD4j5xIMAaIQdkUSebEtEDuSCWZfs6wT19Jn-ZfjCh-uply4-JNiRkmoThq0pV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhAwNEmeJkVc3l0L-lNd8KJxbdhHNGVQgxBgPr-cn_6jcXl2HxSUu6IUsWRbWJPgfE72Z3CYW5plfuarF3HbIRTWmeDO3XzGTgoGmARGVwGWSwF9uGKxh0cuwdMIWc74RtAGwYGNx2bqihi_fyVH4K",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH--g0_oS-KfoMK_sWJQ7uVuokFfXTtAi9DRTqVeL5fxDnDoDXMeuFllRPJAn-jQ0RQkW-xr2q9m4cpMoBz6X_uzkAjmxiF6wEV94_I9lxCxiPf-dXVw5Oy-tPCCEUF1PXAFwBR",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoReLlfIJPhGMGg8bspt7-BC1ZJ2IaI8liktBtPyxqE3iwBGvQmqzCN1dgJFTu3dvdPvxBVsjU6Xz1EUMRv2zLeymVsqfwbMtnfINxr8IxjeJVwcnN7IcAiJf4d4lHNAHGGw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc75CXPgs4yw7ugeYXnrdwRY1ZFIsJtm2QBTwfrOBddro-fyD3IL0YyDel8UNqqmLEOFhXuPcs3w283xiS1FsMvSGYwR4i9j-xhexusZCC2tLEB75U5ETcpD5ItGjwNF8=",
+        "https://www.lotteinnovate.com/ko"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "개인정보 위수탁관리 시스템",
+          "href": "https://www.lotteinnovate.com/ko/business/infra/security/solution/privacy",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "롯데이노베이트(주)_3",
+      "source_file": "롯데이노베이트(주)_3.txt",
+      "source_urls": [
+        "https://www.lotteinnovate.com",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWv3DvqWTSfNUqL_aS8f_GlpX9PdAtYOizOJMo-7-5Q7eAQZeySA3Ym3L4hqJnbGEWSkx1Eqkm3KGKKu_fU-ZZrgl8wMF5s18w6cyD4j5xIMAaIQdkUSebEtEDuSCWZfs6wT19Jn-ZfjCh-uply4-JNiRkmoThq0pV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhAwNEmeJkVc3l0L-lNd8KJxbdhHNGVQgxBgPr-cn_6jcXl2HxSUu6IUsWRbWJPgfE72Z3CYW5plfuarF3HbIRTWmeDO3XzGTgoGmARGVwGWSwF9uGKxh0cuwdMIWc74RtAGwYGNx2bqihi_fyVH4K",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH--g0_oS-KfoMK_sWJQ7uVuokFfXTtAi9DRTqVeL5fxDnDoDXMeuFllRPJAn-jQ0RQkW-xr2q9m4cpMoBz6X_uzkAjmxiF6wEV94_I9lxCxiPf-dXVw5Oy-tPCCEUF1PXAFwBR",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoReLlfIJPhGMGg8bspt7-BC1ZJ2IaI8liktBtPyxqE3iwBGvQmqzCN1dgJFTu3dvdPvxBVsjU6Xz1EUMRv2zLeymVsqfwbMtnfINxr8IxjeJVwcnN7IcAiJf4d4lHNAHGGw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc75CXPgs4yw7ugeYXnrdwRY1ZFIsJtm2QBTwfrOBddro-fyD3IL0YyDel8UNqqmLEOFhXuPcs3w283xiS1FsMvSGYwR4i9j-xhexusZCC2tLEB75U5ETcpD5ItGjwNF8=",
+        "https://www.lotteinnovate.com/ko"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "개인정보 위수탁관리 시스템",
+          "href": "https://www.lotteinnovate.com/ko/business/infra/security/solution/privacy",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "롯데이노베이트(주)_5",
+      "source_file": "롯데이노베이트(주)_5.txt",
+      "source_urls": [
+        "https://www.lotteinnovate.com",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWv3DvqWTSfNUqL_aS8f_GlpX9PdAtYOizOJMo-7-5Q7eAQZeySA3Ym3L4hqJnbGEWSkx1Eqkm3KGKKu_fU-ZZrgl8wMF5s18w6cyD4j5xIMAaIQdkUSebEtEDuSCWZfs6wT19Jn-ZfjCh-uply4-JNiRkmoThq0pV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhAwNEmeJkVc3l0L-lNd8KJxbdhHNGVQgxBgPr-cn_6jcXl2HxSUu6IUsWRbWJPgfE72Z3CYW5plfuarF3HbIRTWmeDO3XzGTgoGmARGVwGWSwF9uGKxh0cuwdMIWc74RtAGwYGNx2bqihi_fyVH4K",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH--g0_oS-KfoMK_sWJQ7uVuokFfXTtAi9DRTqVeL5fxDnDoDXMeuFllRPJAn-jQ0RQkW-xr2q9m4cpMoBz6X_uzkAjmxiF6wEV94_I9lxCxiPf-dXVw5Oy-tPCCEUF1PXAFwBR",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoReLlfIJPhGMGg8bspt7-BC1ZJ2IaI8liktBtPyxqE3iwBGvQmqzCN1dgJFTu3dvdPvxBVsjU6Xz1EUMRv2zLeymVsqfwbMtnfINxr8IxjeJVwcnN7IcAiJf4d4lHNAHGGw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc75CXPgs4yw7ugeYXnrdwRY1ZFIsJtm2QBTwfrOBddro-fyD3IL0YyDel8UNqqmLEOFhXuPcs3w283xiS1FsMvSGYwR4i9j-xhexusZCC2tLEB75U5ETcpD5ItGjwNF8=",
+        "https://www.lotteinnovate.com/ko"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "개인정보 위수탁관리 시스템",
+          "href": "https://www.lotteinnovate.com/ko/business/infra/security/solution/privacy",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "롯데이노베이트(주)_6",
+      "source_file": "롯데이노베이트(주)_6.txt",
+      "source_urls": [
+        "https://www.lotteinnovate.com",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWv3DvqWTSfNUqL_aS8f_GlpX9PdAtYOizOJMo-7-5Q7eAQZeySA3Ym3L4hqJnbGEWSkx1Eqkm3KGKKu_fU-ZZrgl8wMF5s18w6cyD4j5xIMAaIQdkUSebEtEDuSCWZfs6wT19Jn-ZfjCh-uply4-JNiRkmoThq0pV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhAwNEmeJkVc3l0L-lNd8KJxbdhHNGVQgxBgPr-cn_6jcXl2HxSUu6IUsWRbWJPgfE72Z3CYW5plfuarF3HbIRTWmeDO3XzGTgoGmARGVwGWSwF9uGKxh0cuwdMIWc74RtAGwYGNx2bqihi_fyVH4K",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH--g0_oS-KfoMK_sWJQ7uVuokFfXTtAi9DRTqVeL5fxDnDoDXMeuFllRPJAn-jQ0RQkW-xr2q9m4cpMoBz6X_uzkAjmxiF6wEV94_I9lxCxiPf-dXVw5Oy-tPCCEUF1PXAFwBR",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoReLlfIJPhGMGg8bspt7-BC1ZJ2IaI8liktBtPyxqE3iwBGvQmqzCN1dgJFTu3dvdPvxBVsjU6Xz1EUMRv2zLeymVsqfwbMtnfINxr8IxjeJVwcnN7IcAiJf4d4lHNAHGGw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc75CXPgs4yw7ugeYXnrdwRY1ZFIsJtm2QBTwfrOBddro-fyD3IL0YyDel8UNqqmLEOFhXuPcs3w283xiS1FsMvSGYwR4i9j-xhexusZCC2tLEB75U5ETcpD5ItGjwNF8=",
+        "https://www.lotteinnovate.com/ko"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "개인정보 위수탁관리 시스템",
+          "href": "https://www.lotteinnovate.com/ko/business/infra/security/solution/privacy",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "롯데지주㈜_4",
+      "source_file": "롯데지주㈜_4.txt",
+      "source_urls": [
+        "https://www.lotte.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDY1AQxKhBXG0B6KfvyRQx9qRuAQTIscjmH4lNKfsn_u2vWE4nF3hRxeDfqf_SKpk0DDKlBwe62moNIU2GIJsr1QFbkFffdfFoED7ikgskl8IDrJwSoXm7ho7xteZx5w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6Jp8FbUzzI_Eac-syDUOCJYz6bN4DRsqpZigx3XTTESMUrS8t49R7M0RyDgygbGiYnT0SnSoKGz1vSMV77jFTquvytRTapYD0srjz-cztxZC9VrojyAqBE4z9XH_K59Y8FMHE0XOajc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqvlX6ve8Ep2_wZnMH-RxY0-wv7pgZ0FjbzbgcBZ5bpp-GFmrhFrEcfPgH6c3QbicMk7582r8lf3uVHDQE62VMBW9eTP051QP-YmvRwuqMxzAvTHWtjz5XP4NzpRXS55otIa2tVOsxaSUUt8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF938C1hZVHP4VcUDc1_0bpqJ5fwZKcClP_2yf4QOC1ncyZAh9zUO8plhKBgT8k0TsPQJrU-d_nsjOgEQ2820Uib1s5j7bTiGXaYITdKjPV7MZPeaBMpr4AejQCWQj_pGn0MNSh",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG14hlJ30EKcDtF6PD7ua3ymV2jV249VCH_G-iRo6DqcJoneInOeQGDdurcPRS_nBQm2KoiR7vKf8lzZEKarw2Nxkfj9ds1LmQT3I65BBku5TqwwAQ1K2Cdw-tuehBdV-oNSWOnWP6hu7c1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY1-Nzx-pC-P3TLs9MRyl-lWq96Hv_xy_yA09BuITj5QMtNgiASK4kMlzg_6OH5zwcUUnKTCo3ea4sqIKa2RzEtoSz3CWQkZfeTGnx-MSCC63J8OIRntiyWjKSrBkxRfDjJvQYmg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwR4spr-D-7cNcBU4G9XPwIq2dtdqddAUaeLPJOcNJFf13WfGaZET9WlJJbkH0cZrShDVe7bBBDd4cYoTeRmUi0JhQd-LI8MxKpdxs84L_iUXyYjgYjZxtcXqRyULJnGWidweMCzzlgLA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkaW9IiF-aGwXysuBJupobB1CZUUSm8cvotwHKx7oJAaTmGy7nZ6BoFybIye1GFZEii6XLRHlutwIA_FibB7l2PiQyHljua_DXHTrKZFF7FUyIvffFSuW49jVmlgyRAj42_R-Hzrp-0hs="
+      ],
+      "type": "dom",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "주식회사 롯데이노베이트",
+          "task": "전산 시스템 운영",
+          "method": "initial-dom",
+          "confidence": 0.92,
+          "evidence": "https://www.lotte.co.kr/privacy/agree.do: 위탁업무 수행목적 외 개인정보 처리금지, 기술적․관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리․감독, 손해배상 등 책임에 관한 사항을 규정하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다. / 수탁자 : 주식회사 롯데이노베이트 / 위탁업무 내용 : 전산 시스템 운영 / 위탁 기간 : 계약 종료 시",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#gnb",
+          "changed": false
+        },
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#container",
+          "changed": false
+        },
+        {
+          "text": "하단 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#footer",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "롯데지주㈜_6",
+      "source_file": "롯데지주㈜_6.txt",
+      "source_urls": [
+        "https://www.lotte.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDY1AQxKhBXG0B6KfvyRQx9qRuAQTIscjmH4lNKfsn_u2vWE4nF3hRxeDfqf_SKpk0DDKlBwe62moNIU2GIJsr1QFbkFffdfFoED7ikgskl8IDrJwSoXm7ho7xteZx5w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6Jp8FbUzzI_Eac-syDUOCJYz6bN4DRsqpZigx3XTTESMUrS8t49R7M0RyDgygbGiYnT0SnSoKGz1vSMV77jFTquvytRTapYD0srjz-cztxZC9VrojyAqBE4z9XH_K59Y8FMHE0XOajc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqvlX6ve8Ep2_wZnMH-RxY0-wv7pgZ0FjbzbgcBZ5bpp-GFmrhFrEcfPgH6c3QbicMk7582r8lf3uVHDQE62VMBW9eTP051QP-YmvRwuqMxzAvTHWtjz5XP4NzpRXS55otIa2tVOsxaSUUt8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF938C1hZVHP4VcUDc1_0bpqJ5fwZKcClP_2yf4QOC1ncyZAh9zUO8plhKBgT8k0TsPQJrU-d_nsjOgEQ2820Uib1s5j7bTiGXaYITdKjPV7MZPeaBMpr4AejQCWQj_pGn0MNSh",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG14hlJ30EKcDtF6PD7ua3ymV2jV249VCH_G-iRo6DqcJoneInOeQGDdurcPRS_nBQm2KoiR7vKf8lzZEKarw2Nxkfj9ds1LmQT3I65BBku5TqwwAQ1K2Cdw-tuehBdV-oNSWOnWP6hu7c1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY1-Nzx-pC-P3TLs9MRyl-lWq96Hv_xy_yA09BuITj5QMtNgiASK4kMlzg_6OH5zwcUUnKTCo3ea4sqIKa2RzEtoSz3CWQkZfeTGnx-MSCC63J8OIRntiyWjKSrBkxRfDjJvQYmg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwR4spr-D-7cNcBU4G9XPwIq2dtdqddAUaeLPJOcNJFf13WfGaZET9WlJJbkH0cZrShDVe7bBBDd4cYoTeRmUi0JhQd-LI8MxKpdxs84L_iUXyYjgYjZxtcXqRyULJnGWidweMCzzlgLA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkaW9IiF-aGwXysuBJupobB1CZUUSm8cvotwHKx7oJAaTmGy7nZ6BoFybIye1GFZEii6XLRHlutwIA_FibB7l2PiQyHljua_DXHTrKZFF7FUyIvffFSuW49jVmlgyRAj42_R-Hzrp-0hs="
+      ],
+      "type": "dom",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "주식회사 롯데이노베이트",
+          "task": "전산 시스템 운영",
+          "method": "initial-dom",
+          "confidence": 0.92,
+          "evidence": "https://www.lotte.co.kr/privacy/agree.do: 위탁업무 수행목적 외 개인정보 처리금지, 기술적․관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리․감독, 손해배상 등 책임에 관한 사항을 규정하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다. / 수탁자 : 주식회사 롯데이노베이트 / 위탁업무 내용 : 전산 시스템 운영 / 위탁 기간 : 계약 종료 시",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#gnb",
+          "changed": false
+        },
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#container",
+          "changed": false
+        },
+        {
+          "text": "하단 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#footer",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "롯데지주㈜_7",
+      "source_file": "롯데지주㈜_7.txt",
+      "source_urls": [
+        "https://www.lotte.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDY1AQxKhBXG0B6KfvyRQx9qRuAQTIscjmH4lNKfsn_u2vWE4nF3hRxeDfqf_SKpk0DDKlBwe62moNIU2GIJsr1QFbkFffdfFoED7ikgskl8IDrJwSoXm7ho7xteZx5w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6Jp8FbUzzI_Eac-syDUOCJYz6bN4DRsqpZigx3XTTESMUrS8t49R7M0RyDgygbGiYnT0SnSoKGz1vSMV77jFTquvytRTapYD0srjz-cztxZC9VrojyAqBE4z9XH_K59Y8FMHE0XOajc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqvlX6ve8Ep2_wZnMH-RxY0-wv7pgZ0FjbzbgcBZ5bpp-GFmrhFrEcfPgH6c3QbicMk7582r8lf3uVHDQE62VMBW9eTP051QP-YmvRwuqMxzAvTHWtjz5XP4NzpRXS55otIa2tVOsxaSUUt8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF938C1hZVHP4VcUDc1_0bpqJ5fwZKcClP_2yf4QOC1ncyZAh9zUO8plhKBgT8k0TsPQJrU-d_nsjOgEQ2820Uib1s5j7bTiGXaYITdKjPV7MZPeaBMpr4AejQCWQj_pGn0MNSh",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG14hlJ30EKcDtF6PD7ua3ymV2jV249VCH_G-iRo6DqcJoneInOeQGDdurcPRS_nBQm2KoiR7vKf8lzZEKarw2Nxkfj9ds1LmQT3I65BBku5TqwwAQ1K2Cdw-tuehBdV-oNSWOnWP6hu7c1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY1-Nzx-pC-P3TLs9MRyl-lWq96Hv_xy_yA09BuITj5QMtNgiASK4kMlzg_6OH5zwcUUnKTCo3ea4sqIKa2RzEtoSz3CWQkZfeTGnx-MSCC63J8OIRntiyWjKSrBkxRfDjJvQYmg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwR4spr-D-7cNcBU4G9XPwIq2dtdqddAUaeLPJOcNJFf13WfGaZET9WlJJbkH0cZrShDVe7bBBDd4cYoTeRmUi0JhQd-LI8MxKpdxs84L_iUXyYjgYjZxtcXqRyULJnGWidweMCzzlgLA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkaW9IiF-aGwXysuBJupobB1CZUUSm8cvotwHKx7oJAaTmGy7nZ6BoFybIye1GFZEii6XLRHlutwIA_FibB7l2PiQyHljua_DXHTrKZFF7FUyIvffFSuW49jVmlgyRAj42_R-Hzrp-0hs="
+      ],
+      "type": "dom",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "주식회사 롯데이노베이트",
+          "task": "전산 시스템 운영",
+          "method": "initial-dom",
+          "confidence": 0.92,
+          "evidence": "https://www.lotte.co.kr/privacy/agree.do: 위탁업무 수행목적 외 개인정보 처리금지, 기술적․관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리․감독, 손해배상 등 책임에 관한 사항을 규정하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다. / 수탁자 : 주식회사 롯데이노베이트 / 위탁업무 내용 : 전산 시스템 운영 / 위탁 기간 : 계약 종료 시",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#gnb",
+          "changed": false
+        },
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#container",
+          "changed": false
+        },
+        {
+          "text": "하단 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#footer",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "롯데지주㈜_8",
+      "source_file": "롯데지주㈜_8.txt",
+      "source_urls": [
+        "https://www.lotte.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDY1AQxKhBXG0B6KfvyRQx9qRuAQTIscjmH4lNKfsn_u2vWE4nF3hRxeDfqf_SKpk0DDKlBwe62moNIU2GIJsr1QFbkFffdfFoED7ikgskl8IDrJwSoXm7ho7xteZx5w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6Jp8FbUzzI_Eac-syDUOCJYz6bN4DRsqpZigx3XTTESMUrS8t49R7M0RyDgygbGiYnT0SnSoKGz1vSMV77jFTquvytRTapYD0srjz-cztxZC9VrojyAqBE4z9XH_K59Y8FMHE0XOajc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqvlX6ve8Ep2_wZnMH-RxY0-wv7pgZ0FjbzbgcBZ5bpp-GFmrhFrEcfPgH6c3QbicMk7582r8lf3uVHDQE62VMBW9eTP051QP-YmvRwuqMxzAvTHWtjz5XP4NzpRXS55otIa2tVOsxaSUUt8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF938C1hZVHP4VcUDc1_0bpqJ5fwZKcClP_2yf4QOC1ncyZAh9zUO8plhKBgT8k0TsPQJrU-d_nsjOgEQ2820Uib1s5j7bTiGXaYITdKjPV7MZPeaBMpr4AejQCWQj_pGn0MNSh",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG14hlJ30EKcDtF6PD7ua3ymV2jV249VCH_G-iRo6DqcJoneInOeQGDdurcPRS_nBQm2KoiR7vKf8lzZEKarw2Nxkfj9ds1LmQT3I65BBku5TqwwAQ1K2Cdw-tuehBdV-oNSWOnWP6hu7c1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY1-Nzx-pC-P3TLs9MRyl-lWq96Hv_xy_yA09BuITj5QMtNgiASK4kMlzg_6OH5zwcUUnKTCo3ea4sqIKa2RzEtoSz3CWQkZfeTGnx-MSCC63J8OIRntiyWjKSrBkxRfDjJvQYmg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwR4spr-D-7cNcBU4G9XPwIq2dtdqddAUaeLPJOcNJFf13WfGaZET9WlJJbkH0cZrShDVe7bBBDd4cYoTeRmUi0JhQd-LI8MxKpdxs84L_iUXyYjgYjZxtcXqRyULJnGWidweMCzzlgLA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkaW9IiF-aGwXysuBJupobB1CZUUSm8cvotwHKx7oJAaTmGy7nZ6BoFybIye1GFZEii6XLRHlutwIA_FibB7l2PiQyHljua_DXHTrKZFF7FUyIvffFSuW49jVmlgyRAj42_R-Hzrp-0hs="
+      ],
+      "type": "dom",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "주식회사 롯데이노베이트",
+          "task": "전산 시스템 운영",
+          "method": "initial-dom",
+          "confidence": 0.92,
+          "evidence": "https://www.lotte.co.kr/privacy/agree.do: 위탁업무 수행목적 외 개인정보 처리금지, 기술적․관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리․감독, 손해배상 등 책임에 관한 사항을 규정하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다. / 수탁자 : 주식회사 롯데이노베이트 / 위탁업무 내용 : 전산 시스템 운영 / 위탁 기간 : 계약 종료 시",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#gnb",
+          "changed": false
+        },
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#container",
+          "changed": false
+        },
+        {
+          "text": "하단 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#footer",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "롯데지주㈜_9",
+      "source_file": "롯데지주㈜_9.txt",
+      "source_urls": [
+        "https://www.lotte.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDY1AQxKhBXG0B6KfvyRQx9qRuAQTIscjmH4lNKfsn_u2vWE4nF3hRxeDfqf_SKpk0DDKlBwe62moNIU2GIJsr1QFbkFffdfFoED7ikgskl8IDrJwSoXm7ho7xteZx5w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ6Jp8FbUzzI_Eac-syDUOCJYz6bN4DRsqpZigx3XTTESMUrS8t49R7M0RyDgygbGiYnT0SnSoKGz1vSMV77jFTquvytRTapYD0srjz-cztxZC9VrojyAqBE4z9XH_K59Y8FMHE0XOajc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQqvlX6ve8Ep2_wZnMH-RxY0-wv7pgZ0FjbzbgcBZ5bpp-GFmrhFrEcfPgH6c3QbicMk7582r8lf3uVHDQE62VMBW9eTP051QP-YmvRwuqMxzAvTHWtjz5XP4NzpRXS55otIa2tVOsxaSUUt8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF938C1hZVHP4VcUDc1_0bpqJ5fwZKcClP_2yf4QOC1ncyZAh9zUO8plhKBgT8k0TsPQJrU-d_nsjOgEQ2820Uib1s5j7bTiGXaYITdKjPV7MZPeaBMpr4AejQCWQj_pGn0MNSh",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG14hlJ30EKcDtF6PD7ua3ymV2jV249VCH_G-iRo6DqcJoneInOeQGDdurcPRS_nBQm2KoiR7vKf8lzZEKarw2Nxkfj9ds1LmQT3I65BBku5TqwwAQ1K2Cdw-tuehBdV-oNSWOnWP6hu7c1",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY1-Nzx-pC-P3TLs9MRyl-lWq96Hv_xy_yA09BuITj5QMtNgiASK4kMlzg_6OH5zwcUUnKTCo3ea4sqIKa2RzEtoSz3CWQkZfeTGnx-MSCC63J8OIRntiyWjKSrBkxRfDjJvQYmg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwR4spr-D-7cNcBU4G9XPwIq2dtdqddAUaeLPJOcNJFf13WfGaZET9WlJJbkH0cZrShDVe7bBBDd4cYoTeRmUi0JhQd-LI8MxKpdxs84L_iUXyYjgYjZxtcXqRyULJnGWidweMCzzlgLA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkaW9IiF-aGwXysuBJupobB1CZUUSm8cvotwHKx7oJAaTmGy7nZ6BoFybIye1GFZEii6XLRHlutwIA_FibB7l2PiQyHljua_DXHTrKZFF7FUyIvffFSuW49jVmlgyRAj42_R-Hzrp-0hs="
+      ],
+      "type": "dom",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "주식회사 롯데이노베이트",
+          "task": "전산 시스템 운영",
+          "method": "initial-dom",
+          "confidence": 0.92,
+          "evidence": "https://www.lotte.co.kr/privacy/agree.do: 위탁업무 수행목적 외 개인정보 처리금지, 기술적․관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리․감독, 손해배상 등 책임에 관한 사항을 규정하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다. / 수탁자 : 주식회사 롯데이노베이트 / 위탁업무 내용 : 전산 시스템 운영 / 위탁 기간 : 계약 종료 시",
+          "methods": [
+            "initial-dom",
+            "clicked-dom"
+          ]
+        }
+      ],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "주메뉴 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#gnb",
+          "changed": false
+        },
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#container",
+          "changed": false
+        },
+        {
+          "text": "하단 바로가기",
+          "href": "https://www.lotte.co.kr/privacy/agree.do#footer",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "보령",
+      "source_file": "보령.txt",
+      "source_urls": [
+        "https://www.boryung.co.kr",
+        "https://www.brcn.go.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBWfAd0h9Jcj1AXhdwnGu1cXCsZeBbSgWbJJmdOUee-2usI-fBSygFCARcUD89Clz9kMYbxeo-Ay-JFNqih4plwRWiKzH6S-VcMPr-gJKRLn-IAji7R27hmbMuuafAyJ4P3q8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-2sIw20FRmL1GXYKy-9HULd112aVKntuPtcanzMpKzRycHadrq30DTt-IRqJfSvNIc7W1xbm-i7LDQxVEWE9HFXGh27V84RMBggWBCjwh3CqpOvEVYwei-_oMDlal65tkQ5UXX18bGWUplubEMyGnbDmqymCbmSadxsDaSivG7ugdjMpkqqAM3c6NQ_kJuunFgn2BjrqrjplxRg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rY-pMJehaZEnYBZd1OXrlV_iUin9NNXOLZWJYJ7NQmrPc1TGSppdQhLFRjQFdaslVdFktm2E3zmSuL6u9eCFJRoJN2mJpfEvuxYoCuOlLRrWTIepVa9gaMJQOwo5jkYgyFRQBknAHz0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC0Vu5ybnzZ435jJLRMYDBQbG1RbigjrTxE4E2SXyTQOdy68xjckry62blhmvOWt8z-aSuGkvz2b0bR6g4V3059ki_ryeZDlbo39j59-YiV0o5oLs3_n4rXt9hhLQzn0hRQfTXXYI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGcYKSQiOyegRZypbUkGRcdGximz46r4oaSj2xUDWgu_8zoGapfzKi5axRAHdD1uJHiCMYX8yWlvv0FrwkMT35wBfFLjJ0rMttdX8MVjnfNh1hWASqwnHl9Xj6GxCQWsKmrvNAnL-n",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1h6NZUbiDf7heg3OQhmWboK_B1iBNFyrNgRWuoB24pxuOS-JdFMebQJt48xd8Ri8m8xr3kbT94LzA3lEfZsjuVJkGYBTWybSgUQbKLdVODNQmXo0bsCuEAlzsilyw43F",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz6dWR0Za2OE0Ak1HwK8PLAT0O35neFdh8A-ntsKhLiLzV_vJX_6tVQlmYdfANeY7SV6zhnteoIi1Vck55Hw3aykhVyU6hIMDh0V5DiXu0EST0YgL5cFM-4_ZnklmykFaEYDNfK5yVcxZW4Q0YaIyLNQoipQFGUR3AEmMzTIltfKfiYv8T0j-Af6I9pSjfH8d7",
+        "https://www.boryung.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "보령_2",
+      "source_file": "보령_2.txt",
+      "source_urls": [
+        "https://www.boryung.co.kr",
+        "https://www.brcn.go.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBWfAd0h9Jcj1AXhdwnGu1cXCsZeBbSgWbJJmdOUee-2usI-fBSygFCARcUD89Clz9kMYbxeo-Ay-JFNqih4plwRWiKzH6S-VcMPr-gJKRLn-IAji7R27hmbMuuafAyJ4P3q8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-2sIw20FRmL1GXYKy-9HULd112aVKntuPtcanzMpKzRycHadrq30DTt-IRqJfSvNIc7W1xbm-i7LDQxVEWE9HFXGh27V84RMBggWBCjwh3CqpOvEVYwei-_oMDlal65tkQ5UXX18bGWUplubEMyGnbDmqymCbmSadxsDaSivG7ugdjMpkqqAM3c6NQ_kJuunFgn2BjrqrjplxRg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rY-pMJehaZEnYBZd1OXrlV_iUin9NNXOLZWJYJ7NQmrPc1TGSppdQhLFRjQFdaslVdFktm2E3zmSuL6u9eCFJRoJN2mJpfEvuxYoCuOlLRrWTIepVa9gaMJQOwo5jkYgyFRQBknAHz0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC0Vu5ybnzZ435jJLRMYDBQbG1RbigjrTxE4E2SXyTQOdy68xjckry62blhmvOWt8z-aSuGkvz2b0bR6g4V3059ki_ryeZDlbo39j59-YiV0o5oLs3_n4rXt9hhLQzn0hRQfTXXYI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGcYKSQiOyegRZypbUkGRcdGximz46r4oaSj2xUDWgu_8zoGapfzKi5axRAHdD1uJHiCMYX8yWlvv0FrwkMT35wBfFLjJ0rMttdX8MVjnfNh1hWASqwnHl9Xj6GxCQWsKmrvNAnL-n",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1h6NZUbiDf7heg3OQhmWboK_B1iBNFyrNgRWuoB24pxuOS-JdFMebQJt48xd8Ri8m8xr3kbT94LzA3lEfZsjuVJkGYBTWybSgUQbKLdVODNQmXo0bsCuEAlzsilyw43F",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz6dWR0Za2OE0Ak1HwK8PLAT0O35neFdh8A-ntsKhLiLzV_vJX_6tVQlmYdfANeY7SV6zhnteoIi1Vck55Hw3aykhVyU6hIMDh0V5DiXu0EST0YgL5cFM-4_ZnklmykFaEYDNfK5yVcxZW4Q0YaIyLNQoipQFGUR3AEmMzTIltfKfiYv8T0j-Af6I9pSjfH8d7",
+        "https://www.boryung.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "보령_4",
+      "source_file": "보령_4.txt",
+      "source_urls": [
+        "https://www.boryung.co.kr",
+        "https://www.brcn.go.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBWfAd0h9Jcj1AXhdwnGu1cXCsZeBbSgWbJJmdOUee-2usI-fBSygFCARcUD89Clz9kMYbxeo-Ay-JFNqih4plwRWiKzH6S-VcMPr-gJKRLn-IAji7R27hmbMuuafAyJ4P3q8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-2sIw20FRmL1GXYKy-9HULd112aVKntuPtcanzMpKzRycHadrq30DTt-IRqJfSvNIc7W1xbm-i7LDQxVEWE9HFXGh27V84RMBggWBCjwh3CqpOvEVYwei-_oMDlal65tkQ5UXX18bGWUplubEMyGnbDmqymCbmSadxsDaSivG7ugdjMpkqqAM3c6NQ_kJuunFgn2BjrqrjplxRg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rY-pMJehaZEnYBZd1OXrlV_iUin9NNXOLZWJYJ7NQmrPc1TGSppdQhLFRjQFdaslVdFktm2E3zmSuL6u9eCFJRoJN2mJpfEvuxYoCuOlLRrWTIepVa9gaMJQOwo5jkYgyFRQBknAHz0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC0Vu5ybnzZ435jJLRMYDBQbG1RbigjrTxE4E2SXyTQOdy68xjckry62blhmvOWt8z-aSuGkvz2b0bR6g4V3059ki_ryeZDlbo39j59-YiV0o5oLs3_n4rXt9hhLQzn0hRQfTXXYI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGcYKSQiOyegRZypbUkGRcdGximz46r4oaSj2xUDWgu_8zoGapfzKi5axRAHdD1uJHiCMYX8yWlvv0FrwkMT35wBfFLjJ0rMttdX8MVjnfNh1hWASqwnHl9Xj6GxCQWsKmrvNAnL-n",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1h6NZUbiDf7heg3OQhmWboK_B1iBNFyrNgRWuoB24pxuOS-JdFMebQJt48xd8Ri8m8xr3kbT94LzA3lEfZsjuVJkGYBTWybSgUQbKLdVODNQmXo0bsCuEAlzsilyw43F",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz6dWR0Za2OE0Ak1HwK8PLAT0O35neFdh8A-ntsKhLiLzV_vJX_6tVQlmYdfANeY7SV6zhnteoIi1Vck55Hw3aykhVyU6hIMDh0V5DiXu0EST0YgL5cFM-4_ZnklmykFaEYDNfK5yVcxZW4Q0YaIyLNQoipQFGUR3AEmMzTIltfKfiYv8T0j-Af6I9pSjfH8d7",
+        "https://www.boryung.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "보령_8",
+      "source_file": "보령_8.txt",
+      "source_urls": [
+        "https://www.boryung.co.kr",
+        "https://www.brcn.go.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBWfAd0h9Jcj1AXhdwnGu1cXCsZeBbSgWbJJmdOUee-2usI-fBSygFCARcUD89Clz9kMYbxeo-Ay-JFNqih4plwRWiKzH6S-VcMPr-gJKRLn-IAji7R27hmbMuuafAyJ4P3q8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-2sIw20FRmL1GXYKy-9HULd112aVKntuPtcanzMpKzRycHadrq30DTt-IRqJfSvNIc7W1xbm-i7LDQxVEWE9HFXGh27V84RMBggWBCjwh3CqpOvEVYwei-_oMDlal65tkQ5UXX18bGWUplubEMyGnbDmqymCbmSadxsDaSivG7ugdjMpkqqAM3c6NQ_kJuunFgn2BjrqrjplxRg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rY-pMJehaZEnYBZd1OXrlV_iUin9NNXOLZWJYJ7NQmrPc1TGSppdQhLFRjQFdaslVdFktm2E3zmSuL6u9eCFJRoJN2mJpfEvuxYoCuOlLRrWTIepVa9gaMJQOwo5jkYgyFRQBknAHz0=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC0Vu5ybnzZ435jJLRMYDBQbG1RbigjrTxE4E2SXyTQOdy68xjckry62blhmvOWt8z-aSuGkvz2b0bR6g4V3059ki_ryeZDlbo39j59-YiV0o5oLs3_n4rXt9hhLQzn0hRQfTXXYI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGcYKSQiOyegRZypbUkGRcdGximz46r4oaSj2xUDWgu_8zoGapfzKi5axRAHdD1uJHiCMYX8yWlvv0FrwkMT35wBfFLjJ0rMttdX8MVjnfNh1hWASqwnHl9Xj6GxCQWsKmrvNAnL-n",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo1h6NZUbiDf7heg3OQhmWboK_B1iBNFyrNgRWuoB24pxuOS-JdFMebQJt48xd8Ri8m8xr3kbT94LzA3lEfZsjuVJkGYBTWybSgUQbKLdVODNQmXo0bsCuEAlzsilyw43F",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz6dWR0Za2OE0Ak1HwK8PLAT0O35neFdh8A-ntsKhLiLzV_vJX_6tVQlmYdfANeY7SV6zhnteoIi1Vck55Hw3aykhVyU6hIMDh0V5DiXu0EST0YgL5cFM-4_ZnklmykFaEYDNfK5yVcxZW4Q0YaIyLNQoipQFGUR3AEmMzTIltfKfiYv8T0j-Af6I9pSjfH8d7",
+        "https://www.boryung.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "부산은행_2",
+      "source_file": "부산은행_2.txt",
+      "source_urls": [
+        "https://www.busanbank.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFODPpseobgtps8iGLgQdbwmjNvNaWlr-MV_eUVhjxoJTc8BT3r1EXHB7vUPF7rxK1KZdNArcZ-KKNSgO6nAQW_KayR5XPL8vdy0Zr8VuiN-FjVw0dqOVhbJXnC9wTnCAzmfSnt1FlmA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMUB7pXQ6zyodgoiluK_gMsxGLzp_rSzToBiA0pTlut7rzxKiNwo91dxLXrXX2BYff41USLTdF1-Zr9mfTXVIss0jxM44Nk-CICg1KoZsVp9nbaBOUFdkZ7jgDYA0goRy5bTUbZ1ALIQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeDSV1wskeom9dFINcNaEHWq692cjhan-CchTkCDJbxA-fD4qMsQkkFtQHFPKM7nqjd5nIR0izoPa5mcnzM6G-xmwS5vYxAEwtL2K6mKwEvJI9FFs-gxqMQ582tHhhe_fUrBM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfyfe17jGojKQ3hvoXps6Pk5MzZ9wARmBupw5pfmfR5-xsvBi63ItvlmbXGi97UJLe6CHnprAQ7_8CidI8Q3bOObXnp2MU9HIInd2cG46SYDiyP9ayRWTUfD5GGrwcLivyy15YhN4yiG_vYDZ2u0861k7GudWxKnVUFZyuEFSe5RhjsWhO1XaO6As-nRAEWKEZAJb9GYsys4cX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlk6FUkqvl5OclabetntA0pD5xlJ4oR45AgjJeSE1rZw_lOIrHpJv167pxHiki0hRTtz8qhcUcuIcmSN-kaymWrNvFgVxXwsqIvZ-qVo4_NhJd3Q2I7ShX9-tqFtEWHp23uqA7L-MThq7C5BdY09AvTSVRoQ==",
+        "https://www.busanbank.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문으로 바로가기",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#content",
+          "changed": false
+        },
+        {
+          "text": "",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI390001001",
+          "changed": true
+        },
+        {
+          "text": "목록",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#none",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "부산은행_3",
+      "source_file": "부산은행_3.txt",
+      "source_urls": [
+        "https://www.busanbank.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFODPpseobgtps8iGLgQdbwmjNvNaWlr-MV_eUVhjxoJTc8BT3r1EXHB7vUPF7rxK1KZdNArcZ-KKNSgO6nAQW_KayR5XPL8vdy0Zr8VuiN-FjVw0dqOVhbJXnC9wTnCAzmfSnt1FlmA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMUB7pXQ6zyodgoiluK_gMsxGLzp_rSzToBiA0pTlut7rzxKiNwo91dxLXrXX2BYff41USLTdF1-Zr9mfTXVIss0jxM44Nk-CICg1KoZsVp9nbaBOUFdkZ7jgDYA0goRy5bTUbZ1ALIQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeDSV1wskeom9dFINcNaEHWq692cjhan-CchTkCDJbxA-fD4qMsQkkFtQHFPKM7nqjd5nIR0izoPa5mcnzM6G-xmwS5vYxAEwtL2K6mKwEvJI9FFs-gxqMQ582tHhhe_fUrBM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfyfe17jGojKQ3hvoXps6Pk5MzZ9wARmBupw5pfmfR5-xsvBi63ItvlmbXGi97UJLe6CHnprAQ7_8CidI8Q3bOObXnp2MU9HIInd2cG46SYDiyP9ayRWTUfD5GGrwcLivyy15YhN4yiG_vYDZ2u0861k7GudWxKnVUFZyuEFSe5RhjsWhO1XaO6As-nRAEWKEZAJb9GYsys4cX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlk6FUkqvl5OclabetntA0pD5xlJ4oR45AgjJeSE1rZw_lOIrHpJv167pxHiki0hRTtz8qhcUcuIcmSN-kaymWrNvFgVxXwsqIvZ-qVo4_NhJd3Q2I7ShX9-tqFtEWHp23uqA7L-MThq7C5BdY09AvTSVRoQ==",
+        "https://www.busanbank.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문으로 바로가기",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#content",
+          "changed": false
+        },
+        {
+          "text": "",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI390001001",
+          "changed": true
+        },
+        {
+          "text": "목록",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#none",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "부산은행_4",
+      "source_file": "부산은행_4.txt",
+      "source_urls": [
+        "https://www.busanbank.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFODPpseobgtps8iGLgQdbwmjNvNaWlr-MV_eUVhjxoJTc8BT3r1EXHB7vUPF7rxK1KZdNArcZ-KKNSgO6nAQW_KayR5XPL8vdy0Zr8VuiN-FjVw0dqOVhbJXnC9wTnCAzmfSnt1FlmA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMUB7pXQ6zyodgoiluK_gMsxGLzp_rSzToBiA0pTlut7rzxKiNwo91dxLXrXX2BYff41USLTdF1-Zr9mfTXVIss0jxM44Nk-CICg1KoZsVp9nbaBOUFdkZ7jgDYA0goRy5bTUbZ1ALIQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeDSV1wskeom9dFINcNaEHWq692cjhan-CchTkCDJbxA-fD4qMsQkkFtQHFPKM7nqjd5nIR0izoPa5mcnzM6G-xmwS5vYxAEwtL2K6mKwEvJI9FFs-gxqMQ582tHhhe_fUrBM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfyfe17jGojKQ3hvoXps6Pk5MzZ9wARmBupw5pfmfR5-xsvBi63ItvlmbXGi97UJLe6CHnprAQ7_8CidI8Q3bOObXnp2MU9HIInd2cG46SYDiyP9ayRWTUfD5GGrwcLivyy15YhN4yiG_vYDZ2u0861k7GudWxKnVUFZyuEFSe5RhjsWhO1XaO6As-nRAEWKEZAJb9GYsys4cX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlk6FUkqvl5OclabetntA0pD5xlJ4oR45AgjJeSE1rZw_lOIrHpJv167pxHiki0hRTtz8qhcUcuIcmSN-kaymWrNvFgVxXwsqIvZ-qVo4_NhJd3Q2I7ShX9-tqFtEWHp23uqA7L-MThq7C5BdY09AvTSVRoQ==",
+        "https://www.busanbank.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문으로 바로가기",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#content",
+          "changed": false
+        },
+        {
+          "text": "",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI390001001",
+          "changed": true
+        },
+        {
+          "text": "목록",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#none",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "부산은행_6",
+      "source_file": "부산은행_6.txt",
+      "source_urls": [
+        "https://www.busanbank.co.kr",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFODPpseobgtps8iGLgQdbwmjNvNaWlr-MV_eUVhjxoJTc8BT3r1EXHB7vUPF7rxK1KZdNArcZ-KKNSgO6nAQW_KayR5XPL8vdy0Zr8VuiN-FjVw0dqOVhbJXnC9wTnCAzmfSnt1FlmA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMUB7pXQ6zyodgoiluK_gMsxGLzp_rSzToBiA0pTlut7rzxKiNwo91dxLXrXX2BYff41USLTdF1-Zr9mfTXVIss0jxM44Nk-CICg1KoZsVp9nbaBOUFdkZ7jgDYA0goRy5bTUbZ1ALIQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeDSV1wskeom9dFINcNaEHWq692cjhan-CchTkCDJbxA-fD4qMsQkkFtQHFPKM7nqjd5nIR0izoPa5mcnzM6G-xmwS5vYxAEwtL2K6mKwEvJI9FFs-gxqMQ582tHhhe_fUrBM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfyfe17jGojKQ3hvoXps6Pk5MzZ9wARmBupw5pfmfR5-xsvBi63ItvlmbXGi97UJLe6CHnprAQ7_8CidI8Q3bOObXnp2MU9HIInd2cG46SYDiyP9ayRWTUfD5GGrwcLivyy15YhN4yiG_vYDZ2u0861k7GudWxKnVUFZyuEFSe5RhjsWhO1XaO6As-nRAEWKEZAJb9GYsys4cX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlk6FUkqvl5OclabetntA0pD5xlJ4oR45AgjJeSE1rZw_lOIrHpJv167pxHiki0hRTtz8qhcUcuIcmSN-kaymWrNvFgVxXwsqIvZ-qVo4_NhJd3Q2I7ShX9-tqFtEWHp23uqA7L-MThq7C5BdY09AvTSVRoQ==",
+        "https://www.busanbank.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문으로 바로가기",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#content",
+          "changed": false
+        },
+        {
+          "text": "",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI390001001",
+          "changed": true
+        },
+        {
+          "text": "목록",
+          "href": "https://www.busanbank.co.kr/ib20/mnu/BHPBKI392002004?ITG_ANCE_MGNO=20251209100730323AP11023564634&IBNK_SITE_DVCD=BHP&NW_IBNK_BIZ_DVCD=000&SEQ=3#none",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "비누랩스",
+      "source_file": "비누랩스.txt",
+      "source_urls": [
+        "https://vinu.team/privacy",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFChD86U3uzP9qDOwoyxxwlzlqLCx2uLP2ch-x42XL0ypSljypGV4QkaRJULvecvl_I2RhPbntTh7rremv3BBNSt4gYX7qXSxgTQrRTsnNm-ia2Y1km",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNklalSysru87cRIF4czTj5YBcFgBNPD_PloKNLRyfzEmwQxsQ5oK0YCFvuKmcUxIbBMr720mLqu1h3QSbh6xDWxm_e3rmaSAD7nQnIrOmeDRYASk=",
+        "https://www.vinulabs.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page.goto: net::ERR_NAME_NOT_RESOLVED at https://vinu.team/privacy\nCall log:\n\u001b[2m  - navigating to \"https://vinu.team/privacy\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "비누랩스_2",
+      "source_file": "비누랩스_2.txt",
+      "source_urls": [
+        "https://vinu.team/privacy",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFChD86U3uzP9qDOwoyxxwlzlqLCx2uLP2ch-x42XL0ypSljypGV4QkaRJULvecvl_I2RhPbntTh7rremv3BBNSt4gYX7qXSxgTQrRTsnNm-ia2Y1km",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNklalSysru87cRIF4czTj5YBcFgBNPD_PloKNLRyfzEmwQxsQ5oK0YCFvuKmcUxIbBMr720mLqu1h3QSbh6xDWxm_e3rmaSAD7nQnIrOmeDRYASk=",
+        "https://www.vinulabs.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page.goto: net::ERR_NAME_NOT_RESOLVED at https://vinu.team/privacy\nCall log:\n\u001b[2m  - navigating to \"https://vinu.team/privacy\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "세아베스틸",
+      "source_file": "세아베스틸.txt",
+      "source_urls": [
+        "https://www.seahbesteel.co.kr/privacy.asp",
+        "https://www.seahbesteel.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "아주대학교의료원",
+      "source_file": "아주대학교의료원.txt",
+      "source_urls": [
+        "https://www.ajoumc.or.kr/",
+        "https://hosp.ajoumc.or.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "목록",
+          "href": "javascript: page_move( 'commBoardMDNoticeList', {} )",
+          "changed": true
+        },
+        {
+          "text": "의료원/병원 바로가기",
+          "href": "javascript:void(0);",
+          "opened": "https://www.youtube.com/channel/UCDptrnJhCFaeIVQQGZyQ1Pw?view_as=subscriber"
+        },
+        {
+          "text": "아주대학교의료원",
+          "href": "https://www.ajoumc.or.kr/",
+          "changed": true
+        },
+        {
+          "text": "아주대학교병원",
+          "href": "https://www.ajoumc.or.kr/hosp/",
+          "changed": true
+        },
+        {
+          "text": "첨단의학연구원",
+          "href": "https://www.ajoumc.or.kr/research/",
+          "changed": true
+        },
+        {
+          "text": "진료협력센터",
+          "href": "https://www.ajoumc.or.kr/ajoureferral/",
+          "changed": true
+        },
+        {
+          "text": "건강증진센터",
+          "href": "https://www.ajoumc.or.kr/health/",
+          "changed": true
+        },
+        {
+          "text": "암센터",
+          "href": "https://www.ajoumc.or.kr/cancer/",
+          "changed": true
+        },
+        {
+          "text": "치과병원",
+          "href": "https://www.ajoumc.or.kr/dental/",
+          "changed": true
+        },
+        {
+          "text": "임상시험센터",
+          "href": "https://www.ajoumc.or.kr/ctc/",
+          "changed": true
+        },
+        {
+          "text": "채용",
+          "href": "https://www.ajoumc.or.kr/recruit/",
+          "changed": true
+        },
+        {
+          "text": "발전기금",
+          "href": "https://www.ajoumc.or.kr/tp/AJ0307/",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "에스디바이오센서 주식회사",
+      "source_file": "에스디바이오센서 주식회사.txt",
+      "source_urls": [
+        "https://www.sdbiosensor.co.kr/main/privacy_policy",
+        "https://www.sdbiosensor.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "메뉴바로가기",
+          "href": "https://www.sdbiosensor.co.kr/main/privacy_policy#nav",
+          "changed": false
+        },
+        {
+          "text": "본문바로가기",
+          "href": "https://www.sdbiosensor.co.kr/main/privacy_policy#main",
+          "changed": false
+        },
+        {
+          "text": "더보기",
+          "href": "",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "에스에프에이",
+      "source_file": "에스에프에이.txt",
+      "source_urls": [
+        "https://www.sfa.co.kr/privacy",
+        "https://www.sfa.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "회사는 이용자의 동의없이 이용자의 정보를 외부 업체에 위탁하지 않습니다. 향후 그러한 필요가 생길 경우, 위탁 대상자와 위탁 업무 내용에 대해 이용자에게 통지하고 필요한 경우 사전 동의를 받겠습니다.",
+          "href": "https://www.sfa.co.kr/privacy/#",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "에스텍(주)",
+      "source_file": "에스텍(주).txt",
+      "source_urls": [
+        "https://www.s-tec.co.kr",
+        "http://www.estec.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page.goto: net::ERR_TIMED_OUT at https://www.s-tec.co.kr/\nCall log:\n\u001b[2m  - navigating to \"https://www.s-tec.co.kr/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "에스티팜 주식회사",
+      "source_file": "에스티팜 주식회사.txt",
+      "source_urls": [
+        "https://www.stpharm.co.kr/ko/privacy-policy",
+        "https://www.stpharm.co.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "에프원시큐리티",
+      "source_file": "에프원시큐리티.txt",
+      "source_urls": [
+        "https://www.f1security.co.kr/privacy",
+        "https://f1security.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "엠케이전자㈜",
+      "source_file": "엠케이전자㈜.txt",
+      "source_urls": [
+        "https://www.mke.co.kr/theme/basic/policy/sub01.php",
+        "https://www.mke.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.mke.co.kr/theme/basic/policy/sub01.php#container",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "연세대학교 의료원",
+      "source_file": "연세대학교 의료원.txt",
+      "source_urls": [
+        "https://www.yuhs.ac",
+        "https://www.yuhs.or.kr"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page.goto: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.yuhs.ac/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "웰컴저축은행",
+      "source_file": "웰컴저축은행.txt",
+      "source_urls": [
+        "https://www.welcomebank.co.kr",
+        "https://www.welcomebank.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "자세히보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#",
+          "changed": false
+        },
+        {
+          "text": "본인통지내역 상세조회",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "본인통지내역 상세조회",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "자세히 보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "자세히 보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "자세히 보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "자세히 보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "자세히 보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "자세히 보기",
+          "href": "https://www.welcomebank.co.kr/ib20/mnu/IBN000000000#none",
+          "changed": false
+        },
+        {
+          "text": "[06/01] 웰컴 주거래통장 우대금리 적용한도 확대 안내2026-05-27 14:37",
+          "href": "javascript:ibsGoViewPage('1023', null, null);",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(461)\u001b[22m\n\u001b[2m    - locator resolved to <a tabindex=\"-1\" title=\"[06/01] 웰컴 주거래통장 우대금리 적용한도 확대 안내 공지사항 바로가기\" href=\"javascript:ibsGoViewPage('1023', null, null);\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "소멸시효 완성(예정) 대출채권 소각 처리 안내2026-06-25 14:04",
+          "href": "javascript:ibsGoViewPage('1034', null, null);",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(462)\u001b[22m\n\u001b[2m    - locator resolved to <a tabindex=\"-1\" title=\"소멸시효 완성(예정) 대출채권 소각 처리 안내 공지사항 바로가기\" href=\"javascript:ibsGoViewPage('1034', null, null);\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "[06/19~06/20] 모바일 운전면허증 관련 서비스 일시 중단 안내2026-06-17 17:26",
+          "href": "javascript:ibsGoViewPage('1031', null, null);",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(463)\u001b[22m\n\u001b[2m    - locator resolved to <a tabindex=\"-1\" href=\"javascript:ibsGoViewPage('1031', null, null);\" title=\"[06/19~06/20] 모바일 운전면허증 관련 서비스 일시 중단 안내 공지사항 바로가기\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "company": "유니크",
+      "source_file": "유니크.txt",
+      "source_urls": [
+        "https://www.unick.co.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "이노그리드",
+      "source_file": "이노그리드.txt",
+      "source_urls": [
+        "https://www.innogrid.com/privacy",
+        "https://www.innogrid.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "본문 바로가기",
+          "href": "https://www.innogrid.com/privacy#content",
+          "changed": false
+        },
+        {
+          "text": "전체보기",
+          "href": "",
+          "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a, button, [role=\"button\"], input[type=\"button\"], input[type=\"submit\"]').nth(31)\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"header_menuBtn__E0L7w\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - element is outside of the viewport\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - element is outside of the viewport\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    10 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - element is outside of the viewport\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+        },
+        {
+          "text": "",
+          "href": "",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "일성건설(주)",
+      "source_file": "일성건설(주).txt",
+      "source_urls": [
+        "https://www.ilsungconst.co.kr/",
+        "http://www.ilsungconst.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page.goto: net::ERR_CONNECTION_REFUSED at https://www.ilsungconst.co.kr/\nCall log:\n\u001b[2m  - navigating to \"https://www.ilsungconst.co.kr/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "주식회사 당근마켓",
+      "source_file": "주식회사 당근마켓.txt",
+      "source_urls": [
+        "https://privacy-policy.daangn.com/",
+        "https://about.daangn.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "08 개인정보 처리업무의 위탁",
+          "href": "https://privacy-policy.daangn.com/#section-8",
+          "changed": false
+        },
+        {
+          "text": "쿠키 설치허용/차단 방법 보기",
+          "href": "http://localhost:8000/fragments/cookie_popup.html",
+          "changed": true
+        },
+        {
+          "text": "광고 차단/허용 설정 방법 보기",
+          "href": "https://privacy-policy.daangn.com/#",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "주식회사 딜라이브_1",
+      "source_file": "주식회사 딜라이브_1.txt",
+      "source_urls": [
+        "https://www.dlive.kr",
+        "https://mall.dlive.kr",
+        "https://www.dlive.kr/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "page does not look like a privacy policy"
+      ],
+      "clicked": []
+    },
+    {
+      "company": "주식회사 포스코_3",
+      "source_file": "주식회사 포스코_3.txt",
+      "source_urls": [
+        "https://www.posco.co.kr",
+        "https://www.posco-inc.com",
+        "https://www.poscodx.com",
+        "https://www.poscoenc.com",
+        "https://www.poscointl.com",
+        "https://www.poscomtech.com",
+        "https://www.poscofuturem.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "Terms of Use",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000030p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000081p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Sustainability Reports",
+          "href": "https://sustainability.posco.co.kr/S91/S91F10/eng/cmspage.do?mmcd=1750730562007019",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "주식회사 포스코_5",
+      "source_file": "주식회사 포스코_5.txt",
+      "source_urls": [
+        "https://www.posco.co.kr",
+        "https://www.posco-inc.com",
+        "https://www.poscodx.com",
+        "https://www.poscoenc.com",
+        "https://www.poscointl.com",
+        "https://www.poscomtech.com",
+        "https://www.poscofuturem.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "Terms of Use",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000030p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000081p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Sustainability Reports",
+          "href": "https://sustainability.posco.co.kr/S91/S91F10/eng/cmspage.do?mmcd=1750730562007019",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "주식회사 포스코_6",
+      "source_file": "주식회사 포스코_6.txt",
+      "source_urls": [
+        "https://www.posco.co.kr",
+        "https://www.posco-inc.com",
+        "https://www.poscodx.com",
+        "https://www.poscoenc.com",
+        "https://www.poscointl.com",
+        "https://www.poscomtech.com",
+        "https://www.poscofuturem.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "Terms of Use",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000030p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000081p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Sustainability Reports",
+          "href": "https://sustainability.posco.co.kr/S91/S91F10/eng/cmspage.do?mmcd=1750730562007019",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "주식회사 포스코_7",
+      "source_file": "주식회사 포스코_7.txt",
+      "source_urls": [
+        "https://www.posco.co.kr",
+        "https://www.posco-inc.com",
+        "https://www.poscodx.com",
+        "https://www.poscoenc.com",
+        "https://www.poscointl.com",
+        "https://www.poscomtech.com",
+        "https://www.poscofuturem.com"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "Terms of Use",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000030p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "https://www.posco.co.kr/homepage/docs/eng7/jsp/common/s91h0000081p.jsp",
+          "changed": true
+        },
+        {
+          "text": "Sustainability Reports",
+          "href": "https://sustainability.posco.co.kr/S91/S91F10/eng/cmspage.do?mmcd=1750730562007019",
+          "changed": true
+        }
+      ]
+    },
+    {
+      "company": "테크빌교육(주)",
+      "source_file": "테크빌교육(주).txt",
+      "source_urls": [
+        "https://www.tekville.com/?mod=privacy",
+        "https://www.tekville.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 2,
+      "trustees": [
+        {
+          "trustee": "보유근거",
+          "task": "개인정보 유형",
+          "method": "initial-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.tekville.com/?mod=privacy: 개인정보 유형\t보유기간\t보유근거"
+        },
+        {
+          "trustee": "사진",
+          "task": "처리목적 달성 시",
+          "method": "initial-dom",
+          "confidence": 0.78,
+          "evidence": "https://www.tekville.com/?mod=privacy: 사진\t처리목적 달성 시\t서면 동의"
+        }
+      ],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "티피(주)",
+      "source_file": "티피(주).txt",
+      "source_urls": [
+        "https://www.tp-inc.com/etc/privacy.php?PHPSESSID=654cb8a1456e07d5f8ea9c0131cc464f",
+        "https://tp-inc.com/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": []
+    },
+    {
+      "company": "한국철강주식회사",
+      "source_file": "한국철강주식회사.txt",
+      "source_urls": [
+        "https://www.kisco.co.kr/kor/index.php?pCode=privacy",
+        "https://www.kisco.co.kr/kor/"
+      ],
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [],
+      "clicked": [
+        {
+          "text": "수집한 개인정보의 위탁",
+          "href": "https://www.kisco.co.kr/kor/index.php?pCode=privacy#08",
+          "changed": false
+        },
+        {
+          "text": "FAMILY SITE",
+          "href": "https://www.kisco.co.kr/kor/index.php?pCode=privacy#selSiteCategory",
+          "changed": false
+        }
+      ]
+    },
+    {
+      "company": "현대카드",
+      "source_file": "현대카드.txt",
+      "type": "dom",
+      "recovered_count": 0,
+      "trustees": [],
+      "notes": [
+        "no source URL found"
+      ]
+    }
+  ]
+}

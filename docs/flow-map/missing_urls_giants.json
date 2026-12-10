@@ -1,0 +1,94 @@
+[
+  {
+    "company": "카카오",
+    "policy_urls": [
+      "https://www.kakaocorp.com"
+    ]
+  },
+  {
+    "company": "네이버",
+    "policy_urls": [
+      "https://privacy.naver.com/"
+    ]
+  },
+  {
+    "company": "다날",
+    "policy_urls": [
+      "https://www.danal.co.kr"
+    ]
+  },
+  {
+    "company": "카카오페이",
+    "policy_urls": [
+      "https://www.kakaopay.com"
+    ]
+  },
+  {
+    "company": "나이스페이먼츠",
+    "policy_urls": [
+      "https://www.nicepay.co.kr"
+    ]
+  },
+  {
+    "company": "KT",
+    "policy_urls": [
+      "https://www.kt.com"
+    ]
+  },
+  {
+    "company": "슈어엠",
+    "policy_urls": [
+      "https://www.surem.com"
+    ]
+  },
+  {
+    "company": "쿠콘",
+    "policy_urls": [
+      "https://www.coocon.net"
+    ]
+  },
+  {
+    "company": "(주)마이다스인",
+    "policy_urls": [
+      "https://www.midasit.com",
+      "https://www.recruiter.co.kr"
+    ]
+  },
+  {
+    "company": "효성FMS",
+    "policy_urls": [
+      "https://www.hyosungfms.co.kr",
+      "https://cmspayments.co.kr"
+    ]
+  },
+  {
+    "company": "(주)코스콤",
+    "policy_urls": [
+      "https://www.koscom.co.kr"
+    ]
+  },
+  {
+    "company": "현대카드",
+    "policy_urls": [
+      "https://www.hyundaicard.com"
+    ]
+  },
+  {
+    "company": "블룸에이아이",
+    "policy_urls": [
+      "https://happytalk.io"
+    ]
+  },
+  {
+    "company": "가비아",
+    "policy_urls": [
+      "https://www.gabia.com"
+    ]
+  },
+  {
+    "company": "(주)두인디지텍",
+    "policy_urls": [
+      "https://www.usbclub.com"
+    ]
+  }
+]

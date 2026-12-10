@@ -1,0 +1,14 @@
+[
+  {"id":"S01","name":"행복커뮤니티","evidence_class":"A-operation","status":"needs_current_verification","source":"SKP_external_service_inventory_2026-12-09.md#S01"},
+  {"id":"S02","name":"해피해빗","evidence_class":"B-construction","status":"historical_or_current_unverified","source":"SKP_external_service_inventory_2026-12-09.md#S02"},
+  {"id":"S03","name":"에코얼라이언스","evidence_class":"B-construction","status":"possible_shared_system","source":"SKP_external_service_inventory_2026-12-09.md#S03"},
+  {"id":"S04","name":"실버프렌드 신규 사업","evidence_class":"B-construction","status":"current_responsibility_unverified","source":"SKP_external_service_inventory_2026-12-09.md#S04"},
+  {"id":"S05","name":"스마트 병실","evidence_class":"B-construction","status":"historical_or_current_unverified","source":"SKP_external_service_inventory_2026-12-09.md#S05"},
+  {"id":"S06","name":"대안신용평가 공동사업","evidence_class":"C-partnership","status":"data_flow_unverified","source":"SKP_external_service_inventory_2026-12-09.md#S06"},
+  {"id":"S07","name":"행복두끼 기부","evidence_class":"C-partnership","status":"operator_unverified","source":"SKP_external_service_inventory_2026-12-09.md#S07"},
+  {"id":"S08","name":"행복얼라이언스 서포터즈","evidence_class":"C-partnership","status":"historical","source":"SKP_external_service_inventory_2026-12-09.md#S08"},
+  {"id":"S09","name":"OK캐쉬백 기부금 처리 (밀알복지재단)","evidence_class":"A-processing","status":"needs_current_verification","source":"SKP_external_service_inventory_2026-12-09.md#S09"},
+  {"id":"S10","name":"OK캐쉬백 기부금 처리 (플랜코리아·세이브더칠드런)","evidence_class":"A-processing","status":"mixed_current_and_historical","source":"SKP_external_service_inventory_2026-12-09.md#S10"},
+  {"id":"S11","name":"행복충전","evidence_class":"A-operation","status":"needs_current_verification","source":"SKP_external_service_inventory_2026-12-09.md#S11"},
+  {"id":"S12","name":"SK플래닛 공식 웹사이트","evidence_class":"B-construction","status":"historical","source":"SKP_external_service_inventory_2026-12-09.md#S12"}
+]

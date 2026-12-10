@@ -1,0 +1,202 @@
+[
+  {
+    "company": "계양전기(주)",
+    "policy_urls": ["https://www.keyang.co.kr"]
+  },
+  {
+    "company": "고려대부속안산병원",
+    "policy_urls": ["https://www.kumc.or.kr"]
+  },
+  {
+    "company": "고려대학교구로병원",
+    "policy_urls": ["https://www.kumc.or.kr"]
+  },
+  {
+    "company": "고려대학교의료원",
+    "policy_urls": ["https://www.kumc.or.kr"]
+  },
+  {
+    "company": "고려산업",
+    "policy_urls": ["http://www.hafeed.co.kr", "http://www.koryokcs.co.kr"]
+  },
+  {
+    "company": "고려제강(주)",
+    "policy_urls": ["https://www.kiswire.com"]
+  },
+  {
+    "company": "교보디티에스(주)",
+    "policy_urls": ["https://www.kyobodts.co.kr"]
+  },
+  {
+    "company": "국도화학주식회사",
+    "policy_urls": ["https://www.kukdo.com"]
+  },
+  {
+    "company": "극동유화(주)",
+    "policy_urls": []
+  },
+  {
+    "company": "금강공업(주)",
+    "policy_urls": ["https://www.kumkangkind.com"]
+  },
+  {
+    "company": "금강방송 주식회사",
+    "policy_urls": ["https://www.kcn.tv"]
+  },
+  {
+    "company": "금호건설",
+    "policy_urls": ["https://www.kumhoenc.com"]
+  },
+  {
+    "company": "금호타이어주식회사",
+    "policy_urls": ["https://www.kumhotire.com"]
+  },
+  {
+    "company": "기아 주식회사",
+    "policy_urls": ["https://www.kia.com/kr/util/privacy.html", "https://www.kia.com", "https://www.hyundai-motor-group.com"]
+  },
+  {
+    "company": "길의료재단 길병원",
+    "policy_urls": ["https://www.gilhospital.com"]
+  },
+  {
+    "company": "나이스평가정보 주식회사",
+    "policy_urls": ["https://www.niceinfo.co.kr"]
+  },
+  {
+    "company": "남양유업 주식회사",
+    "policy_urls": ["https://www.namyangi.com"]
+  },
+  {
+    "company": "남인천방송(주)",
+    "policy_urls": ["http://www.nibtv.co.kr"]
+  },
+  {
+    "company": "남해화학",
+    "policy_urls": ["https://www.nhchem.co.kr"]
+  },
+  {
+    "company": "넛지헬스케어 주식회사",
+    "policy_urls": ["https://cashwalk.com"]
+  },
+  {
+    "company": "네이버제트",
+    "policy_urls": ["https://zepeto.me"]
+  },
+  {
+    "company": "넥센타이어 (주)",
+    "policy_urls": ["https://www.nexentire.com"]
+  },
+  {
+    "company": "넥스트소프트",
+    "policy_urls": ["https://lottoinsight.co.kr", "https://nextsoft.co.kr"]
+  },
+  {
+    "company": "넥스틸",
+    "policy_urls": ["https://www.nexteel.com", "https://www.nexteel.co.kr"]
+  },
+  {
+    "company": "넷마블 주식회사",
+    "policy_urls": ["https://helpdesk.netmarble.net/HelpPrivacy.asp"]
+  },
+  {
+    "company": "노바렉스",
+    "policy_urls": ["https://www.novarex.co.kr/"]
+  },
+  {
+    "company": "다원시스",
+    "policy_urls": ["http://www.dawonsys.co.kr"]
+  },
+  {
+    "company": "단국대학교의과대학부속병원",
+    "policy_urls": ["https://www.dkuh.co.kr"]
+  },
+  {
+    "company": "대성글로벌네트웍(주)",
+    "policy_urls": ["http://www.daesungglobal.com"]
+  },
+  {
+    "company": "대성에너지(주)",
+    "policy_urls": ["https://www.daesungenergy.com"]
+  },
+  {
+    "company": "대신증권",
+    "policy_urls": ["https://www.daishin.com"]
+  },
+  {
+    "company": "대영포장주식회사",
+    "policy_urls": ["https://dygroup.co.kr"]
+  },
+  {
+    "company": "대원강업(주)",
+    "policy_urls": ["https://www.dwku.com"]
+  },
+  {
+    "company": "대원전선",
+    "policy_urls": []
+  },
+  {
+    "company": "대창단조(주)",
+    "policy_urls": ["http://www.daechang.co.kr", "http://www.dcf.co.kr"]
+  },
+  {
+    "company": "대한유화(주)",
+    "policy_urls": ["https://www.kpic.co.kr"]
+  },
+  {
+    "company": "대한제당(주)",
+    "policy_urls": ["https://www.ts.co.kr"]
+  },
+  {
+    "company": "대한해운 (주)",
+    "policy_urls": ["https://www.korealines.co.kr/"]
+  },
+  {
+    "company": "대호특수강",
+    "policy_urls": []
+  },
+  {
+    "company": "더블유씨피 주식회사",
+    "policy_urls": ["https://www.wcp.kr"]
+  },
+  {
+    "company": "동부건설(주)",
+    "policy_urls": ["https://www.dongbu.co.kr"]
+  },
+  {
+    "company": "동아쏘시오홀딩스(주)",
+    "policy_urls": ["https://www.donga.co.kr"]
+  },
+  {
+    "company": "동아에스티(주)",
+    "policy_urls": ["https://www.donga-st.com"]
+  },
+  {
+    "company": "동양피스톤(주)",
+    "policy_urls": ["http://www.dypiston.co.kr"]
+  },
+  {
+    "company": "동원산업(주)",
+    "policy_urls": ["https://recruit.dongwon.com", "https://www.dongwonweb.com", "https://www.dwhf.co.kr"]
+  },
+  {
+    "company": "동원시스템즈(주)",
+    "policy_urls": ["https://www.dongwonsystems.com/"]
+  },
+  {
+    "company": "동화기업(주)",
+    "policy_urls": ["https://www.dongwha.com"]
+  },
+  {
+    "company": "동화약품(주)",
+    "policy_urls": ["https://www.dong-wha.co.kr/esg/information/privacy.asp"]
+  },
+  {
+    "company": "두나무주식회사",
+    "policy_urls": ["https://upbit.com", "https://stockplus.com"]
+  },
+  {
+    "company": "두산테스나",
+    "policy_urls": ["https://www.doosan-tesna.com"]
+  }
+]

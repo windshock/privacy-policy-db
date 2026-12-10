@@ -1,0 +1,139 @@
+[
+  {
+    "company_name": "(주) 신세계푸드",
+    "source_file": "(주) 신세계푸드.txt",
+    "data_collection": [
+      {
+        "scenario": "고객의 소리 / 상담",
+        "items_required": ["이름", "연락처", "이메일"],
+        "purpose": "고객 문의 상담 및 결과 회신",
+        "retention_period": "목적 달성 시 즉시 파기 (단, 법령에 의한 경우 3년 보관)"
+      }
+    ],
+    "third_party_provision": [],
+    "data_outsourcing": [
+      {
+        "trustee": "(주)신세계아이앤씨",
+        "task": "전산 시스템 구축 및 유지보수"
+      },
+      {
+        "trustee": "(주)지어소프트",
+        "task": "모바일/웹 시스템 구축 및 유지보수"
+      }
+    ],
+    "cpo_info": {
+      "name_or_dept": "감사팀",
+      "contact": "02-3397-6028, SF_CSR@shinsegae.com"
+    }
+  },
+  {
+    "company_name": "(주) 더네이쳐홀딩스",
+    "source_file": "(주) 더네이쳐홀딩스.txt",
+    "data_collection": [
+      {
+        "scenario": "회원가입 및 상품주문",
+        "items_required": ["이름", "아이디", "비밀번호", "휴대폰번호", "결제정보"],
+        "purpose": "서비스 제공, 대금 결제, 배송",
+        "retention_period": "회원 탈퇴 시 지체 없이 파기 (대금결제 기록 5년 보관)"
+      }
+    ],
+    "third_party_provision": [
+      {
+        "recipient": "KG이니시스, 토스페이먼츠",
+        "items_provided": ["결제정보", "이름"],
+        "purpose": "전자결제 대행",
+        "retention_period": "결제 목적 달성 시"
+      }
+    ],
+    "data_outsourcing": [
+      {
+        "trustee": "CJ대한통운, 롯데택배",
+        "task": "상품 및 경품 배송"
+      },
+      {
+        "trustee": "가비아",
+        "task": "알림톡 발송 및 문자 전송"
+      }
+    ],
+    "cpo_info": {
+      "name_or_dept": "박범준 부사장 (국내사업부)",
+      "contact": "privacy@nglife.co.kr"
+    }
+  },
+  {
+    "company_name": "(주) 빙그레",
+    "source_file": "(주) 빙그레.txt",
+    "data_collection": [
+      {
+        "scenario": "1:1 문의 / 이벤트 참여",
+        "items_required": ["성명", "연락처", "이메일"],
+        "purpose": "고객 상담, 이벤트 당첨자 확인 및 경품 배송",
+        "retention_period": "목적 달성 후 즉시 파기 (또는 3년 보관)"
+      }
+    ],
+    "third_party_provision": [],
+    "data_outsourcing": [
+      {
+        "trustee": "케이엔아이씨(주)",
+        "task": "홈페이지 유지보수 및 시스템 관리"
+      }
+    ],
+    "cpo_info": {
+      "name_or_dept": "개인정보 보호담당부서",
+      "contact": "02-2022-6081, privacy@bing.co.kr"
+    }
+  },
+  {
+    "company_name": "(주) 동서",
+    "source_file": "(주) 동서.txt",
+    "data_collection": [
+      {
+        "scenario": "고객 상담 및 제보",
+        "items_required": ["이름", "연락처", "이메일"],
+        "purpose": "상담 접수 및 결과 회신",
+        "retention_period": "3년 보관"
+      }
+    ],
+    "third_party_provision": [],
+    "data_outsourcing": [
+      {
+        "trustee": "(주)동서정보기술",
+        "task": "홈페이지 시스템 운영"
+      }
+    ],
+    "cpo_info": {
+      "name_or_dept": "동서식품 개인정보 보호담당자",
+      "contact": "080-023-9114"
+    }
+  },
+  {
+    "company_name": "(주) 노루페인트",
+    "source_file": "(주) 노루페인트.txt",
+    "data_collection": [
+      {
+        "scenario": "회원가입 / 맞춤 컬러 추천",
+        "items_required": ["이름", "연락처", "주소", "건축물 종류"],
+        "purpose": "서비스 제공 및 맞춤형 페인트 시공 상담",
+        "retention_period": "회원 탈퇴 시 또는 상담 종료 후 1년"
+      }
+    ],
+    "third_party_provision": [
+      {
+        "recipient": "노루페인트 지역별 대리점",
+        "items_provided": ["이름", "연락처", "주소"],
+        "purpose": "시공 상담 및 방문 견적",
+        "retention_period": "목적 달성 시 파기"
+      }
+    ],
+    "data_outsourcing": [
+      {
+        "trustee": "(주)노루홀딩스",
+        "task": "서버 및 IT 인프라 관리"
+      }
+    ],
+    "cpo_info": {
+      "name_or_dept": "정보보안팀",
+      "contact": "031-467-6114"
+    }
+  }
+]

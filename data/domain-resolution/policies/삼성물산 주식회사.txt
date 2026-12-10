@@ -1,0 +1,652 @@
+COMPANY: 삼성물산 주식회사
+DOMAIN: samsungcnt.com
+SOURCE URL: https://www.samsungcnt.com/privacy-policy.do
+
+Close
+사업분야 바로가기
+건설
+상사
+패션
+리조트
+주가정보
+주요보고서
+분기 실적발표
+감사보고서
+기업지배구조보고서
+지속가능보고서
+사업보고서
+Newsroom 바로가기
+공시정보 바로가기
+기업소개 바로가기
+재무재표 바로가기
+ESG 전략 및 체계 바로가기
+건설부문
+상사부문
+패션부문
+리조트부문
+Key Info
+KOREAN
+ENGLISH
+검색
+삼성물산소개
+기업소개
+연혁
+인재채용
+Contact Us
+오시는 길
+고객문의
+사업분야
+건설부문
+상사부문
+패션부문
+리조트부문
+지속가능경영
+전략 및 체계
+환경
+사회
+지배구조
+개요
+정관
+이사회
+위원회
+외부감사인
+Resource Center
+보고서
+정책
+컴플라이언스
+법위반 제보
+IR
+개요
+IR일정 & 실적발표
+IR일정
+실적발표
+공시정보
+재무정보
+요약재무제표
+신용등급
+사업보고서
+감사/검토보고서
+주식정보
+기본정보
+주가정보
+주가지표
+주주구성
+주주환원
+배당조회
+주주총회
+FAQ
+Contact IR
+뉴스룸
+Contact US
+KOR
+KOREAN
+ENGLISH
+검색
+필요하신 검색어를 찾아보세요.
+IR
+CSR
+주주정보
+기업지배구조
+지속가능경영
+건설부문
+홈
+개인정보처리방침
+개인정보처리방침
+2026년 6월 5일 개정
+2026년 6월 5일 개정
+2025년 12월 05일 개정
+2025년 7월 14일 개정
+2025년 6월 27일 개정
+2025년 5월 21일 개정
+2024년 6월 26일 개정
+2023년 12월 28일 개정
+2023년 2월 10일 개정
+2022년 9월 15일 개정
+2022년 6월 20일 개정
+2022년 4월 15일 개정
+2021년 5월 24일 개정
+2018년 7월 4일 개정
+2016년 4월 28일 개정
+2015년 9월 1일 개정
+<div class="policy_idx_header">
+<p class="policy_notice"> 삼성물산주식회사(이하 ‘회사’라 한다)은 ｢개인정보 보호법｣ 제30조에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록
+하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다. (2026년 06월 05일 개정) </p>
+</div>
+<div class="privacy_box_title">
+<p class="__sub-headline2">주요 개인정보 처리 표시</p>
+</div>
+<div class="privacy_box_wrap">
+<div class="privacy_box">
+<div class="text_wrap">
+<p class="title __sub-headline2">일반 개인정보 수집</p>
+<ul>
+<li>- 이메일, 전화</li>
+<li>- 성명</li>
+<li>- 전화상담 녹취</li>
+</ul>
+</div> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_01.svg" alt="privacy_box_icon_01"> </i>
+</div>
+<div class="privacy_box">
+<div class="text_wrap">
+<p class="title __sub-headline2">개인정보 처리 목적</p>
+<ul>
+<li>- 고객문의 처리</li>
+<li>- 법위반 제보처리</li>
+<li>- 전화문의 (IR)</li>
+</ul>
+</div> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_02.svg" alt="privacy_box_icon_02"> </i>
+</div>
+<div class="privacy_box">
+<div class="text_wrap">
+<p class="title __sub-headline2">개인정보 보유기간</p>
+<ul>
+<li>- 1년 보관</li>
+<li>- 고객요청시 즉시 파기</li>
+</ul>
+</div> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_03.svg" alt="privacy_box_icon_03"> </i>
+</div>
+<div class="privacy_box">
+<div class="text_wrap">
+<p class="title __sub-headline2">개인정보 처리위탁</p>
+<ul>
+<li>- 더즈인터랙티브, 삼성SDS, Google LLC, IR큐더스, 클루커스, 메가존클라우드</li>
+</ul>
+</div> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_04.svg" alt="privacy_box_icon_04"> </i>
+</div>
+</div>
+<div class="policy_idx_wrap" data-policy-year="2026">
+<div class="policy_idx">
+<ul>
+<li> <a href="#KR-2026-id01">
+<dl>
+<dt>제 1조</dt>
+<dd>개인정보의 처리 목적</dd>
+</dl> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_02.svg" alt="privacy_box_icon_02">
+</i>
+</a> </li>
+<li> <a href="#KR-2026-id02">
+<dl>
+<dt>제 2조</dt>
+<dd>처리하는 개인정보 항목 및 수집방법</dd>
+</dl> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_01.svg" alt="privacy_box_icon_01">
+</i>
+</a> </li>
+<li> <a href="#KR-2026-id03">
+<dl>
+<dt>제 3조</dt>
+<dd>개인정보의 처리 및 보유 기간</dd>
+</dl> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_03.svg" alt="privacy_box_icon_03">
+</i>
+</a> </li>
+<li> <a href="#KR-2026-id04">
+<dl>
+<dt>제 4조</dt>
+<dd>개인정보의 제3자 제공</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id05">
+<dl>
+<dt>제 5조</dt>
+<dd>개인정보 처리 위탁 및 국외 이전</dd>
+</dl> <i class="icon"> <img src="/assets/img/privacy/privacy_box_icon_04.svg" alt="privacy_box_icon_04">
+</i>
+</a> </li>
+<li> <a href="#KR-2026-id06">
+<dl>
+<dt>제 6조</dt>
+<dd>정보주체와 법정대리인의 권리·의무 및 행사방법</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id07">
+<dl>
+<dt>제 7조</dt>
+<dd>개인정보의 파기</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id08">
+<dl>
+<dt>제 8조</dt>
+<dd>개인정보의 안정성 확보 조치</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id09">
+<dl>
+<dt>제 9조</dt>
+<dd>개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id10">
+<dl>
+<dt>제 10조</dt>
+<dd>개인정보 보호책임자</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id11">
+<dl>
+<dt>제 11조</dt>
+<dd>개인정보 열람창구</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id12">
+<dl>
+<dt>제 12조</dt>
+<dd>권익침해 구제방법</dd>
+</dl>
+</a> </li>
+<li> <a href="#KR-2026-id13">
+<dl>
+<dt>제 13조</dt>
+<dd>개인정보 처리방침 변경</dd>
+</dl>
+</a> </li>
+</ul>
+</div>
+</div>
+<div class="policy_wrap" data-policy-year="2026">
+<dl id="KR-2026-id01">
+<dt>
+<h3 class="__sub-headline2"> <em>제 1조</em> 개인정보의 처리 목적 </h3> <i class="icon"> <img
+src="/assets/img/privacy/privacy_box_icon_02.svg" alt="privacy_box_icon_02"> </i>
+</dt>
+<dd>
+<p>회사는 다음의 목적을 위하여 최소한의 개인정보를 수집하여 처리합니다. 처리하고 있는 개인정보는 다음 목적 이외의 용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는 개인정보 보호법 제18조에
+따라 별도의 동의를 받는 등 필요한 조치를 이행할 예정입니다.</p>
+<p class="txt-indent-custom"><span>①</span>고객문의 처리 : 고객의 신원 확인, 요청 · 문의사항 확인, 사실조사를 위한 연락 · 통지, 처리결과 통보를 목적으로
+개인정보를 처리합니다.</p>
+<p class="txt-indent-custom"><span>②</span>법위반 제보 처리 : 법위반 제보 민원 처리 및 결과 회신을 위해 개인정보를 처리합니다.</p>
+<p class="txt-indent-custom"><span>③</span>전화문의(IR) : IR과 관련된 문의사항 처리 및 결과 회신을 위해 개인정보를 처리합니다.</p>
+</dd>
+</dl>
+<dl id="KR-2026-id02">
+<dt>
+<h3 class="__sub-headline2"><em>제 2조 </em>처리하는 개인정보 항목 및 수집방법 </h3> <i class="icon"> <img
+src="/assets/img/privacy/privacy_box_icon_01.svg" alt="privacy_box_icon_01"> </i>
+</dt>
+<dd> </dd>
+<dd>
+<p class="txt-indent-custom"><span>①</span>정보주체의 동의를 받아 처리하는 개인정보 항목<br> 삼성물산은 다음 개인정보 항목을 「개인정보 보호법」 제15조 제1항
+제1호 에 따라 정보주체 동의를 받아 처리하고 있습니다.</p>
+<div class="sub_info">
+<ul>
+<li>
+<p class="txt-indent-custom"><span>1.</span> 정보주체의 동의를 받아 처리하는 개인정보 항목</p>
+</li>
+</ul>
+<div class="tbl_wap" style="padding-bottom: 0;">
+<table>
+<colgroup>
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+</colgroup>
+<thead>
+<tr>
+<th>구분</th>
+<th>필수항목</th>
+<th>선택항목</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>고객문의 처리</td>
+<td>이메일</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>법위반 제보 처리</td>
+<td>없음</td>
+<td>성명, 이메일, 연락처</td>
+</tr>
+<tr>
+<td>전화문의(IR)</td>
+<td>전화번호/휴대폰번호, 상담내용녹취</td>
+<td>없음</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>
+<p class="txt-indent-custom exp"><span>2.</span> 서비스 이용 과정에서 생성, 수집되는 항목<br>- IP주소, 쿠키, 서비스 이용기록 </p>
+</li>
+</ul>
+</div>
+<p class="txt-indent-custom exp"><span>②</span>처리하는 개인정보의 수집방법<br> - 홈페이지, 이메일, 전화문의(IR), 웹브라우저 자동수집을 통해 개인정보를
+수집합니다.</p>
+<p class="txt-indent-custom"><span>③</span> 회사는 만 14세 미만 사용자의 개인정보는 수집하지 않습니다. 단, 만 14세 미만 아동의 개인정보를 처리하기 위하여
+개인정보보호법에 따른 동의를 받아야 할 때는 그 법정대리인에게 동의를 받고, 개인정보 사용이 끝나면 해당 정보를 바로 삭제하며, 개인정보가 사용되는 동안 개인정보를 안전하게 관리합니다. <br>※
+법정대리인 동의를 받기 위하여 아동에게 법정대리인의 성명, 연락처와 같이 최소한의 정보를 요구할 수 있으며, 아래 방법으로 법정대리인의 동의를 확인합니다. <br>- 법정대리인에게 동의내용이 적힌
+서면을 제공하여 서명 날인 후 제출하게 하는 방법 <br>- 그 밖에 위와 준하는 방법으로 법정대리인에게 동의 내용을 알리고 동의 여부를 확인하는 방법 </p>
+</dd>
+</dl>
+<dl id="KR-2026-id03">
+<dt>
+<h3 class="__sub-headline2"><em>제 3조 </em>개인정보의 처리 및 보유 기간</h3> <i class="icon"> <img
+src="/assets/img/privacy/privacy_box_icon_03.svg" alt="privacy_box_icon_03"> </i>
+</dt>
+<dd>
+<p class="txt-indent-custom"><span>①</span>회사는 법령에 따른 개인정보 보유 · 이용기간 또는 정보주체로부터 개인정보를 수집 시에 동의받은 개인정보 보유 · 이용기간
+내에서 개인정보를 처리 · 보유합니다.</p>
+<div class="sub_info">
+<p class="txt-indent-custom"><span>②</span>각각의 개인정보 처리 및 보유 기간은 다음과 같습니다.</p>
+<ul>
+<li>
+<p class="txt-indent-custom"><span>1.</span>고객문의 : 고객문의 처리 후 1년 보관 또는 고객 요청시 즉시 파기</p>
+</li>
+<li>
+<p class="txt-indent-custom"><span>2.</span>법위반 제보 : 법위반 제보 처리 후 1년 보관 또는 고객 요청시 즉시 파기 </p>
+</li>
+<li>
+<p class="txt-indent-custom"><span>3.</span>전화문의(IR) : IR문의 처리 후 1년 보관 또는 고객 요청시 즉시 파기 </p>
+</li>
+<li>
+<p class="txt-indent-custom"><span>4.</span>다음의 사유에 해당하는 경우에는 해당 기간 종료 시까지</p>
+<ul>
+<li>
+<p class="txt-indent-custom"><span>1) 「통신비밀보호법 제15조의2 및 동법 시행령 제41조」 에 따른 통신사실확인자료 보관</span></p>
+<p class="txt-indent-custom"><span>- 컴퓨터통신, 인터넷 로그기록자료, 접속지 추적자료 : 3개월</span></p>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</dd>
+</dl>
+<dl id="KR-2026-id04">
+<dt>
+<h3 class="__sub-headline2"><em>제 4조 </em>개인정보의 제3자 제공</h3>
+</dt>
+<dd>
+<p> 회사는 정보주체의 개인정보를 제1조(개인정보의 처리 목적)에서 명시한 범위 내에서만 처리하며, 정보주체의 동의, 법률의 특별한 규정 등 개인정보 보호법 제17조 및 제18조에 해당하는 경우에만
+개인정보를 제3자에게 제공합니다. </p>
+</dd>
+</dl>
+<dl id="KR-2026-id05">
+<dt>
+<h3 class="__sub-headline2"><em>제 5조 </em>개인정보 처리 위탁 및 국외 이전</h3> <i class="icon"> <img
+src="/assets/img/privacy/privacy_box_icon_04.svg" alt="privacy_box_icon_04"> </i>
+</dt>
+<dd>
+<p class="txt-indent-custom"><span>①</span>회사는 원활한 개인정보 업무처리를 위하여 다음과 같이 개인정보 처리업무를 위탁하고 있습니다.</p>
+<div class="tbl_wap">
+<table>
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th>위탁받는 자(수탁기관)</th>
+<th>위탁하는 업무의 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>더즈인터랙티브</td>
+<td>홈페이지 관리/운영 유지보수</td>
+</tr>
+<tr>
+<td>삼성SDS</td>
+<td>시스템 유지보수</td>
+</tr>
+<tr>
+<td>Google LLC</td>
+<td>홈페이지 이용자 통계분석</td>
+</tr>
+<tr>
+<td>IR큐더스</td>
+<td>IR 업무관리 솔루션 운영 및 유지보수</td>
+</tr>
+<tr>
+<td>클루커스</td>
+<td>홈페이지 IT인프라 운영</td>
+</tr>
+<tr>
+<td>메가존클라우드</td>
+<td>DB 운영 및 유지관리</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="txt-indent-custom"><span>②</span>회사는 위탁계약 체결시 개인정보 보호법 제26조에 따라 위탁업무 수행목적 외 개인정보 처리금지, 기술적·관리적 보호조치,
+재위탁 제한, 수탁자에 대한 관리·감독, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다.</p>
+<p class="txt-indent-custom"><span>③</span>일부 개인정보의 경우, 서비스 제공 및 이용자 편의 증진 등을 위하여 개인정보보호법 제28조의8제1항에 따라 국외 업체에
+위탁, 보관 하고 있습니다. 서비스 제공을 위해 필요한 개인정보 처리위탁으로, 개인정보 국외이전을 원치 않으실 경우 제10조에 기재된 담당부서를 통해 관련 서비스를 이용하지 않는 방식으로 국외
+이전을 거부하실 수 있습니다.</p>
+<div class="sub_info">
+<div class="sub_item">
+<dl>
+<dt>· 이전 받는 업체명 및 연락처: Google LLC (https://analytics.google.com/)</dt>
+<dd>
+<p>- 이전되는 국가 : 미국</p>
+<p>- 이전일시 및 방법 : 웹 사이트 내에 방문자 서비스 이용 시점에 네트워크를 통한 전송</p>
+<p>- 이전되는 개인정보 항목 : 쿠키, 기기 브라우저 관련 데이터, IP 주소, 사이트/앱 활동 수집 (개인 식별 정보 미전송)</p>
+<p class="txt-indent-custom"> <span>-</span> 이전 받는 자의 이용 목적 및 보유·이용 기간 : 웹사이트에서 일어나는 사용자 상호작용에 대한 통계 측정용
+(IP 주소 서비스 보안 제공 및 유지, 사용자 접속 국가 정보를 알려주는 역할), 사용자 및 이벤트 데이터 보관 38개월 </p>
+</dd>
+</dl>
+</div>
+</div>
+<p class="txt-indent-custom"><span>④</span>위탁업무의 내용이나 수탁자가 변경될 경우에는 지체없이 본 개인정보 처리방침을 통하여 공개하도록 하겠습니다. </p>
+</dd>
+</dl>
+<dl id="KR-2026-id06">
+<dt>
+<h3 class="__sub-headline2"> <em>제 6조</em> 정보주체와 법정대리인의 권리·의무 및 행사방법 </h3>
+</dt>
+<dd>
+<p class="txt-indent-custom"><span>①</span>정보주체는 회사에 대해 언제든지 개인정보 열람·정정·삭제·처리정지 요구 등의 권리를 행사할 수 있습니다. </p>
+<p class="txt-indent-custom"><span>②</span>제1항에 따른 권리 행사는 회사에 대해 개인정보 보호법 시행령 제41조 제2항 제1호에 규정된 방식인 서면, 전자우편 등을
+통하여 하실 수 있으며, 회사는 이에 대해 지체없이 조치하겠습니다.</p>
+<p class="txt-indent-custom"><span>③</span> <span>제1항에 따른 권리 행사는 정보주체의 법정대리인이나 위임을 받은 자 등 대리인을 통하여 하실 수 있습니다. 이
+경우 “개인정보 처리 방법에 관한 고시”<a class="color-blue" href="/assets/file/[별지 11] 위임장(개인정보 처리 방법에 관한 고시).pdf"
+download="">별지 제11호 서식</a>에 따른 위임장을 제출하셔야 합니다.</span> </p>
+<p class="txt-indent-custom"><span>④</span>개인정보 열람 및 처리정지 요구할 권리는 개인정보 보호법 제35조 제4항, 제37조 제2항에 의하여 제한 될 수 있습니다.
+</p>
+<p class="txt-indent-custom"><span>⑤</span>다른 법령에서 그 개인정보가 수집 대상으로 명시되어 있는 경우에는 개인정보의 삭제를 요구할 수 없습니다.</p>
+<p class="txt-indent-custom"><span>⑥</span> 회사는 정보주체 권리에 따른 열람의 요구, 정정·삭제의 요구, 처리정지의 요구시 열람 등 요구를 한 자가 본인이거나 정당한
+대리인인지를 확인합니다.</p>
+</dd>
+</dl>
+<dl id="KR-2026-id07">
+<dt>
+<h3 class="__sub-headline2"><em>제 7조 </em>개인정보의 파기</h3>
+</dt>
+<dd>
+<p class="txt-indent-custom"><span>①</span>회사는 개인정보 보유기간의 경과, 처리목적 달성 등 개인정보가 불필요하게 되었을 때에는 지체없이 해당 개인정보를 파기합니다.
+</p>
+<div class="sub_info">
+<p class="txt-indent-custom"><span>②</span>개인정보 파기의 절차 및 방법은 다음과 같습니다.</p>
+<ul>
+<li>
+<p class="txt-indent-custom"><span>1.</span>파기절차 : 회사 파기 사유가 발생한 개인정보를 선정하고, 회사의 개인정보 보호책임자의 책임 하에 내부방침
+절차에 따라 개인정보를 파기합니다.</p>
+</li>
+<li>
+<p class="txt-indent-custom"><span>2.</span>파기방법 : 회사는 전자적 파일 형태로 기록 · 저장된 개인정보는 기록을 재생할 수 없도록 파기하며, 종이
+문서에 기록·저장된 개인정보는 분쇄기로 분쇄하거나 소각하여 파기합니다.</p>
+</li>
+</ul>
+</div>
+</dd>
+</dl>
+<dl id="KR-2026-id08">
+<dt>
+<h3 class="__sub-headline2"><em>제 8조 </em>개인정보의 안전성 확보 조치</h3>
+</dt>
+<dd>
+<p class="exp">회사는 개인정보의 안전성 확보를 위해 다음과 같은 조치를 취하고 있습니다.</p>
+<p class="txt-indent-custom"><span>1.</span>관리적 조치 : 내부관리계획 수립·시행, 정기적 직원 교육 등</p>
+<p class="txt-indent-custom"><span>2.</span>기술적 조치 : 개인정보처리시스템 등의 접근권한 관리, 접근통제시스템 설치, 고유식별정보 등의 암호화, 보안프로그램 설치
+</p>
+<p class="txt-indent-custom"><span>3.</span>물리적 조치 : 전산실, 자료보관실 등의 접근통제</p>
+</dd>
+</dl>
+<dl id="KR-2026-id09">
+<dt>
+<h3 class="__sub-headline2"> <em>제 9조 </em>개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항</h3>
+</dt>
+<dd>
+<p class="txt-indent-custom"><span>①</span>회사는 이용자에게 개별적인 맞춤서비스를 제공하기 위해 이용정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’를
+사용합니다.</p>
+<div class="sub_info">
+<ul class="exp">
+<li>- 개인정보 자동 수집 장치 명칭 : Google Analytics</li>
+<li>- 자동수집장치 종류 : 자바스크립트(웹페이지)</li>
+<li>- 수집해가는 사업자 : Google LLC</li>
+<li>- 수집해가는 행태정보 : 쿠키, 기기 브라우저 관련 데이터, IP 주소, 사이트/앱 활동 수집 (개인 식별정보 미전송)</li>
+<li>- 수집해가는 목적: 웹사이트에서 일어나는 사용자 상호작용에 대한 통계 측정용 (IP 주소 서비스 보안 제공 및 유지, 사용자 접속 국가 정보를 알려주는 역할)</li>
+<li>- 거부방법 : 구글 애널리틱스 차단 브라우저 부가기능의 설치(https://tools.google.com/dlpage/gaoptout)</li>
+</ul>
+</div>
+<div class="sub_info">
+<p class="txt-indent-custom"><span>②</span>쿠키는 웹사이트를 운영하는데 이용되는 서버(http)가 이용자의 컴퓨터 브라우저에게 보내는 소량의 정보이며 이용자들의
+PC 컴퓨터내의 하드디스크에 저장되기도 합니다.</p>
+<p class="txt-indent-custom"><span>③</span> 회사는 Google LLC("Google")이 제공하는 서비스인 Google Analytics를 이용해 방문자의
+웹사이트 이용을 분석합니다.<br> Google Analytics를 통해 생성되는 정보는 Google 개인정보 취급방침의 적용을 받으며, 미국 내 Google 서버로 전송 후 저장됩니다.<br>
+Google은 회사를 대신해 정보를 처리하여 방문자의 웹사이트 사용을 평가하고, 웹사이트 활동에 대한 보고서를 작성하여 인터넷 사용과 관련된 다른 서비스를 제공합니다.<br> 방문자는 브라우저
+설정을 통해 쿠키를 앞서 언급한 목적에 사용하는 것을 거부할 수 있지만, 그 경우 웹사이트의 모든 기능을 충분히 사용하지 못할 수 있습니다.<br> 또, 방문자는
+tools.google.com/dlpage/gaoptout 에서 현재 귀하의 웹 브라우저에 대한 부가 기능을 다운로드 및 설치하여 추가로 (IP 주소를 비롯한) 귀하의 사용 정보의 수집과 정보
+처리를 허용하지 않을 수 있습니다.<br> Google의 방문자 정보 이용에 관한 보다 자세한 내용은 www.google.com/analytics/learn/privacy.html 을 참고하시기
+바랍니다. </p>
+<ul>
+<li>
+<p class="txt-indent-custom"><span>가.</span>쿠키의 사용목적: 이용자가 방문한 각 서비스와 웹 사이트들에 대한 방문 및 이용형태, 보안접속 여부 등을
+파악하여 이용자에게 최적화된 정보 제공을 위해 사용됩니다.</p>
+</li>
+<li>
+<p class="txt-indent-custom"> <span>나.</span>쿠키의 설치·운영 및 거부 : <br>･ 웹 브라우저에서 쿠키 허용 및 차단 <br>- 크롬(Chrome) :
+웹브라우저 오른쪽 상단 ‘⋮’ 표시 선택 &gt; 새 시크릿 창 (단축키 : Ctrl+Shift+N) <br>- 엣지(Edge) : 웹 브라우저 오른쪽 상단 ‘…’ 표시 선택 &gt; 새
+InPrivate 창 (단축키 : Ctrl+Shift+N) <br>･ 모바일 브라우저에서 쿠키 허용 및 차단 <br>- 크롬(Chrome) : 모바일 브라우저 오른쪽 상단 ‘⋮’ 표시
+선택 &gt; 새 시크릿 ･사파리(Safari) : 모바일 기기 설정 &gt; 사파리(Safari) &gt; 고급 &gt; 모든 쿠키 차단 <br>- 삼성 인터넷 : 모바일 브라우저
+아래쪽 ‘탭’ 아이콘 선택 &gt; 비밀 모드 켜기 &gt; 시작 </p>
+</li>
+<li>
+<p class="txt-indent-custom"> <span>다.</span>쿠키 저장을 거부할 경우 맞춤형 서비스 이용에 어려움이 발생할 수 있습니다. </p>
+</li>
+</ul>
+</div>
+</dd>
+</dl>
+<dl id="KR-2026-id10">
+<dt>
+<h3 class="__sub-headline2"><em>제 10조 </em>개인정보 보호책임자</h3>
+</dt>
+<dd>
+<p class="txt-indent-custom"><span>①</span>회사는 개인정보 처리에 관 한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만처리 및 피해구제 등을 위하여
+아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+<div class="sub_info">
+<div class="sub_item">
+<dl>
+<dl>
+<dt>·개인정보 보호책임자</dt>
+<dd>
+<p>- 성명 : 김홍락 상무</p>
+<p>- 직책 : 인사팀장(CPO)</p>
+<p>- 연락처 : 02-2145-2792</p>
+<p>- 이메일 : cnt.security@samsung.com</p>
+</dd>
+</dl>
+<dl>
+<dt>·개인정보 담당부서(고객문의)</dt>
+<dd>
+<p>- 부서명 : 경영기획실 커뮤니케이션담당</p>
+<p>- 담당자 : 김주식 프로</p>
+<p>- 연락처 : 02-2145-2386</p>
+<p>- 이메일 : scntwebmaster@samsung.com</p>
+</dd>
+</dl>
+<dl>
+<dt>·개인정보 담당부서(법위반 제보)</dt>
+<dd>
+<p>- 부서명 : 컴플라이언스팀</p>
+<p>- 담당자 : 이금채 프로</p>
+<p>- 연락처 : 02-3669-0007</p>
+<p>- 이메일 : compliance.h@samsung.com</p>
+</dd>
+</dl>
+</dl>
+</div>
+</div>
+<p class="txt-indent-custom"><span>②</span>정보주체께서는 회사의 서비스(또는 사업)을 이용하시면서 발생한 모든 개인정보 보호 관련 문의, 불만처리, 피해구제 등에 관한
+사항을 개인정보 보호책임자 및 담당부서로 문의하실 수 있습니다. 회사는 정보주체의 문의에 대해 지체없이 답변 및 처리해드릴 것입니다.</p>
+</dd>
+</dl>
+<dl id="KR-2026-id11">
+<dt>
+<h3 class="__sub-headline2"><em>제 11조 </em>개인정보 열람청구</h3>
+</dt>
+<dd>
+<p>정보주체는 개인정보 보호법 제35조에 따른 개인정보의 열람 청구를 각 업무별로 제10조에 기재된 담당부서에 할 수 있습니다. 회사는 정보주체의 개인정보 열람청구가 신속하게 처리되도록
+노력하겠습니다.</p>
+</dd>
+</dl>
+<dl id="KR-2026-id12">
+<dt>
+<h3 class="__sub-headline2"><em>제 12조 </em>권익침해 구제방법</h3>
+</dt>
+<dd>
+<p>정보주체는 아래의 기관에 대해 개인정보 침해에 대 한 피해구제, 상담 등을 문의하실 수 있습니다. 아래의 기관은 회사와는 별개의 기관으로서, 화사의 자체적인 개인정보 불만처리, 피해구제 결과에
+만족하지 못하시거나 보다 자세한 도움이 필요하시면 문의하여 주시기 바랍니다.</p>
+<div class="sub_info">
+<div class="sub_item">
+<dl>
+<dt></dt>
+<dd>
+<p>·개인정보분쟁조정위원회 : (국번없이) 1833-6972 (www.kopico.go.kr)</p>
+</dd>
+<dd>
+<p>·개인정보침해신고센터 : (국번없이) 118 (privacy.kisa.or.kr)</p>
+</dd>
+<dd>
+<p>·대검찰청 : (국번없이) 1301 (www.spo.go.kr)</p>
+</dd>
+<dd>
+<p>·경찰청 : (국번없이) 182 (ecrm.police.go.kr)</p>
+</dd>
+</dl>
+</div>
+</div>
+</dd>
+</dl>
+<dl id="KR-2026-id13">
+<dt>
+<h3 class="__sub-headline2"><em>제 13조 </em>개인정보 처리방침 변경</h3>
+</dt>
+<dd>
+<p>이 개인정보 처리방침은 2026. 06. 05. 부터 적용됩니다.</p>
+</dd>
+</dl>
+</div>
+이메일 주소무단수집거부
+Legal Notice
+개인정보 처리방침
+윤리경영
+Contact Us
+SITEMAP
+Copyright (C) 2022 Samsung C&T Corporation. All rights reserved
+Related Sites
+삼성물산 사이트
+건설부문
+- 래미안
+상사부문
+패션부문
+- SSF SHOP
+리조트 부문
+- 에버랜드
+관계사 사이트
+삼성전자
+삼성SDI
+삼성SDS
+삼성생명
+삼성화재
+삼성카드
+삼성증권
+삼성중공업
+삼성엔지니어링
+삼성바이오로직스
+삼성바이오에피스
+삼성웰스토리
+기타 사이트
+삼성재단
+호암재단

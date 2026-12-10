@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SK플래닛 Depth-Weighted 재수탁 위치</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --ink: #17202c;
+      --muted: #637083;
+      --line: #d9e0ea;
+      --orange: #cf5a33;
+      --blue: #2568b8;
+      --green: #16836e;
+      --amber: #8a6f3d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: 0;
+    }
+    main {
+      width: min(1480px, calc(100vw - 48px));
+      margin: 0 auto;
+      padding: 32px 0 44px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 430px;
+      gap: 22px;
+      align-items: end;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 10px; font-size: 34px; line-height: 1.12; }
+    .subtitle { margin: 0; color: var(--muted); line-height: 1.55; max-width: 900px; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .metric span { display: block; color: var(--muted); font-size: 12px; margin-bottom: 5px; }
+    .metric strong { font-size: 24px; font-variant-numeric: tabular-nums; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .scatter {
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+    .head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 10px;
+    }
+    .head h2 { margin: 0; font-size: 20px; }
+    .head p { margin: 5px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .legend { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; color: var(--muted); font-size: 12px; }
+    .legend span { border: 1px solid var(--line); border-radius: 999px; padding: 5px 9px; background: #fbfcfe; }
+    .svg-wrap { overflow-x: auto; border-top: 1px solid var(--line); padding-top: 10px; }
+    svg { display: block; width: 100%; min-width: 1060px; height: auto; }
+    .quad { stroke: none; }
+    .tail-zone { fill: #fff0e9; }
+    .deep-zone { fill: #fde5dc; }
+    .low-zone { fill: #f3f5f8; }
+    .hub-zone { fill: #eaf2fe; }
+    .cut { stroke: #9ca9b8; stroke-dasharray: 6 6; }
+    .border { fill: none; stroke: #8fa0b4; }
+    .q-label { fill: #253244; font-size: 13px; font-weight: 760; }
+    .tick line { stroke: #8fa0b4; }
+    .tick text { fill: var(--muted); font-size: 11px; text-anchor: middle; font-variant-numeric: tabular-nums; }
+    .axis { fill: #3a4657; font-size: 13px; font-weight: 720; text-anchor: middle; }
+    .point circle { stroke: #ffffff; stroke-width: 1.7; opacity: 0.9; }
+    .point text { fill: #fff; font-size: 9px; font-weight: 820; text-anchor: middle; pointer-events: none; }
+    .point.skp circle { fill: var(--orange); stroke: #3a140c; stroke-width: 3; }
+    .point.hub circle { fill: var(--blue); }
+    .point.tail circle { fill: #8a3c28; }
+    .point.watch circle { fill: #8792a2; }
+    .skp-callout rect { fill: #fff; stroke: var(--orange); stroke-width: 1.5; }
+    .skp-callout text { fill: var(--ink); font-size: 12px; font-weight: 700; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .card { padding: 16px 18px; }
+    .card h2 { margin: 0 0 12px; font-size: 18px; }
+    .scorebar { display: flex; height: 18px; background: #edf1f5; border-radius: 999px; overflow: hidden; margin: 12px 0 8px; }
+    .scorebar .base { background: var(--blue); }
+    .scorebar .premium { background: var(--orange); }
+    .score-legend { display: flex; gap: 14px; color: var(--muted); font-size: 12px; }
+    .score-legend b { color: var(--ink); }
+    .two-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    ul { margin: 0; padding-left: 18px; color: #253244; }
+    li { margin: 4px 0; font-size: 13px; }
+    .note { margin-top: 12px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .pill { display: inline-block; border-radius: 999px; padding: 4px 9px; background: #fff0e9; color: #9b3f28; font-weight: 740; font-size: 12px; margin-bottom: 8px; }
+    @media (max-width: 980px) {
+      main { width: min(100vw - 28px, 920px); }
+      .hero, .grid, .two-cols { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 620px) {
+      main { width: calc(100vw - 20px); padding-top: 22px; }
+      h1 { font-size: 27px; }
+      .metrics { grid-template-columns: 1fr; }
+      .head { display: block; }
+      .legend { justify-content: flex-start; margin-top: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>SK플래닛 Depth-Weighted 재수탁 위치</h1>
+        <p class="subtitle">SK플래닛을 전체 재수탁 그래프 위에 올려 보면, hidden tail이 아니라 직접 위탁과 깊은 N차 경로를 동시에 갖는 중간 플랫폼에 가깝다. 아래 수치는 위탁-only 기준이며, 제3자 제공은 제외했다.</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><span>위탁-only 점수</span><strong>21.75</strong></div>
+        <div class="metric"><span>전체 순위</span><strong>#162</strong></div>
+        <div class="metric"><span>상위원청</span><strong>13</strong></div>
+        <div class="metric"><span>최대 깊이</span><strong>4</strong></div>
+      </div>
+    </section>
+
+    <section class="panel scatter">
+      <div class="head">
+        <div>
+          <h2>사분면에서 본 SK플래닛</h2>
+          <p>X축은 직접계약 원청 수, Y축은 깊이 프리미엄이다. SK플래닛은 직접계약이 6개라 hidden tail 후보에서는 제외되지만, 깊이 프리미엄이 커서 중간 플랫폼 리스크로 해석된다.</p>
+        </div>
+        <div class="legend">
+          <span>SKP: SK플래닛</span>
+          <span>H: 시스템 허브</span>
+          <span>T: hidden tail 후보</span>
+        </div>
+      </div>
+      <div class="svg-wrap">
+  <svg viewBox="0 0 940 540" role="img" aria-label="SK플래닛 depth-weighted risk position">
+    <rect class="quad tail-zone" x="78" y="46" width="190" height="397.17557251908397"></rect>
+    <rect class="quad deep-zone" x="268" y="46" width="570" height="397.17557251908397"></rect>
+    <rect class="quad low-zone" x="78" y="443.17557251908397" width="190" height="32.82442748091603"></rect>
+    <rect class="quad hub-zone" x="268" y="443.17557251908397" width="570" height="32.82442748091603"></rect>
+    <line class="cut" x1="268" y1="46" x2="268" y2="476"></line>
+    <line class="cut" x1="78" y1="443.17557251908397" x2="838" y2="443.17557251908397"></line>
+    <rect class="border" x="78" y="46" width="760" height="430"></rect>
+    <text class="q-label" x="96" y="74">Hidden Tail Risk</text>
+    <text class="q-label" x="286" y="74">Systemic + Deep</text>
+    <g class="tick"><line x1="78" y1="476" x2="78" y2="482"></line><text x="78" y="500">0</text></g><g class="tick"><line x1="173" y1="476" x2="173" y2="482"></line><text x="173" y="500">10</text></g><g class="tick"><line x1="268" y1="476" x2="268" y2="482"></line><text x="268" y="500">20</text></g><g class="tick"><line x1="458" y1="476" x2="458" y2="482"></line><text x="458" y="500">40</text></g><g class="tick"><line x1="648" y1="476" x2="648" y2="482"></line><text x="648" y="500">60</text></g><g class="tick"><line x1="838" y1="476" x2="838" y2="482"></line><text x="838" y="500">80</text></g>
+    <g class="tick"><line x1="72" y1="476" x2="78" y2="476"></line><text x="66" y="480" text-anchor="end">0</text></g><g class="tick"><line x1="72" y1="421.29262086513995" x2="78" y2="421.29262086513995"></line><text x="66" y="425.29262086513995" text-anchor="end">25</text></g><g class="tick"><line x1="72" y1="366.5852417302799" x2="78" y2="366.5852417302799"></line><text x="66" y="370.5852417302799" text-anchor="end">50</text></g><g class="tick"><line x1="72" y1="311.87786259541986" x2="78" y2="311.87786259541986"></line><text x="66" y="315.87786259541986" text-anchor="end">75</text></g><g class="tick"><line x1="72" y1="257.1704834605598" x2="78" y2="257.1704834605598"></line><text x="66" y="261.1704834605598" text-anchor="end">100</text></g><g class="tick"><line x1="72" y1="202.46310432569976" x2="78" y2="202.46310432569976"></line><text x="66" y="206.46310432569976" text-anchor="end">125</text></g>
+    <text class="axis x-axis" x="458" y="524">직접계약 원청 수</text>
+    <text class="axis y-axis" transform="translate(22 261) rotate(-90)">깊이 프리미엄</text>
+    
+    <g class="point hub">
+      <circle cx="781.00" cy="46.00" r="19.00">
+        <title>카카오 · score 345.50 · upstream 149 · direct 74 · premium 196.50</title>
+      </circle>
+      <text x="781.00" y="49.70">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="201.50" cy="65.15" r="17.27">
+        <title>인포뱅크 · score 299.75 · upstream 112 · direct 13 · premium 187.75</title>
+      </circle>
+      <text x="201.50" y="68.85">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="249.00" cy="140.10" r="17.17">
+        <title>비즈톡 · score 263.50 · upstream 110 · direct 18 · premium 153.50</title>
+      </circle>
+      <text x="249.00" y="143.80">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="144.50" cy="133.53" r="16.49">
+        <title>헥토파이낸셜 · score 253.50 · upstream 97 · direct 7 · premium 156.50</title>
+      </circle>
+      <text x="144.50" y="137.23">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="125.50" cy="155.96" r="16.27">
+        <title>한국모바일인증 · score 239.25 · upstream 93 · direct 5 · premium 146.25</title>
+      </circle>
+      <text x="125.50" y="159.66">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="220.50" cy="189.33" r="15.88">
+        <title>다날 · score 217.00 · upstream 86 · direct 15 · premium 131.00</title>
+      </circle>
+      <text x="220.50" y="193.03">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="154.00" cy="190.43" r="15.47">
+        <title>쿠콘 · score 209.50 · upstream 79 · direct 8 · premium 130.50</title>
+      </circle>
+      <text x="154.00" y="194.13">H</text>
+    </g>
+    <g class="point hub">
+      <circle cx="363.00" cy="227.08" r="15.41">
+        <title>토스페이먼츠 · score 191.75 · upstream 78 · direct 30 · premium 113.75</title>
+      </circle>
+      <text x="363.00" y="230.78">H</text>
+    </g>
+    <g class="point hub">
+      <circle cx="277.50" cy="230.91" r="14.97">
+        <title>다우기술 · score 183.00 · upstream 71 · direct 21 · premium 112.00</title>
+      </circle>
+      <text x="277.50" y="234.61">H</text>
+    </g>
+    <g class="point watch">
+      <circle cx="230.00" cy="271.39" r="14.91">
+        <title>KG모빌리언스 · score 163.50 · upstream 70 · direct 16 · premium 93.50</title>
+      </circle>
+      <text x="230.00" y="275.09">H</text>
+    </g>
+    <g class="point tail">
+      <circle cx="87.50" cy="65.15" r="17.22">
+        <title>NITSoft · score 298.75 · upstream 111 · direct 1 · premium 187.75</title>
+      </circle>
+      <text x="87.50" y="68.85">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="116.00" cy="190.43" r="15.53">
+        <title>미디어로그 · score 210.50 · upstream 80 · direct 4 · premium 130.50</title>
+      </circle>
+      <text x="116.00" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="106.50" cy="190.43" r="15.53">
+        <title>미래신용정보 · score 210.50 · upstream 80 · direct 3 · premium 130.50</title>
+      </circle>
+      <text x="106.50" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="97.00" cy="190.43" r="15.53">
+        <title>씽크에이티 · score 210.50 · upstream 80 · direct 2 · premium 130.50</title>
+      </circle>
+      <text x="97.00" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="106.50" cy="190.43" r="15.53">
+        <title>토스씨엑스 · score 210.50 · upstream 80 · direct 3 · premium 130.50</title>
+      </circle>
+      <text x="106.50" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="87.50" cy="190.43" r="15.47">
+        <title>금융결제원 · score 209.50 · upstream 79 · direct 1 · premium 130.50</title>
+      </circle>
+      <text x="87.50" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="87.50" cy="190.43" r="15.47">
+        <title>리드워크 · score 209.50 · upstream 79 · direct 1 · premium 130.50</title>
+      </circle>
+      <text x="87.50" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="106.50" cy="190.43" r="15.47">
+        <title>애버커스 · score 209.50 · upstream 79 · direct 3 · premium 130.50</title>
+      </circle>
+      <text x="106.50" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="87.50" cy="190.43" r="15.47">
+        <title>에스엠신용정보(주) · score 209.50 · upstream 79 · direct 1 · premium 130.50</title>
+      </circle>
+      <text x="87.50" y="194.13">T</text>
+    </g>
+    <g class="point tail">
+      <circle cx="87.50" cy="190.43" r="15.47">
+        <title>인비즈넷(주) · score 209.50 · upstream 79 · direct 1 · premium 130.50</title>
+      </circle>
+      <text x="87.50" y="194.13">T</text>
+    </g>
+    <g class="point skp">
+      <circle cx="135.00" cy="456.85" r="9.84">
+        <title>SK플래닛 · score 21.75 · upstream 13 · direct 6 · premium 8.75</title>
+      </circle>
+      <text x="135.00" y="460.55">SKP</text>
+    </g>
+    <g class="skp-callout" transform="translate(177 426.852417302799)">
+      <rect x="0" y="0" width="180" height="76" rx="8"></rect>
+      <text x="12" y="22">SK플래닛</text>
+      <text x="12" y="43">score 21.75 · rank #162</text>
+      <text x="12" y="62">6 direct / 7 N-tier</text>
+    </g>
+  </svg></div>
+    </section>
+
+    <section class="grid">
+      <div class="panel card">
+        <h2>점수 분해</h2>
+        <span class="pill">Systemic intermediary</span>
+        
+    <div class="scorebar">
+      <span class="base" style="width:59.77%"></span>
+      <span class="premium" style="width:40.23%"></span>
+    </div>
+        <div class="score-legend">
+          <span><b>기본 영향권</b> 13</span>
+          <span><b>깊이 프리미엄</b> 8.75</span>
+          <span><b>총점</b> 21.75</span>
+        </div>
+        <p class="note">동일 원청에서 SK플래닛까지 여러 경로가 있으면 가장 깊은 단순 경로를 사용했다. 이 화면은 수탁/재수탁 관계만 사용한다.</p>
+      </div>
+
+      <div class="panel card">
+        <h2>왜 hidden tail이 아닌가</h2>
+        <p class="note">hidden tail은 직접계약이 거의 없고 원청 통제 밖 깊은 곳에 반복 등장하는 업체를 잡기 위한 렌즈다. SK플래닛은 직접 위탁 원청 6곳이 관측되고, 대형 중간 플랫폼 성격이 강하므로 hidden tail 후보에서 제외했다.</p>
+      </div>
+    </section>
+
+    <section class="grid" style="margin-top:18px">
+      <div class="panel card">
+        <h2>SK플래닛으로 들어오는 원청</h2>
+        <strong>위탁 6곳</strong>
+        <ul><li>대한항공</li><li>SK에너지</li><li>고려대부속안산병원</li><li>고려대학교구로병원</li><li>고려대학교의료원</li><li>신한은행</li></ul>
+      </div>
+
+      <div class="panel card">
+        <h2>SK플래닛에서 나가는 주요 재위탁</h2>
+        <div class="two-cols">
+          <div>
+            <strong>주요 재위탁처 13곳</strong>
+            <ul><li>SK브로드밴드</li><li>AWS</li><li>마이크로소프트</li><li>NHN KCP</li><li>다날</li><li>KG모빌리언스</li><li>다우기술</li><li>SK텔레콤</li><li>티맵모빌리티</li><li>코스콤</li><li>인포뱅크</li><li>네이버클라우드</li><li>SK가스</li></ul>
+          </div>
+          <div>
+            <strong>기타 서비스 파트너 19곳</strong>
+            <p class="note">긴 꼬리 파트너는 네트워크 맵에서 개별 노드 대신 집계한다. 개별 목록은 네트워크 HTML의 집계 노드 툴팁에 포함했다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

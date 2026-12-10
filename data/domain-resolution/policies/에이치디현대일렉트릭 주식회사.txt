@@ -1,0 +1,30 @@
+COMPANY: 에이치디현대일렉트릭 주식회사
+SOURCE URL: https://www.hd-hyundaielectric.com
+
+HTTP Status 500 – Internal Server Error
+
+Type Exception Report
+
+Message java.lang.NullPointerException
+
+Description The server encountered an unexpected condition that prevented it from fulfilling the request.
+
+Exception
+
+org.apache.jasper.JasperException: java.lang.NullPointerException
+	org.apache.jasper.servlet.JspServletWrapper.handleJspException(JspServletWrapper.java:589)
+	org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:499)
+	org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+	org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+	javax.servlet.http.HttpServlet.service(HttpServlet.java:764)
+	org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+
+
+Root Cause
+
+java.lang.NullPointerException
+
+
+Note The full stack trace of the root cause is available in the server logs.
+
+Apache Tomcat/9.0.62.redhat-00005

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>개인정보 생태계 (Node-Edge Network Map)</title>
+  <style>
+    body {
+      font-family: 'Malgun Gothic', sans-serif;
+      background-color: #1a1a1a;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    h1 {
+      text-align: center;
+      font-weight: 300;
+      margin: 15px 0 5px 0;
+    }
+    p {
+      text-align: center;
+      margin-bottom: 15px;
+      color: #aaaaaa;
+    }
+    #mynetwork {
+      flex: 1;
+      width: 100%;
+      min-height: 600px;
+      background-color: #222222;
+      border-top: 1px solid #444;
+    }
+  </style>
+  <script type="text/javascript" src="./vis-network.min.js"></script>
+</head>
+<body>
+
+  <h1>🕸️ 개인정보 생태계 네트워크 맵 (Node-Edge Graph)</h1>
+  <p>드래그하여 노드를 움직이거나 휠로 줌인/줌아웃 할 수 있습니다. 여러 기업이 특정 수탁사에 집중되는 현상을 한눈에 파악할 수 있습니다.</p>
+  <div id="mynetwork"></div>
+
+  <script type="text/javascript">
+    // 1. 노드(Node) 정의
+    var nodes = [
+      // 사용자 노드 (가장 큼)
+      { id: 'User', label: '🧑‍💻 사용자 (User)', color: '#ff4081', font: {color: 'white', size: 24}, shape: 'dot', size: 40 },
+
+      // 기업 노드
+      { id: 'Shinsegae', label: '🏢 신세계푸드', color: '#4caf50', font: {color: 'white'}, shape: 'dot', size: 20 },
+      { id: 'Nature', label: '🏢 더네이쳐홀딩스', color: '#4caf50', font: {color: 'white'}, shape: 'dot', size: 20 },
+      { id: 'Binggrae', label: '🏢 빙그레', color: '#4caf50', font: {color: 'white'}, shape: 'dot', size: 20 },
+      { id: 'Dongseo', label: '🏢 동서', color: '#4caf50', font: {color: 'white'}, shape: 'dot', size: 20 },
+      { id: 'Noru', label: '🏢 노루페인트', color: '#4caf50', font: {color: 'white'}, shape: 'dot', size: 20 },
+
+      // 수탁사 및 제3자 제공 노드 (생태계 인프라)
+      { id: 'ShinsegaeINC', label: '🛠 신세계아이앤씨', color: '#ff9800', font: {color: 'white'}, shape: 'box' },
+      { id: 'GMarket', label: '🛠 지어소프트', color: '#ff9800', font: {color: 'white'}, shape: 'box' },
+      { id: 'KGInicis', label: '💳 KG이니시스', color: '#f44336', font: {color: 'white'}, shape: 'box' },
+      { id: 'CJLogistics', label: '🚚 CJ대한통운', color: '#00bcd4', font: {color: 'white'}, shape: 'box' },
+      { id: 'Gabia', label: '💬 가비아 (알림톡)', color: '#9c27b0', font: {color: 'white'}, shape: 'box' },
+      { id: 'KNIC', label: '🛠 케이엔아이씨', color: '#ff9800', font: {color: 'white'}, shape: 'box' },
+      { id: 'DongseoIT', label: '🛠 동서정보기술', color: '#ff9800', font: {color: 'white'}, shape: 'box' },
+      { id: 'NoruHoldings', label: '🛠 노루홀딩스', color: '#ff9800', font: {color: 'white'}, shape: 'box' },
+      { id: 'Agency', label: '🤝 지역별 대리점', color: '#f44336', font: {color: 'white'}, shape: 'box' }
+    ];
+
+    // 2. 엣지(Edge - 연결선) 정의
+    var edges = [
+      // 사용자 -> 기업 (수집)
+      { from: 'User', to: 'Shinsegae', label: '수집', arrows: 'to', color: {color: '#888', highlight: '#fff'} },
+      { from: 'User', to: 'Nature', label: '수집', arrows: 'to', color: {color: '#888', highlight: '#fff'} },
+      { from: 'User', to: 'Binggrae', label: '수집', arrows: 'to', color: {color: '#888', highlight: '#fff'} },
+      { from: 'User', to: 'Dongseo', label: '수집', arrows: 'to', color: {color: '#888', highlight: '#fff'} },
+      { from: 'User', to: 'Noru', label: '수집', arrows: 'to', color: {color: '#888', highlight: '#fff'} },
+
+      // 기업 -> 제3자/수탁사 (제공 및 위탁)
+      { from: 'Shinsegae', to: 'ShinsegaeINC', label: '위탁(시스템)', arrows: 'to', color: {color: '#ff9800'}, dashes: true },
+      { from: 'Shinsegae', to: 'GMarket', label: '위탁(모바일)', arrows: 'to', color: {color: '#ff9800'}, dashes: true },
+      
+      { from: 'Nature', to: 'KGInicis', label: '제3자(결제)', arrows: 'to', color: {color: '#f44336'} },
+      { from: 'Nature', to: 'CJLogistics', label: '위탁(배송)', arrows: 'to', color: {color: '#00bcd4'}, dashes: true },
+      { from: 'Nature', to: 'Gabia', label: '위탁(알림톡)', arrows: 'to', color: {color: '#9c27b0'}, dashes: true },
+
+      { from: 'Binggrae', to: 'KNIC', label: '위탁(홈페이지)', arrows: 'to', color: {color: '#ff9800'}, dashes: true },
+      { from: 'Dongseo', to: 'DongseoIT', label: '위탁(시스템)', arrows: 'to', color: {color: '#ff9800'}, dashes: true },
+      
+      { from: 'Noru', to: 'Agency', label: '제3자(시공견적)', arrows: 'to', color: {color: '#f44336'} },
+      { from: 'Noru', to: 'NoruHoldings', label: '위탁(인프라)', arrows: 'to', color: {color: '#ff9800'}, dashes: true }
+    ];
+
+    // 3. 네트워크 맵 설정
+    var container = document.getElementById('mynetwork');
+    var data = {
+      nodes: nodes,
+      edges: edges
+    };
+    var options = {
+      nodes: {
+        borderWidth: 2,
+        shadow: true
+      },
+      edges: {
+        width: 2,
+        shadow: true,
+        smooth: {
+          type: 'continuous'
+        },
+        font: {
+          color: '#ffffff',
+          size: 12,
+          strokeWidth: 2,
+          strokeColor: '#222222'
+        }
+      },
+      physics: {
+        forceAtlas2Based: {
+          gravitationalConstant: -120,
+          centralGravity: 0.01,
+          springLength: 300,
+          springConstant: 0.08,
+          avoidOverlap: 1
+        },
+        maxVelocity: 50,
+        solver: 'forceAtlas2Based',
+        timestep: 0.35,
+        stabilization: {
+          enabled: true,
+          iterations: 150,
+          updateInterval: 25
+        }
+      },
+      interaction: {
+        hover: true,
+        tooltipDelay: 200
+      }
+    };
+
+    // 4. 그리기
+    var network = new vis.Network(container, data, options);
+
+  </script>
+</body>
+</html>

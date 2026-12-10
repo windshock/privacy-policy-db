@@ -1,0 +1,63 @@
+[
+  {
+    "company": "구글클라우드",
+    "policy_urls": [
+      "https://cloud.google.com/terms/cloud-privacy-notice",
+      "https://policies.google.com/privacy/additional/korea"
+    ]
+  },
+  {
+    "company": "삼성전자",
+    "policy_urls": [
+      "https://www.samsung.com/sec/info/privacy/"
+    ]
+  },
+  {
+    "company": "SK텔레콤",
+    "policy_urls": [
+      "https://privacy.sktelecom.com"
+    ]
+  },
+  {
+    "company": "이마트",
+    "policy_urls": [
+      "https://www.emart.com"
+    ]
+  },
+  {
+    "company": "현대오토에버",
+    "policy_urls": [
+      "https://www.hyundai-autoever.com/kr/ko/footer/privacy-policy.do"
+    ]
+  },
+  {
+    "company": "토스뱅크",
+    "policy_urls": [
+      "https://www.tossbank.com/policy/privacy"
+    ]
+  },
+  {
+    "company": "당근페이",
+    "policy_urls": [
+      "https://pay.daangn.com/privacy/"
+    ]
+  },
+  {
+    "company": "카카오엔터테인먼트",
+    "policy_urls": [
+      "https://www.kakaoent.com/policy/privacy"
+    ]
+  },
+  {
+    "company": "GS리테일",
+    "policy_urls": [
+      "https://www.gsretail.com/corp/privacy.gs"
+    ]
+  },
+  {
+    "company": "현대캐피탈",
+    "policy_urls": [
+      "https://www.hyundaicapital.com"
+    ]
+  }
+]

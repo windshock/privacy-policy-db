@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-10T00:11:21.019Z",
+  "rows": [
+    {
+      "institution": "행복커넥트",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "SK텔레콤",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "SK가스",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "밀알복지재단",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "플랜코리아",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "세이브더칠드런",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "한림대동탄성심병원",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "크레파스솔루션",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "행복나래",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    },
+    {
+      "institution": "행복ICT",
+      "in_policy_graph": false,
+      "note": "A match identifies a company-level parsed relation only; service and current operation require source review."
+    }
+  ]
+}

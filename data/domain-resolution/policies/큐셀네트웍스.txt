@@ -1,0 +1,3879 @@
+Title: Live Content
+
+Description: Fetched live
+
+Source: https://www.qcells.com/kr/footer/privacy-policy
+
+---
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<script type="text/javascript">
+		var contextPath= "/kr";
+	</script>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+	<meta property="og:site_name" content="Qcells - KR" />
+	<title>개인정보 처리방침 - Qcells Korea</title>
+
+    <link rel="shortcut icon" href="/kr/static/images/favicon.ico">
+
+	<link rel="stylesheet" type="text/css" href="/kr/static/css/qcell.css?data=250912" />
+
+
+	
+	<link rel="canonical" href="https://www.qcells.com/kr/footer/privacy-policy">
+
+    <script type="text/javascript" src="/kr/static/js/lib/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="/kr/static/js/lib/jquery.tmpl.min.js"></script>
+    <script type="text/javascript" src="/kr/static/js/lib/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/kr/static/js/lib/jquery.cookie.js"></script>
+    <script type="text/javascript" src="/kr/static/js/lib/jquery.fileDownload.js"></script>
+	<script type="text/javascript" src="/kr/static/js/lib/TweenMax.min.js"></script>
+	<script type="text/javascript" src="/kr/static/js/lib/swiper.min.js"></script>
+	<script type="text/javascript" src="/kr/static/js/lib/three.min.js"></script>
+	<script type="text/javascript" src="/kr/static/js/lib/moment.min.js"></script>
+	<script type="text/javascript" src="/kr/static/js/lib/lodash.min.js"></script>
+	<script type="text/javascript" src="/kr/static/js/util.js"></script>
+	<script type="text/javascript" src="/kr/static/js/k.swipeList.js"></script>
+	<script type="text/javascript" src="/kr/static/js/k.loading.js"></script>
+	<script type="text/javascript" src="/kr/static/js/k.main.js"></script>
+	<script type="text/javascript" src="/kr/static/js/k.parallax.js"></script>
+	
+	<script type="text/javascript" src="/kr/static/js/common.js"></script>
+	<script type="text/javascript" src="/kr/static/js/ajax.js"></script>
+	
+    
+    <meta name="Title" content="개인정보 처리방침 - Qcells Korea" />
+    <meta name="description" content="한화큐셀 웹사이트 개인정보 처리방침입니다." />
+    <meta name="keywords" content="개인정보 처리방침" />
+    <meta property="og:title" content="개인정보 처리방침 - Qcells Korea" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="한화큐셀 웹사이트 개인정보 처리방침입니다." />
+    <meta property="og:url" content="http://www.qcells.com/kr/footer/privacy-policy" />
+    <meta property="og:image" content="https://d2lxc86pbcl2vg.cloudfront.net/prod/menu/contents/20231220135257b89c597f-a60e-4368-8eab-c39456fd734a.jpg" />
+    <meta property="og:image:alt" content="" />
+    <script type="text/javascript">
+      $(function () {
+        window.TermsOfUse = (function ($) {
+          var init = function () {
+              $(".k-header").addClass("type-black");
+              _bindEvent();
+              termofuse();
+            },
+            _bindEvent = function () {
+              $(".k-body").on("click", ".back_privacy_btn_1", function () {
+                $(window).scrollTop(0);
+                $(".privacy_wrap").css("display", "none");
+                $(".back_privacy_wrap_1").css("display", "block");
+              });
+              $(".k-body").on("click", ".back_privacy_btn_2", function () {
+                $(window).scrollTop(0);
+                $(".privacy_wrap").css("display", "none");
+                $(".back_privacy_wrap_2").css("display", "block");
+              });
+              $(".k-body").on("click", ".back_privacy_btn_3", function () {
+                $(window).scrollTop(0);
+                $(".privacy_wrap").css("display", "none");
+                $(".back_privacy_wrap_3").css("display", "block");
+              });
+              $(".k-body").on("click", ".new_privacy_btn", function () {
+                $(window).scrollTop(0);
+                $(".privacy_wrap").css("display", "none");
+                $(".new_privacy_wrap").css("display", "block");
+              });
+            },
+            termofuse = function () {
+              Ajax.ajax(
+                contextPath + "/footer/getPrivacyPolicy",
+                {},
+                function (data) {
+                  $.tmpl(bdyTmpl, data).appendTo(".k-body");
+                  $(".new_privacy_wrap .privacy-01 .k-title .k-date").html(
+                    "개정일: " +
+                      util.dateFormat(data.efctvStrtYmd, "MMMM") +
+                      " " +
+                      util.dateFormat(data.efctvStrtYmd, "DD") +
+                      ", " +
+                      util.dateFormat(data.efctvStrtYmd, "YYYY")
+                  );
+                }
+              );
+            };
+          init();
+        })(jQuery);
+      });
+    </script>
+    <style type="text/css">
+      .privacy_btn_wrap {
+        width: 100%;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 0 86px;
+      }
+      .privacy_btn_wrap .privacy_btn {
+        display: block;
+        width: 100%;
+        text-align: left;
+        text-decoration: underline;
+      }
+      @media screen and (min-width: 1440px) {
+        .privacy_btn_wrap .privacy_btn {
+          padding: 0 50px;
+        }
+      }
+    </style>
+   
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-SRWET7Y40V"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'G-SRWET7Y40V');
+	</script>
+  <!-- Naver Search Advisor -->
+  <script type="application/ld+json">
+    {
+     "@context": "http://schema.org",
+     "@type": "Organization",
+     "name": "한화큐셀",
+     "url": "https://qcells.com",
+     "sameAs": [
+        "https://www.instagram.com/qcells",
+        "https://www.facebook.com/Qcells.Worldwide",
+        "https://www.youtube.com/@qcells.worldwide"
+     ]
+    }
+  </script>
+</head>
+<body>
+	<div id="root"></div>
+	<div class="root">
+		<div class="header-banner" style="display: none;">
+		</div>
+	
+		
+
+
+
+<header id="header">
+<div class="k-header">
+    <div class="k-dim" onclick="closeGnb()"></div>
+    <div class="header-inner">
+        <div class="cm-inner k-utils-wrap2">
+            <div class="k-center">
+                <div
+                    class=" k-flex-justify-end">
+                    <!--  -->
+                    <div class="k-utils">
+                        <div class="k-inner k-flex">
+						                <!-- <div class="depth1 st2 under">
+                                <a href="https://www.teamhanwhaqcells.com/" class="k-text" target="_blank">
+                                    Qcells Golf Team
+                                </a>
+                            </div> -->
+                        
+
+                            <!-- <div class="depth1 st3 under">
+                                <a href="https://qcells.recruiter.co.kr/appsite/company/index " target="_blank" class="k-text">
+                                    채용
+                                </a>
+                            </div> -->
+
+                            <div class="depth1 st3 under">
+                              <a href="https://www.hanwhasolutions.com/ko/sustainability/report/" class="k-text" target="_blank">
+                                  한화솔루션 윤리경영 제보하기
+                              </a>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!--  -->
+                </div>
+            </div>
+        </div>
+
+        <div class="cm-inner k-header-cont">
+            <div class="k-center">
+                <div
+                    class="header-row k-flex-between k-flex-center">
+                    <!--  -->
+                    <div class="k-logo">
+                        <a href="/kr/" title="Q CELLS">
+							
+							<div>
+								<div class="up">
+									<!-- <svg xmlns="http://www.w3.org/2000/svg" width="80" height="19" fill="none"
+										viewbox="0 0 80 19">
+										<path fill="#00c6c1"
+											d="M13.326 3.612c2.581 0 4.627 2.862 4.627 5.419 0 .82-.209 1.689-.604 2.486L14.86 9.031H12.42v2.51l2.511 2.533c-.488.235-1.046.375-1.604.375H8.58C6 14.473 3.953 11.588 3.953 9.031s2.024-5.419 4.628-5.419h4.745zm8.976 12.808l-2-1.994c1-1.454 1.628-3.284 1.628-5.395C21.93 3.565 17.814 0 13.535 0h-5.14C4.116 0 0 3.565 0 9.03c0 5.466 4.116 9.032 8.395 9.032h5.163c1.465 0 2.907-.422 4.186-1.197l2.116 2.112h2.466V16.42h-.024z" />
+										<path fill="#fff"
+											d="M25.651 8.773c0 5.301 4 8.773 8.14 8.773h2.86v-3.519h-2.674c-2.512 0-4.488-2.791-4.488-5.254 0-2.487 1.976-5.254 4.488-5.254h2.674V0h-2.86c-4.14 0-8.14 3.448-8.14 8.773zM37.465 8.773c0 4.316 2.558 8.773 8.488 8.773h1.907v-3.519h-2.21c-2.79 0-4.115-1.947-4.418-3.636h6.628v-3.26h-6.628c.303-1.689 1.628-3.636 4.419-3.636h2.21V0h-1.908c-5.93 0-8.488 4.457-8.488 8.773zM53.604 11.775V0h-3.65v12.268c0 3.847 1.883 5.254 4.627 5.254h3.628v-3.518h-2.744c-1.21.023-1.86-.634-1.86-2.229zM63.303 11.775V0H59.65v12.268c0 3.847 1.884 5.254 4.628 5.254h3.628v-3.518h-2.744c-1.21.023-1.86-.634-1.86-2.229zM72.744 4.832c0-.727.396-1.337 1.28-1.337h4.93V0h-5.768c-1.953 0-4.279 1.642-4.279 4.902 0 4.41 7.256 6.005 7.256 7.859 0 .75-.488 1.243-1.14 1.243h-5.279v3.518h5.373c3.79 0 4.883-2.697 4.883-5.137 0-3.66-7.256-5.794-7.256-7.553z" />
+									</svg> -->
+	
+									<svg xmlns="http://www.w3.org/2000/svg" width="77" height="21" viewBox="0 0 77 21" fill="none">
+										<style type="text/css">
+											.st0{fill:url(#SVGID_1_);}
+										</style>
+										<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="76.1376" y1="10.067" x2="7.970528e-02" y2="9.0251">
+											<stop offset="8.192332e-02" style="stop-color:#0228A0"/>
+											<stop offset="0.4299" style="stop-color:#0095D6"/>
+											<stop offset="0.6106" style="stop-color:#00C6C1"/>
+											<stop offset="1" style="stop-color:#A1E2B7"/>
+										</linearGradient>
+										<path  class="st0"
+											d="M15.6,10.6c0-4.2-3.3-7.4-7.6-7.4c-2,0-3.7,0.6-5.1,1.8c-1.7,1.5-2.7,3.6-2.7,5.8c0,4.1,3.5,7.5,7.7,7.5  c1.3,0,2.2-0.2,3.4-0.7l1.3,1.5l2.5-2.1l-1.2-1.4C15,14.2,15.6,12.4,15.6,10.6 M11.5,12.8l-1.7-2l-2.6,2l1.7,2  c-0.3,0.1-0.5,0.1-1,0.1c-2.3,0-4.1-1.8-4.1-4.2c0-2.4,1.8-4.3,4.1-4.3c2.3,0,4.1,1.9,4.1,4.2C12,11.3,11.8,12.1,11.5,12.8 M46.6,0  h3.8v17.7h-3.8V0z M53.1,0h3.8v17.7h-3.8V0z M65.5,9.3c3.1,1,4.3,2.2,4.3,4.4c0,2.7-2.1,4.5-5.4,4.5c-3.3,0-5.3-1.7-5.4-4.5h3.6  c0.2,1.2,0.7,1.7,1.8,1.7c0.9,0,1.5-0.5,1.5-1.3c0-0.8-0.5-1.2-2.6-1.9c-3-0.9-4.3-2.2-4.3-4.4c0-2.6,2.1-4.4,5.3-4.4  c3.2,0,5.1,1.7,5.2,4.5H66V7.7c0-0.8-0.7-1.4-1.8-1.4c-0.9,0-1.5,0.5-1.5,1.3c0,0.4,0.1,0.7,0.4,0.9C63.6,8.7,63.6,8.7,65.5,9.3   M44.7,11c0-4.5-3-7.6-7.4-7.6C33,3.4,30,6.4,30,10.8c0,4.3,3.1,7.4,7.6,7.4c2.9,0,5.4-1.5,6.7-4.2l-3.5-1c-0.6,1.1-1.8,1.8-3.2,1.8  c-1.9,0-3.8-1.2-3.8-3.1h10.9L44.7,11z M33.9,8.9c0.1-1.2,1.5-2.2,3.6-2.2c2.2,0,3.4,1.1,3.6,2.2H33.9z M24.5,14.9  c1,0,1.9-0.3,2.9-1.2l2.1,2.5c-1.6,1.4-3.3,2.1-5.4,2.1c-4.3,0-7.4-3.1-7.4-7.4c0-4.4,3.1-7.5,7.4-7.5c1.9,0,3.6,0.6,5.2,2L27.2,8  c-0.8-0.8-1.7-1.2-2.9-1.2c-2.1,0-3.7,1.7-3.7,4C20.6,13.2,22.2,14.9,24.5,14.9"/>
+									</svg>
+	
+								</div>
+								<div class="down">
+									<!-- <svg xmlns="http://www.w3.org/2000/svg" width="80" height="19" fill="none"
+										viewbox="0 0 80 19">
+										<path fill="#00c6c1"
+											d="M13.326 3.612c2.581 0 4.627 2.862 4.627 5.419 0 .82-.209 1.689-.604 2.486L14.86 9.031H12.42v2.51l2.511 2.533c-.488.235-1.046.375-1.604.375H8.58C6 14.473 3.953 11.588 3.953 9.031s2.024-5.419 4.628-5.419h4.745zm8.976 12.808l-2-1.994c1-1.454 1.628-3.284 1.628-5.395C21.93 3.565 17.814 0 13.535 0h-5.14C4.116 0 0 3.565 0 9.03c0 5.466 4.116 9.032 8.395 9.032h5.163c1.465 0 2.907-.422 4.186-1.197l2.116 2.112h2.466V16.42h-.024z" />
+										<path fill="#000"
+											d="M25.651 8.773c0 5.301 4 8.773 8.14 8.773h2.86v-3.519h-2.674c-2.512 0-4.488-2.791-4.488-5.254 0-2.487 1.976-5.254 4.488-5.254h2.674V0h-2.86c-4.14 0-8.14 3.448-8.14 8.773zM37.465 8.773c0 4.316 2.558 8.773 8.488 8.773h1.907v-3.519h-2.21c-2.79 0-4.115-1.947-4.418-3.636h6.628v-3.26h-6.628c.303-1.689 1.628-3.636 4.419-3.636h2.21V0h-1.908c-5.93 0-8.488 4.457-8.488 8.773zM53.604 11.775V0h-3.65v12.268c0 3.847 1.883 5.254 4.627 5.254h3.628v-3.518h-2.744c-1.21.023-1.86-.634-1.86-2.229zM63.303 11.775V0H59.65v12.268c0 3.847 1.884 5.254 4.628 5.254h3.628v-3.518h-2.744c-1.21.023-1.86-.634-1.86-2.229zM72.744 4.832c0-.727.396-1.337 1.28-1.337h4.93V0h-5.768c-1.953 0-4.279 1.642-4.279 4.902 0 4.41 7.256 6.005 7.256 7.859 0 .75-.488 1.243-1.14 1.243h-5.279v3.518h5.373c3.79 0 4.883-2.697 4.883-5.137 0-3.66-7.256-5.794-7.256-7.553z" />
+									</svg> -->
+									<svg xmlns="http://www.w3.org/2000/svg" width="77" height="21" viewBox="0 0 77 21" fill="none">
+										<style type="text/css">
+											.st1{fill:url(#SVGID_2_);}
+										</style>
+										<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="76.1376" y1="10.067" x2="7.970528e-02" y2="9.0251">
+											<stop offset="8.192332e-02" style="stop-color:#0228A0"/>
+											<stop offset="0.4299" style="stop-color:#0095D6"/>
+											<stop offset="0.6106" style="stop-color:#00C6C1"/>
+											<stop offset="1" style="stop-color:#A1E2B7"/>
+										</linearGradient>
+										<path class="st1" 
+											d="M15.6,10.6c0-4.2-3.3-7.4-7.6-7.4c-2,0-3.7,0.6-5.1,1.8c-1.7,1.5-2.7,3.6-2.7,5.8c0,4.1,3.5,7.5,7.7,7.5  c1.3,0,2.2-0.2,3.4-0.7l1.3,1.5l2.5-2.1l-1.2-1.4C15,14.2,15.6,12.4,15.6,10.6 M11.5,12.8l-1.7-2l-2.6,2l1.7,2  c-0.3,0.1-0.5,0.1-1,0.1c-2.3,0-4.1-1.8-4.1-4.2c0-2.4,1.8-4.3,4.1-4.3c2.3,0,4.1,1.9,4.1,4.2C12,11.3,11.8,12.1,11.5,12.8 M46.6,0  h3.8v17.7h-3.8V0z M53.1,0h3.8v17.7h-3.8V0z M65.5,9.3c3.1,1,4.3,2.2,4.3,4.4c0,2.7-2.1,4.5-5.4,4.5c-3.3,0-5.3-1.7-5.4-4.5h3.6  c0.2,1.2,0.7,1.7,1.8,1.7c0.9,0,1.5-0.5,1.5-1.3c0-0.8-0.5-1.2-2.6-1.9c-3-0.9-4.3-2.2-4.3-4.4c0-2.6,2.1-4.4,5.3-4.4  c3.2,0,5.1,1.7,5.2,4.5H66V7.7c0-0.8-0.7-1.4-1.8-1.4c-0.9,0-1.5,0.5-1.5,1.3c0,0.4,0.1,0.7,0.4,0.9C63.6,8.7,63.6,8.7,65.5,9.3   M44.7,11c0-4.5-3-7.6-7.4-7.6C33,3.4,30,6.4,30,10.8c0,4.3,3.1,7.4,7.6,7.4c2.9,0,5.4-1.5,6.7-4.2l-3.5-1c-0.6,1.1-1.8,1.8-3.2,1.8  c-1.9,0-3.8-1.2-3.8-3.1h10.9L44.7,11z M33.9,8.9c0.1-1.2,1.5-2.2,3.6-2.2c2.2,0,3.4,1.1,3.6,2.2H33.9z M24.5,14.9  c1,0,1.9-0.3,2.9-1.2l2.1,2.5c-1.6,1.4-3.3,2.1-5.4,2.1c-4.3,0-7.4-3.1-7.4-7.4c0-4.4,3.1-7.5,7.4-7.5c1.9,0,3.6,0.6,5.2,2L27.2,8  c-0.8-0.8-1.7-1.2-2.9-1.2c-2.1,0-3.7,1.7-3.7,4C20.6,13.2,22.2,14.9,24.5,14.9"/>
+									</svg>
+								</div>
+							
+							</div>
+                        </a>
+                    </div>
+
+                    <!--  -->
+                    <div class="k-gnb-wrap k-flex-auto k-flex-justify-center">
+                        <div class="k-gnb">
+                            <div class="k-inner k-flex">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="k-utils-wrap">
+                        <div class="k-flex-center">
+                      
+                            <div class="st2">
+	                            <button class="" title="Qcells Worldwide">
+	                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewbox="0 0 48 48">
+	                                    <path fill="#fff" fill-rule="evenodd" d="M24 15.356c-4.774 0-8.644 3.87-8.644 8.644s3.87 8.644 8.644 8.644 8.644-3.87 8.644-8.644-3.87-8.644-8.644-8.644zM14 24c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10-10-4.477-10-10z" clip-rule="evenodd"/>
+	                                    <path fill="#fff" fill-rule="evenodd" d="M33 22H15v-1h18v1zM33 27H15v-1h18v1z" clip-rule="evenodd"/>
+	                                    <path fill="#fff" fill-rule="evenodd" d="M21.747 14l.622.28.622.28-.002.003-.006.016-.028.071c-.024.064-.061.163-.107.293-.093.26-.222.646-.367 1.144-.289.996-.637 2.433-.87 4.184-.464 3.504-.462 8.241 1.389 13.216L21.738 34c-1.957-5.26-1.954-10.255-1.467-13.924.243-1.836.609-3.346.915-4.4.153-.527.291-.941.392-1.226.05-.142.092-.252.121-.328l.035-.088.01-.024.002-.007.001-.003zM25.01 14.56l.62-.28.623-.28v.003l.004.007.01.024.034.088c.029.076.07.186.12.328.102.285.24.699.393 1.226.306 1.054.672 2.564.915 4.4.487 3.67.49 8.664-1.467 13.924L25 33.487c1.85-4.975 1.853-9.712 1.388-13.216-.232-1.75-.58-3.188-.87-4.184-.144-.498-.273-.884-.366-1.144-.046-.13-.083-.229-.107-.293l-.028-.071-.006-.016-.002-.003zm0 0z" clip-rule="evenodd"/>
+	                                </svg>
+	                            </button>
+	                        </div>
+	                        <div class="st3">
+	                            <button title="Search">
+	                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewbox="0 0 48 48">
+	                                    <path fill="#fff" d="M33.234 33.236c-.423.423-.977.552-1.24.289l-6.033-6.033c-.264-.264-.135-.818.288-1.241.424-.424.978-.553 1.242-.29l6.032 6.033c.264.264.135.818-.289 1.242z"/>
+	                                    <path fill="#fff" fill-rule="evenodd" d="M21 15.286c-3.156 0-5.714 2.558-5.714 5.714 0 3.156 2.558 5.714 5.714 5.714 3.156 0 5.714-2.558 5.714-5.714 0-3.156-2.558-5.714-5.714-5.714zM13 21c0-4.418 3.582-8 8-8s8 3.582 8 8-3.582 8-8 8-8-3.582-8-8z" clip-rule="evenodd"/>
+	                                </svg>
+	
+	                            </button>
+	                        </div>
+	                        <div class="st4" >
+	                            <button onclick="allMenu();">
+	                                <span class="st1"></span>
+	                                <span class="st2"></span>
+	                                <span class="st3"></span>
+	                            </button>
+	                        </div>
+	
+	
+	                        <div class="close-gnb">
+	                            <button>
+	                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="none" viewbox="0 0 48 48">
+	                                    <path fill="#fff" fill-rule="evenodd" d="M16.22 15.223c.43-.43 1.127-.43 1.556 0l14 14c.43.43.43 1.126 0 1.555-.43.43-1.126.43-1.555 0l-14-14c-.43-.43-.43-1.126 0-1.555z" clip-rule="evenodd"/>
+	                                    <path fill="#fff" fill-rule="evenodd" d="M16.22 30.777c-.429-.43-.429-1.126 0-1.555l14-14c.43-.43 1.127-.43 1.556 0 .43.43.43 1.126 0 1.555l-14 14c-.43.43-1.126.43-1.555 0z" clip-rule="evenodd"/>
+	                                </svg>
+	                            </button>
+	                        </div>
+                        </div>
+                    </div>
+                    
+                    <div class="choose-country">
+	                    <div class="k-inner">
+	                        <div class="k-head">
+	                            <div class="k-text font30 weight700 k-title k-white">국가를 선택해 주세요</div>
+	                        </div>
+	                        <div class="k-list">
+	                            <div class="list-inner">
+	                            </div>
+	                        </div>
+	                    </div>
+	                </div>
+	                
+	                
+                    <div class="header-search">
+	                    <div class="k-inner">
+	                        <div class="k-head">
+	                            <div class="Search k-round">
+	                                <div
+	                                    class="k-inner">
+	                                    <!--  -->
+	                                    <div class="k-display height-60">
+	                                        <div class="k-left">
+	                                            <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+	                                                <path d="M33.234 33.236c-.423.423-.977.552-1.24.289l-6.033-6.033c-.264-.264-.135-.818.288-1.241.424-.424.978-.553 1.242-.29l6.032 6.033c.264.264.135.818-.289 1.242z" fill="#ffffff"/>
+	                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M21 15.286a5.714 5.714 0 1 0 0 11.428 5.714 5.714 0 0 0 0-11.428zM13 21a8 8 0 1 1 16 0 8 8 0 0 1-16 0z" fill="#ffffff"/>
+	                                            </svg>
+	
+	                                        </div>
+	                                        <div class="k-center">
+	                                            <div class="input-wrap">
+	                                                <input type="text" class="k-white" name="topSearchword" placeholder="검색어를 입력해주세요" />
+	                                            </div>
+	                                        </div>
+	                                        <div class="k-right k-flex-center">
+	                                            <div class="k-btn">
+	                                                <button>
+	                                                    <svg width="8" height="8" fill="none" xmlns="http://www.w3.org/2000/svg">
+	                                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M.435.434a.8.8 0 0 1 1.13 0l6 6a.8.8 0 1 1-1.13 1.13l-6-6a.8.8 0 0 1 0-1.13z" fill="#fff"/>
+	                                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M.435 7.565a.8.8 0 0 1 0-1.132l6-6a.8.8 0 0 1 1.13 1.132l-6 6a.8.8 0 0 1-1.13 0z" fill="#fff"/>
+	                                                    </svg>
+	                                                </button>
+	                                            </div>
+	                                        </div>
+	                                    </div>
+	
+	                                    <div class="k-list">
+	                                        <div class="list-inner top-auto-search"></div>
+	                                    </div>
+	                                    <!--  -->
+	                                </div>
+	                            </div>
+	                        </div>
+	
+	                        <div class="k-list">
+	                            <div class="list-inner">
+	                                <div class="k-item recommend">
+	                                    <div class="k-text font16 k-white k-title">추천검색어</div>
+	                                </div>
+	                            </div>
+	                        </div>
+	                      
+	                    </div>
+	                </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+/**************************************************************
+ * gnb
+ ***************************************************************/
+$(function (){
+	$(".k-gnb").on("mouseenter", ".depth1 > a", function (){
+		$(".depth1").removeClass("hover");
+    $(".k-header").addClass("hover");
+    $(this).parent().addClass("hover");
+    $("html").addClass("fixed-header");
+  });
+
+	$(".k-gnb").on("click", ".depth1 .gnb-desc", function (){
+    if (window.innerWidth > 1440) return;
+    var tg = $(this).parent();
+    if (tg.hasClass("hover")) {
+        $(".depth1").removeClass("hover");
+      } else {
+        $(".depth1").removeClass("hover");
+        $(".k-header").addClass("hover");
+        $(this).parent().addClass("hover");
+        $("html").addClass("fixed-header");
+    }
+  });
+
+
+
+    $(".close-gnb").click(function (){
+    	$(".depth1").removeClass("hover");
+        $(".k-header").removeClass("hover k-country k-search");
+        $("html").removeClass("fixed-layer fixed-header");
+
+        var scrollTop = Number($("body").attr("data-scrollTop"))
+        if(AgentDetect.isMobile())$("html, body").animate({"scrollTop":scrollTop}, 0);
+    }); 
+
+    $(".k-utils-wrap div.st2").click(function (){
+    	$(".k-header").removeClass("hover k-country k-search");
+        $(".depth1").removeClass("hover");
+        $(".k-header").addClass("hover");
+        $(".k-header").addClass("k-country");
+        $("html").addClass("fixed-header");
+    });
+
+    $(".k-utils-wrap div.st3").click(function (){
+    	$(".k-header").removeClass("hover k-country k-search");
+        $(".depth1").removeClass("hover");
+        $(".k-header").addClass("hover");
+        $(".k-header").addClass("k-search");
+        $("html").addClass("fixed-header");
+    });
+
+    $(".k-header").mouseenter(function (e){
+        _kglobal.stopWheel = true;
+    }).mouseleave(function (){
+    	if( !$(".overview").hasClass("movie-end") ) return;
+        _kglobal.stopWheel = false;
+    });
+    
+    // 2021-12-06
+    $(".k-gnb").on("click", ".depth1 > .sub", function (){
+    	closeGnb();
+    });
+    
+    // 2021-12-06
+    $(".k-gnb").on("click", ".depth1 a", function (e){
+        e.stopPropagation();
+    });
+    // 2021-12-08
+    $(".k-header").mouseleave(function (){
+        closeGnb();
+    });
+})
+
+function allMenu(e) {
+    var scrollTop = $(window).scrollTop();
+    $(".depth1").removeClass("hover");
+    $(".k-header").addClass("hover");
+    $("html").addClass("fixed-header");
+    if (window.innerWidth <= 1440) {
+        $(".k-gnb-wrap").height(window.innerHeight - 138 - 10);
+    }
+    if (window.innerWidth <= 768) {
+        $(".k-gnb-wrap").height(window.innerHeight - 115 - 10);
+    }
+    $("body").attr({"data-scrollTop":scrollTop});
+    window.Common.addClassMenu();
+    return false;
+}
+
+//2021-12-06
+function closeGnb(e) {
+    if (window.innerWidth > 1440) {
+        $(".depth1").removeClass("hover");
+        $(".k-header").removeClass("hover k-country k-search");
+        $("html").removeClass("fixed-layer fixed-header");
+    }
+}
+</script>
+
+<script type="text/x-jquery-tmpl" id="gnbTmpl">
+<div class="depth1">
+	<a href="javascript:;" class="k-text font14">${menuNm}</a>
+	<div class="gnb-desc">
+       <div class="k-text font24 weight600 k-white k-name">${menuNm}</div>
+       <div class="k-text font16 k-white k-desc">${menuDesc}</div>
+	</div>
+	<div class="sub">
+		{{each(index, menuDepth2) menuDepth2List}}
+		<div class="depth2">
+			{{if menuDepth2.menuDepth3List.length == 1}}
+			<a href="/kr${menuDepth2.menuDepth3List[0].menuUrl}" >${menuDepth2.menuNm}</a>
+			{{else}}
+			<div class="k-text">${menuDepth2.menuNm}</div>
+			{{/if}}
+			
+		</div>
+		{{/each}}
+	</div>
+</div>
+</script>
+
+<script type="text/x-jquery-tmpl" id="countryTmpl">
+<div class="k-item">
+	{{if _.eq(cntyId, "COU0000004") }}
+	<div class="item-inner">
+	{{else}}
+    <a href="${linkUrl}" class="item-inner" target="_blank">
+	{{/if}}
+        <div class="k-left">
+            <div class="k-img"><img src="${flagImgFilePath}" alt=""></div>
+        </div>
+        <div class="k-right">
+            <div class="k-text font16 k-white">${cntyNm}</div>
+        </div>
+	{{if _.eq(cntyId, "COU0000004") }}
+	</div>
+	{{else}}
+    </a>
+	{{/if}}
+</div>
+</script>
+
+<script type="text/x-jquery-tmpl" id="recommendTmpl">
+{{each(idx, tt) schwds}}
+<div class="k-item">
+	<a href="/kr/search/search?keyword=${_.trim(tt)}" class="k-text font20 k-white">${_.trim(tt)}</a>
+</div>
+{{/each}}
+</script>
+
+<script type="text/x-jquery-tmpl" id="autoTmpl">
+<div class="list-item">
+    <a href="/kr/search/search?keyword=${keyword}" class="k-text font14 k-ellipsis">
+        {{html keywordHtml}}
+    </a>
+</div>
+</script>
+</header>
+		<div class="k-progress">
+			<div class="k-bar"></div>
+		</div>
+		<input type="text" name="copyArea" id="copyArea" style="position: absolute;top:0;left:0;width: 1px;height: 1px;margin: 0;padding: 0;border: 0"/>
+		
+    <div class="k-body">
+      <!--<div class="k-section glsl-section">
+		<div rate="-100" limit="-1" class="glsl" delay="4" id="glslCanvas"></div>
+	</div>-->
+
+      <div class="privacy_wrap new_privacy_wrap">
+        <!--  -->
+        <div class="k-section privacy-01 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-title">
+              <h2 class="k-text font40 weight700">개인정보 처리방침</h2>
+              <!-- <div class="k-text k-txt font16 k-grey-light">Q cells 온라인 개인정보 처리방침</div> -->
+              <div class="k-text k-date font18 weight600">
+                개정일: 2025년 4월 2일
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--  -->
+        <div class="k-section privacy-02 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-editor">
+              <div class="k-editor-inner" style="max-width: 1000px">
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제1조 개인정보의 처리 목적</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      '<span class="font-hanwha">한화솔루션</span>㈜ (이하
+                      ‘회사’)'은 「개인정보보호법」 제30조에 따라 정보주체의
+                      개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게
+                      처리할 수 있도록 하기 위하여 다음과 같이 개인정보
+                      처리방침을 수립·공개 합니다. ‘회사’는 개인정보처리방침을
+                      개정하는 경우 웹사이트 공지사항(또는 개별공지)을 통하여
+                      공지할 것이며, 본 방침은 2025년 4월 2일부터 시행됩니다.
+                    </li>
+                    <li>
+                      제1조 개인정보의 처리 목적<br />
+                      제2조 처리하는 개인정보의 항목, 목적 및 수집방법 <br />
+                      제3조 개인정보의 보유 기간<br />
+                      제4조 개인정보의 파기에 관한 사항<br />
+                      제5조 개인정보의 제3자 제공<br />
+                      제6조 개인정보처리의 위탁에 관한 사항<br />
+                      제7조 정보주체와 법정대리인의 권리·의무 및 행사방법<br />
+                      제8조 개인정보의 처리에 대한 동의 철회<br />
+                      제9조 개인정보의 안전성 확보조치에 관한 사항<br />
+                      제10조 개인정보 자동 수집 장치의 설치·운영 및 거부에 관한
+                      사항<br />
+                      제11조 개인정보 처리방침의 변경에 관한 사항<br />
+                      제12조 개인정보 보호책임자에 관한 사항<br />
+                      제13조 정보주체의 권익침해에 대한 구제방법<br />
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제1조 개인정보의 처리 목적</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      ‘회사’는 다음의 목적을 위하여 개인정보를 처리합니다.
+                      처리하고 있는 개인정보는 본 방침에 기재된 목적 이외의
+                      용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는
+                      「개인정보보호법」 제18조에 따라 별도의 동의를 받는 등
+                      필요한 조치를 이행할 예정입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제2조 처리하는 개인정보의 항목, 목적 및 수집방법</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 다음의 개인정보 항목을 처리하고 있습니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>구분</th>
+                            <th>수집방법</th>
+                            <th>처리하는 개인정보 항목</th>
+                            <th>개인정보 처리 목적</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>
+                              문의하기 서비스<br />
+                              (태양광 모듈, 인버터, RE100, A/S관련, 기타)<br />
+                              (신청자에 한함)
+                            </td>
+                            <td>온라인</td>
+                            <td>이메일, 전화번호</td>
+                            <td>
+                              - 고객 문의 사항 처리 및 응대<br />
+                              - 회사 제품 및 서비스 정보제공
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>뉴스레터 구독 서비스 <br />(신청자에 한함)</td>
+                            <td>온라인</td>
+                            <td>성명, 소속회사, 전자우편, 전화번호</td>
+                            <td>
+                              - 뉴스레터 구독 서비스 제공, 이벤트 경품 발송
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제3조 개인정보의 보유 기간</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. 정보주체의 개인정보는 다음 내용에 따라 보유/파기
+                      됩니다.
+                      <ul>
+                        <li class="font16">
+                          가. 보유항목 : 개인정보 수집 시 수집한 항목
+                        </li>
+                        <li class="font16">
+                          나. 보유기간 :
+                          <ul>
+                            <li>1) 문의하기 서비스 : 3년</li>
+                            <li>2) 뉴스레터 구독 서비스 : 3년</li>
+                          </ul>
+                        </li>
+                        <li class="font16">
+                          다. 기간 경과 시 : 지체 없이 파기
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      2. 위 보유기간에도 불구하고 계속 보유하여야 할 필요가 있을
+                      경우 ‘회사’는 정보주체의 동의를 받겠습니다. 다만, ‘회사’는
+                      관계법령의 규정에 의하여 보존할 필요가 있는 경우는 해당
+                      법령에서 정한 바에 의하여 개인정보를 보관할 수 있습니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>보유 항목</th>
+                            <th>보유 기간</th>
+                            <th>법적 근거</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>계약 또는 청약철회 등에 관한 기록</td>
+                            <td>5년</td>
+                            <td rowspan="4">
+                              전자상거래 등에서의 소비자보호에 관한 법률
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>대금결제 및 재화 등의 공급에 관한 기록</td>
+                            <td>5년</td>
+                          </tr>
+                          <tr>
+                            <td>소비자의 불만 또는 분쟁처리에 관한 기록</td>
+                            <td>3년</td>
+                          </tr>
+                          <tr>
+                            <td>표시/광고에 관한 기록</td>
+                            <td>6개월</td>
+                          </tr>
+                          <tr>
+                            <td>신용정보의 수집/처리 및 이용 등에 관한 기록</td>
+                            <td>3년</td>
+                            <td>신용정보의 이용 및 보호에 관한 법률</td>
+                          </tr>
+                          <tr>
+                            <td>
+                              상업장부와 영업에 관한 중요서류/전표 또는 이와
+                              유사한 서류
+                            </td>
+                            <td>10년/5년</td>
+                            <td>상법</td>
+                          </tr>
+                          <tr>
+                            <td>
+                              이용자의 인터넷 등 로그 기록/이용자의 접속지
+                              추적자료
+                            </td>
+                            <td>3개월</td>
+                            <td rowspan="2">통신비밀보호법</td>
+                          </tr>
+                          <tr>
+                            <td>그 외의 통신사실 확인 자료</td>
+                            <td>12개월</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제4조 개인정보의 파기에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 수집한 개인정보의 처리목적이 달성되거나 그
+                      보유기간이 종료되는 경우 정보주체의 동의, 이용약관, 관련
+                      법령에 따라 보관이 필요한 경우를 제외하고 해당 정보를 지체
+                      없이 파기합니다. 단, 관련 법령에 따라 보존할 필요가 있는
+                      경우 회사는 해당 정보를 별도의 데이터베이스(DB)로 옮기거나
+                      다른 장소에 보관합니다.
+                    </li>
+                    <li class="">
+                      2. 전자적 파일형태로 저장된 개인정보는 기록을 재생할 수
+                      없는 기술적 방법을 사용하여 삭제하고, 종이에 출력된
+                      개인정보는 분쇄기로 분쇄하거나 소각을 통하여 파기합니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제5조 개인정보의 제3자 제공</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 제2조에서 고지한 범위 내에서 개인정보를
+                      이용하며, 동 범위를 초과하여 개인정보를 이용하거나
+                      제3자에게 제공·공개하지 않습니다.
+                    </li>
+                    <li class="">
+                      2. 다만, 아래의 경우에는 예외로 합니다.
+                      <ul>
+                        <li class="font16">
+                          가. 정보주체로부터 별도의 동의를 받는 경우
+                        </li>
+                        <li class="font16">
+                          나. 법률에 특별한 규정이 있거나 법령상 의무를 준수하기
+                          위하여 불가피한 경우
+                        </li>
+                        <li class="font16">
+                          다. 명백히 정보주체 또는 제3자의 급박한 생명, 신체,
+                          재산의 이익을 위하여 필요하다고 인정되는 경우
+                        </li>
+                        <li class="font16">
+                          라. 회사의 정당한 이익을 달성하기 위하여 필요한
+                          경우로서 명백하게 정보주체의 권리보다 우선하는 경우
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제6조 개인정보처리의 위탁에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li>
+                      1. ’회사’는 원활한 개인정보 업무처리를 위하여 다음과 같이
+                      개인정보 처리업무를 위탁하고 있습니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>위탁업무 내용</th>
+                            <th>위탁 대상자</th>
+                            <th>재위탁 대상자</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>웹사이트 유지보수</td>
+                            <td>㈜이파트</td>
+                            <td>- Amazon Web Services, Inc.,</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                      보유 및 이용기간 : 위탁 계약 종료 시 까지
+                    </li>
+                    <li>
+                      2. ’회사’는 위탁계약 체결 시 「개인정보보호법」 제26조에
+                      따라 위탁업무 수행목적 외 개인정보 처리금지, 기술적·관리적
+                      보호조치, 재위탁 제한, 수탁자에 대한 관리·감독, 손해배상
+                      등 책임에 관한 사항을 명확히 하고, 수탁자가 개인정보를
+                      안전하게 처리하는지를 감독하고 있습니다.
+                    </li>
+                    <li>
+                      3. '위탁업무의 내용이나 수탁자가 변경될 경우에는 지체 없이
+                      본 개인정보 처리방침을 통하여 공개하도록 하겠습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제7조 정보주체와 법정대리인의 권리·의무 및
+                      행사방법</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. 정보주체는 ’회사’에 대해 언제든지 개인정보 열람, 정정,
+                      삭제, 처리정지 요구 등의 권리를 행사할 수 있습니다.
+                    </li>
+                    <li class="">
+                      2. 제1항에 따른 권리 행사는 「개인정보보호법」 시행령
+                      제41조제1항에 따라 ‘회사’에 대해 서면, 전자우편,
+                      모사전송(FAX) 등을 통하여 하실 수 있으며 ‘회사’는 이에
+                      대해 「개인정보보호법」 제35조 제3항의 기간 내에
+                      조치하겠습니다.
+                    </li>
+                    <li class="">
+                      3. 제1항에 따른 권리 행사는 정보주체의 법정 대리인이나
+                      위임을 받은 자 등 대리인을 통하여 하실 수 있습니다. 이
+                      경우 개인정보 처리 방법에 관한 고시 별지 제11호 서식에
+                      따른 위임장을 제출하셔야 합니다.
+                    </li>
+                    <li class="">
+                      4. 개인정보 열람 및 처리정지 요구는 「개인정보보호법」
+                      제35조 제4항, 제37조 제2항에 의하여 정보 주체의 권리가
+                      제한 될 수 있습니다.
+                    </li>
+                    <li class="">
+                      5. 개인정보의 정정 및 삭제 요구는 다른 법령에서 그
+                      개인정보가 수집 대상으로 명시되어 있는 경우에는 그 삭제를
+                      요구할 수 없습니다.
+                    </li>
+                    <li class="">
+                      6. ’회사’는 정보주체 권리에 따른 열람의 요구, 정정·삭제의
+                      요구, 처리정지의 요구 시 열람 등 요구를 한 자가 본인이거나
+                      정당한 대리인인지를 확인합니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제8조 개인정보의 처리에 대한 동의 철회</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      모든 정보주체는 「개인정보보호법」 제37조에 따라
+                      개인정보의 수집, 이용, 제공에 대해 동의하신 내용을
+                      언제든지 철회하실 수 있습니다. 동의 철회는
+                      개인정보보호책임자에게 서면, 전화 등으로 연락하시면 즉시
+                      개인정보의 삭제 등 필요한 조치를 하겠습니다. 동의 철회를
+                      하고 개인정보를 파기하는 등의 조치를 취한 경우에는 그
+                      사실을 고객께 지체 없이 통지하도록 하겠습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제9조 개인정보의 안전성 확보조치에 관한 사항</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      ‘회사’는 개인정보의 안전성 확보를 위해 다음과 같은 조치를
+                      취하고 있습니다.
+                      <ul>
+                        <li>
+                          가. 정기적인 자체 감사 실시
+                          <ul>
+                            <li>
+                              개인정보 취급 관련 안정성 확보를 위해 정기적(분기
+                              1회)으로 자체 감사를 실시하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          나. 내부관리계획의 수립 및 시행
+                          <ul>
+                            <li>
+                              개인정보의 안전한 처리를 위하여 내부관리계획을
+                              수립하고 시행하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          다. 해킹 등에 대비한 기술적 대책
+                          <ul>
+                            <li>
+                              해킹이나 컴퓨터 바이러스 등에 의한 개인정보 유출
+                              및 훼손을 막기 위하여 보안프로그램을 설치하고
+                              주기적인 갱신·점검을 하며 외부로부터 접근이 통제된
+                              구역에 시스템을 설치하고 기술적/물리적으로 감시 및
+                              차단하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          라. 개인정보에 대한 접근 제한
+                          <ul>
+                            <li>
+                              개인정보를 처리하는 데이터베이스시스템에 대한 접근
+                              권한의 부여/변경/말소를 통하여 개인정보에 대한
+                              접근통제 등 필요한 조치를 하고 있으며,
+                              침입차단시스템을 이용하여 외부로부터의 무단접근을
+                              통제하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          마. 개인정보처리시스템의 물리적 보호조치
+                          <ul>
+                            <li>
+                              개인정보처리시스템을 안전하게 운영할 수 있도록
+                              구성 장비 등은 물리적 보관 장소를 별도로 두고,
+                              이에 대한 출입통제 절차를 수립하여 운영하며,
+                              개인정보가 포함된 서류, 보조저장매체 등을
+                              잠금장치가 있는 안전한 장소에 보관하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          바. 개인정보의 암호화
+                          <ul>
+                            <li>
+                              정보주체의 중요 개인정보는 암호화 되어 저장 및
+                              관리되고 있습니다. 또한 중요한 데이터는 저장 및
+                              전송 시 암호화하여 사용하는 등의 별도 보안기능을
+                              사용하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          사. 접속기록의 보관 및 위변조 방지
+                          <ul>
+                            <li>
+                              개인정보처리시스템에 접속한 기록(웹 로그, 요약정보
+                              등)을 최소 2년 이상 보관, 관리하고 있으며, 접속
+                              기록이 위변조 및 도난, 분실되지 않도록 관리하고
+                              있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제10조 개인정보 자동 수집 장치의 설치·운영 및 거부에 관한
+                      사항</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 개별적인 맞춤서비스를 제공하기 위해 이용정보를
+                      저장하고 수시로 불러오는 ‘쿠키(cookie)‘를 사용합니다.
+                    </li>
+                    <li class="">
+                      2. 쿠키는 웹사이트를 운영하는데 이용되는 서버(http)가
+                      이용자의 컴퓨터 브라우저에게 보내는 소량의 정보이며
+                      이용자들의 PC 컴퓨터내의 하드디스크에 저장되기도 합니다.
+                      <ul>
+                        <li class="font16">
+                          가. 쿠키의 사용 목적 : 이용자가 방문한 각 서비스와 웹
+                          사이트들에 대한 방문 및 이용형태, 인기 검색어,
+                          보안접속 여부, 등을 파악하여 이용자에게 최적화된 정보
+                          제공을 위해 사용됩니다.
+                        </li>
+                        <li class="font16">
+                          나. 쿠키의 설치·운영 및 거부 : 웹브라우저 상단의
+                          도구>인터넷 옵션>개인정보 메뉴의 옵션 설정을 통해
+                          쿠키저장을 거부 할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          다. 쿠키 저장을 거부할 경우 맞춤형 서비스 이용에
+                          어려움이 발생할 수 있습니다.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제11조 개인정보 처리방침의 변경에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      이 개인정보처리방침은 시행일로부터 적용되며, 법령 및
+                      방침에 따른 변경내용의 추가, 삭제 및 정정이 있는 경우에는
+                      변경사항의 시행 7일 전부터 공지사항을 통하여 고지할
+                      것입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제12조 개인정보 보호책임자에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 개인정보 처리에 관한 업무를 총괄해서 책임지고,
+                      개인정보 처리와 관련한 정보 주체의 불만처리 및 피해구제
+                      등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고
+                      있습니다.
+                      <ul>
+                        <li>
+                          가. 개인정보 보호책임자
+                          <ul>
+                            <li>
+                              담당부서 : 사업지원팀<br />
+                              성명 : 정규창<br />
+                              직급 : 팀장<br />
+                              E-mail :
+                              <a href="mailto:gyuchang.jeong@qcells.com"
+                                >gyuchang.jeong@qcells.com</a
+                              >
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          나. 개인정보 보호 담당자
+                          <ul>
+                            <li>
+                              담당부서 : 채널영업팀<br />
+                              성명 : 심영은<br />
+                              직급 : 프로<br />
+                              E-mail :
+                              <a href="mailto:yeongeun.sim@qcells.com"
+                                >yeongeun.sim@qcells.com</a
+                              >
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      2. 정보주체께서는 ’회사’의 서비스(또는 사업)을
+                      이용하시면서 발생한 모든 개인정보 보호 관련 문의,
+                      불만처리, 피해구제 등에 관한 사항을 개인정보 보호책임자 및
+                      담당부서로 문의하실 수 있습니다. ‘회사’는 정보주체의
+                      문의에 대해 지체 없이 답변 및 처리해드릴 것입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제13조 정보주체의 권익침해에 대한 구제방법</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      아래의 기관은 '<span class="font-hanwha">한화솔루션</span
+                      >㈜'과는 별개의 기관으로서, (‘www.hanwhasolutions.com'이하
+                      '<span class="font-hanwha">한화솔루션</span>㈜
+                      홈페이지')의 자체적인 개인정보 불만처리, 피해구제 결과에
+                      만족하지 못하시거나 보다 자세한 도움이 필요하시면 문의하여
+                      주시기 바랍니다.
+                    </li>
+                    <li>
+                      ▶ 개인정보침해신고센터<br />
+                      홈페이지 :
+                      <a
+                        href="https://privacy.kisa.or.kr"
+                        target="_blank"
+                        title="새창"
+                        >privacy.kisa.or.kr</a
+                      ><br />
+                      전화 : (국번없이) 118
+                    </li>
+                    <li>
+                      ▶ 경찰청 사이버수사국<br />
+                      홈페이지 :
+                      <a
+                        href="https://ecrm.police.go.kr"
+                        target="_blank"
+                        title="새창"
+                        >Ecrm.police.go.kr</a
+                      ><br />
+                      전화 : (국번없이) 182
+                    </li>
+                    <li>
+                      ▶ 개인정보 분쟁조정위원회<br />
+                      홈페이지 :
+                      <a
+                        href="https://www.kopico.go.kr"
+                        target="_blank"
+                        title="새창"
+                        >www.kopico.go.kr</a
+                      ><br />
+                      전화 : 1833-6972
+                    </li>
+                    <li>
+                      ▶ 대검찰청 사이버수사과<br />
+                      홈페이지 :
+                      <a
+                        href="https://www.spo.go.kr"
+                        target="_blank"
+                        title="새창"
+                        >www.spo.go.kr</a
+                      ><br />
+                      전화 : (국번없이) 1301
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="privacy_wrap back_privacy_wrap_3" style="display: none">
+        <!--  -->
+        <div class="k-section privacy-01 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-title">
+              <h2 class="k-text font40 weight700">개인정보 처리방침</h2>
+              <!-- <div class="k-text k-txt font16 k-grey-light">Q cells 온라인 개인정보 처리방침</div> -->
+              <div class="k-text k-date font18 weight600">
+                개정일: 2024년 2월 29일
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--  -->
+        <div class="k-section privacy-02 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-editor">
+              <div class="k-editor-inner" style="max-width: 1000px">
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제1조 개인정보의 처리 목적</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      '<span class="font-hanwha">한화솔루션</span>㈜ (이하
+                      ‘회사’)'은 「개인정보보호법」 제30조에 따라 정보주체의
+                      개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게
+                      처리할 수 있도록 하기 위하여 다음과 같이 개인정보
+                      처리방침을 수립·공개 합니다. ‘회사’는 개인정보처리방침을
+                      개정하는 경우 웹사이트 공지사항(또는 개별공지)을 통하여
+                      공지할 것이며, 본 방침은 2024년 2월 29일부터 시행됩니다.
+                    </li>
+                    <li>
+                      제1조 개인정보의 처리 목적<br />
+                      제2조 처리하는 개인정보의 항목, 목적 및 수집방법 <br />
+                      제3조 개인정보의 보유 기간<br />
+                      제4조 개인정보의 파기에 관한 사항<br />
+                      제5조 개인정보의 제3자 제공<br />
+                      제6조 개인정보처리의 위탁에 관한 사항<br />
+                      제7조 정보주체와 법정대리인의 권리·의무 및 행사방법<br />
+                      제8조 개인정보의 처리에 대한 동의 철회<br />
+                      제9조 개인정보의 안전성 확보조치에 관한 사항<br />
+                      제10조 개인정보 자동 수집 장치의 설치·운영 및 거부에 관한
+                      사항<br />
+                      제11조 개인정보 처리방침의 변경에 관한 사항<br />
+                      제12조 개인정보 보호책임자에 관한 사항<br />
+                      제13조 정보주체의 권익침해에 대한 구제방법<br />
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제1조 개인정보의 처리 목적</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      ‘회사’는 다음의 목적을 위하여 개인정보를 처리합니다.
+                      처리하고 있는 개인정보는 본 방침에 기재된 목적 이외의
+                      용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는
+                      「개인정보보호법」 제18조에 따라 별도의 동의를 받는 등
+                      필요한 조치를 이행할 예정입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제2조 처리하는 개인정보의 항목, 목적 및 수집방법</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 다음의 개인정보 항목을 처리하고 있습니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>구분</th>
+                            <th>수집방법</th>
+                            <th>처리하는 개인정보 항목</th>
+                            <th>개인정보 처리 목적</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>문의하기 (구매 및 견적 등)</td>
+                            <td>온라인</td>
+                            <td>[필수] 이메일, 전화번호, 문의 내용</td>
+                            <td>
+                              - 고객 문의 사항 처리 및 응대<br />- 회사 제품 및
+                              서비스 정보 제공
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제3조 개인정보의 보유 기간</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. 정보주체의 개인정보는 다음 내용에 따라 보유/파기
+                      됩니다.
+                      <ul>
+                        <li class="font16">
+                          가. 보유항목 : 개인정보 수집 시 수집한 항목
+                        </li>
+                        <li class="font16">
+                          나. 보유기간 :
+                          <ul>
+                            <li>
+                              1) 문의사항 등록 정보 : 민원처리 완료 후 3년까지
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="font16">
+                          다. 기간 경과 시 : 지체 없이 파기
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      2. 위 보유기간에도 불구하고 계속 보유하여야 할 필요가 있을
+                      경우 ‘회사’는 정보주체의 동의를 받겠습니다. 다만, ‘회사’는
+                      관계법령의 규정에 의하여 보존할 필요가 있는 경우는 해당
+                      법령에서 정한 바에 의하여 개인정보를 보관할 수 있습니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>보유 항목</th>
+                            <th>보유 기간</th>
+                            <th>법적 근거</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>계약 또는 청약철회 등에 관한 기록</td>
+                            <td>5년</td>
+                            <td rowspan="4">
+                              전자상거래 등에서의 소비자보호에 관한 법률
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>대금결제 및 재화 등의 공급에 관한 기록</td>
+                            <td>5년</td>
+                          </tr>
+                          <tr>
+                            <td>소비자의 불만 또는 분쟁처리에 관한 기록</td>
+                            <td>3년</td>
+                          </tr>
+                          <tr>
+                            <td>표시/광고에 관한 기록</td>
+                            <td>6개월</td>
+                          </tr>
+                          <tr>
+                            <td>신용정보의 수집/처리 및 이용 등에 관한 기록</td>
+                            <td>3년</td>
+                            <td>신용정보의 이용 및 보호에 관한 법률</td>
+                          </tr>
+                          <tr>
+                            <td>
+                              상업장부와 영업에 관한 중요서류/전표 또는 이와
+                              유사한 서류
+                            </td>
+                            <td>10년/5년</td>
+                            <td>상법</td>
+                          </tr>
+                          <tr>
+                            <td>
+                              이용자의 인터넷 등 로그 기록/이용자의 접속지
+                              추적자료
+                            </td>
+                            <td>3개월</td>
+                            <td rowspan="2">통신비밀보호법</td>
+                          </tr>
+                          <tr>
+                            <td>그 외의 통신사실 확인 자료</td>
+                            <td>12개월</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제4조 개인정보의 파기에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 수집한 개인정보의 처리목적이 달성되거나 그
+                      보유기간이 종료되는 경우 정보주체의 동의, 이용약관, 관련
+                      법령에 따라 보관이 필요한 경우를 제외하고 해당 정보를 지체
+                      없이 파기합니다. 단, 관련 법령에 따라 보존할 필요가 있는
+                      경우 회사는 해당 정보를 별도의 데이터베이스(DB)로 옮기거나
+                      다른 장소에 보관합니다.
+                    </li>
+                    <li class="">
+                      2. 전자적 파일형태로 저장된 개인정보는 기록을 재생할 수
+                      없는 기술적 방법을 사용하여 삭제하고, 종이에 출력된
+                      개인정보는 분쇄기로 분쇄하거나 소각을 통하여 파기합니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>제5조 개인정보의 제3자 제공</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 제2조에서 고지한 범위 내에서 개인정보를
+                      이용하며, 동 범위를 초과하여 개인정보를 이용하거나
+                      제3자에게 제공·공개하지 않습니다.
+                    </li>
+                    <li class="">
+                      2. 다만, 아래의 경우에는 예외로 합니다.
+                      <ul>
+                        <li class="font16">
+                          가. 정보주체로부터 별도의 동의를 받는 경우
+                        </li>
+                        <li class="font16">
+                          나. 법률에 특별한 규정이 있거나 법령상 의무를 준수하기
+                          위하여 불가피한 경우
+                        </li>
+                        <li class="font16">
+                          다. 명백히 정보주체 또는 제3자의 급박한 생명, 신체,
+                          재산의 이익을 위하여 필요하다고 인정되는 경우
+                        </li>
+                        <li class="font16">
+                          라. 회사의 정당한 이익을 달성하기 위하여 필요한
+                          경우로서 명백하게 정보주체의 권리보다 우선하는 경우
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제6조 개인정보처리의 위탁에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li>
+                      1. ’회사’는 원활한 개인정보 업무처리를 위하여 다음과 같이
+                      개인정보 처리업무를 위탁하고 있습니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>위탁업무 내용</th>
+                            <th>위탁 대상자</th>
+                            <th>재위탁 대상자</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>웹사이트 유지보수</td>
+                            <td>㈜이파트</td>
+                            <td>- Amazon Web Services, Inc.,</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                      보유 및 이용기간 : 위탁 계약 종료 시 까지
+                    </li>
+                    <li>
+                      2. ’회사’는 위탁계약 체결 시 「개인정보보호법」 제26조에
+                      따라 위탁업무 수행목적 외 개인정보 처리금지, 기술적·관리적
+                      보호조치, 재위탁 제한, 수탁자에 대한 관리·감독, 손해배상
+                      등 책임에 관한 사항을 명확히 하고, 수탁자가 개인정보를
+                      안전하게 처리하는지를 감독하고 있습니다.
+                    </li>
+                    <li>
+                      3. '위탁업무의 내용이나 수탁자가 변경될 경우에는 지체 없이
+                      본 개인정보 처리방침을 통하여 공개하도록 하겠습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제7조 정보주체와 법정대리인의 권리·의무 및
+                      행사방법</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. 정보주체는 ’회사’에 대해 언제든지 개인정보 열람, 정정,
+                      삭제, 처리정지 요구 등의 권리를 행사할 수 있습니다.
+                    </li>
+                    <li class="">
+                      2. 제1항에 따른 권리 행사는 「개인정보보호법」 시행령
+                      제41조제1항에 따라 ‘회사’에 대해 서면, 전자우편,
+                      모사전송(FAX) 등을 통하여 하실 수 있으며 ‘회사’는 이에
+                      대해 「개인정보보호법」 제35조 제3항의 기간 내에
+                      조치하겠습니다.
+                    </li>
+                    <li class="">
+                      3. 제1항에 따른 권리 행사는 정보주체의 법정 대리인이나
+                      위임을 받은 자 등 대리인을 통하여 하실 수 있습니다. 이
+                      경우 개인정보 처리 방법에 관한 고시 별지 제11호 서식에
+                      따른 위임장을 제출하셔야 합니다.
+                    </li>
+                    <li class="">
+                      4. 개인정보 열람 및 처리정지 요구는 「개인정보보호법」
+                      제35조 제4항, 제37조 제2항에 의하여 정보 주체의 권리가
+                      제한 될 수 있습니다.
+                    </li>
+                    <li class="">
+                      5. 개인정보의 정정 및 삭제 요구는 다른 법령에서 그
+                      개인정보가 수집 대상으로 명시되어 있는 경우에는 그 삭제를
+                      요구할 수 없습니다.
+                    </li>
+                    <li class="">
+                      6. ’회사’는 정보주체 권리에 따른 열람의 요구, 정정·삭제의
+                      요구, 처리정지의 요구 시 열람 등 요구를 한 자가 본인이거나
+                      정당한 대리인인지를 확인합니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제8조 개인정보의 처리에 대한 동의 철회</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      모든 정보주체는 「개인정보보호법」 제37조에 따라
+                      개인정보의 수집, 이용, 제공에 대해 동의하신 내용을
+                      언제든지 철회하실 수 있습니다. 동의 철회는
+                      개인정보보호책임자에게 서면, 전화 등으로 연락하시면 즉시
+                      개인정보의 삭제 등 필요한 조치를 하겠습니다. 동의 철회를
+                      하고 개인정보를 파기하는 등의 조치를 취한 경우에는 그
+                      사실을 고객께 지체 없이 통지하도록 하겠습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제9조 개인정보의 안전성 확보조치에 관한 사항</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      ‘회사’는 개인정보의 안전성 확보를 위해 다음과 같은 조치를
+                      취하고 있습니다.
+                      <ul>
+                        <li>
+                          가. 정기적인 자체 감사 실시
+                          <ul>
+                            <li>
+                              개인정보 취급 관련 안정성 확보를 위해 정기적(분기
+                              1회)으로 자체 감사를 실시하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          나. 내부관리계획의 수립 및 시행
+                          <ul>
+                            <li>
+                              개인정보의 안전한 처리를 위하여 내부관리계획을
+                              수립하고 시행하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          다. 해킹 등에 대비한 기술적 대책
+                          <ul>
+                            <li>
+                              해킹이나 컴퓨터 바이러스 등에 의한 개인정보 유출
+                              및 훼손을 막기 위하여 보안프로그램을 설치하고
+                              주기적인 갱신·점검을 하며 외부로부터 접근이 통제된
+                              구역에 시스템을 설치하고 기술적/물리적으로 감시 및
+                              차단하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          라. 개인정보에 대한 접근 제한
+                          <ul>
+                            <li>
+                              개인정보를 처리하는 데이터베이스시스템에 대한 접근
+                              권한의 부여/변경/말소를 통하여 개인정보에 대한
+                              접근통제 등 필요한 조치를 하고 있으며,
+                              침입차단시스템을 이용하여 외부로부터의 무단접근을
+                              통제하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          마. 개인정보처리시스템의 물리적 보호조치
+                          <ul>
+                            <li>
+                              개인정보처리시스템을 안전하게 운영할 수 있도록
+                              구성 장비 등은 물리적 보관 장소를 별도로 두고,
+                              이에 대한 출입통제 절차를 수립하여 운영하며,
+                              개인정보가 포함된 서류, 보조저장매체 등을
+                              잠금장치가 있는 안전한 장소에 보관하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          바. 개인정보의 암호화
+                          <ul>
+                            <li>
+                              정보주체의 중요 개인정보는 암호화 되어 저장 및
+                              관리되고 있습니다. 또한 중요한 데이터는 저장 및
+                              전송 시 암호화하여 사용하는 등의 별도 보안기능을
+                              사용하고 있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          사. 접속기록의 보관 및 위변조 방지
+                          <ul>
+                            <li>
+                              개인정보처리시스템에 접속한 기록(웹 로그, 요약정보
+                              등)을 최소 2년 이상 보관, 관리하고 있으며, 접속
+                              기록이 위변조 및 도난, 분실되지 않도록 관리하고
+                              있습니다.
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >제10조 개인정보 자동 수집 장치의 설치·운영 및 거부에 관한
+                      사항</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 개별적인 맞춤서비스를 제공하기 위해 이용정보를
+                      저장하고 수시로 불러오는 ‘쿠키(cookie)‘를 사용합니다.
+                    </li>
+                    <li class="">
+                      2. 쿠키는 웹사이트를 운영하는데 이용되는 서버(http)가
+                      이용자의 컴퓨터 브라우저에게 보내는 소량의 정보이며
+                      이용자들의 PC 컴퓨터내의 하드디스크에 저장되기도 합니다.
+                      <ul>
+                        <li class="font16">
+                          가. 쿠키의 사용 목적 : 이용자가 방문한 각 서비스와 웹
+                          사이트들에 대한 방문 및 이용형태, 인기 검색어,
+                          보안접속 여부, 등을 파악하여 이용자에게 최적화된 정보
+                          제공을 위해 사용됩니다.
+                        </li>
+                        <li class="font16">
+                          나. 쿠키의 설치·운영 및 거부 : 웹브라우저 상단의
+                          도구>인터넷 옵션>개인정보 메뉴의 옵션 설정을 통해
+                          쿠키저장을 거부 할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          다. 쿠키 저장을 거부할 경우 맞춤형 서비스 이용에
+                          어려움이 발생할 수 있습니다.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제11조 개인정보 처리방침의 변경에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      이 개인정보처리방침은 시행일로부터 적용되며, 법령 및
+                      방침에 따른 변경내용의 추가, 삭제 및 정정이 있는 경우에는
+                      변경사항의 시행 7일 전부터 공지사항을 통하여 고지할
+                      것입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제12조 개인정보 보호책임자에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      1. ’회사’는 개인정보 처리에 관한 업무를 총괄해서 책임지고,
+                      개인정보 처리와 관련한 정보 주체의 불만처리 및 피해구제
+                      등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고
+                      있습니다.
+                      <ul>
+                        <li>
+                          가. 개인정보 보호책임자
+                          <ul>
+                            <li>
+                              담당부서 : 사업지원팀<br />
+                              성명 : 정규창<br />
+                              직급 : 팀장<br />
+                              E-mail :
+                              <a href="mailto:gyuchang.jeong@qcells.com"
+                                >gyuchang.jeong@qcells.com</a
+                              >
+                            </li>
+                          </ul>
+                        </li>
+                        <li>
+                          나. 개인정보 보호 담당자
+                          <ul>
+                            <li>
+                              담당부서 : 채널영업팀<br />
+                              성명 : 심영은<br />
+                              직급 : 프로<br />
+                              E-mail :
+                              <a href="mailto:yeongeun.sim@qcells.com"
+                                >yeongeun.sim@qcells.com</a
+                              >
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      2. 정보주체께서는 ’회사’의 서비스(또는 사업)을
+                      이용하시면서 발생한 모든 개인정보 보호 관련 문의,
+                      불만처리, 피해구제 등에 관한 사항을 개인정보 보호책임자 및
+                      담당부서로 문의하실 수 있습니다. ‘회사’는 정보주체의
+                      문의에 대해 지체 없이 답변 및 처리해드릴 것입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>제13조 정보주체의 권익침해에 대한 구제방법</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      아래의 기관은 '<span class="font-hanwha">한화솔루션</span
+                      >㈜'과는 별개의 기관으로서, (‘www.hanwhasolutions.com'이하
+                      '<span class="font-hanwha">한화솔루션</span>㈜
+                      홈페이지')의 자체적인 개인정보 불만처리, 피해구제 결과에
+                      만족하지 못하시거나 보다 자세한 도움이 필요하시면 문의하여
+                      주시기 바랍니다.
+                    </li>
+                    <li>
+                      ▶ 개인정보침해신고센터<br />
+                      홈페이지 :
+                      <a
+                        href="https://privacy.kisa.or.kr"
+                        target="_blank"
+                        title="새창"
+                        >privacy.kisa.or.kr</a
+                      ><br />
+                      전화 : (국번없이) 118
+                    </li>
+                    <li>
+                      ▶ 경찰청 사이버수사국<br />
+                      홈페이지 :
+                      <a
+                        href="https://ecrm.police.go.kr"
+                        target="_blank"
+                        title="새창"
+                        >Ecrm.police.go.kr</a
+                      ><br />
+                      전화 : (국번없이) 182
+                    </li>
+                    <li>
+                      ▶ 개인정보 분쟁조정위원회<br />
+                      홈페이지 :
+                      <a
+                        href="https://www.kopico.go.kr"
+                        target="_blank"
+                        title="새창"
+                        >www.kopico.go.kr</a
+                      ><br />
+                      전화 : 1833-6972
+                    </li>
+                    <li>
+                      ▶ 대검찰청 사이버수사과<br />
+                      홈페이지 :
+                      <a
+                        href="https://www.spo.go.kr"
+                        target="_blank"
+                        title="새창"
+                        >www.spo.go.kr</a
+                      ><br />
+                      전화 : (국번없이) 1301
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="privacy_wrap back_privacy_wrap_2" style="display: none">
+        <!--  -->
+        <div class="k-section privacy-01 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-title">
+              <h2 class="k-text font40 weight700">개인정보 처리방침</h2>
+              <div class="k-text k-txt font16 k-grey-light">
+                Q cells 온라인 개인정보 처리방침
+              </div>
+              <div class="k-text k-date font18 weight600">
+                개정일: August 16, 2022
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--  -->
+        <div class="k-section privacy-02 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-editor">
+              <div class="k-editor-inner" style="max-width: 1000px">
+                <!--  -->
+                <div class="section">
+                  <h1><strong>1. 총칙</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      <span class="font-hanwha">한화솔루션</span> 주식회사(<span
+                        class="font-hanwha"
+                        >한화 큐셀</span
+                      >, 이하 ‘당사’)는 당사의 웹사이트에 접근할 수 있는 고객,
+                      방문자 및 기타 사용자(이하 ‘귀하’)의 개인정보를 소중히
+                      생각하며, 「개인정보 보호법」 등 개인정보와 관련된 법규를
+                      준수하고 있습니다. 본 방침은 귀하의 개인정보를 보호하기
+                      위하여 당사가 취하고 있는 개인정보의 처리에 관한 사항을
+                      담고 있으며, 본 개인정보 처리방침에 동의하지 않는 경우에는
+                      서비스 이용이 제한될 수 있습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>2. 개인정보 처리 목적</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      당사는 웹사이트를 통한 귀하의 요청을 처리하며 회사, 제품
+                      및 서비스에 관한 추가 정보를 제공하고 온라인 및 오프라인
+                      채널을 통한 귀하의 질의에 응답하기 위해 귀하의 개인정보를
+                      수집∙이용할 수 있습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>3. 개인정보 수집 항목</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      3.1 당사는 ‘문의하기’ 등 웹사이트상의 양식을 통해 이메일,
+                      전화번호, 문의내역, 그 외 웹사이트 이용과 관련되거나
+                      당사의 서비스를 제공하기 위해 필요한 기타 정보를
+                      수집합니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>항목</th>
+                            <th>수집&middot;이용 목적</th>
+                            <th>보유기간</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>(필수) 이메일, 전화번호, 문의 내역</td>
+                            <td>
+                              고객 문의 사항 처리 및 응대, 회사 제품 및 서비스
+                              정보 제공
+                            </td>
+                            <td>3년</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                    <li>
+                      3.2 그 외 웹사이트 이용 과정에서, IP주소, 쿠키, MAC주소,
+                      서비스 이용기록, 방문기록이 자동으로 생성되어 수집될 수
+                      있습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>4. 개인정보의 제3자 제공에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      4.1 당사는 이용자의 개인정보를 원칙적으로 외부에 제공하지
+                      않습니다. 다만, 아래의 경우에는 예외로 합니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 정보주체로부터 사전에 동의를 받은 경우
+                        </li>
+                        <li class="font16">
+                          (2) 법령의 규정에 의거하거나, 수사 목적으로 법령에
+                          정해진 절차와 방법에 따라 수사기관의 요구가 있는 경우
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>5. 개인정보처리의 위탁에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      5.1 당사는 원활한 고객 서비스 제공 및 웹사이트 운영을 위해
+                      다음과 같이 개인정보 처리업무를 위탁하고 있습니다.
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>수탁자</th>
+                            <th>위탁업무 내용</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>(주)이파트</td>
+                            <td>웹사이트 시스템 및 서버 운영</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                    <li class="">
+                      5.2 당사는 위탁계약을 체결하지 않은 제 3자가 위탁 업무
+                      이외의 목적으로 귀하의 개인정보를 사용하지 않도록
+                      노력하며, 위탁업무 내용이나 수탁자가 변경될 경우에는
+                      지체없이 본 개인정보 처리방침을 통하여 공개하도록
+                      하겠습니다.
+                    </li>
+                    <li class="">
+                      5.3 당사는 개인정보 처리를 위탁하는 경우 다음의 내용을
+                      문서에 명시하고, 수탁자가 개인정보를 안전하게 처리하는지를
+                      감독하고 있습니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 위탁업무 수행 목적 외 개인정보의 처리 금지에 관한
+                          사항
+                        </li>
+                        <li class="font16">
+                          (2) 개인정보의 관리적∙기술적 보호조치에 관한 사항
+                        </li>
+                        <li class="font16">
+                          (3) 개인정보의 안전관리에 관한 사항
+                        </li>
+                        <li class="font16">(4) 위탁업무의 목적 및 범위</li>
+                        <li class="font16">(5) 재위탁 제한에 관한 사항</li>
+                        <li class="font16">
+                          (6) 개인정보 안전성 확보 조치에 관한 사항
+                        </li>
+                        <li class="font16">
+                          (7) 위탁업무와 관련하여 보유하고 있는 개인정보의
+                          관리현황 점검 등 감독에 관한 사항
+                        </li>
+                        <li class="font16">
+                          (8) 수탁자가 준수하여야 할 의무를 위반한 경우의
+                          손해배상책임에 관한 사항
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>6. 개인정보의 처리 및 보유 기간</strong></h1>
+                  <ul class="k-desc font16">
+                    <li>
+                      6.1 '<span class="font-hanwha">한화솔루션㈜</span>'은
+                      법령에 따른 개인정보 보유·이용기간 또는 정보주체로부터
+                      개인정보를 수집시에 동의받은 개인정보 보유·이용기간 내에서
+                      개인정보를 처리·보유합니다.
+                    </li>
+                    <li>
+                      6.2 각각의 개인정보 처리 및 보유 기간은 다음과 같습니다.
+                      <ul>
+                        <li>
+                          (1) &lt;고객문의&gt;<Br />
+                          <ul>
+                            <li>
+                              &lt;고객문의&gt;와 관련한 개인정보는 수집.이용에
+                              관한 동의일로부터까지 위 이용목적을 위하여
+                              보유·이용됩니다.
+                            </li>
+                            <li>① 보유근거 : 문의 사항 응대를 위한 보유</li>
+                            <li>
+                              ② 관련법령 : 소비자의 불만 또는 분쟁처리에 관한
+                              기록 : 3년
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+
+                    <!-- <li class="">당사는 법령에 따른 개인정보 보유기간 또는 개인정보 수집 시 귀하에게 고지하고 동의 받은 기간 동안 개인정보를 처리 및 보유합니다. 각각의 개인정보 처리 및 보유 기간은 다음과 같습니다.
+									<table>
+										<thead>
+											<tr>
+												<th>개인정보 처리 목적</th>
+												<th>관련 법령</th>
+												<th>보유 기간</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>재화 또는 서비스 제공에 관한 기록</td>
+												<td rowspan="4">전자상거래 등에서의 소비자 보호에 관한 법률</td>
+												<td>재화∙서비스 제공 완료 시까지</td>
+											</tr>
+											<tr>
+												<td>표시∙광고에 관한 기록</td>
+												<td>6개월</td>
+											</tr>
+											<tr>
+												<td>계약 또는 청약철회, 대금결제, 재화 등의 공급기록</td>
+												<td>5년</td>
+											</tr>
+											<tr>
+												<td>소비자 불만 또는 분쟁 처리에 관한 기록</td>
+												<td>3년</td>
+											</tr>
+											<tr>
+												<td>컴퓨터통신, 인터넷 로그기록자료 등 웹사이트 방문에 관한 기록</td>
+												<td>통신비밀보호법</td>
+												<td>3개월</td>
+											</tr>
+										</tbody>
+									</table>
+								</li> -->
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>7. 개인정보 파기에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      7.1 파기절차<br />
+                      당사는 서비스 이용을 위해 입력된 개인정보가 보유기간의
+                      경과, 처리목적의 달성 등으로 불필요하게 되었을 경우
+                      지체없이 해당 개인정보를 파기합니다. 단, 법령에 의해
+                      필요한 경우, 해당 법령에서 정하는 기간과 방법에 따라
+                      개인정보를 임시 보관할 수 있습니다. 당사는 파기 사유가
+                      발생한 개인정보를 선정하고, 당사의 개인정보책임자의 승인을
+                      받아 개인정보를 파기합니다.
+                    </li>
+                    <li class="">
+                      7.2 파기방법 종이에 출력된 개인정보는 분쇄기로 분쇄하거나
+                      소각을 통하여 파기하고, 전자적 파일형태로 저장된
+                      개인정보는 기록을 재생할 수 없는 기술적 방법을 사용하여
+                      삭제합니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>8. 개인정보의 안전성 확보 조치에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      당사는 귀하의 개인정보의 오용, 분실, 무단 접근, 도난,
+                      유출, 변조 또는 훼손을 방지하기 위해 다음과 같은 조치를
+                      하고 있습니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 관리적 조치: 내부관리계획 수립∙시행, 정기적 직원
+                          교육 등
+                        </li>
+                        <li class="font16">
+                          (2) 기술적 조치: 개인정보처리시스템 등의 접근권한
+                          관리, 접근통제시스템 설치, 고유식별정보 등의 암호화,
+                          보안프로그램 설치
+                        </li>
+                        <li class="font16">
+                          (3) 물리적 조치: 전산실, 자료보관실 등의 접근 통제
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >9. 개인정보 자동 수집 장치의 설치∙운영 및 그 거부에 관한
+                      사항</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      9.1 당사는 귀하를 위한 개별적인 맞춤서비스를 제공하기 위해
+                      이용정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’를
+                      사용합니다. 쿠키는 웹사이트를 운영하는데 이용되는 서버가
+                      귀하의 컴퓨터 브라우저에게 보내는 소량의 정보이며 귀하의
+                      PC 컴퓨터 내의 하드디스크에 저장되기도 합니다.
+                    </li>
+                    <li class="">
+                      9.2 쿠키의 사용목적 및 설치∙운영 거부 방법 등은 다음과
+                      같습니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 쿠키의 사용목적: 귀하가 방문한 각 서비스와
+                          웹사이트들에 대한 방문 및 이용형태, 인기 검색어,
+                          보안접속 여부, 등을 파악하여 귀하에 최적화된 정보
+                          제공을 위해 사용됩니다.
+                        </li>
+                        <li class="font16">
+                          (2) 쿠키의 설치∙운영 및 거부: 웹브라우저 상단의
+                          도구>인터넷 옵션>개인정보 메뉴의 옵션 설정을 통해 쿠키
+                          저장을 거부 할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          (3) 쿠키 저장을 거부할 경우 맞춤형 서비스 이용에
+                          어려움이 발생할 수 있습니다.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>10 이용자의 권리와 및 행사방법에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      10.1 개인정보 열람 요구권
+                      <ul>
+                        <li class="font16">
+                          (1) 귀하는 당사가 처리하는 귀하의 개인정보에 대한
+                          열람을 요구할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 귀하의 열람 요구를 받은 때로부터 10일
+                          이내에 귀하가 해당 개인정보를 열람할 수 있도록 조치할
+                          것입니다. 열람할 수 없는 정당한 사유가 있을 때에는
+                          귀하에게 그 사유를 알리고 열람을 연기할 수 있으며, 그
+                          사유가 소멸하면 지체 없이 열람하게 합니다.
+                        </li>
+                        <li class="font16">
+                          당사는 다음의 사유에 해당하는 경우에는 귀하에게 그
+                          사유를 알리고 개인정보의 열람을 제한하거나 거절할 수
+                          있습니다.
+                          <ul>
+                            <li class="font16">
+                              ① 법률에 따라 열람이 금지되거나 제한되는 경우
+                            </li>
+                            <li class="font16">
+                              ② 다른 사람의 생명, 신체를 해할 우려가 있거나 다른
+                              사람의 재산과 그 밖의 이익을 부당하게 침해할
+                              우려가 있는 경우
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      10.2 개인정보 정정•삭제 요구권
+                      <ul>
+                        <li class="font16">
+                          (1) 귀하는 당사에 귀하의 개인정보의 정정 또는 삭제를
+                          요구할 수 있습니다. 다만, 법령에서 그 개인정보가 보유
+                          대상으로 명시되어 있는 경우에는 삭제를 요구할 수
+                          없습니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 귀하가 귀하의 개인정보의 정정 또는 삭제를
+                          요구할 경우 법령에 특별한 절차가 규정되어 있는 경우를
+                          제외하고는 지체 없이 정정, 삭제 등 필요한 조치를 취한
+                          후 그 결과를 귀하에게 알립니다.
+                        </li>
+                        <li class="font16">
+                          (3) 귀하가 개인정보의 오류에 대한 정정을 요청한 경우,
+                          정정을 완료하기 전까지 당해 개인정보를 이용 또는
+                          제공하지 않습니다.
+                        </li>
+                        <li class="font16">
+                          (4) 잘못된 개인정보를 제3자에게 이미 제공한 경우에는
+                          정정 처리결과를 제3자에게 지체 없이 통지하여
+                          정정하도록 조치하겠습니다.
+                        </li>
+                        <li class="font16">
+                          (5) 당사가 개인정보를 삭제할 때에는 복구 또는 재생되지
+                          않도록 조치합니다.
+                        </li>
+                        <li class="font16">
+                          (6) 당사는 필요한 경우 귀하에게 개인정보 정정, 삭제
+                          요구사항의 확인에 필요한 증거자료를 요청할 수
+                          있습니다.
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      10.3 개인정보 처리정지 요구권
+                      <ul>
+                        <li class="font16">
+                          (1) 귀하는 당사에 대하여 귀하의 개인정보 처리 정지를
+                          요구할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 귀하가 개인정보 처리정지를 요구할 경우 지체
+                          없이 개인정보 처리의 전부를 정지하거나 일부를
+                          정지합니다. 다만, 다음의 경우 및 관련 법령에서 정하고
+                          있는 경우에는 귀하의 처리정지 요구를 거절할 수
+                          있습니다.
+                          <ul>
+                            <li class="font16">
+                              ① 법률에 특별한 규정이 있거나 법령상 의무를
+                              준수하기 위하여 불가피한 경우
+                            </li>
+                            <li class="font16">
+                              ② 다른 사람의 생명, 신체를 해할 우려가 있거나 다른
+                              사람의 재산과 그 밖의 이익을 부당하게 침해할
+                              우려가 있는 경우
+                            </li>
+                            <li class="font16">
+                              ③ 개인정보를 처리하지 아니하면 약정한 서비스를
+                              제공하지 못하는 등 계약의 이행이 곤란한 경우로서
+                              귀하가 그 계약의 해지의사를 명확하게 밝히지 아니한
+                              경우
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="font16">
+                          (3) 당사는 귀하의 요구에 따라 처리가 정지된 개인정보에
+                          대하여 지체 없이 해당 개인정보의 파기 등 필요한 조치를
+                          합니다.
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      10.4 개인정보 열람/정정/삭제/처리정지 요청 방법 본 권리
+                      행사는 당사의 개인정보 보호 담당부서에 대한 서면,
+                      전자우편, FAX 등을 통하여 하실 수 있으며, 당사는 이에 대해
+                      지체없이 조치할 것입니다.
+                    </li>
+                    <li class="">
+                      10.5 법정대리인 등을 통한 권리 행사 방법 등
+                      <ul>
+                        <li class="font16">
+                          (1) 본 권리 행사는 귀하의 법정대리인이나 위임을 받은
+                          자 등 대리인을 통하여 하실 수 있습니다. 이 경우
+                          “개인정보 처리방법에 관한 고시” 별지 제11호 서식에
+                          따른 위임장을 제출하셔야 합니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 만14세 미만 아동의 개인정보를 수집하지
+                          않습니다.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>11. 개인정보의 추가적 이용∙제공에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      당사는 개인정보보호법 제15조 제3항, 제17조 제4항 및 동법
+                      시행령 제14조의2에 따라 수집된 개인정보를 귀하의 동의 없이
+                      이용∙제공할 수 있습니다. 당사는 아래의 사항 및
+                      개인정보보호법 등 관련 법령, 개인정보 처리 목적,
+                      개인정보가 이용되는 방식, 이용하려는 개인정보 항목, 귀하가
+                      동의한 사실이 있거나 귀하에게 고지 또는 공개된 사항이 있는
+                      경우 그 내용, 이용에 따라 귀하에게 미치는 영향, 대상
+                      정보를 보호하기 위해 취해져 있는 조치 등을 포함한 제반
+                      사정을 종합하여 이용할 것인지 여부를 신중히 판단할
+                      것입니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 당초 수집 목적과 관련성이 있는지 여부
+                        </li>
+                        <li class="font16">
+                          (2) 개인정보를 수집한 정황 또는 처리 관행에 비추어 볼
+                          때 개인정보의 추가적인 이용 또는 제공에 대한 예측
+                          가능성이 있는지 여부
+                        </li>
+                        <li class="font16">
+                          (3) 이용자의 이익을 부당하게 침해하는지 여부
+                        </li>
+                        <li class="font16">
+                          (4) 가명처리 또는 암호화 등 안전성 확보에 필요한
+                          조치를 하였는지 여부
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>12. 개인정보 보호책임자에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      12.1 당사는 개인정보 처리에 관한 업무를 총괄해서 책임지고,
+                      개인정보 처리와 관련한 정보주체의 불만처리 및 피해구제
+                      등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고
+                      있습니다.
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>구분</th>
+                            <th>담당부서</th>
+                            <th>성명/직급</th>
+                            <th>연락처</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>개인정보보호 책임자</td>
+                            <td>Digital Security팀</td>
+                            <td>주성진/상무</td>
+                            <td>-</td>
+                          </tr>
+                          <tr>
+                            <td>개인정보보호 담당자</td>
+                            <td>커뮤니케이션팀</td>
+                            <td>손수민/프로</td>
+                            <td>
+                              <a href="mailto:sumin.son@qcells.com"
+                                >sumin.son@qcells.com</a
+                              >
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                    <li class="">
+                      12.2 귀하는 당사의 서비스를 이용하시면서 발생한 모든
+                      개인정보 보호 관련 문의, 불만처리, 피해구제 등에 관한
+                      사항을 개인정보 보호책임자 및 담당부서로 문의하실 수
+                      있습니다. 당사는 귀하의 문의에 대해 지체 없이 답변 및
+                      처리해드릴 것입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>13. 권익침해 구제방법</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      귀하는 개인정보 침해에 대한 피해구제, 상담 신청을 위하여
+                      아래 기관의 도움을 받으실 수 있습니다.
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>기관</th>
+                            <th>전화번호</th>
+                            <th>홈페이지</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>개인정보분쟁조정위원회</td>
+                            <td>1833-6972</td>
+                            <td>www.kopico.go.kr</td>
+                          </tr>
+                          <tr>
+                            <td>개인정보침해신고센터</td>
+                            <td>118</td>
+                            <td>privacy.kisa.or.kr</td>
+                          </tr>
+                          <tr>
+                            <td>대검찰청</td>
+                            <td>1301</td>
+                            <td>www.spo.go.kr</td>
+                          </tr>
+                          <tr>
+                            <td>경찰청 사이버수사국</td>
+                            <td>182</td>
+                            <td>ecrm.police.go.kr</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>14. 개인정보 처리방침의 변경에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      14.1 본 개인정보 처리방침은 관련 법령의 개정이나 회사의
+                      정책에 의해 변경될 수 있으며, 당사는 웹사이트에 주요
+                      변경사항을 공지할 것입니다.
+                    </li>
+                    <li class="">
+                      14.2 본 개인정보 처리방침은 2022. 8. 16.부터 적용됩니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="privacy_wrap back_privacy_wrap_1" style="display: none">
+        <!--  -->
+        <div class="k-section privacy-01 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-title">
+              <h2 class="k-text font40 weight700">개인정보 처리방침</h2>
+              <div class="k-text k-txt font16 k-grey-light">
+                Q cells 온라인 개인정보 처리방침
+              </div>
+              <div class="k-text k-date font18 weight600">
+                개정일: May 17, 2022
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--  -->
+        <div class="k-section privacy-02 k-fixed-item">
+          <div class="k-section-inner">
+            <div class="k-editor">
+              <div class="k-editor-inner" style="max-width: 1000px">
+                <!--  -->
+                <div class="section">
+                  <h1><strong>1. 총칙</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      <span class="font-hanwha">한화솔루션</span> 주식회사(<span
+                        class="font-hanwha"
+                        >한화 큐셀</span
+                      >, 이하 ‘당사’)는 당사의 웹사이트에 접근할 수 있는 고객,
+                      방문자 및 기타 사용자(이하 ‘귀하’)의 개인정보를 소중히
+                      생각하며, 「개인정보 보호법」 등 개인정보와 관련된 법규를
+                      준수하고 있습니다. 본 방침은 귀하의 개인정보를 보호하기
+                      위하여 당사가 취하고 있는 개인정보의 처리에 관한 사항을
+                      담고 있으며, 본 개인정보 처리방침에 동의하지 않는 경우에는
+                      서비스 이용이 제한될 수 있습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>2. 개인정보 처리 목적</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      당사는 웹사이트를 통한 귀하의 요청을 처리하며 회사, 제품
+                      및 서비스에 관한 추가 정보를 제공하고 온라인 및 오프라인
+                      채널을 통한 귀하의 질의에 응답하기 위해 귀하의 개인정보를
+                      수집∙이용할 수 있습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>3. 개인정보 수집 항목</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      3.1 당사는 ‘뉴스레터 구독’, ‘문의하기’ 등 웹사이트상의
+                      양식을 통해 귀하의 이름, 연락처, 이메일 주소, 우편번호,
+                      회사정보, 그 외 웹사이트 이용과 관련되거나 당사의 서비스를
+                      제공하기 위해 필요한 기타 정보를 수집합니다.
+                      <table>
+                        <colgroup>
+                          <col />
+                        </colgroup>
+                        <thead>
+                          <tr>
+                            <th>수집 목적</th>
+                            <th>수집 항목</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>뉴스레터 구독 서비스 제공</td>
+                            <td>이메일 주소</td>
+                          </tr>
+                          <tr>
+                            <td>
+                              고객 문의 사항 처리 및 응대, 회사 제품 및 서비스
+                              정보 제공
+                            </td>
+                            <td>
+                              가정용 고객 : 성, 이름, 이메일, 전화번호,
+                              우편번호<br />
+                              비즈니스 고객 및 Q.PARTNER : 성, 이름, 회사명,
+                              직급, 이메일, 전화번호, 우편번호
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                    <li>
+                      3.2 그 외 웹사이트 이용 과정에서, IP주소, 쿠키, MAC주소,
+                      서비스 이용기록, 방문기록이 자동으로 생성되어 수집될 수
+                      있습니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>4. 개인정보의 제3자 제공에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      4.1 당사는 귀하의 개인정보를 본 방침에서 명시한 범위
+                      내에서만 처리하며, 귀하의 동의, 법률의 특별한 규정 등
+                      「개인정보 보호법」 제17조 및 제18조에 해당하는 경우에만
+                      개인정보를 제3자에게 제공합니다.
+                    </li>
+                    <li class="">
+                      4.2 당사는 다음과 같이 개인정보 처리업무를 위탁하고
+                      있습니다.
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>개인정보를 위탁받는 자</th>
+                            <th>개인정보 이용 목적</th>
+                            <th>개인정보 위탁 항목</th>
+                            <th>보유 및 이용기간</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>(주)프럼</td>
+                            <td>온라인 뉴스레터 구독 및 상담 신청</td>
+                            <td>
+                              이름<br />
+                              이메일주소<br />
+                              전화번호/휴대폰번호<br />
+                              주소
+                            </td>
+                            <td>1년</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>5. 개인정보처리의 위탁에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      5.1 당사는 원활한 고객 서비스 제공 및 웹사이트 운영을 위해
+                      다음과 같이 개인정보 처리업무를 위탁하고 있습니다.
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>수탁자</th>
+                            <th>위탁업무 내용</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>(주)이파트</td>
+                            <td>웹사이트 시스템 및 서버 운영</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                    <li class="">
+                      5.2 당사는 위탁계약을 체결하지 않은 제 3자가 위탁 업무
+                      이외의 목적으로 귀하의 개인정보를 사용하지 않도록
+                      노력하며, 위탁업무 내용이나 수탁자가 변경될 경우에는
+                      지체없이 본 개인정보 처리방침을 통하여 공개하도록
+                      하겠습니다.
+                    </li>
+                    <li class="">
+                      5.3 당사는 개인정보 처리를 위탁하는 경우 다음의 내용을
+                      문서에 명시하고, 수탁자가 개인정보를 안전하게 처리하는지를
+                      감독하고 있습니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 위탁업무 수행 목적 외 개인정보의 처리 금지에 관한
+                          사항
+                        </li>
+                        <li class="font16">
+                          (2) 개인정보의 관리적∙기술적 보호조치에 관한 사항
+                        </li>
+                        <li class="font16">
+                          (3) 개인정보의 안전관리에 관한 사항
+                        </li>
+                        <li class="font16">(4) 위탁업무의 목적 및 범위</li>
+                        <li class="font16">(5) 재위탁 제한에 관한 사항</li>
+                        <li class="font16">
+                          (6) 개인정보 안전성 확보 조치에 관한 사항
+                        </li>
+                        <li class="font16">
+                          (7) 위탁업무와 관련하여 보유하고 있는 개인정보의
+                          관리현황 점검 등 감독에 관한 사항
+                        </li>
+                        <li class="font16">
+                          (8) 수탁자가 준수하여야 할 의무를 위반한 경우의
+                          손해배상책임에 관한 사항
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>6. 개인정보의 처리 및 보유 기간</strong></h1>
+                  <ul class="k-desc font16">
+                    <li>
+                      '<span class="font-hanwha">한화솔루션㈜</span>'은 법령에
+                      따른 개인정보 보유·이용기간 또는 정보주체로부터 개인정보를
+                      수집시에 동의받은 개인정보 보유·이용기간 내에서 개인정보를
+                      처리·보유합니다.
+                    </li>
+                    <li>
+                      각각의 개인정보 처리 및 보유 기간은 다음과 같습니다.
+                      <ul>
+                        <li>
+                          &lt;고객문의&gt;<Br />
+                          &lt;고객문의&gt;와 관련한 개인정보는 수집.이용에 관한
+                          동의일로부터까지 위 이용목적을 위하여 보유·이용됩니다.
+                          <ul>
+                            <li>보유근거 : 문의 사항 응대를 위한 보유</li>
+                            <li>
+                              관련법령 : 소비자의 불만 또는 분쟁처리에 관한 기록
+                              : 3년
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+
+                    <!-- <li class="">당사는 법령에 따른 개인정보 보유기간 또는 개인정보 수집 시 귀하에게 고지하고 동의 받은 기간 동안 개인정보를 처리 및 보유합니다. 각각의 개인정보 처리 및 보유 기간은 다음과 같습니다.
+									<table>
+										<thead>
+											<tr>
+												<th>개인정보 처리 목적</th>
+												<th>관련 법령</th>
+												<th>보유 기간</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>재화 또는 서비스 제공에 관한 기록</td>
+												<td rowspan="4">전자상거래 등에서의 소비자 보호에 관한 법률</td>
+												<td>재화∙서비스 제공 완료 시까지</td>
+											</tr>
+											<tr>
+												<td>표시∙광고에 관한 기록</td>
+												<td>6개월</td>
+											</tr>
+											<tr>
+												<td>계약 또는 청약철회, 대금결제, 재화 등의 공급기록</td>
+												<td>5년</td>
+											</tr>
+											<tr>
+												<td>소비자 불만 또는 분쟁 처리에 관한 기록</td>
+												<td>3년</td>
+											</tr>
+											<tr>
+												<td>컴퓨터통신, 인터넷 로그기록자료 등 웹사이트 방문에 관한 기록</td>
+												<td>통신비밀보호법</td>
+												<td>3개월</td>
+											</tr>
+										</tbody>
+									</table>
+								</li> -->
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>7. 개인정보 파기에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      7.1 파기절차<br />
+                      당사는 서비스 이용을 위해 입력된 개인정보가 보유기간의
+                      경과, 처리목적의 달성 등으로 불필요하게 되었을 경우
+                      지체없이 해당 개인정보를 파기합니다. 단, 법령에 의해
+                      필요한 경우, 해당 법령에서 정하는 기간과 방법에 따라
+                      개인정보를 임시 보관할 수 있습니다. 당사는 파기 사유가
+                      발생한 개인정보를 선정하고, 당사의 개인정보책임자의 승인을
+                      받아 개인정보를 파기합니다.
+                    </li>
+                    <li class="">
+                      7.2 파기방법 종이에 출력된 개인정보는 분쇄기로 분쇄하거나
+                      소각을 통하여 파기하고, 전자적 파일형태로 저장된
+                      개인정보는 기록을 재생할 수 없는 기술적 방법을 사용하여
+                      삭제합니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>8. 개인정보의 안전성 확보 조치에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      당사는 귀하의 개인정보의 오용, 분실, 무단 접근, 도난,
+                      유출, 변조 또는 훼손을 방지하기 위해 다음과 같은 조치를
+                      하고 있습니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 관리적 조치: 내부관리계획 수립∙시행, 정기적 직원
+                          교육 등
+                        </li>
+                        <li class="font16">
+                          (2) 기술적 조치: 개인정보처리시스템 등의 접근권한
+                          관리, 접근통제시스템 설치, 고유식별정보 등의 암호화,
+                          보안프로그램 설치
+                        </li>
+                        <li class="font16">
+                          (3) 물리적 조치: 전산실, 자료보관실 등의 접근 통제
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong
+                      >9. 개인정보 자동 수집 장치의 설치∙운영 및 그 거부에 관한
+                      사항</strong
+                    >
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      9.1 당사는 귀하를 위한 개별적인 맞춤서비스를 제공하기 위해
+                      이용정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’를
+                      사용합니다. 쿠키는 웹사이트를 운영하는데 이용되는 서버가
+                      귀하의 컴퓨터 브라우저에게 보내는 소량의 정보이며 귀하의
+                      PC 컴퓨터 내의 하드디스크에 저장되기도 합니다.
+                    </li>
+                    <li class="">
+                      9.2 쿠키의 사용목적 및 설치∙운영 거부 방법 등은 다음과
+                      같습니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 쿠키의 사용목적: 귀하가 방문한 각 서비스와
+                          웹사이트들에 대한 방문 및 이용형태, 인기 검색어,
+                          보안접속 여부, 등을 파악하여 귀하에 최적화된 정보
+                          제공을 위해 사용됩니다.
+                        </li>
+                        <li class="font16">
+                          (2) 쿠키의 설치∙운영 및 거부: 웹브라우저 상단의
+                          도구>인터넷 옵션>개인정보 메뉴의 옵션 설정을 통해 쿠키
+                          저장을 거부 할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          (3) 쿠키 저장을 거부할 경우 맞춤형 서비스 이용에
+                          어려움이 발생할 수 있습니다.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>10. 이용자의 권리와 및 행사방법에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      10.1 개인정보 열람 요구권
+                      <ul>
+                        <li class="font16">
+                          (1) 귀하는 당사가 처리하는 귀하의 개인정보에 대한
+                          열람을 요구할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 귀하의 열람 요구를 받은 때로부터 10일
+                          이내에 귀하가 해당 개인정보를 열람할 수 있도록 조치할
+                          것입니다. 열람할 수 없는 정당한 사유가 있을 때에는
+                          귀하에게 그 사유를 알리고 열람을 연기할 수 있으며, 그
+                          사유가 소멸하면 지체 없이 열람하게 합니다.
+                        </li>
+                        <li class="font16">
+                          당사는 다음의 사유에 해당하는 경우에는 귀하에게 그
+                          사유를 알리고 개인정보의 열람을 제한하거나 거절할 수
+                          있습니다.
+                          <ul>
+                            <li class="font16">
+                              ① 법률에 따라 열람이 금지되거나 제한되는 경우
+                            </li>
+                            <li class="font16">
+                              ② 다른 사람의 생명, 신체를 해할 우려가 있거나 다른
+                              사람의 재산과 그 밖의 이익을 부당하게 침해할
+                              우려가 있는 경우
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      10.2 개인정보 정정•삭제 요구권
+                      <ul>
+                        <li class="font16">
+                          (1) 귀하는 당사에 귀하의 개인정보의 정정 또는 삭제를
+                          요구할 수 있습니다. 다만, 법령에서 그 개인정보가 보유
+                          대상으로 명시되어 있는 경우에는 삭제를 요구할 수
+                          없습니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 귀하가 귀하의 개인정보의 정정 또는 삭제를
+                          요구할 경우 법령에 특별한 절차가 규정되어 있는 경우를
+                          제외하고는 지체 없이 정정, 삭제 등 필요한 조치를 취한
+                          후 그 결과를 귀하에게 알립니다.
+                        </li>
+                        <li class="font16">
+                          (3) 귀하가 개인정보의 오류에 대한 정정을 요청한 경우,
+                          정정을 완료하기 전까지 당해 개인정보를 이용 또는
+                          제공하지 않습니다.
+                        </li>
+                        <li class="font16">
+                          (4) 잘못된 개인정보를 제3자에게 이미 제공한 경우에는
+                          정정 처리결과를 제3자에게 지체 없이 통지하여
+                          정정하도록 조치하겠습니다.
+                        </li>
+                        <li class="font16">
+                          (5) 당사가 개인정보를 삭제할 때에는 복구 또는 재생되지
+                          않도록 조치합니다.
+                        </li>
+                        <li class="font16">
+                          (6) 당사는 필요한 경우 귀하에게 개인정보 정정, 삭제
+                          요구사항의 확인에 필요한 증거자료를 요청할 수
+                          있습니다.
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      10.3 개인정보 처리정지 요구권
+                      <ul>
+                        <li class="font16">
+                          (1) 귀하는 당사에 대하여 귀하의 개인정보 처리 정지를
+                          요구할 수 있습니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 귀하가 개인정보 처리정지를 요구할 경우 지체
+                          없이 개인정보 처리의 전부를 정지하거나 일부를
+                          정지합니다. 다만, 다음의 경우 및 관련 법령에서 정하고
+                          있는 경우에는 귀하의 처리정지 요구를 거절할 수
+                          있습니다.
+                          <ul>
+                            <li class="font16">
+                              ① 법률에 특별한 규정이 있거나 법령상 의무를
+                              준수하기 위하여 불가피한 경우
+                            </li>
+                            <li class="font16">
+                              ② 다른 사람의 생명, 신체를 해할 우려가 있거나 다른
+                              사람의 재산과 그 밖의 이익을 부당하게 침해할
+                              우려가 있는 경우
+                            </li>
+                            <li class="font16">
+                              ③ 개인정보를 처리하지 아니하면 약정한 서비스를
+                              제공하지 못하는 등 계약의 이행이 곤란한 경우로서
+                              귀하가 그 계약의 해지의사를 명확하게 밝히지 아니한
+                              경우
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="font16">
+                          (3) 당사는 귀하의 요구에 따라 처리가 정지된 개인정보에
+                          대하여 지체 없이 해당 개인정보의 파기 등 필요한 조치를
+                          합니다.
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      10.4 개인정보 열람/정정/삭제/처리정지 요청 방법 본 권리
+                      행사는 당사의 개인정보 보호 담당부서에 대한 서면,
+                      전자우편, FAX 등을 통하여 하실 수 있으며, 당사는 이에 대해
+                      지체없이 조치할 것입니다.
+                    </li>
+                    <li class="">
+                      10.5 법정대리인 등을 통한 권리 행사 방법 등
+                      <ul>
+                        <li class="font16">
+                          (1) 본 권리 행사는 귀하의 법정대리인이나 위임을 받은
+                          자 등 대리인을 통하여 하실 수 있습니다. 이 경우
+                          “개인정보 처리방법에 관한 고시” 별지 제11호 서식에
+                          따른 위임장을 제출하셔야 합니다.
+                        </li>
+                        <li class="font16">
+                          (2) 당사는 만14세 미만 아동의 개인정보를 수집하지
+                          않습니다.
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>11. 개인정보의 추가적 이용∙제공에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      당사는 개인정보보호법 제15조 제3항, 제17조 제4항 및 동법
+                      시행령 제14조의2에 따라 수집된 개인정보를 귀하의 동의 없이
+                      이용∙제공할 수 있습니다. 당사는 아래의 사항 및
+                      개인정보보호법 등 관련 법령, 개인정보 처리 목적,
+                      개인정보가 이용되는 방식, 이용하려는 개인정보 항목, 귀하가
+                      동의한 사실이 있거나 귀하에게 고지 또는 공개된 사항이 있는
+                      경우 그 내용, 이용에 따라 귀하에게 미치는 영향, 대상
+                      정보를 보호하기 위해 취해져 있는 조치 등을 포함한 제반
+                      사정을 종합하여 이용할 것인지 여부를 신중히 판단할
+                      것입니다.
+                      <ul>
+                        <li class="font16">
+                          (1) 당초 수집 목적과 관련성이 있는지 여부
+                        </li>
+                        <li class="font16">
+                          (2) 개인정보를 수집한 정황 또는 처리 관행에 비추어 볼
+                          때 개인정보의 추가적인 이용 또는 제공에 대한 예측
+                          가능성이 있는지 여부
+                        </li>
+                        <li class="font16">
+                          (3) 이용자의 이익을 부당하게 침해하는지 여부
+                        </li>
+                        <li class="font16">
+                          (4) 가명처리 또는 암호화 등 안전성 확보에 필요한
+                          조치를 하였는지 여부
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>12. 개인정보 보호책임자에 관한 사항</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      12.1 당사는 개인정보 처리에 관한 업무를 총괄해서 책임지고,
+                      개인정보 처리와 관련한 정보주체의 불만처리 및 피해구제
+                      등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고
+                      있습니다.
+                      <ul>
+                        <li class="font16">
+                          <b>개인정보 보호 책임자</b><br />
+                          성명: 김재두<br />직급: 전무<br />연락처(이메일): (<a
+                            href="mailto:jaedoo.kim@qcells.com"
+                            >jaedoo.kim@qcells.com</a
+                          >)
+                        </li>
+                        <li class="font16">
+                          <b>개인정보 보호 담당자</b><br />
+                          성명: 오한나<br />직급: 프로<br />연락처(이메일):
+                          010-9361-3436 (<a href="mailto:hanna.oh@hanwha.com"
+                            >hanna.oh@hanwha.com</a
+                          >)
+                        </li>
+                        <li class="font16">
+                          <b>개인정보 보호 담당부서</b><br />
+                          부서명: 정보보호사무국<br />연락처(이메일):
+                          02-6049-0721 (<a
+                            href="mailto:security_center@qcells.com"
+                            >security_center@qcells.com</a
+                          >)
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="">
+                      12.2 귀하는 당사의 서비스를 이용하시면서 발생한 모든
+                      개인정보 보호 관련 문의, 불만처리, 피해구제 등에 관한
+                      사항을 개인정보 보호책임자 및 담당부서로 문의하실 수
+                      있습니다. 당사는 귀하의 문의에 대해 지체 없이 답변 및
+                      처리해드릴 것입니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1><strong>13. 권익침해 구제방법</strong></h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      귀하는 개인정보 침해에 대한 피해구제, 상담 신청을 위하여
+                      아래 기관의 도움을 받으실 수 있습니다.
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>기관</th>
+                            <th>전화번호</th>
+                            <th>홈페이지</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>개인정보분쟁조정위원회</td>
+                            <td>1833-6972</td>
+                            <td>www.kopico.go.kr</td>
+                          </tr>
+                          <tr>
+                            <td>개인정보침해신고센터</td>
+                            <td>118</td>
+                            <td>privacy.kisa.or.kr</td>
+                          </tr>
+                          <tr>
+                            <td>대검찰청</td>
+                            <td>1301</td>
+                            <td>www.spo.go.kr</td>
+                          </tr>
+                          <tr>
+                            <td>경찰청 사이버수사국</td>
+                            <td>182</td>
+                            <td>ecrm.police.go.kr</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+                <div class="section">
+                  <h1>
+                    <strong>14. 개인정보 처리방침의 변경에 관한 사항</strong>
+                  </h1>
+                  <ul class="k-desc font16">
+                    <li class="">
+                      14.1 본 개인정보 처리방침은 관련 법령의 개정이나 회사의
+                      정책에 의해 변경될 수 있으며, 당사는 웹사이트에 주요
+                      변경사항을 공지할 것입니다.
+                    </li>
+                    <li class="">
+                      14.2 본 개인정보 처리방침은 2022. 5. 17.부터 적용됩니다.
+                    </li>
+                  </ul>
+                </div>
+
+                <!--  -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="k-editor">
+        <div class="privacy_btn_wrap k-editor-inner">
+          <button class="privacy_btn back_privacy_btn_1 font16">
+            [2022년 5월 ~ 2022년 8월] 개인정보처리방침 보기
+          </button>
+          <button class="privacy_btn back_privacy_btn_2 font16">
+            [2022년 8월 ~ 2024년 2월] 개인정보처리방침 보기
+          </button>
+          <button class="privacy_btn back_privacy_btn_3 font16">
+            [2024년 2월 ~ 2025년 4월] 개인정보처리방침 보기
+          </button>
+          <button class="privacy_btn new_privacy_btn font16">
+            [2025년 4월 ~ ] 개인정보처리방침 보기
+          </button>
+        </div>
+      </div>
+    </div>
+  
+		
+
+<div class="layer-div">
+	<div class="k-floating">
+	
+	    <div class="on-btn">
+	        <div class="k-btn k-round k-radius-30 height-40">
+	            <a href="/kr/get-support/contact-us">
+<!-- 	            <button> -->
+	                <div class="k-text k-btn-14 weight600 k-primary">견적 문의</div>
+<!-- 	            </button> -->
+				</a>
+	        </div>
+	    </div>
+	
+<!-- 	     <div class="k-sub"> -->
+<!-- 	        <div class="k-inner"> -->
+<!-- 	            <div class="k-btn k-round k-radius-30 height-36"> -->
+
+
+<!-- 	                </a> -->
+<!-- 	            </div> -->
+<!-- 	        </div> -->
+<!-- 	    </div> -->
+	</div>
+	
+<script type="text/javascript">
+/*************************************************************
+ * floating
+*************************************************************/
+$(function (){
+    var bool = false;
+    $(".k-floating .k-btn").click(function () {
+        bool = !bool;
+        if (bool) {
+            $(".k-floating").addClass("on");
+        } else {
+            $(".k-floating").removeClass("on");
+        }
+    });
+    $(".k-floating .k-btn2").click(function () {
+        bool = !bool;
+        if (bool) {
+            $(".k-floating").addClass("on");
+        } else {
+            $(".k-floating").removeClass("on");
+        }
+    });
+    $(".main-01 .blue").addClass("on");
+    floatingActive();
+})
+
+
+// 옵션 스크롤 이벤트
+var len = document.querySelectorAll(".list-scroll").length;
+for(var i = 0;i<len;i++){
+    var tg = document.querySelectorAll(".list-scroll")[i];
+    tg.addEventListener("wheel", function (e){
+        e.stopPropagation();
+    });
+}
+</script>
+<div class="Tooltip solar-panel-product-tab">
+    <div class="tooltip-inner">
+        <div class="k-tooltip noti" style="width:345px;">
+            <div class="k-dim"></div>
+            <div class="k-tooltip-inner">
+                <!--  -->
+                <div class="noti-item">
+                    <div class="item-inner">
+                        <div class="k-left">
+                            <div class="k-text height-30 k-primary"></div>
+                        </div>
+                        <div class="k-right">
+                            <div class="k-text font14 weight500">
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="k-desc">
+                        <div class="k-text font14">
+                            
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="noti-item">
+                    <div class="item-inner">
+                        <div class="k-left">
+                            <div class="k-text font12 height-22 k-secondary"></div>
+                        </div>
+                        <div class="k-right">
+                            <div class="k-text font14 weight500">
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="k-desc">
+                        <div class="k-text font14">
+                            
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="noti-item">
+                    <div class="item-inner">
+                        <div class="k-left">
+                            <div class="k-text height-30 k-black"></div>
+                        </div>
+                        <div class="k-right">
+                            <div class="k-text font14 weight500">
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="k-desc">
+                        <div class="k-text font14">
+                            
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="noti-item">
+                    <div class="item-inner">
+                        <div class="k-left">
+                            <div class="k-text height-30 k-tertiary"></div>
+                        </div>
+                        <div class="k-right">
+                            <div class="k-text font14 weight500">
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="k-desc">
+                        <div class="k-text font14">
+                            
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+            <div class="k-close">
+                <button>
+                    <div class="k-icon">
+                        <svg width="14" height="14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="m2 2 10 10M2 12 12 2" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="text/x-jquery-tmpl" id="optionListTmpl">
+<div class="k-dim"></div>
+<div class="k-scroll">
+    <div class="layer-inner">
+        <div class="k-layer-header">
+            <button class="k-modal-close" onclick="closeModalAll();">
+                <svg width="14" height="14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="m2 2 10 10M2 12 12 2" stroke="#000" stroke-width="2.4" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <div class="k-layer-body">
+            <div class="multiselect-option-content">
+                
+                <div class="option-header">
+                    <div class="k-text font18 weight700">
+                       ${optionNm}
+                    </div>
+                </div>
+                <div class="option-body">
+                    <div class="k-list">
+                        <div class="list-inner">
+                        </div>
+                        <div class="k-option">
+                            <div class="k-flex-between">
+                                <div class="k-left">
+                                    <button class="k-text k-grey font14 weight500 select-all">전체 선택</button>
+                                </div>
+                                <div class="k-right">
+                                    <button class="k-text k-grey font14 weight600 cancel">취소</button>
+                                    <button class="k-text k-black font14 weight600 save">적용</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</script>
+
+<script type="text/x-jquery-tmpl" id="multiSelectItemTmpl">
+<div class="list-item">
+    <div class="CheckBox">
+        <input class="k-input" type="checkbox" name="checkbox-item-01" id="${radioboxId}" control-id="ControlID-11" value="${value}">
+        <label class="k-label font14" for="${radioboxId}">
+            <span class="k-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24">
+                    <circle cx="10" cy="10" r="10" fill="#b4b4b4" class="circle" transform="translate(2 2)"></circle>
+                    <circle class="point" cx="3" cy="3" r="3" fill="#fff" transform="translate(9 9)"></circle>
+                    <path transform="translate(2 2)" fill-rule="evenodd" clip-rule="evenodd" d="M15.64 6.231a1 1 0 0 1 .129 1.409l-5.06 6.082a2 2 0 0 1-3.067.01l-2.407-2.857a1 1 0 1 1 1.53-1.289l2.407 2.856-.765.645.765-.645 5.06-6.082a1 1 0 0 1 1.408-.129z" fill="#fff"/>
+                </svg>
+            </span>
+            <div class="k-text font14 k-inline-block">${itemNm}{{if totalCnt!= "" }}(<span class="k-text font14">${util.numberWithCommas(totalCnt)}</span>){{/if}}</div>
+        </label>
+    </div>
+</div>
+</script>
+		
+<footer id="footer">
+<div class="k-footer">
+    <div class="k-footer-inner">
+
+        <div class="news-letter" style="display:none;">
+            <div class="letter-inner">
+                <div class="k-name k-text font28 k-white weight600">
+                    뉴스레터 구독
+                </div>
+                <div class="k-desc k-text font16 k-white">
+                    한화큐셀의 소식을 빠르게 받아보세요
+                </div>
+
+                <div class="k-search">
+                    <div class="k-left">
+                        <div class="Search k-round"><!--  <div class="Search k-round k-require"> -->
+                            <div class="k-inner" style="min-width:520px;">
+                                <!--  -->
+                                <div class="k-display height-50">
+                                    <div class="k-center">
+                                        <div class="input-wrap">
+                                            <input type="text" name="email">
+                                        </div>
+                                    </div>
+                                    <div class="k-right k-flex-center">
+                                        <div class="k-btn">
+                                            <button>
+                                                <svg width="8" height="8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M.435.434a.8.8 0 0 1 1.13 0l6 6a.8.8 0 1 1-1.13 1.13l-6-6a.8.8 0 0 1 0-1.13z" fill="#fff"/>
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M.435 7.565a.8.8 0 0 1 0-1.132l6-6a.8.8 0 0 1 1.13 1.132l-6 6a.8.8 0 0 1-1.13 0z" fill="#fff"/>
+                                                </svg>                                                
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="k-require-wrap">
+                                <div class="k-text font14">이메일 주소를 입력해 주세요.</div>                       
+                            </div>
+                        </div>
+                    </div>
+                    <div class="k-right">
+                        <div class="k-btn k-round k-outline height-50 k-white">
+                            <button class="subscribe">
+                                <div class="k-text font16 k-white weight600">구독하기</div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="k-check k-inline-block"><!--  <div class="k-check k-inline-block k-require"> -->
+                    <div class="inner">
+                        <div class="check-wrap">
+                            <div class="CheckBox">
+                                <input class="k-input" type="checkbox" name="checkbox-agreed" id="checkbox11" control-id="ControlID-11">
+                                <label class="k-label font14" for="checkbox11">
+                                    <span class="k-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24">
+                                            <circle cx="10" cy="10" r="10" fill="#b4b4b4" class="circle" transform="translate(2 2)"></circle>
+                                            <circle class="point" cx="3" cy="3" r="3" fill="#fff" transform="translate(9 9)"></circle>
+                                            <path transform="translate(2 2)" fill-rule="evenodd" clip-rule="evenodd" d="M15.64 6.231a1 1 0 0 1 .129 1.409l-5.06 6.082a2 2 0 0 1-3.067.01l-2.407-2.857a1 1 0 1 1 1.53-1.289l2.407 2.856-.765.645.765-.645 5.06-6.082a1 1 0 0 1 1.408-.129z" fill="#fff"/>
+                                        </svg>
+                                    </span>
+                                    
+                                </label>
+                            </div>
+                            <div class="ex-label k-text font14 k-inline-block k-white">
+                            	뉴스레터 구독을 위한 개인 정보 수집·이용에 동의합니다. <a href="/kr/footer/privacy-policy" class="k-white">개인정보 처리방침</a>
+                            </div>    
+                        </div>
+                        <div class="k-require-wrap">
+                            <div class="k-text font14">개인정보 처리방침에 동의해 주세요.</div>                       
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!--  -->
+        <div class="k-top">
+            <div
+                class="k-inner k-flex">
+                <!--  -->
+                <div class="k-item type1" style="display:none;">
+                    <div class="k-title">
+                        <div>친환경 에너지로 인류의 삶에 기여합니다</div>
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font16">
+                            <a href="/kr/get-inspired/birth-of-sustainable-future">지속 가능한 미래의 탄생</a>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewbox="0 0 24 24">
+                                <path fill="#a4a4a4" fill-rule="evenodd" d="M13.717 10.868c.625.625.625 1.638 0 2.263l-4.292 4.293c-.235.235-.615.235-.849 0-.234-.234-.234-.614 0-.848l4.293-4.293c.156-.156.156-.41 0-.566L8.576 7.424c-.234-.234-.234-.614 0-.848.234-.235.614-.235.849 0l4.292 4.292z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type1" style="display:none;">
+                    <div class="k-title">
+                        <div>Qcells은 신재생에너지 산업을 선도하는 최신의 기술을 집약한 토탈 에너지 솔루션을 제공합니다</div>
+
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font16">
+                            <a href="/kr/get-inspired/energy-harvesting-technology">Qcells 에너지 발전 기술</a>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewbox="0 0 24 24">
+                                <path fill="#a4a4a4" fill-rule="evenodd" d="M13.717 10.868c.625.625.625 1.638 0 2.263l-4.292 4.293c-.235.235-.615.235-.849 0-.234-.234-.234-.614 0-.848l4.293-4.293c.156-.156.156-.41 0-.566L8.576 7.424c-.234-.234-.234-.614 0-.848.234-.235.614-.235.849 0l4.292 4.292z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type1" style="display:none;">
+                    <div class="k-title">
+                        <div>Qcells은 친환경 에너지를 우리 삶 속에 담아내기 위해 끊임없이 노력합니다</div>
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font16">
+                            <a href="/kr/get-inspired/our-green-work">친환경 포트폴리오</a>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewbox="0 0 24 24">
+                                <path fill="#a4a4a4" fill-rule="evenodd" d="M13.717 10.868c.625.625.625 1.638 0 2.263l-4.292 4.293c-.235.235-.615.235-.849 0-.234-.234-.234-.614 0-.848l4.293-4.293c.156-.156.156-.41 0-.566L8.576 7.424c-.234-.234-.234-.614 0-.848.234-.235.614-.235.849 0l4.292 4.292z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type1" style="display:none;">
+                    <div class="k-title">
+                        <div>
+                            Qcells은 에너지 발전부터 소비까지 에너지 흐름 전반을 고려한 사용자 중심 서비스를 설계합니다
+                        </div>
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font16">
+                            <a href="/kr/get-started/complete-energy-solution/overview">토탈 에너지 솔루션</a>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewbox="0 0 24 24">
+                                <path fill="#a4a4a4" fill-rule="evenodd" d="M13.717 10.868c.625.625.625 1.638 0 2.263l-4.292 4.293c-.235.235-.615.235-.849 0-.234-.234-.234-.614 0-.848l4.293-4.293c.156-.156.156-.41 0-.566L8.576 7.424c-.234-.234-.234-.614 0-.848.234-.235.614-.235.849 0l4.292 4.292z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--  -->
+                <div class="k-item type2">
+                    <div class="k-title">
+                        <div>구매 문의</div>
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font15">
+                            <a href="/kr/get-support/partners">Q.PARTNER 안내</a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type2">
+                    <div class="k-title">
+                        <div>제품자료 다운로드</div>
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font15">
+                            <a href="/kr/get-support/download">다운로드 센터</a>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type2">
+                    <div class="k-title">
+                        <div>견적 문의</div>
+                    </div>
+                    <div class="k-txt">
+                        <div class="k-text font15">
+                            <a href="/kr/get-support/contact-us">문의 하기</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="k-item type2">
+                  <div class="k-title">
+                      <div>뉴스레터</div>
+                  </div>
+                  <div class="k-txt">
+                      <div class="k-text font15">
+                          <a href="/kr/subscribe/newsletter">구독하기</a>
+                      </div>
+                  </div>
+              </div>
+                <!--  -->
+                <div class="k-item type3" style="display:none;">
+                    <div class="k-title">
+                        <div>Qcells 정보</div>
+                    </div>
+                    <div class="k-txt">
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type4">
+                    <div class="k-title">
+                        <div>소셜 미디어</div>
+                    </div>
+                    <div class="k-txt k-flex">
+                        <!--<div>
+                            <a href="https://twitter.com/QCELLS_NA" target="_black">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewbox="0 0 28 28">
+                                    <path fill="#A4A4A4" d="M27.584 5.76c-.974.431-2.02.723-3.12.855 1.134-.68 1.984-1.749 2.389-3.008-1.067.633-2.234 1.08-3.451 1.318-.819-.874-1.903-1.453-3.085-1.648-1.181-.194-2.394.007-3.45.572-1.055.565-1.895 1.463-2.388 2.554-.493 1.091-.612 2.315-.338 3.48-2.161-.108-4.276-.67-6.205-1.648-1.93-.978-3.633-2.352-4.998-4.03-.466.804-.735 1.738-.735 2.732 0 .895.22 1.776.642 2.565.421.79 1.031 1.462 1.776 1.959-.863-.027-1.707-.26-2.462-.68v.07c0 1.255.434 2.471 1.229 3.443.794.971 1.9 1.638 3.13 1.886-.8.217-1.64.249-2.454.093.347 1.08 1.023 2.025 1.934 2.701.91.677 2.01 1.052 3.143 1.073-1.925 1.51-4.302 2.33-6.75 2.327-.433 0-.867-.025-1.297-.076 2.484 1.598 5.376 2.445 8.33 2.442 9.998 0 15.464-8.281 15.464-15.463 0-.233-.006-.469-.016-.702 1.063-.77 1.98-1.721 2.71-2.812l.002-.003z"/>
+                                </svg>
+                            </a>
+                        </div>-->
+                        
+                        <!--<div>
+                            <a href="https://www.linkedin.com/company/q-cells-northamerica" target="_black">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewbox="0 0 28 28">
+                                    <path fill="#A4A4A4" d="M23.883 2.334H4.119c-.222-.003-.442.038-.649.12-.206.082-.395.204-.554.36-.159.154-.286.339-.374.543-.088.204-.135.423-.138.645V24c.003.222.05.442.138.646.088.204.215.389.374.544.16.154.348.276.554.359.207.082.427.123.65.12h19.763c.222.003.442-.038.649-.12.206-.082.394-.204.554-.36.159-.154.286-.34.374-.543.088-.204.135-.424.138-.646V4.002c-.003-.222-.05-.441-.138-.645-.088-.204-.215-.389-.374-.544-.16-.155-.348-.277-.554-.36-.207-.081-.427-.122-.65-.119zM9.439 21.864h-3.5v-10.5h3.5v10.5zM7.69 9.894c-.482 0-.945-.192-1.287-.533-.341-.341-.533-.804-.533-1.287 0-.483.192-.945.533-1.287.342-.341.805-.533 1.287-.533.257-.029.516-.004.762.075.246.078.472.207.665.379.192.172.346.382.451.618.106.235.16.49.16.748s-.054.513-.16.749c-.105.235-.259.446-.451.617-.193.172-.42.301-.665.38-.246.078-.505.103-.762.074zm14.374 11.97h-3.5V16.23c0-1.411-.502-2.333-1.774-2.333-.393.003-.777.126-1.098.353-.321.228-.565.548-.698.918-.092.275-.131.563-.117.852v5.834h-3.5v-10.5h3.5v1.481c.318-.552.78-1.006 1.338-1.314.557-.309 1.187-.46 1.824-.436 2.333 0 4.025 1.505 4.025 4.737v6.043z"/>
+                                </svg>
+                            </a>
+                        </div>-->
+                        <div>
+                            <a href="https://www.instagram.com/qcells" target="_black">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewbox="0 0 28 28">
+                                    <path fill="#A4A4A4" d="M20,6c-1.1,0-2,0.9-2,2s0.9,2,2,2c1.1,0,2-0.9,2-2S21.1,6,20,6z M14,9c-2.8,0-5,2.2-5,5s2.2,5,5,5    s5-2.2,5-5S16.8,9,14,9z M19.8,3C22.7,3,25,5.3,25,8.2v11.7c0,2.8-2.3,5.2-5.2,5.2H8.2C5.3,25,3,22.7,3,19.8V8.2    C3,5.3,5.3,3,8.2,3H19.8z"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.youtube.com/channel/UCGZwgTI0I4pMBfJbUmFAUVw" target="_black">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewbox="0 0 28 28">
+                                    <g clip-path="url(#clip0)">
+                                        <path fill="#A4A4A4" d="M27.417 7.59c-.158-.565-.467-1.077-.893-1.48-.439-.417-.976-.715-1.561-.867-2.191-.577-10.97-.577-10.97-.577-3.659-.042-7.317.141-10.954.548-.586.163-1.122.467-1.561.887-.432.415-.745.927-.908 1.489C.178 9.703-.013 11.85 0 14c-.013 2.147.177 4.293.57 6.409.16.559.471 1.069.904 1.48.433.412.972.71 1.565.867 2.22.577 10.955.577 10.955.577 3.664.041 7.327-.142 10.969-.549.585-.151 1.122-.449 1.56-.865.432-.412.74-.924.893-1.482.403-2.113.599-4.26.585-6.41.03-2.16-.166-4.318-.584-6.437zM11.203 17.995v-7.988L18.506 14l-7.303 3.994z"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0">
+                                            <path fill="#fff" d="M0 0H28V28H0z"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.facebook.com/Qcells.Worldwide" target="_black">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewbox="0 0 28 28">
+                                    <path fill="#A4A4A4" fill-rule="evenodd" d="M2 14.067C2 20.033 6.333 24.994 12 26v-8.667H9V14h3v-2.667c0-3 1.933-4.666 4.667-4.666.866 0 1.8.133 2.666.266V10H17.8c-1.467 0-1.8.733-1.8 1.667V14h3.2l-.533 3.333H16V26c5.667-1.006 10-5.966 10-11.933C26 7.43 20.6 2 14 2S2 7.43 2 14.067z" clip-rule="evenodd"/>
+                                </svg>
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type5" style="display:none;">
+                    <div class="k-title">
+                        <div>국가</div>
+                    </div>
+                    <div class="k-txt">
+                        <button onclick="javascript:openCountry();">
+                            <div class="k-text font14 k-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewbox="0 0 24 24">
+                                    <path stroke="#fff" stroke-miterlimit="10" stroke-opacity=".8" stroke-width="1.4" d="M12 20c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8zM4 10h16M4 14h16M11 4s-4.5 7.586 0 16M13 4s4.5 7.586 0 16"/>
+                                </svg>
+                                Korea
+                            </div>
+                        </button> 
+                    </div>
+                </div>
+                <!--  -->
+                <div class="k-item type6">
+                  <div class="k-title">
+                      <div>패밀리 사이트</div>
+                  </div>
+                  <div class="k-txt">
+                    <div class="k-text font16">
+                      <a href="https://www.hanwha.co.kr/" target="_blank"><span class="font-hanwha">한화그룹</span></a>   
+                    </div>
+                    <div class="k-text font16">
+                      <a href="https://www.hanwhasolutions.com/ko/" target="_blank"><span class="font-hanwha">한화솔루션</span></a>   
+                    </div>
+                  </div>
+              </div>
+              <!--  -->
+
+            </div>
+        </div>
+        <!--  -->
+        <div class="k-bottom">
+            <div class="bottom-inner">
+                <div class="bottom-utils" style="display:none;">
+                    <div class="k-btn">
+                        <button class="k-text k-white k-btn-16"  onclick="javascript:openFamily();">
+                            패밀리 사이트
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewbox="0 0 24 24">
+                                <g clip-path="url(#clip0)">
+                                    <path fill="#fff" fill-rule="evenodd" d="M10.869 9.283c.625-.625 1.638-.625 2.263 0l5.293 5.293c.234.234.234.614 0 .848-.235.235-.615.235-.849 0l-5.293-5.292c-.156-.157-.41-.157-.566 0l-5.292 5.293c-.235.234-.615.234-.849 0-.234-.235-.234-.615 0-.849l5.293-5.293z" clip-rule="evenodd"/>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0">
+                                        <path fill="#fff" d="M0 0H24V24H0z" transform="matrix(1 0 0 -1 0 24)"/>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <div class="k-left k-flex">
+                        <div class="k-text k-copyright"></div>
+                        <div class="utils-list k-flex">
+                        </div>
+                        <div class="f_number">대표번호 1600-3400</div>
+                    </div>
+                    <div class="k-right">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+
+
+<div class="k-layer-modal modal-country">
+    <div class="k-dim"></div>
+    <div class="k-scroll">
+        <div class="layer-inner">
+            <div class="k-layer-header">
+                <button class="k-modal-close" onclick="closeModalAll();" onclick="javascript:closeModal();">
+                    <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.223 15.222a1.1 1.1 0 0 1 1.555 0l14 14a1.1 1.1 0 1 1-1.555 1.556l-14-14a1.1 1.1 0 0 1 0-1.556z" fill="#fff"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.223 30.778a1.1 1.1 0 0 1 0-1.556l14-14a1.1 1.1 0 1 1 1.555 1.556l-14 14a1.1 1.1 0 0 1-1.555 0z" fill="#fff"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="k-layer-body">
+                <div class="country-content">
+                    <div class="choose-country">
+                        <div class="k-inner">
+                            <div class="k-head">
+                                <div class="k-text font30 weight700 k-title k-white">국가를 선택해 주세요</div>
+                            </div>
+                            <div class="k-list">
+                                <div class="list-inner">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<div class="k-layer-modal modal-family ">
+    <div class="k-dim"></div>
+    <div class="k-scroll">
+        <div class="layer-inner">
+            <div class="k-layer-header">
+                <button class="k-modal-close" onclick="closeModalAll();" onclick="javascript:closeModal();">
+                    <svg width="48" height="48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.223 15.222a1.1 1.1 0 0 1 1.555 0l14 14a1.1 1.1 0 1 1-1.555 1.556l-14-14a1.1 1.1 0 0 1 0-1.556z" fill="#fff"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M16.223 30.778a1.1 1.1 0 0 1 0-1.556l14-14a1.1 1.1 0 1 1 1.555 1.556l-14 14a1.1 1.1 0 0 1-1.555 0z" fill="#fff"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="k-layer-body">
+                <div class="country-content">
+                    <div class="choose-country">
+                        <div class="k-inner">
+                            <div class="k-head">
+                                <div class="k-text font30 weight700 k-title k-white">패밀리 사이트</div>
+                            </div>
+                            <div class="k-list">
+                                <div class="list-inner">
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwha.com/en.html" class="k-text font14 k-white">한화그룹</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhacorp.co.kr/eng/index.jsp" class="k-text font14 k-white">(주)한화</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="http://www.hanwhaaerospace.com/" class="k-text font14 k-white">한화에어로스페이스</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhasecurity.com/" class="k-text font14 k-white">한화테크윈</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhasystems.com/en/index.do" class="k-text font14 k-white">한화시스템</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwha-defense.co.kr/eng/index.do" class="k-text font14 k-white">한화디펜스</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhapowersystems.com/" class="k-text font14 k-white">한화파워시스템</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwha-pm.com/en/index.asp" class="k-text font14 k-white">한화정밀기계</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="http://hanwhasolutions.com/en" class="k-text font14 k-white">한화솔루션</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="http://hgc.hanwha.com/english/index.asp" class="k-text font14 k-white">한화종합화학</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwha-total.com/EN" class="k-text font14 k-white">한화토탈</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="http://www.yncc.co.kr/en/index.do" class="k-text font14 k-white">여천NCC</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hwenc.com/" class="k-text font14 k-white">한화건설</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://hec.hanwha.co.kr/eng/enMain.do" class="k-text font14 k-white">한화에너지</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="#" class="k-text font14 k-white">한화도시개발</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhalife.com/static/company/english/EN_0000000_P10000.htm" class="k-text font14 k-white">한화생명</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hwgeneralins.com/foreign/overview01.do" class="k-text font14 k-white">한화손해보험</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhawm.com/main/english/main/index.cmd" class="k-text font14 k-white">한화투자증권</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="http://eng.hanwhafund.co.kr/web/main/main.jsp" class="k-text font14 k-white">한화자산운용</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="#" class="k-text font14 k-white">한화저축은행</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwharesort.co.kr/irsweb/resort3/eng/index.do" class="k-text font14 k-white">한화호텔&리조트</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://dept.galleria.co.kr/en" class="k-text font14 k-white">한화갤러리아</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhagalleria.co.kr/en/index.html" class="k-text font14 k-white">한화갤러리아타임월드</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="http://www.63realty.co.kr/eng/index" class="k-text font14 k-white">한화63시티</a>
+                                        </div>
+                                    </div>
+
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="#" class="k-text font14 k-white">한화역사</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="https://www.hanwhaeagles.co.kr/EN/index.do" class="k-text font14 k-white">한화이글스</a>
+                                        </div>
+                                    </div>
+                                    <!--  -->
+                                    <div class="k-item">
+                                        <div class="item-inner">
+                                            <a href="#" class="k-text font14 k-white">한화에스테이트</a>
+                                        </div>
+                                    </div>
+                                  
+                                    <!--  -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+var copyright = _.replace("Copyright © {} Qcells. All rights reserved.", "{}", new Date().getFullYear());
+$("footer .copyright .k-copyright").html(copyright);
+
+</script>
+<script type="text/x-jquery-tmpl" id="moreInfoTmpl">
+<div class="k-text font16">
+	{{if _.includes(menuUrl, 'http')}}
+		<a href="${menuUrl}" target="_blank">${menuNm}</a>
+	{{else}}
+		<a href="/kr${menuUrl}">${menuNm}</a>
+	{{/if}}
+</div>
+</script>
+
+<script type="text/x-jquery-tmpl" id="copyrightTmpl">
+    {{if _.includes(menuUrl, 'http')}}
+		<a href="${menuUrl}" target="_blank">${menuNm}</a>
+	{{else}}
+		<a href="/kr${menuUrl}">${menuNm}</a>
+	{{/if}}
+</script>
+
+</footer>
+	</div>
+</body>
+</html>
+

@@ -1,0 +1,92 @@
+[
+  {
+    "company": "SCI평가정보",
+    "policy_urls": [
+      "https://www.siren24.com/mysiren/client/sir_o0201_01.jsp",
+      "https://www.bizsiren.com",
+      "https://www.sci.co.kr"
+    ]
+  },
+  {
+    "company": "KCB",
+    "policy_urls": [
+      "https://www.koreacb.com/it/info/pri/priPolicy.do"
+    ]
+  },
+  {
+    "company": "나이스페이먼츠",
+    "policy_urls": [
+      "https://www.nicepay.co.kr/cs/company/privacy.do"
+    ]
+  },
+  {
+    "company": "슈어엠",
+    "policy_urls": [
+      "https://www.surem.com"
+    ]
+  },
+  {
+    "company": "마이크로소프트",
+    "policy_urls": [
+      "https://privacy.microsoft.com/"
+    ]
+  },
+  {
+    "company": "롯데택배",
+    "policy_urls": [
+      "https://www.lotteglogis.com/home/customer/privacy"
+    ]
+  },
+  {
+    "company": "고려신용정보",
+    "policy_urls": [
+      "https://www.koryo.co.kr/"
+    ]
+  },
+  {
+    "company": "SK플래닛",
+    "policy_urls": [
+      "https://www.11st.co.kr",
+      "https://www.nate.com",
+      "https://www.okcashbag.com"
+    ]
+  },
+  {
+    "company": "일양로지스",
+    "policy_urls": [
+      "https://www.ilyanglogis.co.kr"
+    ]
+  },
+  {
+    "company": "(주)마이다스인",
+    "policy_urls": [
+      "https://www.midas-in.com/",
+      "https://www.jobflex.com/"
+    ]
+  },
+  {
+    "company": "KT알파",
+    "policy_urls": [
+      "https://ktalpha.com/etc/privacy"
+    ]
+  },
+  {
+    "company": "인포뱅크",
+    "policy_urls": [
+      "https://www.infobank.net"
+    ]
+  },
+  {
+    "company": "네이버클라우드",
+    "policy_urls": [
+      "https://www.ncloud.com"
+    ]
+  },
+  {
+    "company": "KIS정보통신",
+    "policy_urls": [
+      "https://www.kisvan.co.kr",
+      "https://www.kispg.co.kr"
+    ]
+  }
+]

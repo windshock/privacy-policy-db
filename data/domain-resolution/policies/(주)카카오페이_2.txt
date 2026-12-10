@@ -1,0 +1,545 @@
+COMPANY: (주)카카오페이_2
+SOURCE URL: https://www.kakaopay.com/terms/privacy
+
+Skip to Content
+Kakao Pay
+Service
+News
+ESG
+Investor Relations
+한국어로 보기
+KOR
+영어 선택됨
+ENG
+
+Kakaopay Privacy Policy
+
+Easy-to-Understand Privacy Policy
+
+
+
+
+
+
+
+
+
+
+
+Kakaopay Corp., (hereinafter the “Company”) is in compliance with all applicable law, including the Credit Information Use and Protection Act, Act on Promotion of Information and Communications Network Utilization and Information Protection, Etc., and the Personal Information Protection Act. The Company has adopted and hereby discloses the following Privacy Policy to protect the personal (credit) information of the users and facilitate the smooth and efficient processing of complaints relating to personal (credit) information.
+
+
+
+Article 1 (Purpose and Items of the Processing of Personal (Credit) Information)
+
+
+
+① The Company processes the minimum amount of personal (credit) information necessary for the provision of the Company’s services by dividing the information into required information and optional information as follows:
+1. Required information : information required to perform the fundamental features of the relevant service.
+2. Optional information : information additionally collected to provide more specialized services (the use of the services will not be restricted even if the user does not provide such optional information.)
+② The Company does not collect the personal (credit) information of minors under the age of fourteen (14).
+③ The purpose of and the items subject to the processing of personal (credit) information for the use of the Company’s services are as follows.
+
+
+Services	Purpose of Processing	Items of Personal (Credit) Information
+Common	• Customer identification, member sign-up, identity verification and authentication, execution, maintenance, performance, management and improvement of agreements, performance of obligations under applicable law, incident investigation, consultations and processing of complaints and disputes, record keeping, performance of customer verification obligations
+• Use of the services (money, transfer, payment, membership, invoices, My Documents, etc.,) services used through the Kakaopay platform, settlement of charges
+• Registration of accounts and credit cards, confirmation of validity, creation and use of QR codes and barcodes, delivery of event prizes and goods
+• Prevention of illegal use for the maintenance of healthy credit order, verification of whether the services are being used domestically or abroad, verification of whether the use of the services is possible
+• Statistics and analysis, pseudonymization and anonymization, provision of customized services, research and improvement of services
+
+* Device information that fall under MMC/MNC telecommunications service provider country information and LTE/WiFi network information are used for purposes of verifying whether the services are being used domestically or abroad, and restricting access to the services and preventing misuse as set forth in Act on Reporting and Using Specified Financial Transaction Information.
+* Common purposes also apply to individual services.
+	[General Personal (Credit) Information]
+• (Required) Name, date of birth, gender, name of telecommunications service provider, mobile phone number, CI (Connecting Information), DI (Duplication Information), name in English, email address, address, nationality, Kakao account (email address or mobile phone number), profile information (nickname, profile picture), customer identification ID, password
+
+[Financial Transaction Information]
+• (Required) Account information (name of financial institution, account number, name of account holder, etc.)
+• (Required) Credit card information (credit card company, credit card number, validity period, two (2) digits of credit card PIN, CVC(4DBC), etc.)
+• (Required) Transactional information (transaction settings information, counterparty and transaction details, etc.)
+• (Required) Payment information (method of payment, payment details, including merchant, name of product, amount, payment date and time, number of installments, etc., scan and payment information for QR code and barcode payments, points, etc.)
+
+[Other Information]
+• (Required) Service use details and records, details of consultation, partner identification number, membership number, certified electronic address, received documents
+• (Required) Information created and collected in the course of the user’s use of the services, date and time of access, cookies, IP address, device information (OS, screen size, unique device identifiers, advertising ID, MCC/MNC telecommunications service provider country information, LTE/WiFi network information, etc.), information under the Electronic Financial Transactions Act
+• (Required) Occupation, type of business, purpose of transaction, source of funds and related explanatory materials, ID information, resident residential number or foreigner registration number (only for customers that are required to be subject to an enhanced customer due diligence, collection and use under Article 5-2 of the Act on Reporting and Using Specified Financial Transaction Information and Article 10-4 of the Enforcement Decree of the same Act)
+• (Required) In the case of foreigners: foreigner registration number, nationality, date of issuance, name, name in English, gender, status of residence, facial recognition information (original and characteristic information), CI (Connecting Information), history of customer verification attempts
+• (Required) In the case of face authentication: Face recognition information (face image and feature information)
+
+* Common items of personal (credit) information are also used for individual services.
+
+Payment	• Transfer and payment using Kakaopay, use of services offered in Kakaopay, settlement of charges
+• Verify and check validity of account required to use the services
+• Registration and payment of credit card, credit card management, point accumulation, consultations and processing of complaints
+• Statistics and analysis, pseudonymization and anonymization	[Credit Card Payment, Registration Information]
+• (Required) Credit card number, validity period, date of birth, CVC (4DBC), credit card PIN, signature, CI (Connecting Information), mobile phone number, gender, device information (model name, device ID, unique device identifiers, OS type and version, etc.), customer ID, credit card company member ID, credit card ID, payment information (method of payment, payment details, including merchant, name of product, amount, payment date and time, number of installments, etc., scan and payment information for QR code and barcode payments, points, etc.)
+Money Transfer	• Kakaopay money transfer
+• Protection of transaction security, such as preventing illegal transactions	[Account Registration Information]
+• (Required) Name of bank, account number, name of account holder
+• (Optional) Location information
+
+[transaction information]
+• (Required) Transfer details upon transfer of funds
+
+[ATM Withdrawal]
+• (Required) Date of birth, identifier, credit card number, transaction information
+Membership	• Sign-up for membership and link, use and collecting membership points	• (Required) Name, mobile phone number, date of birth, gender, CI (Connecting Information), name of telecommunications service provider, whether a Korean national or foreigner
+Kakaopaypoint	• Awarding of points	• (Required) Customer ID
+Bill Payments	• Delivery of bills on behalf of billing entities
+• Settlement and payment using QR codes and barcodes	[My Bills]
+• (Required) Partner identification number, name, scan and payment information upon payment using QR codes and barcodes
+
+[Payment of Local Taxes]
+• (Required) Resident registration number, foreigner registration number, domestic residence number, electronic payment number (only for local taxes in Seoul)
+* The Company only processes the payment as an consignee, and does not separately save the information.
+Authentication	• Issuance and management of certificate	• (Required) Name of bank, account number, name (name of account holder), authentication information
+Asset Management	• Details of service use (money, points, vouchers, and other services used through the Kakaopay platform), management of assets entered, connected, requested for transmission by the user, data analysis and consulting
+• Link to Kakaopay services, inquiry and verification of usage details, statistics, notifications
+• Processing of inquiries and complaints, relaying of public notices, settlement of charges, safekeeping of records for dispute mediation, prevention of illegal use, analysis of service use records and log-in frequency, improvement and research of services, provision of daily financial matters and related information, provision of customized services
+• Inquiry of the list of subscribed items for the transmission of detailed information
+• Comprehensive inquiry of personal credit information through transmission requests, use of data analysis services	• (Required) Details on the use of the Kakaopay services, information entered, connected, requested by the user, information collected, created and verified in the process of use
+• (Required) Items collected and used under the ‘(Required) Consent Form for the Collection and Use of Personal (Credit) Information (Inquiry of List of Subscribed Items)’ of the asset management services (see details)
+• (Required) Items collected and used under the ‘[Required] Consent Form for the Collection and Use of Personal (Credit) Information (Transmission of Detailed Information)’ (see details)
+• (Optional) Product purchase category, name of merchant and business license number, summary or transaction memo
+My Home	(Registration)
+• Identification for using real estate market prices inquiry service
+• Processing of inquiries and complaints, prevention of illegal use of service
+• Statistics, analytics, research and improvement of services
+(Notification)
+• App push notifications and text messages related to real estate transaction price information	• (Required) CI (Connecting Information), registration of real estate asset information(address, size, ownership, loan amount, date of purchase, price of purchase, deposit, monthly rent fee, etc.)
+• (Required) Customer ID
+My Car	• Inquiry of vehicle market prices, personal identification, processing of inquiries and complaints, retention of records for dispute resolution, settlement of charges according to use of the services, prevention of misuse for the secure use of the services, statistics on service use, enhancement of services and provision of customized services	• (Required) Vehicle number, manufacturer, name of car brand, model, initial registration date, information on used car market prices
+Public Offering Notifications	• Notification services through Kakao Talk on public offerings	• (Required) Customer ID
+Cryptocurrency Asset	• Inquiry of cryptocurrency asset market price and investment status, asset management, notification, processing of inquiries and complaints, service fraud prevention, statistical analysis, service research and improvement
+• Sharing cryptocurrency asset investment status among social cryptocurrency asset service users, posting cryptocurrency asset investment status among users	[Exchange Linked]
+• (Required) Information on cryptocurrency asset held (name of cryptocurrency, quantity, market price, rate of change, KRW conversion value, rate of return, average purchase price), total value of assets held (value in KRW, rate of return), transaction details, information collected, generated, entered and confirmed in the course of using the service
+
+[Use of social cryptocurrency asset service]
+• (Required) Information on cryptocurrency assets held (name of cryptocurrency, quantity, market price, rate of change, KRW conversion value, rate of return, average purchase price), total value of assets held (value in KRW, rate of return), transaction details
+
+Loan	• Use of services, financial company loan reviews (confined to the financial companies selected by the user), management of loan review results and status of progress, cancellation of loan applications, settlement of charges, provision of customized services, enhancement and research of services, quality enhancements, statistics and analysis, provision of entry omissions and conveniences by saving information during the use of loan limit services
+• Use of services, inquiry of amounts and interest rate available for insurance contract loans with financial companies, settlement of charges
+• Provision of entry omissions and conveniences by saving information during the use of loan limit services
+• Calculation of DSR and provision of services predicting the expected loan limit	[Credit Loan]
+• (Required) Name, contacts, resident registration number and other personally identifiable information, details of service application, outcome of examination (information on amounts that may be borrowed according to the outcome of a provisional examination, existing loan repayment required information when dealing with loan products), service use information (status of loan, interest rate, limit, loan period, loan terms and conditions, and other details of the loan), credit score, details of service use, CI (Connecting Information)
+• (Optional) Occupational information (occupation, name of workplace, industry, type of employment, employment date or business commencement date, annual income, business license number), medical insurance purchase type, type of home ownership, information on vehicle owned
+
+[Loans for Jeonse and Monthly Rent]
+• (Required) Name, contacts, resident registration number and other personally identifiable information, details of service application, outcome of examination (information on amounts that may be borrowed according to the outcome of a provisional examination), service use information (status of loan, interest rate, limit, loan period, loan terms and conditions, and other details of the loan), credit score, details of service use, CI (Connecting Information)
+• (Optional) Type of homes in the jeonse contract information, location of contracted home, area of exclusive use, security deposit, balance payment date, whether it is a new contract, type of income in the information requested for loan review, date of employment, whether married, aggregate number of homes held by the married couple, number of children, type of company employing the borrower, annual income, annual income of spouse, whether the borrower has completed military service, military service period, whether support is available for security and loans relating to youths and ventures, whether borrower is eligible for interest rate discounts, net asset amount, whether borrower is a homeowner, whether the borrower is the householder
+
+[Credit Card Loan]
+• (Required) Name, contacts, resident registration number and other personally identifiable information, details of service application, results of review (information on available loans from results of provisional loan reviews), service use information(loan details, such as loan status, interest rate, loan limit, loan period, conditions of loan), credit score, details of service use, CI (Connecting Information)
+
+[DSR Calculator]
+• (Required) Status of loan (lending institution, loan type, loan agreement date, loan commencement date, agreed loan amount, loan balance, DSR, expected loan limit
+
+* Resident registration numbers are only applied upon the use of the services, and will not be saved with the Company.
+Credit Management	• Confirmation of credit rating and score, notification for changes in credit rating, provision of financial information relating to credit information, inquiry of personal (credit) information with credit bureaus or credit information collection agencies, processing of inquiries and complaints, notification of announcements, retention of records for dispute resolution, settlement of charges according to use of the services, prevention of misuse for the secure use of the services, analysis of the service usage records and log-in frequency, statistics on service use, use for service enhancements, provision of customized services
+• Raising credit scores	• (Required) Credit rating, credit score, details of changes in credit information, details of credit information inquiry (name of institution, inquiry date, purpose of inquiry), status of credit cards (credit card company, cards in possession, details of use, limit, credit card loan details, credit card overdue amounts), loan status (name of institution, establishment date, maturity date, commitment amount, loan balance, repaid amounts, overdue amounts, type of loan), status of overdue payments (name of institution, overdue amounts, repaid amounts, overdue balance), guarantee status (name of institution, guarantee date, guaranteed amounts), other (default information, public information, financial disorder information), customer classification code
+Guarantee of the Return of Jeonse Payments	• Registration, application, inquiry, termination, modification, performance of guarantee of the return of Jeonse payments, and the performance of other functions delegated by the Korea Housing and Urban Guarantee	• (Required) Name, resident registration number, CI (Connecting Information), mobile phone number, email address, information on jeonse agreements, account number for the withdrawal and return of security payments, documents to be submitted (lease agreement, receipt for the full payment of balance, details of household inquiry, resident registration certificate and certificate of family relations)
+Storm and Flood Damage Insurance	• Application and use of storm and flood damage insurance for small business owners, sending related notifications, processing of inquiries and complaints, processing of disputes and complaints, notification of announcements, prevention of illegal use, analyzing and improving statistics on service use	• (Required) Name, mobile phone number, email address, business information (business license number, company name, type of business, business area size and address, etc.)
+My Documents	• Issuance of certified electronic addresses for electronic document services, transmission and receipt of electronic documents using the certified electronic address, issuance of electronic document distribution certificate
+
+* Registration information (name, CI (Connecting Information), certified electronic address) is delivered to the exclusive authority of certified electronic addresses (Korea Internet & Security Agency) under Articles 18-4, 18-5 of the Framework Act on Electronic Documents and Transaction.
+* The Company keeps the documents applied by the customer with the consignor and sent by the consignor, as the consignee, in My Documents.	• (Required) Name, CI (Connecting Information), certified electronic address, received documents
+Receipts	• Sign-up to and use of the services, generation and delivery of electronic receipts, inquiry, settlement of expenses, management of receipts, provision of analysis and customized information services	• (Required) Kakao account (email address or mobile phone number), mobile phone number, CI (Connecting Information), electronic receipt items, membership number, receipt details
+Cash Receipts	• Issuance of cash receipts	• (Required) Mobile phone number, cash receipts, credit card number
+Money Card	• Confirmation of information collected upon signing onto the Kakaopay services
+• Identity verification for the use of membership services, individual identification, prevention of misuses and unauthorized uses by problem members
+• Confirmation of whether services relating to the credit card product was provided, and the determination and provision thereof
+
+• Delivery of credit card statements (provided, the statement will be provided through the Company’s billing services), delivery of credit card, provision of contents, delivery of goods and event prizes, issuance of credit card, registration for use, incident report and other rescissions, reissuance and automatic renewal
+• Issuance of credit card, registration for use, incident report and other rescissions, reissuance and automatic renewal, notification and confirmation of credit card usage records, management of credit card statements
+• Processing of customer inquiries and complaints, service calls, delivery of announcements
+
+• Provision of services agreed with the user, settlement of charges for purchases and use of paid services
+• Development of new services, service information, recommendation for card use, marketing activities
+• Used to confirm information for analysis of service use records and log-in frequency, statistics on service use, provision of customized services, improvement of services, provision of entry conveniences
+
+
+* Credit card statements are provided through the Company’s billing services.	• (Required) Personally identifiable information : name, name in English, address (home, invoice and delivery address), CI (Connecting Information), DI (Duplication Information), contacts, date of birth, gender, account information (bank, account number, name of account holder), device information, resident registration number and other personally identifiable information, ID issuance information (information on resident registration ID, foreign registration ID or driver’s license)
+• (Required) ID information : name, date of birth, resident registration number, resident registration card issuance date, driver’s license number, driver’s license issuance date, driver’s license encrypted serial number, foreigner registration number
+• (Required) Transaction information : name of credit card, credit card number, details of use (date and time of transaction, transaction amount, place of transaction, transaction limit), automatically generated information in the course of the use of the services, other information provided and used by the applicant in connection with the execution, maintenance, performance, management and improvement of agreements and services
+
+* Name, CI (Connecting Information), DI (Duplication Information), mobile phone number, date of birth, gender, account number, name of account holder, device information are used for the issuance of credit cards through the information collected upon signing onto the Company’s Kakaopay money services.
+* ID information is only used for purposes of identity verification.
+Credit and Debit Cards Recommendation	• Notification for customers who have not completed card application and auto-fill of existing application form to simplify the input process when reapplying	• (Optional) Name, gender, name in English, date of birth, mobile phone number, address, occupation, income type, purpose of transaction, high-risk occupation, Occupational information, workplace address, workplace phone number, card application information, customer identification information
+Pay Vouchers	• Payment of pay vouchers	• (Required) Customer ID
+Postpayment Management	• Provision of mobilepostpayment transportation card service (including individual identification, identity verification, credit evaluation and model development, bond and debt contract performance,bond pursues business)
+• Processing of inquiries and complaints, delivery of announcements, settlement of charges, retention of records for dispute resolution, prevention of illegal use, statistics, analysis and service improvement
+	• (Required) Name, gender, date of birth, mobile phone number, email address, DI (Duplication Information), mobile cashbee number, nationality, information collected, generated and confirmed in the course of using the service, items provided under the '(Required) Consent Form for the Inquiry of Personal (credit) Information'
+Do-Not-Call	• Provide a service to register do-not-call lists.	• (Required) Name, mobile phone number, date of birth, gender, CI (Connecting Information), name of telecommunications service provider, whether domestic or foreign
+Delivery	• Application and use of delivery services, management of delivery addresses, confirmation of delivery status, notification of delivery status, confirmation of delivery records using barcodes, location verification, payment or refund of delivery charges using the Kakaopay payment method, confirmation of payment records, confirmation of delivery charge payments, processing of inquiries and complaints, delivery of announcements, retention of records for dispute resolution, settlement of charges according to use of the services, prevention of misuse for the secure use of the services, analysis of the service usage records and log-in frequency, statistics on service use, use for service enhancements, provision of customized services	• (Required) Name, contacts (telephone number or mobile phone number), address, name of delivery address, delivery address information, location information
+
+* The location information is processed only in the customer’s device, and the Company does not collect or retain such information.
+Currency Exchange	• Use of currency exchange services and customer support	• (Required) Customer ID, name, mobile phone number, CI (Connecting Information), date of birth, gender, UUID, virtual account number, foreign currency amount
+Kakaopay News	• App push notifications	• (Required) Customer ID
+Pedometer	• Provision of health care service contents, give rewards, provision of notifications, statistics, analysis and service improvement, statistics	• (Required) Count of steps, customer ID
+Merchant Application	• Identity verification of the use of the services, processing of individual identification and the provision of information
+• Confirmation and processing of application details, use of services, provision of customized services, statistics and analysis, processing of disputes and complaints
+• Confirmation of Kakaopay and business members, confirmation of stores, provision of entry conveniences and confirmation of details during the use of the services
+• Prevention of false applications and request for investigation
+• Provision and rescission of value-added services provided by the Company
+• Performance of customer verification obligations (The Act on Reporting and Use of Certain Financial Transaction Information Article 5-2 and the Enforcement Decree Article 10-4 of the same Act)
+	• (Required) Name, mobile phone number, name of telecommunications service provider, date of birth, gender, CI (Connecting Information), DI (Duplication Information), whether a Korean national or foreigner, email address, Information provided by the person in connection with the establishment and maintenance of other merchant contracts
+* Representative and Delegation of representative(If applicable), real owner, It corresponds to the information of the legal representative(if applicable), and collects only the minimum necessary information.
+Business Services	• Identity verification and user identification for the use of the services, resume management, management of members and businesses, prevention of misuse for the secure use of the services, provision of notifications, responding to customer inquiries and consultations, anonymization and pseudonymization, statistics, service development and enhancement
+• Confirmation of store owner, management of Kakaopay membership
+• Payment kit production and delivery processing, research and improvement of services, Statistics and analysis
+	[Business Account Information]
+• (Required) Kakao account (email address or mobile phone number), email address, name, mobile phone number, date of birth, gender, CI (Connecting Information), DI (Duplication Information), name of telecommunications service provider, whether a Korean national or foreigner, business information (business license number, company name, name of representative, corporate registration number, address of the place of business, form of business, type of business, commencement date, date of business license, etc.)
+
+[Business Services Usage Information]
+• (Required) Name, date of birth, mobile phone number, CI (Connecting Information), customer ID, Kakao account (email address or mobile phone number), profile information (nickname, profile photo), email address, sales and deposit details inquired by the business owner through an consignee, registered institution account information
+
+[Payment Kit Delivery]
+• (Required) Customer ID, Merchant name, applicant name, zip code, address, mobile phone number, QR information
+Partnership Proposals	• Confirmation of contact information, delivery of announcements and responding to inquiries	• (Required) Company (institution) name, name of proposer, telephone number, email address
+Event Winners	• Confirmation of event wins and delivery of prizes
+• Processing of taxes and utilities (payment and tax returns)	• (Required) Winner information (information necessary to provide prizes or goods, including name, telephone number, address, etc.)
+
+* The Company only collects items needed to confirm the winner and deliver the prize, and if it is necessary to process taxes and utilities, we collect and use personally identifiable information (resident registration number, foreigner registration number) on the grounds of Articles 145 and 164 of the Income Tax Act.
+Customer Services	• Processing 1:1 inquiry, notifications, statistics, analysis, service research and improvement, prevention of illegal use, recordkeeping for dispute mediation
+• Report abuse, notifications, statistics, analysis, service research and improvement, prevention of illegal use, recordkeeping for dispute mediation
+• Report purchase dispute, notifications, statistics, analysis, service research and improvement, prevention of illegal use, recordkeeping for dispute mediation
+• Processing claim, notifications, statistics, analysis, service research and improvement, prevention of illegal use, recordkeeping for dispute mediation	• (Required) Customer ID, email address, inquiry details(personal information entered by the customer, such as name and mobile phone number, account information),details of Kakaopay service use history, attached files, inquiry history
+• (Required) Customer ID, date of birth, mobile phone number, type of damage, date of damage, account information(name of bank, account number, name of account holder, etc.), amount of damage, report details(personal information entered by the customer, such as name and mobile phone number), attached files, inquiry history
+• (Required) Customer ID, email address, inquiry details(personal information entered by the customer, such as name, mobile phone number, account number, etc.), attached files, inquiry history
+• (Required) Name, contacts, email address, customer ID, transaction details, claims details and processing history
+Marketing and Advertising	• App push notifications, text messages (notification Kakao Talk messages), transmission of marketing information by email
+• Use in marketing, such as news, benefits, events, advertising relating to Kakaopay and third-party, provision of personalized services and information, service research and improvement, statistics and analysis
+
+* If messages are received through push app notifications or Kakao Talk notifications, certain amount of data may be used if the services are accessed through the mobile telecommunications network rather than WiFi, and the costs of such data use will be borne by the user.	• (Optional) Sign-up information (name, date of birth, telephone number, email address, gender, address, etc.), information on the use of Kakaopay services, information collected, generated and confirmed in the course of use
+• (Optional) Items collected and used under the ‘[Required] Consent form on the Collection and Use of Personal (Credit) Information (Transmission of Detailed Information) of the asset management services (see details)
+
+
+
+④ Notwithstanding Paragraphs 1 through 3, in any of the following events, the Company may collect and use personal (credit) information.
+1. Where there are special provisions under applicable law, or it is unavoidable to comply with the obligations under applicable law.
+2. Where it is unavoidable for the execution and performance of the contract with the user.
+3. Where it is deemed clearly required for the protection of life, bodily or property interests of the user or third party from imminent danger where the user of the user’s legal representative is not in a position to express intention, or prior consent cannot be obtained due to unknown addresses.
+4. Information that is publicly disclosed or made available pursuant to applicable law.
+5. Information publicly disclosed or made available through publications or broadcasting media or mediums such as online websites of public institutions under Article 2-3 of the Official Information Disclosure Act.
+6. Where it necessary to achieve the legitimate interests of the Company and such cause clearly takes precedence over the rights of the user. In such case, the collection of information will only be permitted to the extent it has substantial relevance to the reasonable interests of the Company and does not go beyond the reasonable scope.
+7. Information disclosed directly or through a third party on social network or otherwise, to the extent it is objectively deemed that the user has provided consent in consideration of the following.
+• Nature, form of disclosure, scope of disclosure of the disclosed personal (credit) information, and the intention and purpose of disclosure of the user assumed through the above
+• Form of processing of personal (credit) information by the Company
+• Whether the purpose of collection has substantial relevance to the original purpose of disclosure of the user
+• Whether the scope of disclosure has changed from the original scope of disclosure due to the provision of information
+• Nature and value of personal (credit) information, and the social and economic necessity to utilize such information
+8. The Company may use the user’s personal (credit) information in consideration of the following, including whether the user is subject to adverse effects within the scope reasonably related to the original purpose of collection, and whether encryption and other measures necessary to ensure security have been taken, etc.
+• Whether there is relevance with the original purpose of collection
+• Whether additional use or provision of personal (credit) information is foreseeable in light of the circumstances surrounding the collection of the personal (credit) information or processing practices
+• Whether it unjustly infringes the interests of the user
+• Whether pseudonymization, encryption and other measures to ensure security have been taken
+
+
+
+
+Article 2 (Personal (Credit) Information Processing and Retention Periods)
+
+
+
+① The Company processes and retains personal (credit) information for the duration of the processing and retention periods consented by each user upon collection of such user’s personal (credit) information as follows.
+1. Financial transaction information : personal (credit) information of the user will be deleted from the information under management no later than five (5) years (if the purpose of the collection and provision of the information is satisfied prior to the expiration of such period, within three (3) months from the satisfaction of such purpose) from the completion of the commercial transaction. (In such case, the date of completion of the financial transaction or other commercial transactions refers to the date on which the receivables are extinguished as a result of the expiration of the contractual term, exercise of termination, rescission or cancellation rights, completion of extinctive prescription, repayment, etc., pursuant to applicable law, terms and conditions or agreements, or terminated for other reasons.)
+2. Personal (credit) information other than financial transaction information : retained until the user withdraws his or her membership with Kakaopay.
+② Notwithstanding Paragraph 1, the following personal (credit) information of the user will be removed and separately stored.
+1. Where it is required to perform the obligations under applicable law. In such case, the required retention periods under applicable law for personal (credit) information are as follows.
+• Material documents (including electronic materials) relating to the business, such as transaction applications : ten (10) years (Article 33 of the Commercial Act)
+• Records relating to electronic financial transactions : five (5) years (Article 22 of the Electronic Financial Transactions Act)
+• Materials for identifying real names and data on financial transactions subject to reporting : five (5) years (Article 5-4 of the Act on Reporting and Using Specified Financial Transaction Information)
+• Records relating to the processing of customer complaints and disputes : three (3) years (Article 6 of the Act on the Consumer Protection in Electronic Commerce, Etc.)
+• Records relating to labeling/advertising : six (6) months (Article 6 of the Act on the Consumer Protection in Electronic Commerce, Etc.)
+• Records relating to contracts, order cancellations, payments and supply of goods : five (5) years (Article 6 of the Act on the Consumer Protection in Electronic Commerce, Etc.)
+• Certified electronic address and electronic document distribution information : ten (10) years (Article 18-5 of the Framework Act on Electronic Documents and Transactions and Article 2-4 of the Enforcement Decree of the same Act)
+• Books and records and evidentiary documents relating to all transactions set forth under the tax statutes : five (5) years (Article 85-3 of the Framework Act on National Taxes)
+2. Where it is deemed that it is required to protect the life, bodily or property interests of an individual from imminent danger
+3. Where pseudonymized data is used and retained in consideration of the purpose, technical characteristics of pseudonymous technology, attributes of the information, etc.
+4. Other events falling under any of the following items.
+• Where the personal (credit) information of the user relating to the act in question is required to prevent loan fraud, insurance fraud, transactions using false credit card information or a third party’s credit card information acquired through unjust means, and other acts harming healthy credit order
+• Where it is required for the establishment of a risk management system and the development of a credit rating model and risk management model applicable to the user. In such case, measures must be taken to prevent the identification of the user, who is an individual, unless it is inevitable for the performance of obligations under other laws.
+• Where deemed necessary to achieve the legitimate interests of the Company or a third party and such cause clearly takes precedence over the rights of the user. In such case, the collection of information will only be permitted to the extent it has substantial relevance to the reasonable interests of the Company or third party and does not go beyond the reasonable scope.
+• Where the user clearly expresses his or her desire not to delete the personal (credit) information prior to deleting the personal (credit) information
+• Where the safety and security of the credit information processing system are impeded upon the erasure of the personal (credit) information due to the characteristics of the technology used to process the personal (credit) information, and safeguard measures are taken
+
+
+
+Article 3 (Provision of Personal (Credit) Information to Third Parties)
+
+
+
+① The Company does not provide personal (credit) information of the users to any third party in principle, and if personal information must be provided to a third party, the user is notified and the user’s consent is obtained prior to providing the personal information.
+② Notwithstanding Paragraph 1, in the event of any of the following, the Company may provide the user’s personal (credit) information to third parties.
+1. In the event it is deemed clearly required for the protection of imminent life, bodily or property interests of the user or third party, and the user or his or her legal representative is not in a position to express intention, or prior consent cannot be obtained due to unknown addresses
+2. In the event it is required for the settlement of charges arising due to the provision of the services
+3. In the event there are special provisions in other applicable laws
+4. In the event the personal (credit) information is provided for the purpose of entrusting the processing of such information
+5. In the event the information is provided pursuant to a submission order issued by a court or a warrant issued by a judge
+6. In the event pseudonymized information is provided for the purpose of preparing statistics, research, and record retention for public interests. In such case, the preparation of statistics includes market research and preparation of other statistics for commercial purposes, and research includes industrial research.
+7. In the event the personal (credit) information is provided to a specialized data institution for the purpose of combining information groups
+8. In the event of matters under Subparagraph 8 of Article 1(4) of this Privacy Policy. In such case, collection refers to provision.
+9. In the event personal (credit) information is provided for purposes consistent with the original purpose of collection in consideration of the following
+• Relevance between the two purposes
+• Circumstances surrounding the Company’s collection of the personal (credit) information from the user
+• Effects of the provision of the personal (credit) information on the user
+• Whether safeguard measures are appropriately undertaken on the personal (credit) information, such as pseudonymization of the personal (credit) information
+
+Status of the provision of personal (credit) information to third parties (see details)
+
+
+
+
+Article 4 (Outsourcing of the Processing of Personal (Credit) Information)
+
+
+
+① The Company outsources the processing of personal (credit) information to outside entities in the course of assigning part of the work required to provide diverse services to the users.
+② The Company is specifying the matters relating to the prohibition of the processing of personal (credit) information for purposes other than for purposes of conducting the entrusted work, technical and managerial safeguard measures, restrictions on re-outsourcing, management and supervision of processor and liability, etc., in the entrustment agreement entered with the processors, and is regularly monitoring whether the processor is processing the personal (credit) information in a secure manner.
+③ Upon any change in the details of the outsourcing of work or the processor, the Company will disclose the information through the .
+
+Status of the outsourced processing of personal (credit) information (see details)
+
+
+
+
+Article 5 (Cross-Border Transfer of Personal Information)
+
+
+
+In the event of a cross-border transfer of personal information, the Company will notify the following and obtain the user’s consent.
+1. Items of personal information transferred
+2. Purpose of use of the person receiving the personal information
+3. Retention and use periods of the person receiving the personal information
+4. Date and time of the transfer of personal information and the method of transfer
+5. Businesses receiving the personal information, their contacts, and the countries to which the personal information is being transferred
+
+Status of cross-border transfer (see details)
+
+
+
+
+Article 6 (Processing of Personal Location Information)
+
+
+
+① The Company processes personal location information for the following purposes.
+1. Protection of transactional security, such as prevention of illegal transactions through the verification of the location of financial transactions
+2. Verification of locations of merchants and partners, and the provision of information such as surrounding businesses, coupons, discounts, goods, advertisement upon payment or the use of financial instruments
+② The Company will retain the personal location information until the purpose of use and provision is achieved, in principle.
+③ If the Company wishes to provide services using the personal location information, the Company will specify the provision of information in the terms and conditions, and obtain the consent of the data subject of the personal location information before providing the information.
+④ The Company automatically records the materials confirming the collection, use and provision of location information of the data subject of the personal location information pursuant to Article 16(2) of the Act on the Protection and Use of Location Information, and the information will be retained for at least six (6) months.
+⑤ The Company will destroy the personal location information when the purpose of use and provision is satisfied. (Provided that, materials confirming the collection, use and provision of location information saved by the Company in accordance with applicable law will be retained for at least six (6) months.)
+⑥ When destroying the materials confirming the collection, use and provision of personal location information or location information, the Company will delete the information by using technological methods preventing the recovery and revival of such records, or destroy the data through shredding, incinerating and other methods such that the data may not be recovered.
+⑦ The Company does not provide personal location information to any third party without the consent of the data subject of the personal location information. When providing third party services, the entity receiving the information, and the purpose of the provision will be informed to the data subject of the personal location information and the consent thereof will be obtained prior to providing the information (unless it is required by the provisions of the relevant laws and regulations or requested by an investigative institution in accordance with the procedures under the relevant laws and regulations.)
+⑧ If personal location information is provided to a third party designated by the member, the Company will immediately notify the receiving party and the purpose of the provision to the member through the telecommunications device that had collected the personal location information every time the information is collected. (Provided that, the following items will be notified to the telecommunications device or email specified and designated by the member in advance.)
+1. If the telecommunications device that had collected the personal location information does not have functions allowing the receipt of text, audio or video
+2. If the member has requested an alternative method of notification, such as online disclosure
+⑨ The rights and obligations of guardians of adult wards, etc., and the method of exercising such rights and obligations are as follows.
+1. The Company deems that the principal’s consent has been given when a guardian of a person falling under any of the following (hereinafter “Adult Wards”) consents to the use or provision of personal location information for the protection of the life or body of an Adult Ward.
+• Adult ward
+• Any person that has a mental disability within the meaning of Subparagraph 2 of Article 2(2) of the Act on Welfare of Persons with Disabilities, and is a person with severe disabilities within the meaning of Subparagraph 2 of Article 2 of the Act on the Employment Promotion and Vocational Rehabilitation of Persons with Disabilities (confined to those persons registered as persons with disabilities under Article 32 of the Act on Welfare of Persons with Disabilities.)
+2. Any guardian who wishes to consent to the use or provision of personal location information for the protection of the life or body of an Adult Ward must attach a written document to the consent form, certifying the guardian as a guardian of the Adult Ward.
+3. Upon consenting to the use or provision of personal location information of an Adult Ward, the guardian is entitled to exercise all of the rights of the data subject of the personal location information.
+
+
+
+Article 7 (Procedures and Methods of the Destruction of Personal (Credit) Information)
+
+
+
+① The Company will destroy the personal (credit) information without delay once the retention period of the personal (credit) information expires, the purpose of processing is satisfied, or otherwise the personal (credit) information is no longer necessary.
+② If the Company is required to continue to retain the personal (credit) information under other applicable laws even after the retention period of the personal (credit) information consented by the user has expired or the purpose of processing is satisfied, the Company will move the personal (credit) information to a separate database (DB) or keep the information in a different storage location.
+③ The procedures and methods of destruction applicable to the Company’s destruction of personal (credit) information pursuant to Paragraph 1 are as follows.
+1. Procedures of destruction : the Company will select the personal (credit) information subject to a cause of destruction and destroy the personal (credit) information in accordance with the method below.
+2. Methods of destruction : the Company will destroy the personal (credit) information recorded and saved as electronic files such that the recovery and revival of the information is no longer possible, and destroy personal (credit) information recorded and saved on paper documents through shredding and incineration.
+
+
+
+Article 8 (Rights and Obligations of Users and Legal Representatives and How to Exercise such Rights)
+
+
+
+① The user may request the access, modification, deletion, suspension of processing or otherwise exercise other rights with respect to personal (credit) information to the Company, at any time.
+② Requests for access to personal (credit) information relating to children under fourteen (14) years of age must be directly made by the legal representative, and any user under the age of fourteen (14) may exercise his or her rights relating to the personal (credit) information on his or her own account, or through the legal representative.
+③ Users may exercise their rights in the following methods, and the Company must process the users’ requests without delay.
+1. Inquiry and modification of personal (credit) information
+• Kakao Talk App : Kakao Talk > More > Pay > Services > Settings > My Information
+• Kakaopay App : Menu > Settings > My Information
+• Facial recognition information : Kakao Talk > More > Pay > Services > Settings > Password > Use Facial Recognition
+2. Withdrawal of membership and withdrawal of consent
+• Kakao Talk App : Kakao Talk > More > Pay > Services > Settings > Termination and Withdrawal of Services
+• Kakaopay App : Menu > More > Settings > My Information > Withdraw from Kakaopay
+• Facial recognition information: Menu > More > Pay > Settings > Facial recognition information is also destroyed upon the user’s withdrawal from Kakaopay.
+• Transmission of information through channel : Menu > Block Channel
+• Transmission of marketing and advertising information (Kakao Talk) : Kakao Talk > More > Pay > Services > Settings > Withdraw consent for the use of marketing information
+• Transmission of marketing and advertising information (Kakaopay App) : Kakaopay App > Menu > Settings > Disable event and advertising alerts
+3. A user may request for the access, modification, deletion, suspension of processing of personal (credit) information (via written notice, phone call, email, fax). (However, users are required to verify their identity in accordance with the relevant laws and regulations, and the Company may conduct identity verification through the user’s ID, telecommunications service provider subscription statements, bank account or credit card subscription statements, mobile phone identity authentication, credit card identity authentication, bank account authentication, etc.)
+④ A user may request for the access, modification, deletion, suspension of processing of personal (credit) information through his or her agent (legal representative of the user, or any person entrusted by the user). In such case, the agent must submit a power of attorney to the Company, and the Company may verify the user’s identity in order to verify the validity of the power of attorney.
+⑤ In the event of any of the following, the Company may refuse the user’s request for the suspension of the processing of personal (credit) information after informing the reasons thereof.
+1. If pursuant to Articles 53(4) and 37(2) of the Personal Information Protection Act
+2. If there are special provisions under applicable law or it is unavoidable to comply with the obligations under the relevant laws and regulations
+3. If there is a possibility of harming the life or body of a third party or unjustly infringing the property and other interests of a third party
+4. In the event of the user’s request for the deletion of personal (credit) information, if the case falls under any of the subparagraphs of Article 20-2(2) of the Credit Information Use and Protection Act
+⑥ The user may verify the details of the use or provision to third parties of personal (credit) information for purposes of marketing and events in the following methods.
+1. Website : Inquiry Channel > 1:1 Inquiry> Other > Inquire from ‘Details of Use and Provision of Personal Information’
+2. Kakaopay App : Help and Contact Us > Inquiry Channel > 1:1 Inquiry > Other : Inquire from ‘Details of Use and Provision of Personal Information’
+3. Kakao Talk App : Settings > Help/Contact Us > Inquiry Channel > 1:1 Inquiry > Other > Inquire from ‘Details of Use and Provision of Personal Information’
+
+
+
+Article 9 (Measures to Ensure Safety of Personal (Credit) Information)
+
+
+
+① The Company is taking the following measures to ensure the security of the personal (credit) information.
+1. Managerial measures : adoption and enforcement of an internal control plan, operation of a dedicated department, regular employee trainings, etc.
+2. Technological measures : management of access rights to the personal information processing system, installation of access control systems, encryption of personal (credit) information, installation and renewal of security programs, etc.
+3. Physical measures : control of access to the data processing room, data storage room, etc.
+② The Company has obtained both local and foreign personal information protection certifications (ISMS-P, PCI-DSS, ISO27001, etc.) other than the matters set forth in applicable law, in order to ensure the security of the personal (credit) information.
+
+
+
+Article 10 (Installation, Operation and Rejection of the Automatic Personal (Credit) Information Collection Device)
+
+
+
+① The Company uses cookies that save and recall a user’s information from time to time in order to provide services that are customized to each user as follows.
+1. Purpose of the use of cookies: cookies are used to provide optimized information to the user by identifying the form of visits and use of each service and website visited by the user, popular search words, whether log-ins were secured, etc.
+2. Installation, operation and rejection of cookies : the user may reject the saving of cookies through option configuration through tools located at the top of the web browser>Internet Options>Personal Data
+3. If the user rejects the saving of cookies, there could be difficulties in using customized services.
+② Cookies are small packets of information that are sent to the user’s computer browser by the server used to operate the website, and are saved on the user’s computer hard disk.
+
+
+
+Article 11 (Collection, Use and Rejection of Behavioral Information)
+
+
+
+① The Company collects and uses behavioral information for the provision of optimized customized services and benefits in the course of the user’s use of the services, and advertisements using behavioral information.
+② The Company collects the following behavioral information.
+1. Items of behavioral information collected : browsing history and search history of websites and app services of the user
+2. Method of collecting behavioral information : automatic collection upon the user’s visit and access to website and app
+3. Purpose of collecting behavioral information : provision of customized product recommendation services (including advertisements) based on interests and tendencies of the user
+4. Retention and use period and method of information processing thereafter : destruction after one (1) year from the date of collection
+③ The Company permits advertisers using behavioral information to collect and process behavioral information in the following manner.
+
+Status of the provision of behavioral information to third parties (see details)
+
+④ The Company only collects the minimum amount of behavioral information necessary for advertisements using behavioral information, and does not collect sensitive behavioral information that could clearly infringe upon the rights, interests or privacy of an individual, including thoughts, beliefs, relations with family and relatives, education, medical history, other social activity experiences, etc.
+⑤ The company does not collect behavioral information with purposes of advertising using behavioral information from online services where the main pool of users are comprised of children known to be under fourteen (14) years of age or children who are under fourteen (14) years of age. Children known to be under the age of fourteen (14) are not provided with advertising using behavioral information.
+⑥ The Company collects and uses advertising identifiers for advertisements using behavioral information on the mobile app. The user may block and permit advertisements using behavioral information from the app by changing the settings on the mobile device. (Provided that, the menu and method may vary depending on the version of the OS of the mobile device.)
+1. Android : Settings > Personal Information Protection > Advertisements > Reconfiguration of Advertisement ID or Delete Advertisement ID
+2. iOS : Settings > Personal Information Protection > Track > Turn off permission to allow app to request tracking
+⑦ The user may block and permit all advertisements using behavioral information by changing cookies settings on the web browser. (Provided that, any change in the cookies settings may affect the use of certain services such as automatic log-ins on the website, etc.)
+1. Internet Explorer
+• After selecting Tools on Internet Explorer, select Internet Options
+• Select the Personal Data tab, and after selecting Advanced in Settings, select block or allow cookies
+2. Microsoft Edge
+• Click ‘...’ on the top right hand portion on Edge, and then click Settings
+• After clicking ‘Privacy, search and services’ on the right hand side of the settings page, select ‘Do Not Track’ and the level in the Do Not Track section
+• When searching ‘InPrivate’, select whether to use “Strict” Do No Track
+• Turn on Send “Do Not Track” requests in the Privacy section below
+3. Chrome Browser
+• After clicking on the ‘⋮’ at the right hand side of the browser (Chrome customized settings and control), click on the settings sign
+• Click on the ‘Show advanced settings’ on the bottom of the settings page, and click on Content settings in the Privacy section
+• Select the check box for ‘Block Third-Party Cookies and Site Data’ in the cookies section
+⑧ The user may inquire with the Company’s Customer Center (1644-7405) regarding any questions on behavioral information, exercise of rejection rights, submission of damage reports.
+
+
+
+
+Article 12 (Pseudonymization)
+
+
+
+① The Company may undertake pseudonymization and utilization of personal (credit) information for the purpose of preparing statistics (including commercial purposes), scientific research (including industrial research), purpose of document retention for public interests.
+② Pseudonymized personal (credit) information (hereinafter “Pseudonymized Information”) will be retained and used for the duration of the period(time) it takes to satisfy the purpose determined upon the adoption of the pseudonymization plan.
+③ The Company is taking the following measures to ensure the security of Pseudonymized Information.
+1. Managerial measures : adoption and enforcement of an internal control plan, regular employee trainings, etc.
+2. Technological measures : management of access rights to Pseudonymized Information, access control, prevention of re-identification, installation of security programs, etc.
+3. Physical measures : control of access to the data processing room, data storage room, etc.
+④ The items of pseudonymized personal (credit) information, purpose of processing and retention period, provision to third parties and the status of entrustment of processing can be found below.
+
+Status of the processing of Pseudonymized Information (see details)
+
+
+
+
+Article 13 (Privacy Officer, Credit Information administrator)
+
+
+
+The company has designated the following persons as Privacy Officer, Credit Information Administrator to take overall responsibility for personal (credit) information processing, handle complaints and remedy damages related to personal (credit) information processing.
+
+The company has designated the person in charge of Privacy Officer, Credit Information Administrator as follows to take overall responsibility for personal (credit) information processing, handle complaints and remedy damages related to personal (credit) information processing.
+
+1. Privacy Officer, Credit Information Administrator
+• Name : Hyeong Gu Jin, Director
+• Affiliation : Compliance department
+• Contacts : 1644-7405
+2. Privacy Manager, Credit Information Manager
+• Name : Seung Yoon Lee, Leader
+• Affiliation : Compliance department Financial Data Team
+• Contacts : 1644-7405
+
+
+
+Article 14 (Remedies to Infringement of Rights and Interests of Users)
+
+
+
+If you need to make a report or consult regarding a violation of personal (credit) information, please contact the following organizations for assistance.
+1. KISA Report Center for Personal Information Breach (Toll free) 118 https://privacy.kisa.or.kr
+2. Cyber Crime Investigation, Supreme Prosecutors’ Office (Toll free) 1301 https://www.spo.go.kr
+3. Cyber Terror Response Center, National Police Agency (Toll free) 182 https://ecrm.cyber.go.kr
+4. Personal Information Dispute Mediation Committee (Toll free) 1833-6972 https://www.kopico.go.kr
+
+
+
+Article 15 (Access Rights when Using the Kakaopay App)
+
+
+
+The access rights of the Kakaopay App when using the Kakaopay App are as follows.
+1. Required access rights
+• Telephone : status of mobile phone and device identification
+2. Optional access rights
+• Camera : scanning or photographing codes when making transfers and payments
+• Location information : verifying the location when making transfers and payments
+• Storage space : saving QR images
+3.The user may access the Kakaopay App even if he or she does not consent to the optional access rights, but the use of the services that utilize the relevant functions may be restricted if the user chooses to not provide consent for optional access rights.
+
+
+
+
+Article 16 (Amendments to the Privacy Policy)
+
+
+
+Any changes in the details of the Privacy Policy will be notified in advance through the Company’s public notifications before enforcement.
+
+<Effective Date of Privacy Policy : April 6, 2023>
+
+
+
+
+See previous Privacy Policy (see details)
+
+
+
+
+© Kakao Pay Corp.
+
+Kakaopay Ethics Code
+Kakaopay Terms of Service
+Electronic Financial Transactions Terms of Service
+Privacy Policy
+Terms and Conditions of Location-Based Services
+Related Sites
+New tab
+Kakao Pay securities
+New tab
+Kakao Pay Insurance
+New tab
+Kakao Pay developers

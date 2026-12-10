@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-06-23T12:33:55.906Z",
+  "type": "table",
+  "target_count": 4,
+  "results": [
+    {
+      "company": "(주)대우건설",
+      "source_file": "(주)대우건설.txt",
+      "type": "table",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "부동산인포 (뉴미디어본부)",
+          "task": "웹사이트 및 시스템 관리",
+          "method": "header-sequence-table",
+          "confidence": 0.86,
+          "evidence": "웹사이트 및 시스템 관리 | 위탁계약 종료일까지 | 부동산인포 (뉴미디어본부)"
+        }
+      ]
+    },
+    {
+      "company": "(주)케이씨씨_1",
+      "source_file": "(주)케이씨씨_1.txt",
+      "type": "table",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "㈜매그넘빈트",
+          "task": "웹사이트 및 시스템 관리",
+          "method": "tabbed-row",
+          "confidence": 0.94,
+          "evidence": "㈜매그넘빈트\t웹사이트 및 시스템 관리"
+        }
+      ]
+    },
+    {
+      "company": "(주)아이마켓코리아_1",
+      "source_file": "(주)아이마켓코리아_1.txt",
+      "type": "table",
+      "recovered_count": 3,
+      "trustees": [
+        {
+          "trustee": "㈜커리어넷",
+          "task": "채용 서비스 이용",
+          "method": "header-sequence-table",
+          "confidence": 0.95,
+          "evidence": "㈜커리어넷 | 채용 서비스 이용",
+          "methods": [
+            "header-sequence-table",
+            "linearized-table"
+          ]
+        },
+        {
+          "trustee": "㈜브로드씨엔에스",
+          "task": "고객 상담 서비스 이용",
+          "method": "header-sequence-table",
+          "confidence": 0.95,
+          "evidence": "㈜브로드씨엔에스 | 고객 상담 서비스 이용",
+          "methods": [
+            "header-sequence-table",
+            "linearized-table"
+          ]
+        },
+        {
+          "trustee": "㈜채널코퍼레이션",
+          "task": "고객 상담 서비스 이용",
+          "method": "header-sequence-table",
+          "confidence": 0.95,
+          "evidence": "㈜채널코퍼레이션 | 고객 상담 서비스 이용",
+          "methods": [
+            "header-sequence-table",
+            "linearized-table"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "(주)와이지엔터테인먼트_2",
+      "source_file": "(주)와이지엔터테인먼트_2.txt",
+      "type": "table",
+      "recovered_count": 1,
+      "trustees": [
+        {
+          "trustee": "하나로 의료재단",
+          "task": "입사지원자 중 채용 확정자의 건강검진",
+          "method": "linearized-label",
+          "confidence": 0.92,
+          "evidence": "회사는 원활한 개인정보 처리업무를 위하여 다음과 같이 개인정보 처리업무를 위탁하고 있습니다. / 위탁받는 자(수탁자) : 하나로 의료재단 / 위탁업무 : 입사지원자 중 채용 확정자의 건강검진"
+        }
+      ]
+    }
+  ]
+}

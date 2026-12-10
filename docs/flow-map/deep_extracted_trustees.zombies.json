@@ -1,0 +1,6783 @@
+{
+  "generated_at": "2026-06-29T05:03:19.194Z",
+  "source": "docs/flow-map/deep_extracted_trustees.domains.json",
+  "total": 952,
+  "stats": {
+    "alive": 859,
+    "zombie": 8,
+    "unresolved": 1,
+    "unmapped": 84
+  },
+  "zombies": [
+    {
+      "name": "(주)사조시스템즈",
+      "domain": "sajosystems.co.kr"
+    },
+    {
+      "name": "(주)한은시스템",
+      "domain": "haneunsys.com"
+    },
+    {
+      "name": "네오메디아",
+      "domain": "neo-media.co.kr"
+    },
+    {
+      "name": "디아시큐",
+      "domain": "diasecu.com"
+    },
+    {
+      "name": "㈜큐비트엑스",
+      "domain": "prowise-inc.com"
+    },
+    {
+      "name": "큐오피스",
+      "domain": "q-office.co.kr"
+    },
+    {
+      "name": "(주)포오스",
+      "domain": "four-s.co.kr"
+    },
+    {
+      "name": "(주)두타위즈",
+      "domain": "dutawiz.com"
+    }
+  ],
+  "results": [
+    {
+      "name": "(유) 영광자동차공업사",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(재수탁사) ㈜서로커뮤니케이션",
+      "domain": "soroweb.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(재수탁사) 베스핀 글로벌",
+      "domain": "bespinglobal.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜ 엠피씨플러스",
+      "domain": "mpc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜ 엠피씨플러스 불만 및 클레임에 대한 민원처리",
+      "domain": "mpc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주) 영남중공업",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜ 중외정보기술",
+      "domain": "cwit.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜ LS글로벌",
+      "domain": "lsglobalinc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜153 로지스틱스",
+      "domain": "153logistics.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜153 로지스틱스 물류 입·출고 및 반품 처리",
+      "domain": "153logistics.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜건담앤컴퍼니",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜굿스플로",
+      "domain": "goodsflow.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜글로벌휴먼스",
+      "domain": "globalhumans.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜나우테스",
+      "domain": "nautestech.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)나이스정보통신",
+      "domain": "nicevan.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜나인파이브",
+      "domain": "ninefive.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜나인하이어",
+      "domain": "ninehire.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜네오컴즈",
+      "domain": "neocoms.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜넷피씨(Mail/SMS 발송 서비스)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜노스글로벌",
+      "domain": "nosglobal.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)다날",
+      "domain": "danal.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜대림 ㈜휴먼플러스",
+      "domain": "daelim.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)대주에이치알",
+      "domain": "daejoohr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)더원인터내셔널",
+      "domain": "dealver.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜두굿이엔지",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜두들린",
+      "domain": "doodlin.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜두산디지털이노베이션",
+      "domain": "doosandigitalinnovation.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜드림시큐리티",
+      "domain": "dreamsecurity.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜드림시큐리티 휴대전화 본인인증",
+      "domain": "dreamsecurity.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜디지틀조선일보",
+      "domain": "dizzo.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜디토나인",
+      "domain": "dtto9.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜러닝팩토리",
+      "domain": "learningfactory.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜레드휘슬",
+      "domain": "redwhistle.org",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜리마커블 소프트",
+      "domain": "remarkablesoft.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)리버라이즈",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜리서치앤리서치",
+      "domain": "randr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜링네트 정보 전산 처리 및 유지관리",
+      "domain": "ringnet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)마이원",
+      "domain": "myone.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)마케팅 피플",
+      "domain": "marple.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜맑음",
+      "domain": "malgm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜맨파워코리아",
+      "domain": "manpower.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜멀티캠퍼스 삼양 임직원 ACTFL OPIC",
+      "domain": "multicampus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)메디에이지",
+      "domain": "mediage.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜메이아이",
+      "domain": "may-i.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜메타엠",
+      "domain": "meta-m.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜브로드씨엔에스",
+      "domain": "broadcns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)블룸에이아이",
+      "domain": "blumn.ai",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)블릭",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(주)비아솔루션",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜비인텍",
+      "domain": "beintech.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)빌포스트 우편발송업무",
+      "domain": "billpost.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)사조시스템즈",
+      "domain": "sajosystems.co.kr",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜샵링커지앤씨",
+      "domain": "shoplinkergnc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜세원셀릭",
+      "domain": "sellic.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜솔루텍시스템",
+      "domain": "solutek.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜스마트로",
+      "domain": "smartro.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜스윗트래커",
+      "domain": "sweettracker.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜시지온",
+      "domain": "cizion.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)써머스플랫폼",
+      "domain": "summerce.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜씨드젠",
+      "domain": "seedgen.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)씨앤에스자산관리",
+      "domain": "cnsamc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜씨앤에이아이",
+      "domain": "cnai.ai",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜씨엠티정보통신",
+      "domain": "cmtinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜아이알링크",
+      "domain": "irlink.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜아이알큐더스",
+      "domain": "irkudos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜아이티트렌드",
+      "domain": "ittrend.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜애드쿠아인터렉티브",
+      "domain": "adqua.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)애브체인",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜액타소프트",
+      "domain": "actasoft.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)앤드와이즈",
+      "domain": "andwise.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜에센정보통신",
+      "domain": "essenic.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜에스앤아이코퍼레이션",
+      "domain": "sni.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)에스엠투네트웍스",
+      "domain": "sm2net.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜에이마스",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜에이마케팅",
+      "domain": "amarketing.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜에이시지알",
+      "domain": "acghr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜에이시지알 인적성검사",
+      "domain": "acghr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜에이치엔아이엑스",
+      "domain": "hnix.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜에이치케이넷츠",
+      "domain": "hknets.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜엔에이치알",
+      "domain": "nhr.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜엔지테크",
+      "domain": "ngit.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜엘씨테크",
+      "domain": "lc-tech.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜엘지유플러스",
+      "domain": "lguplus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜엠앤와이즈",
+      "domain": "mnwise.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)영광운수",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜올레이어",
+      "domain": "alllayer.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜와이더랩",
+      "domain": "widerlab.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜와이비엠",
+      "domain": "ybm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜와이비엠 삼양 임직원 TOEIC Speaking",
+      "domain": "ybm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜와이즈 에이아이",
+      "domain": "wiseai.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)웅진",
+      "domain": "woongjin.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)원비즈파트너스",
+      "domain": "wonbizpartners.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)원비즈파트너스 대출모집업무 부동산금융부",
+      "domain": "wonbizpartners.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜위즈그룹",
+      "domain": "wees.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜위즈파스타",
+      "domain": "wizfasta.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜위크루트",
+      "domain": "wecruitcorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜유디엠",
+      "domain": "udm.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜유베이스",
+      "domain": "ubase.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)유비벨록스",
+      "domain": "ubivelox.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜유비앤티스랩",
+      "domain": "ubintis.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜유비온",
+      "domain": "ubion.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜유알피",
+      "domain": "urpsys.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜유알피시스템",
+      "domain": "urpsys.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜유엘디자인",
+      "domain": "uldesign.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)유프리즘 : 인적성 진단 시행(운영",
+      "domain": "uprism.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜이노포스트",
+      "domain": "innopost.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜이비즈웨이",
+      "domain": "ebizway.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜이파트",
+      "domain": "epart.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜인픽스",
+      "domain": "infix.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜인픽스 제휴몰 관리 위탁 운영",
+      "domain": "infix.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)제니엘",
+      "domain": "zeniel.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)젤라블루코리아",
+      "domain": "jellablue.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜조인트리",
+      "domain": "jointree.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)지에스아이티엠",
+      "domain": "gsitm.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)지엘엔인터내셔널",
+      "domain": "glninternational.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)지제이티모빌리티",
+      "domain": "gjtmobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜지티지)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(주)진학어플라이",
+      "domain": "jinhakapply.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜짚코드",
+      "domain": "zipcode.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜채널코퍼레이션",
+      "domain": "channel.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜카르타모빌리티",
+      "domain": "cartamobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)카카오VX",
+      "domain": "kakaovx.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜캐럿글로벌",
+      "domain": "carrotglobal.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)케이뱅크",
+      "domain": "kbanknow.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜케이앤웍스",
+      "domain": "knworks.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)케이투웹테크",
+      "domain": "k2web.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)케이트래블버킷",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜케이티 : 무선메시지(SMS 등) 전송 등의 업무",
+      "domain": "kt.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜케이티디에스",
+      "domain": "ktds.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)케이티텔레캅",
+      "domain": "kttelecop.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜코리아크레딧뷰로",
+      "domain": "koreacb.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜쿠콘",
+      "domain": "coocon.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜쿠콘 CMS 출금 동의 ARS 녹취",
+      "domain": "coocon.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)클럽로뎀",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜태영소프트",
+      "domain": "taeyoungsoft.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)테라파이",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(주)트랜스코스모스코리아",
+      "domain": "trans-cosmos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜트루본",
+      "domain": "truebon.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜티맥스소프트",
+      "domain": "tmaxsoft.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜티맥스티베로",
+      "domain": "tibero.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜티사이언티픽",
+      "domain": "tscientific.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜티시스",
+      "domain": "tsis.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)파워인포텍",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜퍼플아이오",
+      "domain": "purple.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜페타애드텍",
+      "domain": "petaadt.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)펠리즈",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(주)포리얼",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "㈜플랜아이",
+      "domain": "plani.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜피어스넷",
+      "domain": "piersnet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜피에스아이",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(주)피이지시스템",
+      "domain": "pegsystem.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜핑거포스트",
+      "domain": "crm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)한국능률협회컨설팅",
+      "domain": "kmac.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)한국정보인증",
+      "domain": "signgate.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)한은시스템",
+      "domain": "haneunsys.com",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜현대퓨처넷",
+      "domain": "hyundaifuturenet.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜현진시닝",
+      "domain": "hyunjinsn.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜후니드",
+      "domain": "huneed.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜휴넷",
+      "domain": "hunet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜휴머스온",
+      "domain": "humuson.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "㈜휴머스온 SMS/이메일/알림톡 전송",
+      "domain": "humuson.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)휴먼웍스",
+      "domain": "humanworks.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)희원",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "(주)AT&P 파트너즈",
+      "domain": "atnp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)BGF리테일",
+      "domain": "bgfretail.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "(주)ICB",
+      "domain": "icbnet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜KG에듀원",
+      "domain": "kgeduone.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)KS한국고용정보",
+      "domain": "ksjob.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)LG유플러스 SMS문자 발송",
+      "domain": "uplus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "㈜LS ITC",
+      "domain": "lsitc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(학)평화 MSC",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "가방클럽",
+      "domain": "gabangclub.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "감사원",
+      "domain": "bai.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "강남영상의학과의원",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "강북삼성병원",
+      "domain": "kbsmc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "강북삼성병원GC케어㈜",
+      "domain": "gccare.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "결핵연구원",
+      "domain": "kit.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "경남밴딩",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "고려신용정보㈜",
+      "domain": "koryoinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "교보생명㈜",
+      "domain": "kyobo.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "구매 엔에이치엔케이씨피㈜",
+      "domain": "kcp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "구십구도씨",
+      "domain": "99c.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "국민트랜스",
+      "domain": "kukmin.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "그리팅",
+      "domain": "greetinghr.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "글로벌모기지",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "금강오길비(주)",
+      "domain": "ogilvy.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "기관 : HNIX",
+      "domain": "hnix.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "나누고",
+      "domain": "nanugo.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "나라신용정보",
+      "domain": "naracredit.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "나이스엔써(주)",
+      "domain": "niceanswer.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "나이스페이먼츠㈜",
+      "domain": "nicepay.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "남철우법무사",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "네오메디아",
+      "domain": "neo-media.co.kr",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": ""
+    },
+    {
+      "name": "네이버파이낸셜",
+      "domain": "naverfincorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "네이버파이낸셜(네이버페이)",
+      "domain": "naverfinancial.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "네이버파이넨셜㈜",
+      "domain": "naverfincorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "넥스트웨이브",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "넥스티아",
+      "domain": "nextia.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "노정석 법률사무소",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "녹십자의료재단",
+      "domain": "gclabs.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "다우기술(비즈쿠팝)",
+      "domain": "daou.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "다인",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "대검찰청",
+      "domain": "spo.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "대구카톨릭의원,",
+      "domain": "dcmc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "대림테크",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "대일감정원",
+      "domain": "ia-inc.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "대한산업보건협회",
+      "domain": "kiha21.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "대홍기획",
+      "domain": "daehong.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "동국시스템즈㈜",
+      "domain": "dongkuksystems.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "동우실업",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "동평㈜",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "두레시닝㈜",
+      "domain": "doore.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "드림베이",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "드림씨엔씨",
+      "domain": "dreamcnc.co.kr",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA"
+      ],
+      "note": ""
+    },
+    {
+      "name": "디딤365",
+      "domain": "didim365.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "디아시큐",
+      "domain": "diasecu.com",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "디엠퍼트",
+      "domain": "mdpert.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "디플럭스씨앤씨",
+      "domain": "dfcc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "딜리박스중앙㈜",
+      "domain": "dbox.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "띵스파이어",
+      "domain": "thingspire.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "라온시큐어㈜",
+      "domain": "raonsecure.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "라이프사이언스",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "라임컴",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "라톤테크",
+      "domain": "rathontech.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "럭키밴딩",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "로고스커뮤니케이션",
+      "domain": "logosweb.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "로젠택배",
+      "domain": "ilogen.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "롯데 아이시스 사상점(H.S유통)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "롯데멤버스",
+      "domain": "lottemembers.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "롯데손해보험㈜",
+      "domain": "lotteins.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "롯데알미늄㈜",
+      "domain": "lotteal.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "롯데인재개발원",
+      "domain": "lotteacademy.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "롯데정보통신",
+      "domain": "ldcc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "롯데호텔 월드",
+      "domain": "lottehotel.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "리모플러스",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "리타루스",
+      "domain": "retarus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "링네트",
+      "domain": "ringnet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "마이다스아이티",
+      "domain": "midasit.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "마이다스인",
+      "domain": "midashri.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "매그넘빈트",
+      "domain": "magnumvint.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "매드업",
+      "domain": "madup.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "메가젠 임플란트",
+      "domain": "imegagen.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "메일플러그",
+      "domain": "mailplug.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "모션아이",
+      "domain": "motioneye.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "미성엠프로",
+      "domain": "misungmpro.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "미원홀딩스㈜",
+      "domain": "miwonsc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "바이더앱",
+      "domain": "buytheapp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "반디에스앤씨㈜",
+      "domain": "bandisnc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "법무법인 다감로",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "법무법인 신유",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "법무법인 푸른",
+      "domain": "pureunlaw.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "법무사 이우양",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "벤딩캐리어",
+      "domain": "acafe.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "부경밴딩",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "부동산인포 (뉴미디어본부)",
+      "domain": "rinfo.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "블루홀스튜디오",
+      "domain": "krafton.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "비즈톡 주식회사",
+      "domain": "biztalk.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "사방넷(다우기술)",
+      "domain": "sabangnet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼미시스텍",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "삼미시스텍 조은시스템 대영시큐리티 에스케이씨앤에스",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "삼성 SDS",
+      "domain": "samsungsds.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼성글로벌리서치",
+      "domain": "samsungsgr.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼성생명㈜",
+      "domain": "samsunglife.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼성전자서비스씨에스",
+      "domain": "samsungsvc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "삼성화재",
+      "domain": "samsungfire.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "새로엠에스㈜",
+      "domain": "saeroms.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "새한신용정보㈜",
+      "domain": "shcinfo.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "샌드버드",
+      "domain": "sendbird.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "서베이프로",
+      "domain": "surveypro.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울보증보험㈜",
+      "domain": "sgic.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울신용정보㈜",
+      "domain": "sci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울신용평가㈜",
+      "domain": "scri.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울신용평가정보㈜",
+      "domain": "sci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울중앙메디컬센터",
+      "domain": "seoulcmc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "세무법인 열림",
+      "domain": "yeolrimtax.com",
+      "status": "unresolved",
+      "dns_codes": [
+        "ESERVFAIL",
+        "ESERVFAIL",
+        "ESERVFAIL",
+        "ESERVFAIL",
+        "ESERVFAIL"
+      ],
+      "note": ""
+    },
+    {
+      "name": "세인씨앤씨",
+      "domain": "seincnc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "세종네트웍스",
+      "domain": "sejongnetworks.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "세틀뱅크㈜",
+      "domain": "hectofinancial.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "세한신용정보㈜",
+      "domain": "shci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "센터플러스",
+      "domain": "centuplus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "소프트버그",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "송도센트럴내과 검진센터",
+      "domain": "songdocentral.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "슈어엠㈜",
+      "domain": "surem.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "스카이컴",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "스탠다드네트웍스(주)",
+      "domain": "standard.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "스튜디오 몽향",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "스튜디오 제이티",
+      "domain": "studio-jt.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "스티비",
+      "domain": "stibee.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "스펙터",
+      "domain": "specter.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "시너지에이앤씨",
+      "domain": "synergyanc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "시스템 운영 및 유지보수: 유진IT서비스㈜",
+      "domain": "eugeneits.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "시큐위즈",
+      "domain": "secuwiz.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "신용정보원",
+      "domain": "kcredit.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "신용정보조회: 한국기업데이터㈜",
+      "domain": "kedkorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "신용정보조회: NICE 평가정보㈜",
+      "domain": "niceinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "신화솔루션",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "씨에스쉐어링(주)",
+      "domain": "cssharing.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "씨이피테크",
+      "domain": "ceptech.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "씨트러스㈜",
+      "domain": "ci-trus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "씽크에이티(주)",
+      "domain": "thinkat.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "아이비컴퍼니",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "아이티베이",
+      "domain": "itbay.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "아이페이지온",
+      "domain": "ipageon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "아인스미디어",
+      "domain": "einsmedia.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "애드민",
+      "domain": "theadmin.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "애드민 인터넷뱅킹 전화상담 고객센터",
+      "domain": "theadmin.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "액티스데이터센터서울 유한회사",
+      "domain": "adik.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "어라운드",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "언플러",
+      "domain": "onflou.com",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA"
+      ],
+      "note": ""
+    },
+    {
+      "name": "업무처리 (주)커런트코리아",
+      "domain": "currentkorea.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "에이엔디신용정보",
+      "domain": "andamc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "에이치디한국조선해양㈜",
+      "domain": "hd-ksoe.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "에이컴즈",
+      "domain": "commz.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "엑시스아이티 ㈜",
+      "domain": "axisit.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "엔에스스마트",
+      "domain": "nssmart.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "엔에이치엔엔터프라이즈㈜",
+      "domain": "nhnenterprise.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "엔에이치엔커머스(주)",
+      "domain": "nhn-commerce.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "엔에이치엔페이코㈜",
+      "domain": "payco.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "엔젤스테프",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "오픈마인드",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "온더트리플러스",
+      "domain": "onthetreeplus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "와당",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "와이제이정보㈜",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "울산중앙병원,",
+      "domain": "ulsanjoongang.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "원홀딩스",
+      "domain": "oneh.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "웨이투원",
+      "domain": "way21.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "웹점빵과 자몽테라스",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "위브릭스",
+      "domain": "webricks.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "윌앤비전",
+      "domain": "willvi.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "유성TNS",
+      "domain": "ystns.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "유엔유 물류",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "유엔젤",
+      "domain": "uangel.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "유원에스엔씨",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "유젠",
+      "domain": "uzen.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "유진IT서비스㈜",
+      "domain": "eugeneits.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "유피에스데이터㈜",
+      "domain": "upsdata.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "은혜물류",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "의료법인 나사렛의료재단 나사렛국제병원",
+      "domain": "nasaret.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "의료법인 루가의료재단 나은병원",
+      "domain": "luga.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "의료법인 마크로젠 의료재단 진헬스",
+      "domain": "genehealth.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "의료법인 성광의료재단 차움건진의원",
+      "domain": "chaum.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "의료법인 아인의료재단 아인병원",
+      "domain": "ainwh.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "이지미디어",
+      "domain": "easymedia.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "이파피루스",
+      "domain": "epapyrus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "인천항보안공사",
+      "domain": "port.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "인천항시설관리센터",
+      "domain": "ipfmc.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "인터파크 티켓",
+      "domain": "interpark.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "인튜이티브서지컬코리아",
+      "domain": "intuitive.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "인포뱅크(주): 카카오 발송 실패 시",
+      "domain": "infobank.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "인피니트헬스케어",
+      "domain": "infinitt.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "일그램",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "일동홀딩스㈜",
+      "domain": "ildongholdings.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "입소스(주)",
+      "domain": "ipsos.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "자인원",
+      "domain": "jainwon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "잡코리아 유한책임회사",
+      "domain": "jobkorea.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "재단법인 한국의학연구소",
+      "domain": "kmi.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "제일인베스트먼트(주)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "젤라소프트",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "젬텍㈜",
+      "domain": "gemtech.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "조은운수 박현준",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "주식회사 국제",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "주식회사 도우",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "주식회사 디지털히어로",
+      "domain": "digital-hero.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "주식회사 소노스퀘어",
+      "domain": "sonosquare.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "주식회사 아이티알 솔루션",
+      "domain": "itrsolution.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "주식회사 에이디아이케이)",
+      "domain": "adik.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "주식회사 우리종합자동차정비",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "주식회사 지수아이앤씨)",
+      "domain": "jisuinc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "주식회사 하이퍼리서치",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "중소기업중앙회",
+      "domain": "kbiz.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "중소벤처지원부 기업지원플러스(G4B)",
+      "domain": "g4b.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "지니시스템즈",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "지에스엠비즈 주식회사",
+      "domain": "gsmbiz.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "지에스엠비즈 주식회사 모바일 쿠폰 발송 - ㈜엘지유플러스 : 모바일 쿠폰 MMS 발송 업무",
+      "domain": "lguplus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "진우전자",
+      "domain": "show-case.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "진주세란병원",
+      "domain": "jjseran.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "채용시스템 운영 잡코리아 유한책임회사",
+      "domain": "jobkorea.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "채움소프트",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "청운",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "카워시",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "카카오 주식회사: 카카오 플랫폼을 통한 알림톡 발송",
+      "domain": "kakaocorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "카카오 T 퀵 -토스 POS",
+      "domain": "kakaomobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "카카오(친구톡",
+      "domain": "kakaocorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "컬쳐엠",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "케어랩스",
+      "domain": "carelabs.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "케어캠프",
+      "domain": "carecamp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "케이티사내근로복지기금",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "코나 모빌리티",
+      "domain": "konamobility.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "코리아엑스퍼트(주)",
+      "domain": "koreaexpert.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "코맨트(재위탁)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "콜넷코리아",
+      "domain": "callnetkorea.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "콜센터 시스템(녹취 시스템 및 상담톡 채팅) 유지보수 ※재위탁 : ㈜이씨에스텔레콤",
+      "domain": "ecstel.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "크래프톤 공동근로복지기금",
+      "domain": "krafton.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "텔레투게더㈜",
+      "domain": "teletogether.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "트랜스코스모스",
+      "domain": "trans-cosmos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "트루엠(주)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "티비더블유에이코리아",
+      "domain": "tbwakorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "티오더",
+      "domain": "torder.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "파괴연구소",
+      "domain": "pagelab.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "페이업㈜",
+      "domain": "payup.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "펜타브리드",
+      "domain": "pentabreed.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "포스코DX",
+      "domain": "poscodx.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "포유시큐리티",
+      "domain": "fousecurity.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "포항시 남구보건소",
+      "domain": "pohang.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "피앤피시큐어",
+      "domain": "pnpsecure.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "픽커",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "하나로 의료재단",
+      "domain": "hanaromf.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국갤럽조사연구소",
+      "domain": "gallup.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "한국건강관리협회",
+      "domain": "kahp.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국건강관리협회경상북도지부 대구북부건강검진센터,",
+      "domain": "kahp.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국고용정보",
+      "domain": "ksjob.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국기업데이타㈜",
+      "domain": "kedkorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국기업데이터㈜",
+      "domain": "kedkorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국리서치",
+      "domain": "hrc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국모바일인증",
+      "domain": "kmcert.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국오츠",
+      "domain": "otsuka.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국인터넷진흥원",
+      "domain": "kisa.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국전자인증",
+      "domain": "crosscert.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국정보인증(KICA)",
+      "domain": "kica.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "한국하니웰",
+      "domain": "honeywell.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국CPO포럼",
+      "domain": "cpoforum.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한남페이퍼",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "한솔카디악케어",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "한솔PNS주식회사",
+      "domain": "hansolpns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한신메디피아,",
+      "domain": "hsmedipia.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한진기획인쇄",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "한화생명㈜",
+      "domain": "hanwhalife.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "해피비즈솔루션즈",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "행복소프트",
+      "domain": "happysoft.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "행복아이씨티 (홈페이지 개발 및 운영)",
+      "domain": "happyict.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "헥토파이낸셜",
+      "domain": "hectofinancial.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "현대자동차공업사 (주)",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "현대SNS",
+      "domain": "h-sns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "홈페이지 운영 관리 및 유지보수: ㈜유디엠",
+      "domain": "udm.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "효성티앤에스㈜",
+      "domain": "hyosungtns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Amazon Web",
+      "domain": "aws.amazon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Amazon Web Service",
+      "domain": "aws.amazon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "Amazon Web Services",
+      "domain": "aws.amazon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "AppsFlyer Ltd.",
+      "domain": "appsflyer.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Assessment Consulting Group",
+      "domain": "acghr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "AWS (Amazon Web Service LLC)",
+      "domain": "aws.amazon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "BNK신용정보",
+      "domain": "bnkci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "BSG파트너스",
+      "domain": "bsgglobal.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "CJ 대한통운㈜",
+      "domain": "cjlogistics.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "CJ올리브네트웍스㈜",
+      "domain": "cjolivenetworks.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "CJ텔레닉스㈜",
+      "domain": "cjtelenix.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "CNS Pay",
+      "domain": "cnspay.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "DB손해보험㈜",
+      "domain": "idbins.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "DL E&C",
+      "domain": "dlenc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "GC지놈",
+      "domain": "gcgenome.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "GC케어㈜",
+      "domain": "gccare.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Google LLC.",
+      "domain": "google.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Google(Google LLC)",
+      "domain": "google.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "HD한국조선해양",
+      "domain": "hd-ksoe.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "HMCompany",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "IGM",
+      "domain": "igm.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "JW 홀딩스",
+      "domain": "jw-holdings.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "KDM",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "KSP정보기술",
+      "domain": "kspinfo.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "KT",
+      "domain": "kt.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "KT Alpha",
+      "domain": "ktalpha.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "KT-IS",
+      "domain": "ktis.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "KT텔레캅",
+      "domain": "kttelecop.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "KTB신용정보",
+      "domain": "naracredit.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "나라신용정보로 사명 변경"
+    },
+    {
+      "name": "LG CNS",
+      "domain": "lgcns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "LGU+",
+      "domain": "lguplus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "LIG시스템㈜",
+      "domain": "ligs.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "LLC.",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "LS I&D",
+      "domain": "ls-ind.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Microsoft",
+      "domain": "microsoft.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "NICE 평가정보㈜",
+      "domain": "niceinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "NICE신용평가정보",
+      "domain": "niceinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "NICE페이먼츠㈜",
+      "domain": "nicepay.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Oracle Corporation",
+      "domain": "oracle.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "petramedical",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "SCI평가정보(주)",
+      "domain": "sci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "SHR",
+      "domain": "shr.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "SK㈜) 전산 시스템 구축 및 유지",
+      "domain": "sk-inc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "SK쉴더스",
+      "domain": "skshieldus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "SKPlanet",
+      "domain": "skplanet.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홈페이지 확인됨"
+    },
+    {
+      "name": "THE MIND",
+      "domain": "themind.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Workday",
+      "domain": "workday.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "YN-와이엔",
+      "domain": null,
+      "status": "unmapped",
+      "dns_codes": [],
+      "note": "소규모/영세 업체로 공식 홈페이지 식별 불가"
+    },
+    {
+      "name": "Zendesk",
+      "domain": "zendesk.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(사)한국금융연수원",
+      "domain": "kbi.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KBI, 금융 교육/자격 기관"
+    },
+    {
+      "name": "(주)가천헬스케어텍",
+      "domain": "gachonhct.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "가천대 길병원 의료정보시스템 운영 자회사"
+    },
+    {
+      "name": "(주)국민은행",
+      "domain": "kbstar.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)그랫",
+      "domain": "grat.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Grat Corp., 반려동물 펫택시·동물병원 예약 O2O"
+    },
+    {
+      "name": "(주)금호익스프레스",
+      "domain": "kumhoexpress.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "포장이사/물류, kumho24.co.kr도 사용"
+    },
+    {
+      "name": "(주)네온베리미디어",
+      "domain": "neonberry.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "영상제작/e스포츠 미디어(마케팅·콘텐츠 맥락)"
+    },
+    {
+      "name": "(주)넥스트페이퍼엠엔씨",
+      "domain": "nextpaper.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "디지털 마케팅/광고 에이전시(NEXTPAPER M&C). 입력 '엠엔씨'='엠앤씨'"
+    },
+    {
+      "name": "(주)놀유니버스",
+      "domain": "nol-universe.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "2024.12 인터파크트리플이 야놀자플랫폼 흡수합병 후 사명 변경; 브랜드는 NOL/야놀자"
+    },
+    {
+      "name": "(주)뉴냅스",
+      "domain": "nunaps.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "디지털치료기기/안과 의료AI"
+    },
+    {
+      "name": "㈜다우기술",
+      "domain": "daou.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)다우데이타",
+      "domain": "daoudata.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "다우키움그룹 IT 유통/시스템"
+    },
+    {
+      "name": "㈜대교",
+      "domain": "daekyo.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)대동모빌리티",
+      "domain": "daedongmobility.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "대동그룹, 전기 스쿠터/e-모빌리티"
+    },
+    {
+      "name": "㈜대림",
+      "domain": "daelim.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)대한항공",
+      "domain": "koreanair.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)더즌",
+      "domain": "dozn.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "펌뱅킹/가상계좌 B2B 핀테크, 2017설립"
+    },
+    {
+      "name": "(주)델레오코리아",
+      "domain": "deleo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "글로벌 물류 플랫폼(직구/역직구)"
+    },
+    {
+      "name": "(주)디에이에이코리아",
+      "domain": "daa.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "여행 GSA/종합여행사"
+    },
+    {
+      "name": "(주)디지털존",
+      "domain": "digitalzone.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전자증명/전자문서 솔루션(웹민원 doculink.co.kr)"
+    },
+    {
+      "name": "(주)디케이테크인",
+      "domain": "dktechin.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "카카오 IT 자회사"
+    },
+    {
+      "name": "(주)딜라이브",
+      "domain": "dlive.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)래티브",
+      "domain": "lative.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "배달대행 플랫폼. 2025년 4월 영업중단 단서 - 좀비 후보"
+    },
+    {
+      "name": "(주)러쉬코리아",
+      "domain": "lush.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "핸드메이드 화장품"
+    },
+    {
+      "name": "(주)레몬헬스케어",
+      "domain": "lemonhealthcare.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "의료 모바일 플랫폼(레몬케어365) 소프트웨어 기업. 의료 수탁 맥락 부합"
+    },
+    {
+      "name": "(주)리드워크",
+      "domain": "l-walk.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "B2B SI/QA 아웃소싱(큐밋 q-meet.com 운영). 2020년 법인설립. 입력의 'l-walk.co.kr'은 미확인, 실제 l-walk.com"
+    },
+    {
+      "name": "(주)리드워크 산업인력공단 전자결제 지원",
+      "domain": "l-walk.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "B2B SI/QA 아웃소싱(큐밋 운영). 위 '(주)리드워크'와 동일사"
+    },
+    {
+      "name": "(주)리파인",
+      "domain": "refine.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "부동산 권리조사 전문(전세보증 수탁)"
+    },
+    {
+      "name": "(주)마크로밀엠브레인",
+      "domain": "embrain.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "마케팅 리서치/패널조사"
+    },
+    {
+      "name": "㈜멀티캠퍼스",
+      "domain": "multicampus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "㈜모두싸인",
+      "domain": "modusign.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전자서명/전자계약 서비스"
+    },
+    {
+      "name": "(주)무신사",
+      "domain": "musinsa.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)미디어로그",
+      "domain": "medialog.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "LG유플러스 자회사, MVNO(U+유모바일)/미디어 ICT"
+    },
+    {
+      "name": "(주)미래정보",
+      "domain": "miraein.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)미래정보, 광주 북구 소재 IT/시스템사(하드웨어·소프트웨어·아웃소싱), 대표 신일식. 다수의 '미래정보기술'·'미래정보시스템' 동명이인과 구분됨."
+    },
+    {
+      "name": "(주)뱅크샐러드",
+      "domain": "banksalad.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "마이데이터 자산관리 핀테크(금융 수탁 맥락)"
+    },
+    {
+      "name": "(주)버즈빌",
+      "domain": "buzzvil.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "모바일 광고/리워드 플랫폼"
+    },
+    {
+      "name": "(주)버킷플레이스",
+      "domain": "ohou.se",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "오늘의집 운영. 회사소개는 bucketplace.com"
+    },
+    {
+      "name": "(주)보나비",
+      "domain": "cafeartisee.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "아티제 운영, 대한제분 계열"
+    },
+    {
+      "name": "㈜브레인컨설팅",
+      "domain": "brain21c.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "서울 구로 소재 (주)브레인컨설팅. 단, 동명 컨설팅사 다수(MSC브레인컨설팅 등) — 확신도 중간."
+    },
+    {
+      "name": "㈜블루인",
+      "domain": "kidsins.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "보험대리·중개업, 서울 강남구 논현동. 온라인 장기보험 비교견적 업체. ('블루인마케팅서비스'와는 별개 법인)"
+    },
+    {
+      "name": "(주)블루잇",
+      "domain": "blueit.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "IT 솔루션 업체(BLU-IT). 사이트 정상 응답(HTTP 200). 다만 HTTPS 인증서 호스트명 불일치(altname) 상태."
+    },
+    {
+      "name": "(주)비욘드테크",
+      "domain": "beyondtech.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Apple 한글화/기업용 IT(동명 업체 존재)"
+    },
+    {
+      "name": "㈜비트컴퓨터",
+      "domain": "bit.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "의료정보 기업, 코스닥 032850."
+    },
+    {
+      "name": "㈜삼양홀딩스",
+      "domain": "samyangholdings.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)세종텔레콤",
+      "domain": "sejongtelecom.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)섹타나인",
+      "domain": "secta9ine.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "SPC 계열 IT/마케팅·멤버십 운영사"
+    },
+    {
+      "name": "㈜셀메이트",
+      "domain": "sellmate.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)신시컴퍼니",
+      "domain": "iseensee.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "뮤지컬/연극 공연 제작사"
+    },
+    {
+      "name": "(주)씨앤테크",
+      "domain": "cntechcorp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "C&Tech, RFID/IoT 자산관리·보안, 확신 다소 낮음"
+    },
+    {
+      "name": "(주)씨앤테크 IoT 동산담보 및 자산 관리 서비스 용역 관련 업무 여신정책부",
+      "domain": "iot-cntech.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "씨앤테크(C&Tech), IoT 동산담보 자산관리 1위, 대전 소재"
+    },
+    {
+      "name": "(주)씽크에이티 간편결제 이용 시 계좌 등록 관련 ARS(IVR) 인증 및 동의 이력 녹취",
+      "domain": "thinkat.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "2006년 설립 2채널 ARS 전화인증 보안기업"
+    },
+    {
+      "name": "㈜아이스프린트컨설팅",
+      "domain": "isprint.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "주식회사 아이스프린트컨설팅 (iSprint Consulting), 2002년 설립, 서울 금천구 가산디지털1로, SI/ERP/MES/POP/쇼핑몰 구축. 공식 홈페이지 확인됨."
+    },
+    {
+      "name": "(주)아치서울",
+      "domain": "archseoul.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공간 DX/QR오더 솔루션(핸드오더)"
+    },
+    {
+      "name": "(주)알리는 사람들",
+      "domain": "aligo.in",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "대량 문자발송 서비스 알리고 운영"
+    },
+    {
+      "name": "(주)애니콜모빌리티",
+      "domain": "ancmobility.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)애버커스",
+      "domain": "iabacus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "통신/미디어 SW개발, 빅데이터/AI"
+    },
+    {
+      "name": "(주)어센틱금융그룹 (소속 설계사 포함)",
+      "domain": "afg.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "보험판매전문회사(GA)"
+    },
+    {
+      "name": "(주)에스알",
+      "domain": "srail.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)에이닉",
+      "domain": "anick.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "AI DX 플랫폼 기업. 동명사 다수(에이닉스 anix.kr 등) - 수탁 IT맥락상 anick.io 추정이나 확정 아님"
+    },
+    {
+      "name": "(주)에이비일팔공",
+      "domain": "ab180.co",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "AB180, 마테크/애드테크(Airbridge MMP)"
+    },
+    {
+      "name": "(주)에이엔피개발",
+      "domain": "anpn.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)엔비티",
+      "domain": "nbt.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "㈜엘지씨엔에스",
+      "domain": "lgcns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)엘지헬로비전",
+      "domain": "lghellovision.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)오케이포스",
+      "domain": "okpos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "POS/카드결제 단말기"
+    },
+    {
+      "name": "(주)오픈서베이",
+      "domain": "opensurvey.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "모바일 설문/리서치 플랫폼(글로벌 opensurvey.io)"
+    },
+    {
+      "name": "(주)와이페이모어",
+      "domain": "whypaymore.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "온라인 항공권 예약(영문 whypaymore)"
+    },
+    {
+      "name": "(주)위즈돔",
+      "domain": "wizdome.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "스마트버스/셔틀 모빌리티"
+    },
+    {
+      "name": "(주)위즈베라",
+      "domain": "wizvera.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전자서명/인증·보안모듈(Veraport)(인증·보안 수탁 맥락)"
+    },
+    {
+      "name": "(주)윈스",
+      "domain": "wins21.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "윈스테크넷, IPS/DDoS 보안기업 '스나이퍼', 코스닥. wins21.co.kr도 운영"
+    },
+    {
+      "name": "(주)유니온소프트",
+      "domain": "unionpos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "POS 소프트웨어 전문(UnionSoft)"
+    },
+    {
+      "name": "(주)유니큐브",
+      "domain": "unicube.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "IT 시스템 개발/운영(동명 업체 다수, 가산디지털 소재 추정)"
+    },
+    {
+      "name": "㈜유비케어",
+      "domain": "ubcare.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "의료EMR/디지털헬스케어, 코스닥 032620."
+    },
+    {
+      "name": "(주)유스비",
+      "domain": "useb.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비대면 고객확인(eKYC)/RegTech 본인확인 솔루션"
+    },
+    {
+      "name": "(주)이동의즐거움",
+      "domain": "macaront.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KST모빌리티(마카롱택시) 운영사. '이동의즐거움'은 KST모빌리티 사명 추정—확정 불가, 마카롱택시 서비스 도메인 기재"
+    },
+    {
+      "name": "(주)전국화물마당",
+      "domain": "xn--ok1b32k45axy8d.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한글도메인 '화물마당', 통합주선망 화물 중개; 카카오모빌리티가 지분 49% 인수"
+    },
+    {
+      "name": "(주)젤라블루",
+      "domain": "jellablue.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)젤라블루코리아, 기업 마케팅/프로모션 경품대행"
+    },
+    {
+      "name": "(주)체인로지스",
+      "domain": "chainlogis.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "두발히어로 당일배송 물류(물류 수탁 맥락)"
+    },
+    {
+      "name": "㈜카랑",
+      "domain": "carang.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "출장정비 플랫폼 '카수리' 운영"
+    },
+    {
+      "name": "㈜카카오",
+      "domain": "kakaocorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)카카오모빌리티",
+      "domain": "kakaomobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)카카오뱅크",
+      "domain": "kakaobank.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "인터넷전문은행"
+    },
+    {
+      "name": "(주)카카오뱅크 등",
+      "domain": "kakaobank.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "인터넷은행"
+    },
+    {
+      "name": "(주)카카오엔터프라이즈",
+      "domain": "kakaoenterprise.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "㈜카카오페이",
+      "domain": "kakaopay.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)칸타코리아",
+      "domain": "kantar.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Kantar 한국지사, 리서치"
+    },
+    {
+      "name": "(주)캐스트웨어",
+      "domain": "castware.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "방송/IPTV 미디어 송출 플랫폼 SW 개발사(시스템운영 맥락)"
+    },
+    {
+      "name": "㈜커리어넷",
+      "domain": "career.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)케이드라이브",
+      "domain": "k-drive.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "1577-1577 대리운전/퀵"
+    },
+    {
+      "name": "(주)케이에스넷",
+      "domain": "ksnet.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KSNET, 전자결제대행(PG)/VAN(KSPAY)"
+    },
+    {
+      "name": "(주)케이엠솔루션",
+      "domain": "kmscorp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "카카오모빌리티 자회사, 카카오T블루 택시가맹(웨이고); 동명 금형/컨설팅사 존재"
+    },
+    {
+      "name": "(주)케이엠파크",
+      "domain": "km-park.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "주차운영, 구 GS파크24, 카카오모빌리티 자회사"
+    },
+    {
+      "name": "㈜케이지이니시스",
+      "domain": "inicis.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)케이크커뮤니케이션즈",
+      "domain": "cakecomms.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "2012년 설립 카드/홍보인쇄물 디자인 컴퍼니. 영어학습앱 '케이크(cakecorp.com)'와 동명이인 주의"
+    },
+    {
+      "name": "㈜케이티",
+      "domain": "kt.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)케이티스카이라이프",
+      "domain": "ktskylife.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "㈜케이티아이에스",
+      "domain": "ktis.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "㈜케이티알파",
+      "domain": "ktalpha.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)코리아리서치인터내셔널",
+      "domain": "kr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "여론·시장조사"
+    },
+    {
+      "name": "㈜코리아크레딧뷰로(휴대폰 본인확인 서비스)",
+      "domain": "koreacb.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KCB, 본인확인/신용정보(인증)"
+    },
+    {
+      "name": "(주)코밴",
+      "domain": "kovan.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "VAN(부가통신) 결제대행사"
+    },
+    {
+      "name": "(주)코스콤",
+      "domain": "koscom.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)콜게이트",
+      "domain": "callgate.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "보이는ARS/콜센터 화면연동 플랫폼(콜센터 수탁 맥락 부합)"
+    },
+    {
+      "name": "(주)퀀팃투자자문",
+      "domain": "qt-advisor.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "AI 기반 투자자문(금융위 등록)"
+    },
+    {
+      "name": "(주)큐뱅",
+      "domain": "qr-road.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "통합 QR결제 네트워크 'ROAD' 운영, 2014설립. 동명 'qbank.kr'(수능 문제은행)과 무관"
+    },
+    {
+      "name": "㈜큐비트엑스",
+      "domain": "prowise-inc.com",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "등록 공식도메인 만료(NXDOMAIN)"
+    },
+    {
+      "name": "(주)토킹코리아",
+      "domain": "talkingkorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "TOPIK 한국어시험 대비 온라인교육, 서울 종로"
+    },
+    {
+      "name": "(주)투바이트",
+      "domain": "2bytescorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "게임 현지화/H5 게임 플랫폼(2bytes)"
+    },
+    {
+      "name": "(주)투비콘",
+      "domain": "tobecon.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "의료 핀테크. 마이써티 인터넷증명서발급"
+    },
+    {
+      "name": "(주)튜브",
+      "domain": "logison.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "경기 성남 분당 소재 일반 창고업(화장품·생활용품 보관, 물류) 법인. 2012년 설립, 대표 주영재. logison.kr 운영(현재 응답 정상)."
+    },
+    {
+      "name": "(주)트랜스코스모스코리아 등",
+      "domain": "trans-cosmos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "콜센터/CX BPO"
+    },
+    {
+      "name": "(주)티머니모빌리티",
+      "domain": "tmoneymobility.co.kr",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA"
+      ],
+      "note": "모빌리티 플랫폼"
+    },
+    {
+      "name": "(주)티앤케이팩토리",
+      "domain": "tnkfactory.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "모바일 광고 플랫폼(오퍼월). 네오위즈 자회사"
+    },
+    {
+      "name": "㈜파고다에스씨에스",
+      "domain": "pagoda21.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "파고다 어학원 운영사(교육)"
+    },
+    {
+      "name": "(주)페이워치코리아",
+      "domain": "paywatch.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "급여 선지급(EWA) 핀테크"
+    },
+    {
+      "name": "(주)포스토피아",
+      "domain": "postplus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "우정사업본부 우체국전자우편 위탁 제작사(e-그린우편). 동서식품 시리얼 postopia.co.kr과 무관"
+    },
+    {
+      "name": "(주)퓨즈",
+      "domain": "fuz.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "CX/DX 디지털 서비스 개발사(삼성생명 모니모 등)"
+    },
+    {
+      "name": "(주)퓨쳐위즈",
+      "domain": "futurewiz.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "증권 솔루션 핀테크(업비트 백오피스 등). IT/금융 시스템 수탁 맥락 부합"
+    },
+    {
+      "name": "(주)피어나인",
+      "domain": "peernine.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "건강검진 데이터 헬스케어(메디링스)"
+    },
+    {
+      "name": "(주)핀다",
+      "domain": "finda.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "대출비교 플랫폼"
+    },
+    {
+      "name": "(주)핀다 부동산대출 한도조회 서비스 부동산금융부",
+      "domain": "finda.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "핀다, 대출비교 플랫폼"
+    },
+    {
+      "name": "(주)하나애드아이엠씨",
+      "domain": "hanaad.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "하나애드IMC. 디지털 광고대행(마케팅 수탁 맥락)"
+    },
+    {
+      "name": "(주)하나은행",
+      "domain": "hanabank.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "(주)한국신용데이터",
+      "domain": "cashnote.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "(주)한국지에스티",
+      "domain": "gstkorea.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "GLOBAL SOLUTION TECHNOLOGY, 서울 중구. GST 동명 다수 주의"
+    },
+    {
+      "name": "(주)한컴위드",
+      "domain": "hancomwith.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 소프트포럼/한컴시큐어, PKI·인증·암호 보안기업, 코스닥 054920"
+    },
+    {
+      "name": "(주)헥토파이낸셜 가상계좌(무통장입금) 이용 시 가상계좌 제공",
+      "domain": "hectofinancial.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 세틀뱅크, 헥토그룹 핀테크(가상계좌/PG). 코스닥 상장. cf. '세틀뱅크' 별도 항목 존재(현 헥토파이낸셜로 통합)"
+    },
+    {
+      "name": "(주)홈체크",
+      "domain": "homecheck.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "아파트 사전점검/하자진단/안전진단 전문업체, 경기 용인, 2017설립"
+    },
+    {
+      "name": "(주)히포티앤씨",
+      "domain": "hippotnc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "디지털치료제"
+    },
+    {
+      "name": "(주)CMNP",
+      "domain": "callmaner.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "콜마너, 대리/택시 콜매칭, 카카오모빌리티 자회사"
+    },
+    {
+      "name": "(주)DB저축은행",
+      "domain": "idbsb.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "DB금융그룹 저축은행"
+    },
+    {
+      "name": "(주)IMS모빌리티",
+      "domain": "imsmobility.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "아이엠에스모빌리티, 서비스 브랜드 i.M(imforyou.co.kr)"
+    },
+    {
+      "name": "(주)JM신용정보",
+      "domain": "jmcinfo.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "제이엠신용정보, 채권추심/신용조사"
+    },
+    {
+      "name": "(주)LG헬로비전",
+      "domain": "lghellovision.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "종합유선방송사업자(구 CJ헬로), LG U+ 자회사. 2020년 사명변경"
+    },
+    {
+      "name": "㈜NHN한국사이버결제",
+      "domain": "kcp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "NHN KCP, 전자결제대행(PG)"
+    },
+    {
+      "name": "(주)SK브로드밴드",
+      "domain": "skbroadband.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "통신사; 홈페이지 B world(bworld.co.kr)로 개편되나 skbroadband.com 유지"
+    },
+    {
+      "name": "가람감정평가법인",
+      "domain": "kaaram.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "부동산 감정평가법인"
+    },
+    {
+      "name": "가비아씨엔에스",
+      "domain": "gabiacns.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "가비아 계열 커머스/홈페이지 제작·마케팅(IT 수탁 맥락)"
+    },
+    {
+      "name": "강남세브란스병원",
+      "domain": "gs.severance.healthcare",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA",
+        "ENODATA"
+      ],
+      "note": "연세대 의대 강남세브란스. 서브도메인 형태가 공식 도메인."
+    },
+    {
+      "name": "경일감정평가법인",
+      "domain": "kyungil.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "경찰공제회",
+      "domain": "pmaa.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "고려신용정보 중앙신용정보 나이스신용정보 새한신용정보(주)",
+      "domain": "koryoinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "복수 채권추심사 묶음 키. 고려신용정보=koryoinfo.co.kr, 중앙신용정보=joongangcredit.co.kr, 나이스신용정보=nice-biz.co.kr, 새한신용정보=shcinfo.com"
+    },
+    {
+      "name": "고려휴먼스",
+      "domain": "koryohumans.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "콜센터 위탁/HR(고려신용정보 관계사)"
+    },
+    {
+      "name": "공무원연금공단",
+      "domain": "geps.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "공항철도(주)",
+      "domain": "arex.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "AREX, airportrailroad.com도 사용"
+    },
+    {
+      "name": "광화문 법무사법인(유한)",
+      "domain": "k-law.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "서울 종로구 광화문법무사법인"
+    },
+    {
+      "name": "구글",
+      "domain": "google.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "국가보훈처",
+      "domain": "mpva.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "2023.6 국가보훈부로 승격·개편(처 명칭 폐지)"
+    },
+    {
+      "name": "국군재정관리단",
+      "domain": "mnd.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "국방부 산하, 독립 도메인 없이 국방부 통합사이트(new.mnd.go.kr siteId=fmc) 사용"
+    },
+    {
+      "name": "국립중앙의료원",
+      "domain": "nmc.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "National Medical Center, 보건복지부 산하 기타공공기관"
+    },
+    {
+      "name": "국민카드(주)",
+      "domain": "kbcard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KB국민카드와 동일 실체"
+    },
+    {
+      "name": "국민행복기금",
+      "domain": "happyfund.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국자산관리공사(KAMCO) 운영"
+    },
+    {
+      "name": "군인공제회",
+      "domain": "mmaa.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "굿네이버스",
+      "domain": "goodneighbors.kr",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA",
+        "EBADRESP"
+      ],
+      "note": ""
+    },
+    {
+      "name": "그린에코스(주)",
+      "domain": "greenecos.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "환경시스템 벤처"
+    },
+    {
+      "name": "금융결제원",
+      "domain": "kftc.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "기술보증기금",
+      "domain": "kibo.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "나라감정평가법인",
+      "domain": "nara.ne.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "나이스디앤알",
+      "domain": "nicednr.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "NICE D&R, 시장/여론조사·데이터. 마케팅/리서치 수탁 맥락 부합. cf. nicednb.com은 별개 계열사"
+    },
+    {
+      "name": "나이스신용정보",
+      "domain": "nice-biz.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "NICE신용정보, 채권추심/신용정보"
+    },
+    {
+      "name": "나이스평가정보",
+      "domain": "niceinfo.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "네이버 클라우드",
+      "domain": "navercloudcorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "네이버㈜",
+      "domain": "navercorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "네이버아이앤에스",
+      "domain": "naverins.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "네이버 경영지원서비스 자회사. IT/시스템운영 수탁 맥락 부합"
+    },
+    {
+      "name": "네이처모빌리티",
+      "domain": "naturemobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "찜카 운영, 렌터카/숙박 비교"
+    },
+    {
+      "name": "넥스원소프트(주)",
+      "domain": "nexonesoft.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "데이터플랫폼/2차인증 서비스(인증·IT 맥락)"
+    },
+    {
+      "name": "농협경제지주(주)",
+      "domain": "nhabgroup.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "농협 경제부문 지주회사(NHAB)"
+    },
+    {
+      "name": "뉴젠스",
+      "domain": "newgens.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "다온다자동차유리",
+      "domain": "daondaautoglass.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "자동차 유리복원/교체 프랜차이즈"
+    },
+    {
+      "name": "다이렉트로 합동 법무사사무소",
+      "domain": "directlaw.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "담배인삼공제회",
+      "domain": "tgmba.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(사)담배인삼공제회, KT&G 임직원 공제회(금융/자산운용)"
+    },
+    {
+      "name": "대한감정평가법인",
+      "domain": "kosal.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "대한적십자사",
+      "domain": "redcross.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "더에스엠씨그룹",
+      "domain": "thesmc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "디지털/소셜 콘텐츠 마케팅 그룹(마케팅 수탁 맥락 부합)"
+    },
+    {
+      "name": "더치트(주)",
+      "domain": "thecheat.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "사기피해 정보공유 서비스(인증/조회 수탁 맥락 부합)"
+    },
+    {
+      "name": "동양생명보험(주)",
+      "domain": "myangel.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "수호천사 동양생명, 우리금융 자회사 편입"
+    },
+    {
+      "name": "디엘케미칼",
+      "domain": "dlchemical.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "DL그룹 석유화학사 (구 대림)"
+    },
+    {
+      "name": "라이온하트스튜디오",
+      "domain": "lionhearts.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "게임 개발사(오딘). 본도메인 lionhearts.co.kr, 채용은 lionheart.co.kr"
+    },
+    {
+      "name": "라이징윙스",
+      "domain": "risingwings.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "람다256",
+      "domain": "lambda256.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "두나무 블록체인 자회사(루니버스/노딧). IT 수탁 맥락 부합"
+    },
+    {
+      "name": "롯데이노베이트",
+      "domain": "lotteinnovate.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "롯데카드",
+      "domain": "lottecard.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "리얼티뱅크감정평가법인",
+      "domain": "realtybank.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "부동산 감정평가법인, 2010년 설립"
+    },
+    {
+      "name": "메가존클라우드㈜",
+      "domain": "megazone.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "메디탑서비스연구소",
+      "domain": "meditop.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "메리츠화재해상보험(주)",
+      "domain": "meritzfire.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "메타엠 자동화기기 장애관리 고객센터",
+      "domain": "meta-m.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "메타넷 계열 컨택센터(BPO) 운영대행"
+    },
+    {
+      "name": "모던웨이브",
+      "domain": "modernwave.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "CTI/AICC/녹취/IVR 콜센터 솔루션"
+    },
+    {
+      "name": "모바일엔트로피(주)",
+      "domain": "entropykorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "도시가스 청구/검침 솔루션 운영"
+    },
+    {
+      "name": "모본㈜",
+      "domain": "mobon.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "모비온, 네트워크 광고 플랫폼(인라이플 계열)"
+    },
+    {
+      "name": "미래새한감정평가법인",
+      "domain": "msapp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "2006년 미래감정평가법인+새한감정평가법인 합병"
+    },
+    {
+      "name": "미래신용정보(주)",
+      "domain": "miraecredit.biz",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "1998년 LG카드 분리설립, 채권추심/신용정보"
+    },
+    {
+      "name": "미키택시",
+      "domain": "mikitaxiguam.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "괌 택시회사(카카오모빌리티 해외 제휴). 동명 국내앱과 구분 필요"
+    },
+    {
+      "name": "바로 받는 대출 한도 서비스 제공 금융사(비씨카드)",
+      "domain": "bccard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "괄호 안 실체=비씨카드"
+    },
+    {
+      "name": "바로 받는 대출 한도 서비스 제공 금융사(신한카드)",
+      "domain": "shinhancard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "괄호 안 실체=신한카드"
+    },
+    {
+      "name": "바로 받는 대출 한도 서비스 제공 금융사(한화생명보험)",
+      "domain": "hanwhalife.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "괄호 안 실체=한화생명보험"
+    },
+    {
+      "name": "바로 받는 대출 한도 서비스 제공 금융사(한화손해보험)",
+      "domain": "hwgeneralins.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "괄호 안 실체=한화손해보험"
+    },
+    {
+      "name": "바로 받는 대출 한도 서비스 제공 금융사(현대캐피탈)",
+      "domain": "hyundaicapital.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "괄호 안 실체=현대캐피탈"
+    },
+    {
+      "name": "밴티브",
+      "domain": "vantive.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Vantive(舊 Baxter 신장투석 사업 분사, 2025 출범). 밴티브코리아"
+    },
+    {
+      "name": "번가㈜",
+      "domain": "11st.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "11번가 주식회사로 추정; 회사명 '11번가㈜'의 앞자리 누락 가능"
+    },
+    {
+      "name": "법무법인 코러스",
+      "domain": "choruslaw.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Law Firm CHORUS(법무법인코러스, 서울 중구). KORUS LAW(koruslaw.com)는 별개 법률사무소"
+    },
+    {
+      "name": "법무법인 한울",
+      "domain": "hanulplc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "등기·공증·리츠 전문, 서울 송파"
+    },
+    {
+      "name": "보험사(DB손해보험)",
+      "domain": "idbins.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "DB손해보험 공식"
+    },
+    {
+      "name": "분당서울대학교병원",
+      "domain": "snubh.org",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "블루월넛㈜",
+      "domain": "bluewalnut.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전자결제대행(PG)/VAN"
+    },
+    {
+      "name": "비바리퍼블리카",
+      "domain": "toss.im",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "비씨카드",
+      "domain": "bccard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "BC카드"
+    },
+    {
+      "name": "비와이즈컴퍼니",
+      "domain": "bewisecompany.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "의료 데이터분석/AI"
+    },
+    {
+      "name": "비즈플레이",
+      "domain": "bizplay.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "법인카드 경비지출관리 솔루션, 서울 영등포"
+    },
+    {
+      "name": "빌포스트(주)",
+      "domain": "billpost.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "DM/청구서 인쇄·발송 아웃소싱"
+    },
+    {
+      "name": "사단법인 한국자원봉사문화",
+      "domain": "volunteeringculture.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "사립학교교직원연금공단",
+      "domain": "tp.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "사학연금"
+    },
+    {
+      "name": "사회복지법인어린이재단",
+      "domain": "childfund.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "초록우산 어린이재단 (chorogusan.or.kr도 동일 재단 운영)"
+    },
+    {
+      "name": "삼광의료재단",
+      "domain": "smlab.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼성서울병원",
+      "domain": "samsunghospital.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "삼성웰스토리",
+      "domain": "samsungwelstory.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "삼성전자",
+      "domain": "samsung.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "삼성증권",
+      "domain": "samsungpop.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼성카드(주)",
+      "domain": "samsungcard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "삼일감정평가법인",
+      "domain": "samilapp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "부동산 감정평가법인, 2002년 설립"
+    },
+    {
+      "name": "삼진제약",
+      "domain": "samjinpharm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "삼진제약, 1968년 설립 제약사(게보린 등)"
+    },
+    {
+      "name": "새마을금고중앙회",
+      "domain": "kfcc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "MG새마을금고중앙회, 행안부 감독 특수법인"
+    },
+    {
+      "name": "서민금융진흥원",
+      "domain": "kinfa.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울대학교병원",
+      "domain": "snuh.org",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "서울리모고급택시",
+      "domain": "limoblack.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)서울리모고급택시, 리무진 고급택시 콜센터, 서울시 인가업체"
+    },
+    {
+      "name": "서울성모병원",
+      "domain": "cmcseoul.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "가톨릭대학교 서울성모병원."
+    },
+    {
+      "name": "서울시 상수도사업본부",
+      "domain": "arisu.seoul.go.kr",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA",
+        "ENODATA"
+      ],
+      "note": "서울아리수본부(상수도사업본부)"
+    },
+    {
+      "name": "서울아산병원",
+      "domain": "amc.seoul.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "서울의과학연구소",
+      "domain": "scllab.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(재)서울의과학연구소 SCL."
+    },
+    {
+      "name": "스노우(주)",
+      "domain": "snowcorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "신용회복위원회",
+      "domain": "ccrs.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "신한신용정보㈜",
+      "domain": "shinhanci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "신한금융그룹 신용정보/채권추심"
+    },
+    {
+      "name": "신한카드",
+      "domain": "shinhancard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "써브감정평가법인",
+      "domain": "appraiser.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "씨어스테크놀로지",
+      "domain": "seerstech.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "SEERS, 웨어러블 심전도(모비케어) 디지털 헬스"
+    },
+    {
+      "name": "씨제이올리브네트웍스(주)",
+      "domain": "cjolivenetworks.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "씨젠의료재단",
+      "domain": "seegenemedical.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "공식 홍보 사이트 pr.seegenemedical.com, 호스트 도메인 seegenemedical.com. 구 네오딘의학연구소."
+    },
+    {
+      "name": "씽크에이티 ARS 인증 업무 정보보호부",
+      "domain": "thinkat.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "ARS/본인인증 보안인증 업체"
+    },
+    {
+      "name": "아이마켓 코리아",
+      "domain": "imarketkorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "아톤(주)",
+      "domain": "atoncorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "핀테크 보안/PASS 인증 기업"
+    },
+    {
+      "name": "아파트멘터리(주)",
+      "domain": "apartmentary.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "아파트 인테리어 리모델링 업체"
+    },
+    {
+      "name": "애드캡슐소프트",
+      "domain": "adcapsule.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "웹/모바일 통합 비즈니스 구축, 홈페이지 구축·SI"
+    },
+    {
+      "name": "애플",
+      "domain": "apple.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "야놀자",
+      "domain": "yanolja.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "어질리티코리아",
+      "domain": "agilitykorea.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "금융사 VIP마케팅/멤버스 서비스 기업. 개인정보 수탁(마케팅) 맥락 부합. 동명 국제물류 Agility와 무관"
+    },
+    {
+      "name": "에드워즈라이프사이언시스 코리아",
+      "domain": "edwards.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "에드워즈라이프사이언시스코리아, 심장판막·혈류 모니터링"
+    },
+    {
+      "name": "에스비아이저축은행",
+      "domain": "sbisb.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "SBI저축은행, 총자산 1위 저축은행"
+    },
+    {
+      "name": "에스엠신용정보(주)",
+      "domain": "smcredit.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "1999년 설립 채권추심/신용조사 전문 신용정보회사"
+    },
+    {
+      "name": "에스원",
+      "domain": "s1.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "에스케이브로드밴드㈜",
+      "domain": "skbroadband.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "에스케이씨앤에스",
+      "domain": "skax.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "옛 SK C&C, 2025년 SK AX로 사명변경. 구 도메인 skcc.co.kr도 유효. SK그룹 IT서비스 계열사"
+    },
+    {
+      "name": "에스텍",
+      "domain": "estec.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "에스텍플러스",
+      "domain": "stechr.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "인력공급/시설관리(HR) 추정, 동명 'S-TEC' 계열과 구분 필요"
+    },
+    {
+      "name": "에이비엘생명보험(주)",
+      "domain": "abllife.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "ABL생명. 생명보험사(금융 수탁 맥락). 2025년 대주주 변경 있었으나 영업 중"
+    },
+    {
+      "name": "에이아이콴텍(주)",
+      "domain": "quantec.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "QUANTEC, 로보어드바이저"
+    },
+    {
+      "name": "엔에이치엔㈜",
+      "domain": "nhn.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "엔에이치엔케이씨피 주식회사",
+      "domain": "kcp.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "엔에이치엔클라우드㈜",
+      "domain": "nhncloud.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "엔에이치투자증권",
+      "domain": "nhqv.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "NH투자증권"
+    },
+    {
+      "name": "엔젤플러스",
+      "domain": "1588-1004.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "휴맥스모빌리티 관계사, 대리운전/수행기사 서비스(투루대리). 알리고와 무관"
+    },
+    {
+      "name": "연세대학교 의료원 산학협력단",
+      "domain": "yonsei.ac.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "세브란스 의료원산학협력단(research.severance.healthcare)은 yonsei.ac.kr 산하 기관"
+    },
+    {
+      "name": "오버테이크",
+      "domain": "overtake.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "통신 인증/핀테크/애드테크 플랫폼(인증·금융 수탁 맥락 부합)"
+    },
+    {
+      "name": "오스템 임플란트",
+      "domain": "osstem.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "옥타곤월드와이드",
+      "domain": "octagon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "글로벌 스포츠/엔터 마케팅 에이전시 Octagon(한국법인), 확신 다소 낮음"
+    },
+    {
+      "name": "우리금융저축은행",
+      "domain": "woorisavingsbank.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "2020 우리금융 편입. 별개의 '우리저축은행'(wooleebank.co.kr)과 혼동 주의"
+    },
+    {
+      "name": "우리금융캐피탈",
+      "domain": "woorifcapital.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 아주캐피탈, ajucapital.co.kr도 운영"
+    },
+    {
+      "name": "우리신용정보",
+      "domain": "woorifni.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "현 우리금융에프엔아이로 사명변경, 채권추심(우리은행 자회사)"
+    },
+    {
+      "name": "우리에프아이에스",
+      "domain": "woorifis.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "우리에프아이에스 전산업무 토탈 아웃소싱 IT기획부",
+      "domain": "woorifis.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "우리금융그룹 IT 자회사 우리FIS"
+    },
+    {
+      "name": "우리은행",
+      "domain": "wooribank.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "우리자산신탁",
+      "domain": "wooriat.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 국제자산신탁, 2019 우리금융 편입/사명변경"
+    },
+    {
+      "name": "우리카드",
+      "domain": "wooricard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "우리투자증권",
+      "domain": "wooriib.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국포스증권+우리종합금융 합병(2024) 우리금융 계열. 동명의 구 우리투자증권은 2014 NH투자증권으로 합병됨"
+    },
+    {
+      "name": "우정사업본부",
+      "domain": "koreapost.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "과기정통부 소속기관(우체국), 세종"
+    },
+    {
+      "name": "웍스피어 유한책임회사",
+      "domain": "worxphere.ai",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 잡코리아 유한책임회사의 새 사명(2024~). 잡코리아/알바몬 운영"
+    },
+    {
+      "name": "월드비전",
+      "domain": "worldvision.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국월드비전"
+    },
+    {
+      "name": "월시스",
+      "domain": "worlsys.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)월시스, 대전 소재 글로벌 조달/번역 등"
+    },
+    {
+      "name": "웰컴저축은행",
+      "domain": "welcomebank.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "웹케시",
+      "domain": "webcash.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "B2B 핀테크(인하우스뱅크/경리나라). 금융 시스템 수탁 맥락 부합"
+    },
+    {
+      "name": "웹투어(주)",
+      "domain": "webtour.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "윈모기지 글로벌모기지 에이플러스모기지 (주)원비즈파트너스",
+      "domain": "winmortgage.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "복수 대출모집법인 묶음 키. 윈모기지=winmortgage.co.kr, 글로벌모기지=globalmg.kr, 에이플러스모기지=aplusm.co.kr, 원비즈파트너스는 공식 홈페이지 미확인"
+    },
+    {
+      "name": "윈피앤에스",
+      "domain": "wooriservice.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "우리은행 계열 인력/CS 아웃소싱"
+    },
+    {
+      "name": "유니에스",
+      "domain": "unies.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "인재파견/아웃소싱/경비용역 종합인재서비스"
+    },
+    {
+      "name": "유엔에스네트웍스",
+      "domain": "unsnetworks.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "UNS Networks, 의료 IT 솔루션(너스콜·모바일HIS 등)"
+    },
+    {
+      "name": "유플러스",
+      "domain": "lguplus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "수탁 맥락상 LG유플러스로 추정. 단 명칭만으론 모호(고객센터 수탁사 cslguplus.co.kr 가능성도 있음)"
+    },
+    {
+      "name": "이니텍(주)",
+      "domain": "initech.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전자금융 보안/PKI·인증, 금융IT 운영(인증·시스템운영 맥락)"
+    },
+    {
+      "name": "이스타항공",
+      "domain": "eastarjet.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "LCC 항공사"
+    },
+    {
+      "name": "이원의료재단",
+      "domain": "eonelab.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "익산병원",
+      "domain": "iksanhp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전북 익산 종합병원(의료)"
+    },
+    {
+      "name": "인비즈넷",
+      "domain": "inbiznetcorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "ARS 인증/간편결제 본인인증"
+    },
+    {
+      "name": "인천국제공항공사",
+      "domain": "airport.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "IIAC, 인천공항"
+    },
+    {
+      "name": "인크루트",
+      "domain": "incruit.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구인구직 채용 플랫폼"
+    },
+    {
+      "name": "인터리젠",
+      "domain": "interezen.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "INTEREZEN, 전자금융보안/IP추적(IPinside)"
+    },
+    {
+      "name": "인터지스㈜",
+      "domain": "intergis.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "인포뱅크㈜",
+      "domain": "infobank.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "메시징 서비스 전문, 코스닥 상장(039290)"
+    },
+    {
+      "name": "재단법인푸르메",
+      "domain": "purme.org",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "푸르메재단"
+    },
+    {
+      "name": "전국은행연합회",
+      "domain": "kfb.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "은행권 협회(금융 인프라 맥락)"
+    },
+    {
+      "name": "전남대학교병원",
+      "domain": "cnuh.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "제일감정평가법인",
+      "domain": "facc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "1973년 설립"
+    },
+    {
+      "name": "제일비엠시",
+      "domain": "jeilbmc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "제일그룹, 인력파견/시설관리 아웃소싱"
+    },
+    {
+      "name": "제일비엠시 대출 녹취 자동연장 상담 고객센터",
+      "domain": "jeilbmc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "콜센터/시설관리 아웃소싱"
+    },
+    {
+      "name": "제주항공",
+      "domain": "jejuair.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "조은시스템",
+      "domain": "joeun.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)조은시스템, 경비보안/시스템운영 아웃소싱. choeunsys.com은 동명 별개 업체"
+    },
+    {
+      "name": "주식회사 더즈인터랙티브",
+      "domain": "does.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "웹/디지털 광고 제작사(마케팅)"
+    },
+    {
+      "name": "주식회사 루비레코드",
+      "domain": "rubyrecord.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "음반 레이블/공연기획"
+    },
+    {
+      "name": "주식회사 미팅팬",
+      "domain": "meetingfan.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "MICE/뉴미디어 엔터·웹컨설팅 대행사(마케팅 맥락)"
+    },
+    {
+      "name": "주식회사 알체라",
+      "domain": "alchera.ai",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Vision AI/얼굴인식, 코스닥 상장"
+    },
+    {
+      "name": "주식회사 엘지유플러스볼트업",
+      "domain": "voltup.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "LG유플러스·카카오모빌리티 전기차충전 합작법인"
+    },
+    {
+      "name": "주식회사 하이어다이버시티",
+      "domain": "hirevisa.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "외국인 행정대행 서비스 하이어비자(HireVisa) 운영사, 2020설립. hirediversity.kr도 존재"
+    },
+    {
+      "name": "주식회사 하이크",
+      "domain": "hike-inc.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "HIKE, 게임·콘텐츠 기획제작(일본 본사)"
+    },
+    {
+      "name": "주식회사하나모터스",
+      "domain": "hanamotors.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "중고차 판매; 동명 업체 다수라 확신도 보통"
+    },
+    {
+      "name": "중소기업은행",
+      "domain": "ibk.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "IBK기업은행"
+    },
+    {
+      "name": "중앙감정평가법인",
+      "domain": "jaa.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "부동산 감정평가법인"
+    },
+    {
+      "name": "중앙신용정보",
+      "domain": "joongangcredit.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "채권추심/신용조사, 1999년 신용정보업 허가"
+    },
+    {
+      "name": "지이헬스케어",
+      "domain": "gehealthcare.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "지이헬스케어코리아(GE HealthCare), 영상진단장비"
+    },
+    {
+      "name": "카카오 T 렌터카",
+      "domain": "kakaomobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "카카오모빌리티 카카오T 렌터카 서비스"
+    },
+    {
+      "name": "카카오엔터테인먼트",
+      "domain": "kakaoent.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "카카오페이 부동산대출 한도조회 서비스 부동산금융부",
+      "domain": "kakaopay.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "카카오헬스케어",
+      "domain": "kakaohealthcare.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "캐롯글로벌",
+      "domain": "carrotglobal.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "기업교육/HR 교육업체(캐럿글로벌)"
+    },
+    {
+      "name": "케이메디가이드",
+      "domain": "k-mediguide.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "의료 통번역 플랫폼"
+    },
+    {
+      "name": "케이에스한국고용정보",
+      "domain": "ksjob.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KS한국고용정보, 인력파견/고용정보"
+    },
+    {
+      "name": "케이카 주식회사",
+      "domain": "kcar.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "코오롱베니트㈜",
+      "domain": "kolonbenit.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "쿠프마케팅",
+      "domain": "coopnc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "모바일 상품권/쿠폰 플랫폼(아이넘버) 운영사 (주)쿠프마케팅. 마케팅 수탁 맥락 부합"
+    },
+    {
+      "name": "큐오피스",
+      "domain": "q-office.co.kr",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "S/W QA·운영·개발 기업; 동명 공유오피스 등 존재"
+    },
+    {
+      "name": "크래프톤",
+      "domain": "krafton.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "크레비스파트너스 주식회사",
+      "domain": "crevisse.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "임팩트투자사"
+    },
+    {
+      "name": "토스뱅크",
+      "domain": "tossbank.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "토스씨엑스(주)",
+      "domain": "tosscx.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "토스 비대면 상담 콜센터 계열사"
+    },
+    {
+      "name": "토스페이먼츠㈜",
+      "domain": "tosspayments.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "토스플레이스",
+      "domain": "tossplace.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "오프라인 결제단말기/POS"
+    },
+    {
+      "name": "통신대안평가(주)",
+      "domain": "equal.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "통신3사 합작 대안신용평가사 '이퀄'. telcocb.com에서 equal.co.kr로 연결. 인증/금융 수탁 맥락 부합"
+    },
+    {
+      "name": "통인안전보관㈜",
+      "domain": "tongin.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "통인(TONG-IN) 그룹 계열 안전보관·물류·문서폐기 법인. 1992년 설립, NAID 가입·ISO 9001/14001 보유. 그룹 공식 사이트 tongin.com 정상(211.41.79.39)."
+    },
+    {
+      "name": "통일감정평가법인",
+      "domain": "tongilap.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "트위터",
+      "domain": "x.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "트위터 현 X, 도메인 x.com"
+    },
+    {
+      "name": "포승그린파워",
+      "domain": "psgpower.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "평택 바이오매스 열병합 발전소. LX인터내셔널이 2023 인수"
+    },
+    {
+      "name": "프라임감정평가법인",
+      "domain": "pacnpac.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "프레제니우스메디칼케어",
+      "domain": "freseniusmedicalcare.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "투석 의료기업, 한국법인"
+    },
+    {
+      "name": "피플카",
+      "domain": "peoplecar.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "카셰어링(투루카) 운영"
+    },
+    {
+      "name": "하나카드",
+      "domain": "hanacard.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "하이메디코리아",
+      "domain": "himedi.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "하이메디(Himedi Inc.), 의료 컨시어지/메디컬 투어리즘 수탁 맥락"
+    },
+    {
+      "name": "한경매거진앤북",
+      "domain": "magazine.hankyung.com",
+      "status": "alive",
+      "dns_codes": [
+        "ENODATA",
+        "ENODATA"
+      ],
+      "note": "한국경제 계열 잡지 출판사. 메인 도메인은 hankyung.com이나 매거진앤북 법인 공식 사이트는 magazine.hankyung.com"
+    },
+    {
+      "name": "한국감정평가사협회",
+      "domain": "kapanet.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KAPA, 법정단체"
+    },
+    {
+      "name": "한국결제네트웍스(유)",
+      "domain": "kpn.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "결제 VAN/PG(KPN)"
+    },
+    {
+      "name": "한국공항공사",
+      "domain": "airport.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KAC"
+    },
+    {
+      "name": "한국금거래소",
+      "domain": "koreagoldx.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "동명 업체 다수(표준금거래소 goldgold.co.kr 등)와 구분; 한국금거래소 본점은 koreagoldx"
+    },
+    {
+      "name": "한국금융안전",
+      "domain": "kfsco.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "금융기관 현금/유가증권 호송경비 전문회사"
+    },
+    {
+      "name": "한국금융안전 점외자동화코너 일괄용역관리 채널전략부",
+      "domain": "kfsco.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국금융안전(주), 1990년 설립 현금호송/자동화코너(ATM) 관리 전문업체"
+    },
+    {
+      "name": "한국무역정보통신",
+      "domain": "ktnet.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KTNET, 전자무역 인프라(무역협회 자회사)"
+    },
+    {
+      "name": "한국무역정보통신 부동산대출 전자등기 업무 부동산금융부",
+      "domain": "ktnet.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KTNET, 전자등기 법무인 플랫폼"
+    },
+    {
+      "name": "한국신용정보원",
+      "domain": "kcredit.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국신용카드결제(주)",
+      "domain": "koces.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KOCES, VAN 결제대행사"
+    },
+    {
+      "name": "한국예탁결제원",
+      "domain": "ksd.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국은행",
+      "domain": "bok.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "중앙은행"
+    },
+    {
+      "name": "한국의학연구소",
+      "domain": "kmi.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KMI 건강검진 전문기관(의료 수탁 맥락 부합)"
+    },
+    {
+      "name": "한국자원봉사문화",
+      "domain": "volunteeringculture.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "사단법인 한국자원봉사문화와 동일 단체"
+    },
+    {
+      "name": "한국장학재단",
+      "domain": "kosaf.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "준정부기관 KOSAF"
+    },
+    {
+      "name": "한국전력공사(KEPCO)",
+      "domain": "kepco.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국전자금융",
+      "domain": "nicetcm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "한국정보통신",
+      "domain": "kicc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "한국정보통신(KICC)",
+      "domain": "kicc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KICC, 전자결제(이지페이 easypay.co.kr 운영)"
+    },
+    {
+      "name": "한국정보통신진흥협회",
+      "domain": "kait.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "KAIT, 법정 사단법인"
+    },
+    {
+      "name": "한국조폐공사",
+      "domain": "komsco.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "한국철도공사",
+      "domain": "korail.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "코레일"
+    },
+    {
+      "name": "한국타이어앤테크놀로지㈜",
+      "domain": "hankooktire.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "한국투자저축은행",
+      "domain": "koreainvestment.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "저축은행, 도메인은 sb.koreainvestment.com 서브 사용"
+    },
+    {
+      "name": "한국평가정보 주식회사(신용정보회사)",
+      "domain": "kcs.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "개인사업자 신용평가사 KCS"
+    },
+    {
+      "name": "한네트",
+      "domain": "hannet.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "CD기/키오스크 VAN사, 코스닥. AI플랫폼 hannet.com과 무관"
+    },
+    {
+      "name": "한화시스템㈜",
+      "domain": "hanwhasystems.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "한화임팩트",
+      "domain": "hanwhaimpact.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한화그룹 사업지주/에너지(구 한화종합화학)"
+    },
+    {
+      "name": "한화투자증권",
+      "domain": "hanwhawm.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "행정안전부",
+      "domain": "mois.go.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "정부부처"
+    },
+    {
+      "name": "향우실업",
+      "domain": "hwinc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "재향군인회 100% 출자 문서파쇄 전문기업, 1978설립 (수탁 맥락: 보안문서 파기)"
+    },
+    {
+      "name": "향우실업 폐기대상문서 파쇄처리 업무 총무부",
+      "domain": "hwinc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "재향군인회 향우실업, 문서파쇄 전문"
+    },
+    {
+      "name": "헥토큐앤엠",
+      "domain": "hectoqnm.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "헥토그룹 계열 QA/SW테스트 전문, 2018년 설립"
+    },
+    {
+      "name": "헬스브리즈",
+      "domain": "healthbreeze.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)헬스브리즈, 메디컬 애니메이션·환자교육 헬스케어"
+    },
+    {
+      "name": "현대오토에버",
+      "domain": "hyundai-autoever.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "현대카드",
+      "domain": "hyundaicard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "효성아이티엑스",
+      "domain": "hyosungitx.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "효성그룹 IT/컨택센터"
+    },
+    {
+      "name": "효성아이티엑스 영업점 전화상담 및 각종 안내 고객센터",
+      "domain": "hyosungitx.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "효성ITX, 컨택센터 서비스"
+    },
+    {
+      "name": "효성ITX㈜",
+      "domain": "hyosungitx.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "휴이노",
+      "domain": "huinno.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Huinno, AI 심전도(메모워치) 디지털 헬스케어"
+    },
+    {
+      "name": "ABBOTT",
+      "domain": "abbott.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국애보트, 글로벌 제약·의료기기·진단(한국은 kr.abbott)"
+    },
+    {
+      "name": "ABL생명보험(주)",
+      "domain": "abllife.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 알리안츠생명, 우리금융 계열"
+    },
+    {
+      "name": "Amazon Web Services, Inc",
+      "domain": "aws.amazon.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "AP더핀",
+      "domain": "apthefin.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)에이피더핀, 대출비교/마이데이터 핀테크 플랫폼 '더핀'"
+    },
+    {
+      "name": "AP더핀 부동산대출 한도조회 서비스 부동산금융부",
+      "domain": "apthefin.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "에이피더핀, 5대 금융그룹 출자 대출비교 플랫폼 '더핀'"
+    },
+    {
+      "name": "BC카드",
+      "domain": "bccard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "신용카드/결제 매입사(금융 수탁 맥락)"
+    },
+    {
+      "name": "BMS",
+      "domain": "bms.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국BMS제약(Bristol Myers Squibb), 글로벌 제약사 한국법인"
+    },
+    {
+      "name": "BOSTON SCIENTIFIC",
+      "domain": "bostonscientific.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "보스톤사이언티픽코리아, 심혈관 의료기기"
+    },
+    {
+      "name": "BSG 파트너즈",
+      "domain": "bsgglobal.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)비에스지파트너스, SAP/AWS 기업용 IT 인프라 구축 MSP"
+    },
+    {
+      "name": "BytePlus Pte Ltd.",
+      "domain": "byteplus.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "ByteDance 계열 클라우드/AI 서비스"
+    },
+    {
+      "name": "Cashmallow Hong Kong Limited",
+      "domain": "cashmallow.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "환전/해외 ATM 출금 앱 캐시멜로 홍콩법인. 금융 수탁 맥락"
+    },
+    {
+      "name": "CJ프레시웨이",
+      "domain": "cjfreshway.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "CJ프레시웨이, 식자재 유통·단체급식"
+    },
+    {
+      "name": "COOK MEDICAL",
+      "domain": "cookmedical.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "쿡메디칼, 최소침습 의료기기"
+    },
+    {
+      "name": "CORDIS",
+      "domain": "cordis.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "코디스, 심혈관·말초혈관 의료기기"
+    },
+    {
+      "name": "Enshored",
+      "domain": "enshored.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "BPO/아웃소싱 업체"
+    },
+    {
+      "name": "First American Title",
+      "domain": "firstam.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "퍼스트어메리칸 권원보험 한국지점"
+    },
+    {
+      "name": "Google(Dialogflow)",
+      "domain": "google.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "Dialogflow(cloud.google.com)"
+    },
+    {
+      "name": "Google(reCaptcha)",
+      "domain": "google.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "reCAPTCHA(google.com/recaptcha)"
+    },
+    {
+      "name": "GS엠비즈(주)",
+      "domain": "gsmbiz.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "GS그룹 계열, 오토오아시스/카셰어링"
+    },
+    {
+      "name": "HD현대삼호(주)",
+      "domain": "hd-samho.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "조선(구 현대삼호중공업), HD한국조선해양 자회사"
+    },
+    {
+      "name": "HD현대일렉트릭(주)",
+      "domain": "hd-hyundaielectric.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "전력기기/스마트에너지"
+    },
+    {
+      "name": "HD현대중공업(주)",
+      "domain": "hd-hhi.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "HJ협진",
+      "domain": "hyupjincorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "HJ협진, 항암 치료 솔루션"
+    },
+    {
+      "name": "JOHNSON & JOHNSON",
+      "domain": "jnj.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "한국존슨앤드존슨, 제약·의료기기·비전케어"
+    },
+    {
+      "name": "KB국민카드",
+      "domain": "kbcard.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "KCS",
+      "domain": "kcins.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "케이씨에스(KCS) — 엔터프라이즈 솔루션/SI/정보보호(보안) 기업, 서울 마포 소재. QC-VPN 등 보안제품. 정보보호 공시 컨텍스트와 부합. (사이트 TLS 인증서 호스트네임 불일치 경고 있음)"
+    },
+    {
+      "name": "KIS정보통신(주)",
+      "domain": "kisvan.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "카드결제 VAN/PG. PG는 kispg.co.kr"
+    },
+    {
+      "name": "LG 유플러스",
+      "domain": "uplus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "MEDTRONIC",
+      "domain": "medtronic.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "메드트로닉코리아, 의료기기(심혈관·당뇨 등)"
+    },
+    {
+      "name": "MYAPPFREE S.P.A.",
+      "domain": "myappfree.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "이탈리아 모바일 광고/유저획득(CPI) 기업. myappfree.it도 사용"
+    },
+    {
+      "name": "OCI 드림",
+      "domain": "ocidream.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OCI 자회사형 장애인 표준사업장, 사무지원/자산관리"
+    },
+    {
+      "name": "OCI 정보통신",
+      "domain": "ocic.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OCI그룹 IT 자회사, 시스템구축/운영(IT시스템운영)"
+    },
+    {
+      "name": "OCI 홀딩스",
+      "domain": "oci-holdings.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OCI 지주회사(2023년 지주전환)"
+    },
+    {
+      "name": "Open AI",
+      "domain": "openai.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "PNM솔루션즈",
+      "domain": "pnmsolution.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "(주)피앤엠, 홀로그램 진위확인"
+    },
+    {
+      "name": "Salesforce",
+      "domain": "salesforce.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "Salesforce Inc.",
+      "domain": "salesforce.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "SCI평가정보(주): 휴대폰 본인확인",
+      "domain": "sci.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "서울평가정보, 본인확인/신용평가"
+    },
+    {
+      "name": "SendBird, Inc.",
+      "domain": "sendbird.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "센드버드, 채팅/메시징 API 플랫폼"
+    },
+    {
+      "name": "SK AX",
+      "domain": "skax.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "구 SK C&C, 2025년 SK AX로 사명변경. IT시스템운영"
+    },
+    {
+      "name": "SK Telecom",
+      "domain": "sktelecom.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "SK㈜)",
+      "domain": "sk.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "results.json"
+    },
+    {
+      "name": "SK렌터카(주)",
+      "domain": "skcarrental.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "자동차 렌털 전문기업"
+    },
+    {
+      "name": "SK엠앤서비스(주)",
+      "domain": "skmnservice.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "복지서비스(베네피아 운영)"
+    },
+    {
+      "name": "SK텔레콤(주)",
+      "domain": "sktelecom.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "SKT"
+    },
+    {
+      "name": "TS한국교통안전공단",
+      "domain": "kotsa.or.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": ""
+    },
+    {
+      "name": "UnionPay International",
+      "domain": "unionpayintl.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "은련국제, 중국 카드 결제 네트워크"
+    },
+    {
+      "name": "X.AI LLC",
+      "domain": "x.ai",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "xAI(Grok)"
+    },
+    {
+      "name": "Zendesk, Inc.",
+      "domain": "zendesk.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "글로벌 고객지원/콜센터 SaaS"
+    },
+    {
+      "name": "(주)포오스",
+      "domain": "four-s.co.kr",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "오락 개인정보처리방침"
+    },
+    {
+      "name": "(주)두타위즈",
+      "domain": "dutawiz.com",
+      "status": "zombie",
+      "dns_codes": [
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND",
+        "ENOTFOUND"
+      ],
+      "note": "오락 개인정보처리방침"
+    },
+    {
+      "name": "(주)폴리큐브",
+      "domain": "poly-cube.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "오락 개인정보처리방침"
+    },
+    {
+      "name": "(주)테크랩스",
+      "domain": "techlabs.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "오락 개인정보처리방침"
+    },
+    {
+      "name": "(주)넥서스커뮤니티",
+      "domain": "nexus.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "오락 개인정보처리방침"
+    },
+    {
+      "name": "㈜하이픈 코퍼레이션",
+      "domain": "hyphen.im",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비즈콘 개인정보처리방침"
+    },
+    {
+      "name": "주식회사 하이픈코퍼레이션",
+      "domain": "hyphen.im",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비즈콘 개인정보처리방침"
+    },
+    {
+      "name": "이노아이",
+      "domain": "innoi.biz",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비즈콘 개인정보처리방침"
+    },
+    {
+      "name": "11번가㈜",
+      "domain": "11st.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비즈콘 개인정보처리방침"
+    },
+    {
+      "name": "11번가(주)",
+      "domain": "11st.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비즈콘 개인정보처리방침"
+    },
+    {
+      "name": "㈜지메이트시스템즈",
+      "domain": "gmate.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "비즈콘 개인정보처리방침"
+    },
+    {
+      "name": "SK텔레콤㈜",
+      "domain": "sktelecom.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "티맵모빌리티㈜",
+      "domain": "tmapmobility.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜대원씨앤씨",
+      "domain": "dwcc.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "씨앤토트플러스",
+      "domain": "cnthoth.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "키쏠엘앤씨㈜",
+      "domain": "keysollnc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "에커튼테크놀로지서비스",
+      "domain": "ackertonts.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜코스콤",
+      "domain": "koscom.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "인포뱅크 주식회사",
+      "domain": "infobank.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "세종텔레콤",
+      "domain": "sejongtelecom.net",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜애니툰",
+      "domain": "anytoon.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "에이닉",
+      "domain": "anick.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜청람커뮤니케이션즈",
+      "domain": "cheongram.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜와이드브레인",
+      "domain": "widebrain.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜애드팝콘",
+      "domain": "adpopcorn.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜텐큐브",
+      "domain": "tenqube.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "텐큐브",
+      "domain": "tenqube.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜아바티",
+      "domain": "avatye.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜게임엔",
+      "domain": "gamen.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜테크트리",
+      "domain": "tt-inno.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "네이버클라우드",
+      "domain": "navercloudcorp.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "블로믹스",
+      "domain": "blomics.io",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "옴니시스템㈜",
+      "domain": "omnisystem.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜알체라",
+      "domain": "alcherainc.com",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "㈜유스비",
+      "domain": "useb.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "메타엠",
+      "domain": "meta-m.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    },
+    {
+      "name": "아이디어빈스",
+      "domain": "ideabeans.co.kr",
+      "status": "alive",
+      "dns_codes": [],
+      "note": "OK캐쉬백 개인정보처리방침"
+    }
+  ]
+}

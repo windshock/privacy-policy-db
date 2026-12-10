@@ -1,0 +1,192 @@
+[
+  {
+    "company": "아시아나IDT(주)",
+    "domain": "asianaidt.com",
+    "email": [
+      "koeh@asianaidt.com",
+      "cho0829@asianaidt.com",
+      "msnoh@asianaidt.com",
+      "gate26cs@asianaidt.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "아시아나항공(주)",
+    "domain": "flyasiana.com",
+    "email": [
+      "aadpo@flyasiana.com",
+      "asianacs@flyasiana.com",
+      "asianacorporateplus@flyasiana.com",
+      "dutyfree@flyasiana.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "롯데캐피탈",
+    "domain": "lottecap.com",
+    "email": [
+      "lottecapsecurity@lotte.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "알리바바 코리아 유한회사",
+    "domain": "aliexpress.com",
+    "email": [
+      "dataprotection.ae@aliexpress.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에스케이어스온 주식회사",
+    "domain": "skearthon.com",
+    "email": [
+      "skinnovation.ethics@sk.com",
+      "joh@sk.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에스케이쉴더스 주식회사",
+    "domain": "skshieldus.com",
+    "email": [
+      "skshieldus-privacy@sk.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에스케이지오센트릭 주식회사",
+    "domain": "skgeocentric.com",
+    "email": [
+      "skinnovation.ethics@sk.com",
+      "ethics@sk.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에스케이하이닉스 주식회사",
+    "domain": "skhynix.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "에스케이플래닛(주)",
+    "domain": "skplanet.com",
+    "email": [
+      "privacy.skp@skplanet.com",
+      "privacy.skp@sk.com",
+      "privacy01@skplanet.com",
+      "privacy_uptn01@skplanet.com",
+      "privacy_uptn02@skplanet.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에이치디현대",
+    "domain": "hd.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "에이치디현대일렉트릭 주식회사",
+    "domain": "hd-hyundaielectric.com",
+    "email": [
+      "kim.minsoo@hd.com",
+      "chae.hongduck@hd.com",
+      "service@hyundai-electric.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "에이치아이엔티",
+    "domain": "hintech.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "에코플라스틱(주)",
+    "domain": "eco-plastic.com",
+    "email": [
+      "shc@aia21.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "엘에스일렉트릭(주)",
+    "domain": "ls-electric.com",
+    "email": [
+      "Minkyung.byun@ls-electric.com",
+      "hyungchul.ha@ls-electric.com",
+      "hmlee3@ls-electric.com",
+      "sfsupporter@ls-electric.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "연세대학교 의과대학 강남세브란스병원",
+    "domain": "severance.healthcare",
+    "email": [
+      "gn-privacy@yuhs.ac"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "오스템임플란트 주식회사",
+    "domain": "osstem.com",
+    "email": [
+      "arnold@osstem.com",
+      "denall@denall.com",
+      "den@osstem.com",
+      "oneweek@osstem.com",
+      "info@osstemortho.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "원광대학교병원",
+    "domain": "wkuh.org",
+    "email": [
+      "security@wkuh.org",
+      "wkuh@wkuh.org",
+      "wkuhirb@wkuh.org"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "율촌화학(주)",
+    "domain": "youlchon.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "이엠텍",
+    "domain": "em-tech.co.kr",
+    "email": [
+      "emtech@em-tech.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "웹투어",
+    "domain": "webtour.com",
+    "email": [
+      "webmaster@webtour.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "주식회사 SIMPAC",
+    "domain": "simpac.co.kr",
+    "email": [
+      "yjyang@simpac.co.kr",
+      "hcyoun@simpac.co.kr",
+      "ywkim@simpac.co.kr",
+      "khyoo@simpac.co.kr",
+      "kjlee@simpac.co.kr",
+      "jmpark@simpac.co.kr",
+      "jjchoi@simpac.co.kr",
+      "swlee@simpac.co.kr"
+    ],
+    "email_found": true
+  }
+]

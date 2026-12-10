@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+data/snapshots/
+exports/
+data/domain-resolution/needs_email_pass2.csv
+data/domain-resolution/needs_email_pass2.json
+docs/flow-map/*.log

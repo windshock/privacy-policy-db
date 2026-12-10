@@ -1,0 +1,157 @@
+[
+  {
+    "company": "(주)CJ ENM 커머스 부문",
+    "domain": "cjonstyle.com",
+    "email": [
+      "webmaster@cjonstyle.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)동원개발",
+    "domain": "dongwonapt.co.kr",
+    "email": [
+      "ghfaosdktk@dongwonapt.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)가비아",
+    "domain": "gabia.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)디어유",
+    "domain": "dear-u.co",
+    "email": [
+      "privacy@dear-u.co"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)사조오양",
+    "domain": "sajooyang.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)삼양홀딩스",
+    "domain": "samyangholdings.com",
+    "email": [
+      "customermanager@samyang.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)스트리미",
+    "domain": "streami.co",
+    "email": [
+      "hiring@streami.co"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)바이오노트",
+    "domain": "bionote.co.kr",
+    "email": [
+      "seoret@bionote.co.kr",
+      "bionote@bionote.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)스푼라디오",
+    "domain": "spooncast.net",
+    "email": [
+      "privacy@spoonlabs.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)아모레퍼시픽",
+    "domain": "amorepacific.com",
+    "email": [
+      "privacy@amorepacific.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)엔아이스틸",
+    "domain": "nisteel.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)엔디에스",
+    "domain": "nds.nongshim.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)와이지-원",
+    "domain": "yg1.co.kr",
+    "email": [
+      "yg1hrd@yg1.co.kr"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)지에스",
+    "domain": "gs.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)제주항공",
+    "domain": "jejuair.net",
+    "email": [
+      "jejuair.help@jejuair.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)태웅로직스",
+    "domain": "tglso.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)한익스프레스",
+    "domain": "hanexpress.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "(주)한국디지털거래소",
+    "domain": "flybit.com",
+    "email": [
+      "privacy@flybit.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)휴비스",
+    "domain": "huvis.com",
+    "email": [
+      "recruit@huvis.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(주)휴온스",
+    "domain": "huons.com",
+    "email": [
+      "security@huonsglobal.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "(학)성균관대학 삼성창원병원",
+    "domain": "smc.skku.edu",
+    "email": [
+      "ccyccy@skku.edu"
+    ],
+    "email_found": true
+  }
+]

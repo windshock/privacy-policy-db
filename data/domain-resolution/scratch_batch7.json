@@ -1,0 +1,111 @@
+[
+  {
+    "company": "한미글로벌건축사사무소",
+    "domain": "hanmiglobal.com",
+    "email": [
+      "webmaster@hanmiglobal.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "한양디지텍 주식회사",
+    "domain": "hanyangdgt.com",
+    "email": [
+      "ethics@hanyangdgt.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "한일시멘트(주)",
+    "domain": "hanilcement.com",
+    "email": [
+      "sustainability@hanil.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "한일현대시멘트(주)",
+    "domain": "hanilhyundaicement.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "한화시스템(주)",
+    "domain": "hanwhasystems.com",
+    "email": [
+      "privacy@hanwha.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "현대글로비스 주식회사",
+    "domain": "glovis.net",
+    "email": [
+      "privacy@glovis.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "현대비앤지스틸 주식회사",
+    "domain": "hyundai-bngsteel.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "현대에버다임",
+    "domain": "everdigm.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "현대오토에버",
+    "domain": "hyundai-autoever.com",
+    "email": [
+      "privacy@hyundai-autoever.com"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "호전실업(주)",
+    "domain": "hojeon.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "호텔롯데",
+    "domain": "lottehotel.com",
+    "email": [
+      "privacy@lotte.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "후오비㈜",
+    "domain": "huobi.co.kr",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "캠시스",
+    "domain": "cammsys.net",
+    "email": [
+      "contactus@cammsys.net"
+    ],
+    "email_found": true
+  },
+  {
+    "company": "케이에스아이",
+    "domain": "itksi.com",
+    "email": [],
+    "email_found": false
+  },
+  {
+    "company": "한화엔진",
+    "domain": "hanwhaengine.com",
+    "email": [
+      "jinyoung3.kim@hanwha.com",
+      "gyeongjune.park@hanwha.com"
+    ],
+    "email_found": true
+  }
+]

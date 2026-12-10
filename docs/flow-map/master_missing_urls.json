@@ -1,0 +1,2266 @@
+[
+  {
+    "company": "NICE평가정보",
+    "policy_urls": [
+      "https://www.niceinfo.co.kr"
+    ]
+  },
+  {
+    "company": "코리아크레딧뷰로",
+    "policy_urls": [
+      "https://www.koreacb.com"
+    ]
+  },
+  {
+    "company": "한국모바일인증",
+    "policy_urls": [
+      "https://www.kmcert.com"
+    ]
+  },
+  {
+    "company": "CJ대한통운",
+    "policy_urls": [
+      "https://www.cjlogistics.com"
+    ]
+  },
+  {
+    "company": "한국정보통신",
+    "policy_urls": [
+      "https://www.kicc.co.kr"
+    ]
+  },
+  {
+    "company": "AWS",
+    "policy_urls": [
+      "https://aws.amazon.com/ko/legal/"
+    ]
+  },
+  {
+    "company": "비즈톡",
+    "policy_urls": [
+      "https://www.biztalk.co.kr"
+    ]
+  },
+  {
+    "company": "KG이니시스",
+    "policy_urls": [
+      "https://www.inicis.com"
+    ]
+  },
+  {
+    "company": "우체국",
+    "policy_urls": [
+      "https://www.epost.go.kr"
+    ]
+  },
+  {
+    "company": "NHN KCP",
+    "policy_urls": [
+      "https://www.kcp.co.kr"
+    ]
+  },
+  {
+    "company": "모빌리언스",
+    "policy_urls": [
+      "https://www.mobilians.co.kr"
+    ]
+  },
+  {
+    "company": "LG유플러스",
+    "policy_urls": [
+      "https://privacy.lguplus.com"
+    ]
+  },
+  {
+    "company": "한진택배",
+    "policy_urls": [
+      "https://www.hanjin.co.kr"
+    ]
+  },
+  {
+    "company": "로젠택배",
+    "policy_urls": [
+      "https://www.ilogen.com"
+    ]
+  },
+  {
+    "company": "(주)지에스아이티엠",
+    "policy_urls": [
+      "https://www.gsitm.com"
+    ]
+  },
+  {
+    "company": "(주)하나카드",
+    "policy_urls": [
+      "https://www.hanacard.co.kr"
+    ]
+  },
+  {
+    "company": "(주)신한카드",
+    "policy_urls": [
+      "https://www.shinhancard.com"
+    ]
+  },
+  {
+    "company": "(주)롯데카드",
+    "policy_urls": [
+      "https://www.lottecard.co.kr"
+    ]
+  },
+  {
+    "company": "(주)KB국민카드",
+    "policy_urls": [
+      "https://card.kbcard.com"
+    ]
+  },
+  {
+    "company": "(주)미디어로그",
+    "policy_urls": [
+      "https://www.umobile.co.kr",
+      "https://www.sello.co.kr"
+    ]
+  },
+  {
+    "company": "(주)카카오뱅크",
+    "policy_urls": [
+      "https://www.kakaobank.com"
+    ]
+  },
+  {
+    "company": "SCI평가정보",
+    "policy_urls": [
+      "https://www.siren24.com/mysiren/client/sir_o0201_01.jsp",
+      "https://www.bizsiren.com",
+      "https://www.sci.co.kr"
+    ]
+  },
+  {
+    "company": "KCB",
+    "policy_urls": [
+      "https://www.koreacb.com/it/info/pri/priPolicy.do"
+    ]
+  },
+  {
+    "company": "나이스페이먼츠",
+    "policy_urls": [
+      "https://www.nicepay.co.kr/cs/company/privacy.do"
+    ]
+  },
+  {
+    "company": "슈어엠",
+    "policy_urls": [
+      "https://www.surem.com"
+    ]
+  },
+  {
+    "company": "마이크로소프트",
+    "policy_urls": [
+      "https://privacy.microsoft.com/"
+    ]
+  },
+  {
+    "company": "롯데택배",
+    "policy_urls": [
+      "https://www.lotteglogis.com/home/customer/privacy"
+    ]
+  },
+  {
+    "company": "고려신용정보",
+    "policy_urls": [
+      "https://www.koryo.co.kr/"
+    ]
+  },
+  {
+    "company": "SK플래닛",
+    "policy_urls": [
+      "https://www.11st.co.kr",
+      "https://www.nate.com",
+      "https://www.okcashbag.com"
+    ]
+  },
+  {
+    "company": "일양로지스",
+    "policy_urls": [
+      "https://www.ilyanglogis.co.kr"
+    ]
+  },
+  {
+    "company": "(주)마이다스인",
+    "policy_urls": [
+      "https://www.midas-in.com/",
+      "https://www.jobflex.com/"
+    ]
+  },
+  {
+    "company": "KT알파",
+    "policy_urls": [
+      "https://ktalpha.com/etc/privacy"
+    ]
+  },
+  {
+    "company": "인포뱅크",
+    "policy_urls": [
+      "https://www.infobank.net"
+    ]
+  },
+  {
+    "company": "네이버클라우드",
+    "policy_urls": [
+      "https://www.ncloud.com"
+    ]
+  },
+  {
+    "company": "KIS정보통신",
+    "policy_urls": [
+      "https://www.kisvan.co.kr",
+      "https://www.kispg.co.kr"
+    ]
+  },
+  {
+    "company": "현대카드",
+    "policy_urls": [
+      "https://www.hyundaicard.com"
+    ]
+  },
+  {
+    "company": "삼성카드",
+    "policy_urls": [
+      "https://www.samsungcard.com"
+    ]
+  },
+  {
+    "company": "베스핀글로벌",
+    "policy_urls": [
+      "https://www.bespinglobal.com"
+    ]
+  },
+  {
+    "company": "(주)SK엠앤",
+    "policy_urls": [
+      "https://www.skmnservice.com"
+    ]
+  },
+  {
+    "company": "휴머스온",
+    "policy_urls": [
+      "https://www.humuson.com"
+    ]
+  },
+  {
+    "company": "(주)블룸에이아",
+    "policy_urls": [
+      "https://happytalk.io"
+    ]
+  },
+  {
+    "company": "(주)강강술래푸드",
+    "policy_urls": [
+      "https://www.sullai.com"
+    ]
+  },
+  {
+    "company": "(주)센텀인터넷",
+    "policy_urls": []
+  },
+  {
+    "company": "한국정보인증",
+    "policy_urls": [
+      "https://www.kica.co.kr",
+      "https://www.signgate.com"
+    ]
+  },
+  {
+    "company": "나이스정보통신",
+    "policy_urls": [
+      "https://www.nicevan.co.kr"
+    ]
+  },
+  {
+    "company": "(주)기웅정보통신",
+    "policy_urls": [
+      "https://www.dataapi.co.kr"
+    ]
+  },
+  {
+    "company": "(주)네오뮤직",
+    "policy_urls": [
+      "https://www.neomusiq.com",
+      "https://www.nebomusic.com"
+    ]
+  },
+  {
+    "company": "(주)네오비즈",
+    "policy_urls": [
+      "https://www.arttizen.co.kr",
+      "https://neobiz.ventures"
+    ]
+  },
+  {
+    "company": "(주)두인디지텍",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)리체갤러리",
+    "policy_urls": [
+      "http://www.lycheegallery.com"
+    ]
+  },
+  {
+    "company": "(주)케이에스넷",
+    "policy_urls": [
+      "https://www.ksnet.co.kr"
+    ]
+  },
+  {
+    "company": "드림시큐리티",
+    "policy_urls": [
+      "https://www.dreamsecurity.com",
+      "https://www.ez-iok.com"
+    ]
+  },
+  {
+    "company": "(주)처음소프트",
+    "policy_urls": [
+      "https://www.cheomservice.com",
+      "https://www.cheomsurvey.com"
+    ]
+  },
+  {
+    "company": "카페24",
+    "policy_urls": [
+      "https://www.cafe24.com",
+      "https://www.cafe24corp.com"
+    ]
+  },
+  {
+    "company": "(주)쿠프마케팅",
+    "policy_urls": [
+      "https://www.coopmarketing.co.kr",
+      "https://www.coopnc.com",
+      "https://www.paysgift.com"
+    ]
+  },
+  {
+    "company": "(주)한국인삼공사",
+    "policy_urls": [
+      "https://www.kgc.co.kr",
+      "https://www.jungkwanjang.kr"
+    ]
+  },
+  {
+    "company": "(주)테라웍스",
+    "policy_urls": [
+      "https://www.teraworks.co.kr"
+    ]
+  },
+  {
+    "company": "(주)DB손해보험",
+    "policy_urls": [
+      "https://www.idbins.com",
+      "https://www.dbins-promy.com"
+    ]
+  },
+  {
+    "company": "(주)투비콘",
+    "policy_urls": [
+      "https://www.tubycon.com",
+      "https://www.tobecon.co.kr",
+      "https://www.tobecon.io"
+    ]
+  },
+  {
+    "company": "(주)마이다스아이티",
+    "policy_urls": [
+      "https://www.midasit.com",
+      "https://www.motivewith.com",
+      "https://www.recruiter.co.kr",
+      "https://www.midasuser.com"
+    ]
+  },
+  {
+    "company": "(주)포씨게이트",
+    "policy_urls": [
+      "http://www.4cgate.com"
+    ]
+  },
+  {
+    "company": "(주)모터엠에이엔",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)교원",
+    "policy_urls": [
+      "https://www.kyowon.co.kr",
+      "https://www.allng.com"
+    ]
+  },
+  {
+    "company": "(주)청호나이스",
+    "policy_urls": [
+      "https://www.chunghonais.co.kr"
+    ]
+  },
+  {
+    "company": "(주)커넥트웨이브",
+    "policy_urls": [
+      "https://mysoho.com",
+      "https://www.makeshop.co.kr"
+    ]
+  },
+  {
+    "company": "(주)그룹세브코리아",
+    "policy_urls": [
+      "https://www.tefal.co.kr"
+    ]
+  },
+  {
+    "company": "(주)드로브로스",
+    "policy_urls": [
+      "http://drohbros.com"
+    ]
+  },
+  {
+    "company": "(주)지엠파트너",
+    "policy_urls": [
+      "http://wooderfullife.kr",
+      "http://comfoffice.com"
+    ]
+  },
+  {
+    "company": "(주)가넷씨앤아",
+    "policy_urls": [
+      "http://pinecni.com",
+      "http://cnbiznet.co.kr",
+      "http://pantechcni.com",
+      "http://cmcni.com"
+    ]
+  },
+  {
+    "company": "(주)가온인터내셔날",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)가이아코퍼레이션",
+    "policy_urls": [
+      "http://gaiabiz.co.kr"
+    ]
+  },
+  {
+    "company": "(주)강고집",
+    "policy_urls": [
+      "http://kanggojip.com"
+    ]
+  },
+  {
+    "company": "(주)공이일공",
+    "policy_urls": [
+      "http://www.assacom.com"
+    ]
+  },
+  {
+    "company": "(주)나랑살래",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)남양키친플라워",
+    "policy_urls": [
+      "https://www.kitchenflower.co.kr"
+    ]
+  },
+  {
+    "company": "(주)남영이엘티",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)넥스코",
+    "policy_urls": [
+      "https://www.nexkorkr.com",
+      "http://nexcore.kr"
+    ]
+  },
+  {
+    "company": "(주)다원씨앤씨",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)다일스페이스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)닥터스텍",
+    "policy_urls": [
+      "http://www.doctorstech.com"
+    ]
+  },
+  {
+    "company": "(주)대우어플라이언스",
+    "policy_urls": [
+      "http://www.daewoo-appliance.com"
+    ]
+  },
+  {
+    "company": "(주)대진테크",
+    "policy_urls": [
+      "https://www.dtc21c.com",
+      "http://www.daejintech.net"
+    ]
+  },
+  {
+    "company": "(주)대호종합상사",
+    "policy_urls": [
+      "http://www.daehotoys.com"
+    ]
+  },
+  {
+    "company": "(주)더가온",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)드림레저",
+    "policy_urls": [
+      "http://www.parasol.pe.kr"
+    ]
+  },
+  {
+    "company": "(주)드림팩트",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)디아씨앤씨",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)디에스엘",
+    "policy_urls": [
+      "http://www.bridgedsl.com"
+    ]
+  },
+  {
+    "company": "(주)디자인벤처스",
+    "policy_urls": [
+      "http://www.designventures.co.kr"
+    ]
+  },
+  {
+    "company": "(주)디자인힐링",
+    "policy_urls": [
+      "http://www.desart.co.kr"
+    ]
+  },
+  {
+    "company": "(주)락커룸코퍼레이션",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)렙테크",
+    "policy_urls": [
+      "https://www.reptech.kr/"
+    ]
+  },
+  {
+    "company": "(주)로그온커머스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)로뎀상사",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)리빙앤홈",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)리큅",
+    "policy_urls": [
+      "https://lequip.co.kr"
+    ]
+  },
+  {
+    "company": "(주)릴팡",
+    "policy_urls": [
+      "https://lilfant.com"
+    ]
+  },
+  {
+    "company": "(주)매직랩",
+    "policy_urls": [
+      "http://www.magicwrap.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)모나미",
+    "policy_urls": [
+      "https://www.monami.com"
+    ]
+  },
+  {
+    "company": "(주)모다넷",
+    "policy_urls": [
+      "https://www.bb2b.co.kr/shop/personal.html"
+    ]
+  },
+  {
+    "company": "(주)모토벨",
+    "policy_urls": [
+      "https://www.motovelo.co.kr"
+    ]
+  },
+  {
+    "company": "(주)미래이플러스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)미마인터내셔널",
+    "policy_urls": [
+      "https://miima.co.kr/member/privacy.html"
+    ]
+  },
+  {
+    "company": "(주)밀레코리아",
+    "policy_urls": [
+      "https://www.miele.co.kr/main/privacy-3580.htm"
+    ]
+  },
+  {
+    "company": "(주)반석전자",
+    "policy_urls": [
+      "https://www.bns.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)배드민턴마켓",
+    "policy_urls": [
+      "https://www.badmintonmarket.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)이지케어텍",
+    "policy_urls": [
+      "https://www.ezcaretech.com"
+    ]
+  },
+  {
+    "company": "(주)바자울정보기술",
+    "policy_urls": [
+      "https://www.vajaul.co.kr"
+    ]
+  },
+  {
+    "company": "(주)두들린",
+    "policy_urls": [
+      "https://www.greetinghr.com"
+    ]
+  },
+  {
+    "company": "신세계I&C",
+    "policy_urls": [
+      "https://www.shinsegae-inc.com/"
+    ]
+  },
+  {
+    "company": "경동택배",
+    "policy_urls": [
+      "https://kdexp.com"
+    ]
+  },
+  {
+    "company": "(주)젤라블루코리아",
+    "policy_urls": [
+      "https://www.jellablue.com"
+    ]
+  },
+  {
+    "company": "(주)유베이스",
+    "policy_urls": [
+      "http://www.ubase.co.kr"
+    ]
+  },
+  {
+    "company": "(주)아임웹",
+    "policy_urls": [
+      "https://imweb.me/privacy"
+    ]
+  },
+  {
+    "company": "KICC",
+    "policy_urls": [
+      "https://www.kicc.co.kr"
+    ]
+  },
+  {
+    "company": "(주)채널코퍼레이션",
+    "policy_urls": [
+      "https://channel.io"
+    ]
+  },
+  {
+    "company": "(주)넷퍼씨",
+    "policy_urls": [
+      "https://www.maillink.co.kr"
+    ]
+  },
+  {
+    "company": "(주)미래신용정보",
+    "policy_urls": [
+      "http://www.miraecredit.co.kr"
+    ]
+  },
+  {
+    "company": "(주)트랜스코스모스코리아",
+    "policy_urls": [
+      "https://www.trans-cosmos.co.kr"
+    ]
+  },
+  {
+    "company": "(주)쓰리애니아이앤시",
+    "policy_urls": [
+      "https://www.website.co.kr"
+    ]
+  },
+  {
+    "company": "(주)쓰리웨",
+    "policy_urls": [
+      "https://www.threeway.co.kr"
+    ]
+  },
+  {
+    "company": "(주)에스원",
+    "policy_urls": [
+      "https://www.s1.co.kr"
+    ]
+  },
+  {
+    "company": "(주)미트뱅크",
+    "policy_urls": [
+      "https://www.meatbank.co.kr"
+    ]
+  },
+  {
+    "company": "(주)미래앤",
+    "policy_urls": [
+      "https://www.mirae-n.com"
+    ]
+  },
+  {
+    "company": "(주)바이래오",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)제이코스",
+    "policy_urls": [
+      "https://www.kjcos.com"
+    ]
+  },
+  {
+    "company": "(주)아워홈",
+    "policy_urls": [
+      "https://www.ourhome.co.kr"
+    ]
+  },
+  {
+    "company": "(주)성호물산",
+    "policy_urls": [
+      "http://xn--6w2btf525a1man6m.kr"
+    ]
+  },
+  {
+    "company": "(주)인터파크비즈마켓",
+    "policy_urls": [
+      "http://www.biz-market.co.kr"
+    ]
+  },
+  {
+    "company": "(주)씨제이제일제당",
+    "policy_urls": [
+      "https://www.cj.co.kr"
+    ]
+  },
+  {
+    "company": "(주)메코",
+    "policy_urls": [
+      "https://www.meco.co.kr"
+    ]
+  },
+  {
+    "company": "(주)하이랜드",
+    "policy_urls": [
+      "http://highlandfoods.co.kr"
+    ]
+  },
+  {
+    "company": "(주)비어케",
+    "policy_urls": [
+      "http://www.beerkorea.net"
+    ]
+  },
+  {
+    "company": "(주)레몬헬스케어",
+    "policy_urls": [
+      "https://www.lemonhealthcare.com/"
+    ]
+  },
+  {
+    "company": "GCP",
+    "policy_urls": [
+      "https://cloud.google.com/terms/cloud-privacy-notice",
+      "https://policies.google.com/privacy"
+    ]
+  },
+  {
+    "company": "(주)AX",
+    "policy_urls": [
+      "https://skala.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)제네시스랩",
+    "policy_urls": [
+      "https://genesislab.ai/"
+    ]
+  },
+  {
+    "company": "네이버페이",
+    "policy_urls": [
+      "https://new-m.pay.naver.com/about/policy/privacy"
+    ]
+  },
+  {
+    "company": "(주)넥스미디어",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)포스토피아",
+    "policy_urls": [
+      "https://www.epostopia.com",
+      "https://www.postplus.co.kr"
+    ]
+  },
+  {
+    "company": "(주)파인아이앤씨",
+    "policy_urls": [
+      "https://pineinc.co.kr"
+    ]
+  },
+  {
+    "company": "(주)이지네트웍스",
+    "policy_urls": [
+      "https://easynetworks.kr"
+    ]
+  },
+  {
+    "company": "(주)벤처씨엔씨프라자",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)에스케이매직",
+    "policy_urls": [
+      "https://www.skmagic.com",
+      "https://www.skmagic-shop.co.kr"
+    ]
+  },
+  {
+    "company": "(주)코웨",
+    "policy_urls": [
+      "https://coway.com"
+    ]
+  },
+  {
+    "company": "(주)대홍기획",
+    "policy_urls": [
+      "http://www.daehong.com"
+    ]
+  },
+  {
+    "company": "(주)마더브레인",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)한의코퍼레이션",
+    "policy_urls": [
+      "http://event-roborock.co.kr",
+      "https://hy-corp.kr"
+    ]
+  },
+  {
+    "company": "(주)소노스퀘어",
+    "policy_urls": [
+      "https://www.sonoseason.com/"
+    ]
+  },
+  {
+    "company": "(주)기흥모터스용인점",
+    "policy_urls": [
+      "https://www.harley-korea.com"
+    ]
+  },
+  {
+    "company": "(주)테일러메이드코리아",
+    "policy_urls": [
+      "https://www.taylormadegolf.co.kr"
+    ]
+  },
+  {
+    "company": "(주)한국타코닉",
+    "policy_urls": [
+      "https://ammk.co.kr"
+    ]
+  },
+  {
+    "company": "(주)넥스트월드코퍼레이션",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)대성글로비즈",
+    "policy_urls": [
+      "https://policelifestyle.co.kr"
+    ]
+  },
+  {
+    "company": "(주)디에스피서울지사",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)리플스인터내셔날",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)마이프랜드",
+    "policy_urls": [
+      "https://imyfriend.co.kr"
+    ]
+  },
+  {
+    "company": "(주)매직쉐프",
+    "policy_urls": [
+      "http://magicchefkorea.co.kr"
+    ]
+  },
+  {
+    "company": "(주)밀텍산업",
+    "policy_urls": [
+      "http://miltec.kr"
+    ]
+  },
+  {
+    "company": "(주)서도엠앤디",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)세다",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)아이티온",
+    "policy_urls": [
+      "http://www.iton-system.kr"
+    ]
+  },
+  {
+    "company": "(주)아텍스코리아",
+    "policy_urls": [
+      "http://www.atexkorea.co.kr"
+    ]
+  },
+  {
+    "company": "(주)에이스나인",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)엠투비",
+    "policy_urls": [
+      "http://timingtosell.com"
+    ]
+  },
+  {
+    "company": "(주)연두세상",
+    "policy_urls": [
+      "http://yellowgreen.co.kr"
+    ]
+  },
+  {
+    "company": "(주)마켓리더",
+    "policy_urls": [
+      "https://www.lottecastle.co.kr",
+      "https://www.prugio.com",
+      "http://www.hillstate-dmc.co.kr",
+      "http://www.cityociel3.com"
+    ]
+  },
+  {
+    "company": "(주)도우씨앤디",
+    "policy_urls": [
+      "http://www.idowoo.co.kr"
+    ]
+  },
+  {
+    "company": "(주)컬리넌홀딩스",
+    "policy_urls": [
+      "http://www.cullinanholdings.co.kr",
+      "https://www.lottecastle.co.kr"
+    ]
+  },
+  {
+    "company": "(주)하우스토크",
+    "policy_urls": [
+      "https://www.lottecastle.co.kr",
+      "https://www.prugio.com"
+    ]
+  },
+  {
+    "company": "(주)하우스토피아",
+    "policy_urls": [
+      "http://hapia.net",
+      "https://www.lottecastle.co.kr",
+      "https://www.hillstate-hec.co.kr"
+    ]
+  },
+  {
+    "company": "(주)하우스링크",
+    "policy_urls": [
+      "https://www.lottecastle.co.kr",
+      "https://www.daewoost.com",
+      "https://www.thesharp.co.kr"
+    ]
+  },
+  {
+    "company": "(주)이트라이브",
+    "policy_urls": [
+      "https://www.etribe.co.kr"
+    ]
+  },
+  {
+    "company": "(주)씨알엠소프트",
+    "policy_urls": [
+      "http://crmsoft.co.kr",
+      "https://www.lottecastle.co.kr"
+    ]
+  },
+  {
+    "company": "(주)프롭박스",
+    "policy_urls": [
+      "https://www.lottecastle.co.kr",
+      "https://propbox.net"
+    ]
+  },
+  {
+    "company": "(주)화린",
+    "policy_urls": [
+      "https://www.lottecastle.co.kr"
+    ]
+  },
+  {
+    "company": "(주)로부터",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)에이스휴먼파워",
+    "policy_urls": [
+      "https://goodtouch.games",
+      "https://line.games"
+    ]
+  },
+  {
+    "company": "(주)포맨파워",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)한남하이어",
+    "policy_urls": [
+      "https://www.lotterentacar.net/"
+    ]
+  },
+  {
+    "company": "(주)미래앤피플",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)파인스태프",
+    "policy_urls": [
+      "http://www.finestaff.co.kr"
+    ]
+  },
+  {
+    "company": "(주)와이티에스",
+    "policy_urls": [
+      "http://ytstar.co.kr"
+    ]
+  },
+  {
+    "company": "(주)에코트레이드",
+    "policy_urls": [
+      "https://eco-trade.co.kr"
+    ]
+  },
+  {
+    "company": "(주)인켈",
+    "policy_urls": [
+      "http://www.inkel.co.kr"
+    ]
+  },
+  {
+    "company": "(주)린나이코리아",
+    "policy_urls": [
+      "https://www.rinnai.co.kr"
+    ]
+  },
+  {
+    "company": "(주)어드민랩",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)아이피시",
+    "policy_urls": [
+      "http://www.ipc2000.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)에이텍시스템",
+    "policy_urls": [
+      "http://www.atecsystem.kr/"
+    ]
+  },
+  {
+    "company": "(주)단기차량",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)오픈",
+    "policy_urls": [
+      "http://openine.com"
+    ]
+  },
+  {
+    "company": "(주)이어카",
+    "policy_urls": [
+      "https://www.eacar.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)라움모빌",
+    "policy_urls": [
+      "https://raummobile.com"
+    ]
+  },
+  {
+    "company": "(주)케이에스오토플랜",
+    "policy_urls": [
+      "https://www.krautoplan.com",
+      "http://familyauto.co.kr",
+      "http://kssystem.co.kr"
+    ]
+  },
+  {
+    "company": "(주)넥센서울지점",
+    "policy_urls": [
+      "https://www.nexentire.com"
+    ]
+  },
+  {
+    "company": "(주)넥스디지탈",
+    "policy_urls": [
+      "https://www.nexdigital.co.kr"
+    ]
+  },
+  {
+    "company": "(주)넥스코커머스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)노트닷컴",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)녹십자웰빙",
+    "policy_urls": [
+      "https://www.greencrosswb.com"
+    ]
+  },
+  {
+    "company": "(주)누리플러스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)뉴라이프생활건강",
+    "policy_urls": [
+      "http://www.영양왕.kr"
+    ]
+  },
+  {
+    "company": "(주)니즈컴쇼핑몰",
+    "policy_urls": [
+      "https://www.needscom.com"
+    ]
+  },
+  {
+    "company": "(주)다각형컴퍼니",
+    "policy_urls": [
+      "http://dgh.kr"
+    ]
+  },
+  {
+    "company": "(주)다난기술",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)다비앙",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)다존테크",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)다커",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)닥터서플라",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)대림프린텍",
+    "policy_urls": [
+      "https://www.printec.co.kr"
+    ]
+  },
+  {
+    "company": "(주)대성지엔티",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)대주바이오",
+    "policy_urls": [
+      "http://taechubio.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)대풍이브이자동차",
+    "policy_urls": [
+      "http://www.evpartner.co.kr"
+    ]
+  },
+  {
+    "company": "(주)대현하이텍",
+    "policy_urls": [
+      "http://dhht.co.kr"
+    ]
+  },
+  {
+    "company": "(주)대호바이오스톤",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)더가치",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)더베니스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)더코지네스트컴퍼니",
+    "policy_urls": [
+      "http://www.cozynest.co.kr"
+    ]
+  },
+  {
+    "company": "(주)더쿠커스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)더하이브",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)덤인",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)데이플러스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)데코라이프",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)델타링크아시아",
+    "policy_urls": [
+      "http://www.deltalink-asia.com"
+    ]
+  },
+  {
+    "company": "(주)도우정보",
+    "policy_urls": [
+      "http://dowinfo.co.kr"
+    ]
+  },
+  {
+    "company": "(주)동성룩스",
+    "policy_urls": [
+      "https://dongsunglux.co.kr"
+    ]
+  },
+  {
+    "company": "(주)동진에프엔비",
+    "policy_urls": [
+      "http://www.kaffee.co.kr"
+    ]
+  },
+  {
+    "company": "(주)두리비즈",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)드림즈코리아",
+    "policy_urls": [
+      "http://www.dreamskorea.co.kr"
+    ]
+  },
+  {
+    "company": "(주)디스플레이파크",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)디앤스포츠",
+    "policy_urls": [
+      "https://dn-sports.com",
+      "https://dna-sports.com",
+      "https://dsporty.com"
+    ]
+  },
+  {
+    "company": "(주)디에이치코리아",
+    "policy_urls": [
+      "https://www.dhl.com/kr-ko/home/footer/global-privacy-notice.html"
+    ]
+  },
+  {
+    "company": "(주)디엔비인터내셔널",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)디엔제이머첸다이즈",
+    "policy_urls": [
+      "https://dongjinbedding.com",
+      "https://djbedding.com",
+      "https://nstich.com",
+      "https://dnjay.co.kr"
+    ]
+  },
+  {
+    "company": "(주)디엘티",
+    "policy_urls": [
+      "https://dltkorea.kr"
+    ]
+  },
+  {
+    "company": "(주)디엠",
+    "policy_urls": [
+      "https://dmkor.co.kr",
+      "https://dmisys.co.kr",
+      "https://dmzent.com",
+      "https://dmline.co.kr",
+      "https://fancooler.co.kr",
+      "https://dmtech.ne.kr"
+    ]
+  },
+  {
+    "company": "(주)디지월드",
+    "policy_urls": [
+      "https://erpia.net",
+      "https://dgnet.kr"
+    ]
+  },
+  {
+    "company": "(주)디쿠아",
+    "policy_urls": [
+      "https://diqua.co.kr"
+    ]
+  },
+  {
+    "company": "(주)디팡",
+    "policy_urls": [
+      "https://www.petp.kr"
+    ]
+  },
+  {
+    "company": "(주)라미",
+    "policy_urls": [
+      "https://www.lamy.co.kr"
+    ]
+  },
+  {
+    "company": "(주)라미에이스",
+    "policy_urls": [
+      "https://lamiace.com",
+      "https://lamiace.co.kr"
+    ]
+  },
+  {
+    "company": "(주)라이온그룹코리아",
+    "policy_urls": [
+      "https://liongroup.co.kr",
+      "https://www.lionkorea.co.kr"
+    ]
+  },
+  {
+    "company": "(주)라인아이티씨",
+    "policy_urls": [
+      "https://linetrade.co.kr"
+    ]
+  },
+  {
+    "company": "(주)랜장비",
+    "policy_urls": [
+      "http://www.lanjangbi.com",
+      "https://lanjangbi.co.kr"
+    ]
+  },
+  {
+    "company": "(주)레드언더미디어",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)레브커머스",
+    "policy_urls": [
+      "https://revecommerce.cafe24.com"
+    ]
+  },
+  {
+    "company": "(주)레알아이엔티",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)레이바이오에이치앤비",
+    "policy_urls": [
+      "https://hnbbio.co.kr"
+    ]
+  },
+  {
+    "company": "(주)로드메일코리아",
+    "policy_urls": [
+      "https://godomall.com"
+    ]
+  },
+  {
+    "company": "(주)로티",
+    "policy_urls": [
+      "https://lotteskyhill.com",
+      "https://lotteresort.com"
+    ]
+  },
+  {
+    "company": "(주)로프",
+    "policy_urls": [
+      "http://www.batonsos.com",
+      "http://www.ropecamp.co.kr"
+    ]
+  },
+  {
+    "company": "(주)루루골드",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)루메나",
+    "policy_urls": [
+      "https://www.lumenabrand.com",
+      "https://lumena.co.kr"
+    ]
+  },
+  {
+    "company": "(주)루비드",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)르드와드파리",
+    "policy_urls": [
+      "https://lotteon.com",
+      "https://hanwhaconnect.co.kr",
+      "https://rethinkmall.com",
+      "https://e-himart.co.kr"
+    ]
+  },
+  {
+    "company": "(주)리빙글로리",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)리빙디자인연구소",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)리빙앤유",
+    "policy_urls": [
+      "https://thesafelife.org",
+      "https://living4u.co.kr"
+    ]
+  },
+  {
+    "company": "(주)리쎄코리아",
+    "policy_urls": [
+      "https://daylisse.com"
+    ]
+  },
+  {
+    "company": "(주)리얼트루컴퍼니",
+    "policy_urls": [
+      "https://premiumsneakers.co.kr",
+      "https://premiumsneakers.kr"
+    ]
+  },
+  {
+    "company": "(주)마더케",
+    "policy_urls": [
+      "https://www.motherk.co.kr",
+      "https://motherk.co.kr"
+    ]
+  },
+  {
+    "company": "(주)마이카누",
+    "policy_urls": [
+      "https://www.mycanoe.co.kr"
+    ]
+  },
+  {
+    "company": "(주)마이프랜즈",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)마키테크코리아",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)만경",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)매직캔",
+    "policy_urls": [
+      "https://www.magikan.co.kr"
+    ]
+  },
+  {
+    "company": "(주)메딕콘",
+    "policy_urls": [
+      "https://www.medicon.co.kr"
+    ]
+  },
+  {
+    "company": "(주)메세",
+    "policy_urls": [
+      "https://www.mese.co.kr",
+      "http://www.messepl.com",
+      "http://www.mochitown.co.kr"
+    ]
+  },
+  {
+    "company": "(주)메종오브제",
+    "policy_urls": [
+      "http://maison-objet.co.kr"
+    ]
+  },
+  {
+    "company": "(주)명정보기술",
+    "policy_urls": [
+      "http://www.myung.co.kr"
+    ]
+  },
+  {
+    "company": "(주)모닝글로리",
+    "policy_urls": [
+      "https://www.morningglory.co.kr"
+    ]
+  },
+  {
+    "company": "(주)모디웍스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)모세컴퍼니",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)모텍스",
+    "policy_urls": [
+      "https://motexpillow.co.kr/",
+      "http://www.motex.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)몽돌",
+    "policy_urls": [
+      "http://aioth.com",
+      "http://amien.kr",
+      "http://daedome.com"
+    ]
+  },
+  {
+    "company": "(주)무앤유",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)문일티앤에스",
+    "policy_urls": [
+      "http://hongikrental.com",
+      "http://uib2b.co.kr"
+    ]
+  },
+  {
+    "company": "(주)뮤즈랩",
+    "policy_urls": [
+      "http://muse-lab.org",
+      "http://muselab.ca",
+      "http://muselab.info"
+    ]
+  },
+  {
+    "company": "(주)뮤턴트",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)미래바이텍",
+    "policy_urls": [
+      "http://www.mediness.com"
+    ]
+  },
+  {
+    "company": "(주)미리",
+    "policy_urls": [
+      "https://www.miricanvas.com",
+      "http://www.miridih.com"
+    ]
+  },
+  {
+    "company": "(주)미코랩",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)바다로요트",
+    "policy_urls": [
+      "https://www.badaroyacht.com",
+      "https://www.badaroyacht.club"
+    ]
+  },
+  {
+    "company": "(주)바램시스템",
+    "policy_urls": [
+      "http://varrampet.com",
+      "http://varram.co.kr"
+    ]
+  },
+  {
+    "company": "(주)바이오메이트",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)바이오세텍",
+    "policy_urls": [
+      "http://biocetec.com"
+    ]
+  },
+  {
+    "company": "(주)박가분",
+    "policy_urls": [
+      "http://www.bakgabun.co.kr"
+    ]
+  },
+  {
+    "company": "(주)박홍근홈패션",
+    "policy_urls": [
+      "http://phghomei.com"
+    ]
+  },
+  {
+    "company": "(주)반도카메라",
+    "policy_urls": [
+      "https://www.bandocamera.co.kr",
+      "https://www.leica-storebando.co.kr"
+    ]
+  },
+  {
+    "company": "(주)베베루아",
+    "policy_urls": [
+      "https://www.beberua.com",
+      "http://bebelua.co.kr"
+    ]
+  },
+  {
+    "company": "(주)롯데정보통신",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)한국후지필름",
+    "policy_urls": [
+      "https://www.fujifilm.co.kr",
+      "https://www.fujifilm.com/fbkr/ko",
+      "https://fujifilm-korea.co.kr"
+    ]
+  },
+  {
+    "company": "(주)에이시지알",
+    "policy_urls": [
+      "http://www.acghr.co.kr"
+    ]
+  },
+  {
+    "company": "(주)복정제형",
+    "policy_urls": [
+      "https://www.cozyma.com"
+    ]
+  },
+  {
+    "company": "(주)미니덕트",
+    "policy_urls": [
+      "https://miniduct.com"
+    ]
+  },
+  {
+    "company": "(주)이용",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)SLX",
+    "policy_urls": [
+      "https://slx.co.kr"
+    ]
+  },
+  {
+    "company": "(주)세종텔레콤",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)비비안",
+    "policy_urls": [
+      "https://www.vivien.co.kr/"
+    ]
+  },
+  {
+    "company": "갤럭시아머니트리",
+    "policy_urls": [
+      "https://www.galaxiamoneytree.co.kr",
+      "https://www.imoneytree.co.kr"
+    ]
+  },
+  {
+    "company": "(주)삼성금거래소",
+    "policy_urls": [
+      "https://www.samsunggold.co.kr"
+    ]
+  },
+  {
+    "company": "(주)NICE신용평가정보",
+    "policy_urls": [
+      "https://www.niceinfo.co.kr"
+    ]
+  },
+  {
+    "company": "(주)삼성SDS",
+    "policy_urls": [
+      "https://www.samsungsds.com"
+    ]
+  },
+  {
+    "company": "(주)이모션글로벌",
+    "policy_urls": [
+      "https://www.emotion.co.kr"
+    ]
+  },
+  {
+    "company": "(주)헬로디지털",
+    "policy_urls": [
+      "https://hellodigital.kr"
+    ]
+  },
+  {
+    "company": "(주)씨에스쉐어링",
+    "policy_urls": [
+      "https://www.cssharing.com/"
+    ]
+  },
+  {
+    "company": "(주)빅히트뮤직",
+    "policy_urls": [
+      "https://www.bighitmusic.co.kr",
+      "https://ibighit.com"
+    ]
+  },
+  {
+    "company": "(주)드림에이지",
+    "policy_urls": [
+      "https://www.drimage.com"
+    ]
+  },
+  {
+    "company": "(주)플레디스엔터테인먼트",
+    "policy_urls": [
+      "https://www.pledis.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)빌리프랩",
+    "policy_urls": [
+      "https://beliftlab.com/"
+    ]
+  },
+  {
+    "company": "(주)쏘스뮤직",
+    "policy_urls": [
+      "https://www.sourcemusic.com"
+    ]
+  },
+  {
+    "company": "(주)어도어",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)한진",
+    "policy_urls": [
+      "https://www.hanjin.co.kr"
+    ]
+  },
+  {
+    "company": "(주)더에스엠씨그룹",
+    "policy_urls": [
+      "https://thesmc.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)대행",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)씨제이이엔엠",
+    "policy_urls": [
+      "https://www.cjenm.com",
+      "https://www.cjonstyle.com"
+    ]
+  },
+  {
+    "company": "(주)비즈니스온커뮤니케이션",
+    "policy_urls": [
+      "https://www.businesson.co.kr",
+      "https://www.smartbill.co.kr"
+    ]
+  },
+  {
+    "company": "(주)꿈네트웍스",
+    "policy_urls": [
+      "https://www.moaform.com"
+    ]
+  },
+  {
+    "company": "(주)헥토데이터",
+    "policy_urls": [
+      "https://www.hectodata.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)아가도스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)모바일",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)엑심베",
+    "policy_urls": [
+      "https://eximbay.com/privacy.do"
+    ]
+  },
+  {
+    "company": "(주)네오메카",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)부마대감",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)코윈스리테일",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)오투",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)콜게이트",
+    "policy_urls": [
+      "https://callgate.com"
+    ]
+  },
+  {
+    "company": "(주)대산후드",
+    "policy_urls": [
+      "http://www.daesanfood.co.kr"
+    ]
+  },
+  {
+    "company": "(주)롯데제",
+    "policy_urls": [
+      "https://www.lottewellfood.com"
+    ]
+  },
+  {
+    "company": "(주)광천김",
+    "policy_urls": [
+      "http://www.kckim.com"
+    ]
+  },
+  {
+    "company": "(주)매크로통상",
+    "policy_urls": [
+      "http://www.imacro.co.kr"
+    ]
+  },
+  {
+    "company": "(주)영인코퍼레이션",
+    "policy_urls": [
+      "https://www.yicorp.com"
+    ]
+  },
+  {
+    "company": "(주)골드플레이트",
+    "policy_urls": [
+      "http://foodyap.co.kr"
+    ]
+  },
+  {
+    "company": "(주)더본코리아",
+    "policy_urls": [
+      "https://www.theborn.co.kr",
+      "https://thebornmall.co.kr"
+    ]
+  },
+  {
+    "company": "(주)조흥",
+    "policy_urls": [
+      "https://www.choheung.co.kr"
+    ]
+  },
+  {
+    "company": "(주)잘론네츄럴",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)하늘처럼",
+    "policy_urls": [
+      "https://slx.co.kr"
+    ]
+  },
+  {
+    "company": "(주)이가자연면",
+    "policy_urls": [
+      "http://igan.co.kr"
+    ]
+  },
+  {
+    "company": "(주)팜앤들",
+    "policy_urls": [
+      "http://farmndle.com"
+    ]
+  },
+  {
+    "company": "(주)씨21",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)엄지식품",
+    "policy_urls": [
+      "https://www.umjifood.co.kr"
+    ]
+  },
+  {
+    "company": "(주)미래생활",
+    "policy_urls": [
+      "https://dodamall.co.kr"
+    ]
+  },
+  {
+    "company": "(주)아티튜드",
+    "policy_urls": [
+      "https://lukt.co.kr"
+    ]
+  },
+  {
+    "company": "(주)라라스윗",
+    "policy_urls": [
+      "https://lalasweet.kr"
+    ]
+  },
+  {
+    "company": "(주)청우식품",
+    "policy_urls": [
+      "http://www.cwfood.co.kr",
+      "https://cwfood.kr"
+    ]
+  },
+  {
+    "company": "(주)델토리",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)드림리테일",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)하나은행",
+    "policy_urls": [
+      "https://www.hanabank.com"
+    ]
+  },
+  {
+    "company": "(주)비씨카드",
+    "policy_urls": [
+      "https://www.bccard.com"
+    ]
+  },
+  {
+    "company": "(주)우리카드",
+    "policy_urls": [
+      "https://www.wooricard.com"
+    ]
+  },
+  {
+    "company": "(주)케이티스카이라이프",
+    "policy_urls": [
+      "https://www.skylife.co.kr"
+    ]
+  },
+  {
+    "company": "(주)국민카드",
+    "policy_urls": [
+      "https://card.kbcard.com"
+    ]
+  },
+  {
+    "company": "(주)롯데멤버스",
+    "policy_urls": [
+      "https://www.lpoint.com"
+    ]
+  },
+  {
+    "company": "Azure",
+    "policy_urls": [
+      "https://privacy.microsoft.com/ko-kr/privacystatement",
+      "https://azure.microsoft.com/ko-kr/support/legal/"
+    ]
+  },
+  {
+    "company": "(주)그렙",
+    "policy_urls": [
+      "https://programmers.co.kr",
+      "https://monito.grepp.co"
+    ]
+  },
+  {
+    "company": "(주)위크루트",
+    "policy_urls": [
+      "https://wecruit.co.kr"
+    ]
+  },
+  {
+    "company": "(주)블루홀",
+    "policy_urls": [
+      "https://www.krafton.com"
+    ]
+  },
+  {
+    "company": "(주)민랩",
+    "policy_urls": [
+      "https://5minlab.com"
+    ]
+  },
+  {
+    "company": "(주)렐루게임즈",
+    "policy_urls": [
+      "https://www.krafton.com"
+    ]
+  },
+  {
+    "company": "(주)드림모션",
+    "policy_urls": [
+      "https://www.dreamotion.us/"
+    ]
+  },
+  {
+    "company": "(주)오버데어코리아",
+    "policy_urls": [
+      "https://overdare.com/privacy",
+      "https://krafton.com/privacy/"
+    ]
+  },
+  {
+    "company": "(주)옴니크래프트랩스",
+    "policy_urls": [
+      "https://www.krafton.com/privacy/"
+    ]
+  },
+  {
+    "company": "(주)인조이스튜디오",
+    "policy_urls": [
+      "https://www.krafton.com/ko/privacy/"
+    ]
+  },
+  {
+    "company": "(주)조프소프트",
+    "policy_urls": [
+      "https://jofsoft.com"
+    ]
+  },
+  {
+    "company": "(주)아이서티",
+    "policy_urls": [
+      "https://www.onnarasign.com",
+      "https://icerti.com"
+    ]
+  },
+  {
+    "company": "(주)가온아",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)홈페이지",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)데이타뱅크",
+    "policy_urls": [
+      "http://idatabank.com"
+    ]
+  },
+  {
+    "company": "(주)메디에이지",
+    "policy_urls": [
+      "https://mediage.co.kr"
+    ]
+  },
+  {
+    "company": "(주)블루잇",
+    "policy_urls": [
+      "https://www.blu-it.co.kr"
+    ]
+  },
+  {
+    "company": "나이스페이",
+    "policy_urls": [
+      "https://www.nicepay.co.kr"
+    ]
+  },
+  {
+    "company": "(주)증권플러스",
+    "policy_urls": [
+      "https://ustockplus.com"
+    ]
+  },
+  {
+    "company": "(주)오픈서베",
+    "policy_urls": [
+      "https://www.opensurvey.io",
+      "https://www.dataspace.kr"
+    ]
+  },
+  {
+    "company": "(주)다츠",
+    "policy_urls": [
+      "https://waterdats.com/privacy",
+      "https://dartz.com/?page_id=88585"
+    ]
+  },
+  {
+    "company": "(주)푸른하늘소프트",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)마이이즈",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)넥스트시스템",
+    "policy_urls": [
+      "https://www.ntalk.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)마이트",
+    "policy_urls": [
+      "https://deermite.com"
+    ]
+  },
+  {
+    "company": "(주)씨엠엔피",
+    "policy_urls": [
+      "http://callmaner.com"
+    ]
+  },
+  {
+    "company": "(주)디렉토리",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)드림디엔앰",
+    "policy_urls": [
+      "http://dreamdnm.co.kr"
+    ]
+  },
+  {
+    "company": "(주)이젠우리기술",
+    "policy_urls": [
+      "http://ezensolution.co.kr"
+    ]
+  },
+  {
+    "company": "(주)이스트컨트롤",
+    "policy_urls": [
+      "http://www.istcontrol.com"
+    ]
+  },
+  {
+    "company": "(주)안심번호",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)업무",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)페이플",
+    "policy_urls": [
+      "https://www.payple.kr"
+    ]
+  },
+  {
+    "company": "(주)연동",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)지우알앤씨",
+    "policy_urls": [
+      "http://jwrnc.co.kr"
+    ]
+  },
+  {
+    "company": "(주)위드알앤씨",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)밀리언키홀딩스",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)태원씨아이앤디",
+    "policy_urls": [
+      "http://www.taewoncind.co.kr/"
+    ]
+  },
+  {
+    "company": "(주)도시애",
+    "policy_urls": []
+  },
+  {
+    "company": "(주)씨엘케",
+    "policy_urls": []
+  }
+]

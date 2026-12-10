@@ -1,0 +1,85 @@
+[
+  {
+    "company": "현대카드",
+    "policy_urls": [
+      "https://www.hyundaicard.com"
+    ]
+  },
+  {
+    "company": "삼성카드",
+    "policy_urls": [
+      "https://www.samsungcard.com"
+    ]
+  },
+  {
+    "company": "베스핀글로벌",
+    "policy_urls": [
+      "https://www.bespinglobal.com"
+    ]
+  },
+  {
+    "company": "(주)SK엠앤",
+    "policy_urls": [
+      "https://www.skmnservice.com"
+    ]
+  },
+  {
+    "company": "휴머스온",
+    "policy_urls": [
+      "https://www.humuson.com"
+    ]
+  },
+  {
+    "company": "(주)블룸에이아",
+    "policy_urls": [
+      "https://happytalk.io"
+    ]
+  },
+  {
+    "company": "(주)강강술래푸드",
+    "policy_urls": [
+      "https://www.sullai.com"
+    ]
+  },
+  {
+    "company": "(주)센텀인터넷",
+    "policy_urls": []
+  },
+  {
+    "company": "한국정보인증",
+    "policy_urls": [
+      "https://www.kica.co.kr",
+      "https://www.signgate.com"
+    ]
+  },
+  {
+    "company": "나이스정보통신",
+    "policy_urls": [
+      "https://www.nicevan.co.kr"
+    ]
+  },
+  {
+    "company": "(주)기웅정보통신",
+    "policy_urls": [
+      "https://www.dataapi.co.kr"
+    ]
+  },
+  {
+    "company": "(주)네오뮤직",
+    "policy_urls": [
+      "https://www.neomusiq.com",
+      "https://www.nebomusic.com"
+    ]
+  },
+  {
+    "company": "(주)네오비즈",
+    "policy_urls": [
+      "https://www.arttizen.co.kr",
+      "https://neobiz.ventures"
+    ]
+  },
+  {
+    "company": "(주)두인디지텍",
+    "policy_urls": []
+  }
+]

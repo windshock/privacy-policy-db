@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entities": {
+    "company": ["id", "canonical_name", "aliases", "legal_identifier"],
+    "service": ["id", "name", "operator_company_id", "status", "first_seen_at", "last_checked_at"],
+    "asset": ["id", "service_ids", "type", "url", "domain", "android_package", "ios_app_id", "developer"],
+    "policy_snapshot": ["id", "company_id", "service_id", "source_url", "effective_at", "collected_at", "sha256", "raw_path"],
+    "relationship": ["id", "from_company_id", "to_company_id", "service_id", "kind", "evidence_class", "task", "data_categories", "valid_from", "valid_to", "first_seen_at", "last_seen_at", "source_id", "quote", "confidence"]
+  },
+  "relationship_kinds": ["outsourcing", "third_party_provision", "operation", "processing", "construction", "partnership", "candidate"],
+  "evidence_classes": ["A-operation", "A-processing", "B-construction", "C-partnership", "D-candidate"],
+  "rule": "A service relation, system operation, asset ownership, and personal-data processing are independent assertions. Preserve each assertion's source and time."
+}

@@ -1,0 +1,400 @@
+드림마크원(주)
+
+{"@context":"https://schema.org","@type":"Organization","name":"드림마크원","url":"https://www.dream-mark1.co.kr","logo":"https://www.dream-mark1.co.kr/images/common/logo.svg","address":{"@type":"PostalAddress","streetAddress":"디지털로 31길 61 (7F, 8F)","addressLocality":"구로구","addressRegion":"서울시","addressCountry":"KR"},"contactPoint":{"@type":"ContactPoint","telephone":"+82-1877-0555","contactType":"customer service"},"sameAs":["https://blog.naver.com/dreamline_blog"]}
+
+문의하기
+
+FAMILY
+
+KR
+
+ACCESS
+
+모바일 메뉴열기
+
+KR
+
+ACCESS
+
+모바일 메뉴 닫기
+
+FAMILY
+
+개인정보처리 방침
+
+고객의 개인정보를 소중하게 생각하고 고객의 개인정보를 효과적으로 관리하고 안전하게 보호하기 위하여
+최선의 노력을 다하고 있습니다.
+
+2025.10.20 ~ 현재 보기
+
+2025.7.25 ~ 2025.10.19
+
+2024.9.01 ~ 2025.7.24
+
+2023.9.11 ~ 2024.8.31
+
+2023.7.28 ~ 2023.9.10
+
+2022.5.4 ~ 2023.7.27
+
+2021.12.24 ~ 2022.5.3
+
+2021.9.17 ~ 2021.12.23
+
+2021.1.22 ~ 2021.9.16
+
+2019.11.3 ~ 2021.1.21
+
+2019.01.7 ~ 2019.11.2
+
+2018.11.28 ~ 2019.1.06
+
+2025.10.20 ~ 현재 보기
+
+제1조 (총칙)  
+
+드림마크원(주)(이하 "회사")은 고객의 개인정보를 소중하게 생각하고 고객의 개인정보를 효과적으로 관리하고 안전하게 보호하기 위하여 최선의 노력을 다하고 있습니다.
+
+회사는 『정보통신망 이용촉진 및 정보보호 등에 관한 법률』과 『개인정보보호법』 등 관련 각종 법규를 준수하고 있습니다.
+또한, 개인정보처리방침을 제정하여 이를 준수하고 있으며, 본 처리방침을 홈페이지에 공개하여 고객이 언제나 쉽게 열람할 수 있도록 하고 있습니다.
+
+제2조 (개인정보의 처리목적, 수집 항목, 보유 및 이용기간)
+
+1. 회사는 수집한 개인정보를 다음의 목적을 위해 활용합니다.
+
+표를 터치하여 스크롤해보세요
+
+구분
+
+수집항목
+
+수집목적
+
+보유기간
+
+고객정보
+
+필수
+
+1. 가입자 정보 :
+
+상호, 대표자명, 주소, 담당자 정보 (이름, 전화번호) 
+
+2. 납부자 정보 : 
+
+상호, 사업자번호, 주소, 담당자 정보 (이름, 전화번호, 이메일)
+
+서비스 가입 및 제공, 요금정산
+
+서비스 이용종료일까지
+
+(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)
+
+WebDCIM 회원가입
+
+필수
+
+아이디, 비밀번호, 성명, 회사명, 회사코드, 휴대전화번호, 이메일
+
+서비스 가입 및 제공
+
+미사용기간 1년 경과 시 파기
+
+(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)
+
+선택
+
+업무, 부서, 직함, 전화번호
+
+홈페이지
+
+필수
+
+성명, 이메일 주소, 전화번호
+
+문의 접수 및 결과 회신
+
+문의하기 등록일로부터 1년
+
+(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)
+
+필수
+
+쿠키
+
+홈페이지 보안
+
+검증 후 즉시 파기
+
+방문자정보
+
+필수
+
+성명, 회사명, 연락처(전화, 휴대폰번호)
+
+출입통제
+
+방문 이후 1년
+
+(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)
+
+필수
+
+생체정보(정맥인식)
+
+IDC 퇴실 시 즉시 파기
+
+법령에 따라 동의 없이 수집할 수 있는 자동생성 정보(로그기록, 과금정보, 결제기록 등 서비스 계약 이행과정에서 자동적으로 생성되는 정보), 요금 정산에 필요한 정보(요금내역, 미납액 등) 등을 필수동의 사항에 기재된 목적범위 내에서 수집하여 이용할 수 있습니다.
+
+수집한 개인정보를 개인을 알아볼 수 없는 통계자료 등으로 가공하여 이용 또는 제공할 수 있습니다.
+
+회사는 고객의 인권침해의 우려가 있는 민감한 개인정보(인종, 사상, 정치적 성향, 범죄기록, 건강상태 및 성생활 등)는 수집하지 않습니다.
+
+2. 개인정보의 보유 및 이용기간
+
+상법, 전자상거래 등에서의 소비자보호에 관한 법률 등 관계법령의 규정에 의하여 보존할 필요가 있는 경우 회사는 관계법령에서 정한 일정한 기간 동안 고객정보를 보관합니다. 이 경우 회사는 보관하는 정보를 그 보관의 목적으로만 이용하며 보존기간은 아래와 같습니다.
+
+- 계약 또는 청약철회 등에 관한 기록
+보존 이유 : 전자상거래 등에서의 소비자보호에 관한 법률
+보존 기간 : 5년
+
+- 대금결제 및 재화 등의 공급에 관한 기록
+보존 이유 : 전자상거래 등에서의 소비자보호에 관한 법률
+보존 기간 : 5년
+
+- 소비자의 불만 또는 분쟁처리에 관한 기록
+보존 이유 : 전자상거래 등에서의 소비자보호에 관한 법률
+보존 기간 : 3년
+
+- 웹사이트 방문기록
+보존 이유 : 통신비밀보호법
+보존 기간 : 3개월
+
+- 상법에 따른 전표 또는 이와 유사한 서류
+보존 이유 : 상법
+보존 기간 : 5년
+
+제3조 (개인정보의 제3자 제공)
+
+회사는 고객의 개인정보를 개인정보의 처리 목적에서 명시한 범위 내에서만 처리하며, 고객의 동의, 법률의 특별한 규정 등 『개인정보 보호법』 제 17조 및 제 18조에 해당하는 경우에만 개인정보를 제 3자에게 제공하고 그 이외에는 고객의 개인정보를 제 3자에게 제공하지 않습니다.
+
+다만, 관련 법령에서 정해진 규정 있는 경우와 아래의 경우에는 예외로 합니다.
+①회원이 사전에 공개를 동의한 경우
+②서비스 제공에 따른 요금정산을 위하여 필요한 경우
+③홈페이지 및 회원가입 신청서에 게시한 회사 서비스 이용 약관이나 기타 회원 서비스 등 이용약관 또는 정책을 위반한 경우
+④회사 서비스를 이용하여 타인에게 정신적, 물질적 피해를 줌으로써 그에 대한 법적인 조치를 취하기 위하여 개인정보를 공개해야 한다고 판단되는 충분한 근거가 있는 경우
+⑤기타 법에 의해 요구된다고 선의로 판단되는 경우(EX 관련법에 의거 적법한 절차에 의한 정부/수사기관의 요청이 있는 경우 등)
+⑥통계작성, 학술연구나 시장조사를 위해 특정 개인을 식별할 수 없는 형태로 제공하는 경우
+
+제4조 (개인정보처리의 위탁)
+
+① 당사는 서비스 향상 및 원활한 개인정보 업무처리를 위하여 다음과 같이 전문업체에 개인정보 처리업무를 위탁하고 있습니다.
+
+서비스
+
+수탁자
+
+위탁업무
+
+IDC 운영
+
+드림라인(주)
+
+통신설비, 부대시설 관련 환경설비 등의 장애처리 및 유지보수
+
+드림디엔앰(주)
+
+IDC 운영관리 및 출입통제
+
+(주)이젠우리기술
+
+DCIM 시스템 개발 및 유지보수
+
+(주)이스트컨트롤
+
+출입통제 시스템 개발 및 유지보수
+
+상기 제공내용을 제외하고, 회사는 고객의 동의없이 고객의 정보를 외부 업체에 위탁하지 않습니다. 향후 그러한 필요가 생길 경우, 위탁 대상자와 위탁 업무 내용에 대해 고객에게 통지하고 필요한 경우 사전 동의를 받도록 하겠습니다.
+②당사는 위탁계약 체결시 관련 법령에 따라 위탁업무 수행목적 외 개인정보 이용금지, 개인정보에 대한 비밀 유지, 재위탁 제한, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고, 수탁자가 개인정보를 안전하게 이용하는지를 감독하고 있습니다.
+③위탁업무의 내용이나 수탁자가 변경될 경우에는 지체없이 본 개인정보처리방침을 통하여 공지합니다.
+④회원이 당사가 제공하는 서비스를 이용함에 있어 회원의 문의내용이나 불만 내용에 대하여 당사와 연관이 되어 있는 협력업체와의 관계라고 판단될 경우에는 신속한 서비스를 위해 해당 협력업체에게 회원의 개인정보 및 접수 내용을 제공할 수 있습니다.
+
+제5조 (정보주체 및 법정대리인의 권리∙의무 및 행사방법)
+
+①고객은 자신의 개인정보 처리에 관하여 아래와 같은 권리를 가질 수 있습니다.
+	가.개인정보 열람(조회)을 요구할 권리
+	나.개인정보 정정을 요구할 권리
+	다.개인정보 처리정지를 요구할 권리
+	라.개인정보 삭제요구 및 동의철회/탈퇴를 요구할 권리
+②고객은 언제든지 본인의 개인정보를 열람하거나 정정, 동의를 철회하실 수 있습니다. 개인정보의 열람 및 정정, 동의를 철회하고자 할 경우에는 IDC운영센터(1877-0700)를 통하여 개인정보의 수집 및 활용에 대한 동의 철회, 열람, 정정이 가능하며 회사는 지체 없이 그에 필요한 조치를 취하겠습니다. 다만, 본질적 서비스 제공에 필요한 개인정보에 대한 동의를 철회하는 경우에는 불가피하게 서비스를 제공해 드리지 못할 수 있습니다.
+③회사는 만 14세 미만 아동의 서비스 신청 및 개인정보의 제공 등에 대하여 법정대리인의 동의를 받습니다. 만 14세 미만의 법정대리인은 전화, 전자우편, FAX 등을 통해 아동의 개인정보 등의 열람, 정정, 동의 철회를 요청할 수 있으며, 이러한 요청이 있을 경우 회사는 지체 없이 필요한 조치를 취하겠습니다.
+
+제6조 (개인정보의 파기)
+
+회사는 원칙적으로 개인정보 수집 및 이용목적이 달성된 후에는 해당 정보를 지체없이 파기합니다. 파기절차 및 방법은 다음과 같습니다.
+①파기절차
+1. 고객님의 개인정보는 수집 및 이용목적이 달성된 후 내부 방침 및 기타 관련 법령에 의한 정보보호 사유(보유 및 이용기간 참조)에 따라 일정 기간 저장된 후 파기됩니다
+②파기방법
+1. 종이(서면)에 작성·출력된 개인정보: 분쇄하거나 소각 등의 방법으로 파기
+2. DB 등 전자적 파일 형태로 저장된 개인정보: 기록을 재생할 수 없는 기술적 방법으로 삭제
+
+제7조 (개인정보 자동 수집장치의 설치 운영 및 그 거부에 관한 사항)
+
+① 회사는 홈페이지 운영에 있어 필요 시 정보를 찾아내고 저장하는 '쿠키(cookie)'를 운용합니다. 고객님은 쿠키에 대한 선택권을 가지고 있습니다. 단, 고객님이 쿠키설치를 거부하였을 경우 서비스 이용에 불편이 있거나, 서비스 제공에 어려움이 있을 수 있습니다.
+1.웹 브라우저 쿠키 허용/차단 방법
+가. 구글 크롬(Google Chrome)
+웹 브라우저 오른쪽 상단 “⋮” 선택 > 새 시크릿 창 (단축키 : Ctrl+Shift+N)
+나. 마이크로소프트 엣지(Microsoft Edge)
+웹 브라우저 오른쪽 상단 “…” 선택 > 새 InPrivate 창 (단축키 : Ctrl+Shift+N)
+
+2.모바일 단말기 쿠키 허용/차단 방법
+가. 구글 크롬(Google Chrome)
+모바일 브라우저 우측 상단 “⋮” 선택 > 새 시크릿 탭
+나. 애플 사파리(Apple Safari)
+모바일 기기 설정 > 사파리(Safari) > 모든 쿠키 차단
+다. 삼성 인터넷(Samsung Internet)
+모바일 브라우저 아래쪽 “탭” 아이콘 선택 > 비밀 모드 켜기 > 시작
+
+3.웹 브라우저 맞춤형 광고 허용/차단 방법
+가. 구글 크롬(Google Chrome)
+1) 저장된 쿠키 삭제
+: 웹 브라우저 설정 > 개인 정보 보호 및 보안 > 인터넷 사용 기록 삭제
+2) 제3자 쿠키 차단
+: 웹 브라우저 설정 > 개인 정보 보호 및 보안 > 서드 파티 쿠키 > 서드 파티 쿠키 차단
+3) 모든 쿠키 저장 차단
+: 웹 브라우저 오른쪽 상단 “⋮” 선택 > 새 시크릿 창 (단축키 : Ctrl+Shift+N)
+나. 마이크로소프트 엣지(Microsoft Edge)
+1) 저장된 쿠키 삭제
+: 웹 브라우저 설정 > 쿠키 및 사이트 권한 > 쿠키 및 사이트 데이터 관리 및 삭제
+2) 제3자 쿠키 차단
+(1) 웹 브라우저 설정 > 개인정보, 검색 및 서비스 > 추적 방지 > 「추적방지」 여부 및 수준 선택(균형 조정 또는 엄격)
+(2) 웹 브라우저 설정 > 쿠키 및 사이트 권한 > 「쿠키 및 사이트 데이터 관리 및 삭제」 > ‘타사 쿠키 차단’ 선택
+3) 모든 쿠키 저장 차단
+: 웹 브라우저 오른쪽 상단 “…” 선택 > 새 InPrivate 창 (단축키 : Ctrl+Shift+N)
+
+4.모바일 단말기 맞춤형 광고 허용/차단 방법
+가. 안드로이드(Android)
+모바일 기기 설정 > 보안 및 개인정보 보호 > 기타 개인정보 설정 > 광고 > 광고ID 재설정/ 광고ID 삭제
+나. 아이폰(iOS)
+모바일 기기 설정 > 개인정보 보호 및 보안 > 추적 > 앱 추적 허용 해제
+
+이용목적
+
+수집항목
+
+이용/보유기간
+
+접속 빈도, 반문시가 등 분석 및 타겟 마케팅
+
+ID, 접속IP, 접속로그, 이용 컨텐츠 등 서비스 이용 정보
+
+브라우저의 종료 시 또는 로그아웃 시 만료
+
+홈페이지 서비스 개편을 위한 정보활용
+
+제8조 (개인정보의 안전성 확보조치)
+
+① 기술적 보호대책
+1. 개인정보 및 비밀번호 등 중요한 정보는 암호화하여 보호하고 있습니다.
+2. 백신 프로그램을 이용하여 컴퓨터바이러스에 의한 피해를 방지하기 위한 조치를 취하고 있습니다
+3. 네트워크 상의 개인정보를 안전하게 전송할 수 있도록 암호화 통신을 사용하고 있습니다.
+4. 해킹 등에 의해 고객의 개인정보가 유출되는 것을 방지하기 위해 외부로부터 접근이 통제된 구역에 시스템을 설치하고, 침입차단시스템 및 침입탐지시스템을 설치 운영하고 있습니다.
+② 관리적 보호대책
+1. 개인정보 보호책임자의 지정 등 개인정보 보호 조직의 구성 및 운영에 관한 사항 등을 포함하여 개인정보 내부관리계획을 수립하고, 매년 내부관리계획 시행 여부를 점검하고 있습니다.
+2. 개인정보에 대한 불법적인 접근을 차단하기 위해 접근 권한의 부여ㆍ변경ㆍ말소 등에 관한 기준을 수립하고 준수여부를 주기적으로 점검하고 있습니다.
+3. 회사는 개인정보를 처리할 수 있는 자를 최소한으로 제한하고 있으며, 교육을 통하여 법규 및 정책을 준수할 수 있도록 하고 있습니다.
+4. 개인정보를 처리하는 모든 개인정보취급자 대상으로 개인정보보호 의무와 보안에 대한 정기적인 교육을 실시하고 있습니다.
+
+제9조 (개인정보 관리책임 부서 및 연락처)
+
+회사는 고객이 안전하게 서비스를 이용할 수 있도록 개인정보보호에 최선을 다하고 있습니다. 또한, 고객의 개인정보 관련 문의사항, 불만처리 등을 위하여 개인정보 보호책임자와 담당자를 지정하고 있으며 문의사항에 대해 신속하고 성실하게 답변해드리고 있습니다.
+1. 개인정보 보호업무 및 관련 고충사항 문의
+	가. 담장부서: 정보보호파트
+	나. 전화번호: 02-6007-6144
+	마. 메일주소: pricvacy@dreamline.co.kr
+
+제10조 (정보주체의 권익침해에 대한 구제 방법)
+
+①기타 개인정보침해에 대한 신고나 상담이 필요하신 경우에는 아래 기관에 문의하시기 바랍니다.
+1. 개인정보 침해신고센터(한국인터넷진흥원 운영)
+	가 .소관업무: 개인정보 침해사실 신고, 상담 신청
+	나 .홈페이지/전화: https://privacy.kisa.or.kr/ (국번없이)118
+2. 개인정보 분쟁조정위원회
+	가 .소관업무: 개인정보 분쟁조정신청, 집단분쟁조정 (민사적 해결)
+	나 .홈페이지/전화 www.kopico.go.kr / (국번없이) 1833-6972
+3. 대검찰청 사이버수사과 : www.spo.go.kr/ (국번없이) 1301
+4. 경찰청 사이버 수사국 : ecrm.police.go.kr/ (국번없이) 182
+
+제11조 (개인정보처리방침의 변경에 관한 사항)
+
+현 개인정보처리방침 내용 추가, 삭제 및 수정이 있을 시에는 홈페이지를 통해 고지할 것입니다.
+  개인개인정보처리방침 공고 일자 : 2025년 10월 17일
+  개인정보처리방침 시행 일자 : 2025년 10월 20일
+
+ - 2018년 11월 28일 개인정보처리방침
+
+ - 2019년 01월 07일 개인정보처리방침
+
+ - 2019년 11월 03일 개인정보처리방침
+
+ - 2021년 01월 22일 개인정보처리방침
+
+ - 2021년 09월 17일 개인정보처리방침
+
+ - 2022년 05월 04일 개인정보처리방침
+
+ - 2022년 07월 31일 개인정보처리방침
+
+ - 2024년 09월 01일 개인정보처리방침
+
+ - 2025년 07월 25일 개인정보처리방침
+
+ - 2025년 10월 20일 개인정보처리방침
+
+Data Center
+
+Colocation
+
+Dedicated Line
+
+회사소개
+
+윤리경영
+
+인재채용
+
+이용약관
+
+개인정보처리방침
+
+영상 정보처리기기 운영·관리방침
+
+Copyright © 2025 DREAMMARK1 All rights reserved.
+
+(self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null])
+
+self.__next_f.push([1,"1:HL[\"/_next/static/media/003531f0d31c4c22-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n2:HL[\"/_next/static/media/08b19cc091152afc-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n3:HL[\"/_next/static/media/1829ccd965a7da12-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n4:HL[\"/_next/static/media/271f77516f49b23e-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n5:HL[\"/_next/static/media/3ef59af3ffe500f1-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n6:HL[\"/_next/static/media/505bbbdab3040889-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n7:HL[\"/_next/static/media/9155499063a8617f-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n8:HL[\"/_next/static/media/921c3ebbc5f1714a-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n9:HL[\"/_next/static/media/9b73ce17405d67f2-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\na:HL[\"/_next/static/media/d565eb9133b5dba7-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\nb:HL[\"/_next/static/media/dd3e76c51ce1a360-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\nc:HL[\"/_next/static/media/e3a1060a44296928-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\nd:HL[\"/_next/static/css/5e377b76a6aea1f2.css\",\"style\"]\ne:HL[\"/_next/static/css/65aa3619a1925c9d.css\",\"style\"]\nf:HL[\"/_next/static/css/730a6fae31ef01bf.css\",\"style\"]\n"])
+
+self.__next_f.push([1,"10:I[12846,[],\"\"]\n12:I[25103,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"9391\",\"static/chunks/app/%5Blocale%5D/privacy/20251020/page-c03771e7da9cb6c7.js\"],\"default\"]\n13:I[9132,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"9391\",\"static/chunks/app/%5Blocale%5D/privacy/20251020/page-c03771e7da9cb6c7.js\"],\"default\"]\n15:I[72972,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"9391\",\"static/chunks/app/%5Blocale%5D/privacy/20251020/page-c03771e7da9cb6c7.js\"],\"\"]\n16:I[4707,[],\"\"]\n18:I[36423,[],\"\"]\n1b:I[10376,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"7601\",\"static/chunks/app/error-3656bdcd986b4a5f.js\"],\"default\"]\n1c:I[75292,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"9160\",\"static/chunks/app/not-found-15457dc8b6f84b8c.js\"],\"default\"]\n1e:I[61060,[],\"\"]\n14:T9ea,"])
+
+self.__next_f.push([1,"① 회사는 홈페이지 운영에 있어 필요 시 정보를 찾아내고 저장하는 '쿠키(cookie)'를 운용합니다. 고객님은 쿠키에 대한 선택권을 가지고 있습니다. 단, 고객님이 쿠키설치를 거부하였을 경우 서비스 이용에 불편이 있거나, 서비스 제공에 어려움이 있을 수 있습니다.\n1.웹 브라우저 쿠키 허용/차단 방법\n가. 구글 크롬(Google Chrome)\n웹 브라우저 오른쪽 상단 “⋮” 선택 \u003e 새 시크릿 창 (단축키 : Ctrl+Shift+N)\n나. 마이크로소프트 엣지(Microsoft Edge)\n웹 브라우저 오른쪽 상단 “…” 선택 \u003e 새 InPrivate 창 (단축키 : Ctrl+Shift+N)\n\n2.모바일 단말기 쿠키 허용/차단 방법\n가. 구글 크롬(Google Chrome)\n모바일 브라우저 우측 상단 “⋮” 선택 \u003e 새 시크릿 탭\n나. 애플 사파리(Apple Safari)\n모바일 기기 설정 \u003e 사파리(Safari) \u003e 모든 쿠키 차단\n다. 삼성 인터넷(Samsung Internet)\n모바일 브라우저 아래쪽 “탭” 아이콘 선택 \u003e 비밀 모드 켜기 \u003e 시작\n\n3.웹 브라우저 맞춤형 광고 허용/차단 방법\n가. 구글 크롬(Google Chrome)\n1) 저장된 쿠키 삭제\n: 웹 브라우저 설정 \u003e 개인 정보 보호 및 보안 \u003e 인터넷 사용 기록 삭제\n2) 제3자 쿠키 차단\n: 웹 브라우저 설정 \u003e 개인 정보 보호 및 보안 \u003e 서드 파티 쿠키 \u003e 서드 파티 쿠키 차단\n3) 모든 쿠키 저장 차단\n: 웹 브라우저 오른쪽 상단 “⋮” 선택 \u003e 새 시크릿 창 (단축키 : Ctrl+Shift+N)\n나. 마이크로소프트 엣지(Microsoft Edge)\n1) 저장된 쿠키 삭제\n: 웹 브라우저 설정 \u003e 쿠키 및 사이트 권한 \u003e 쿠키 및 사이트 데이터 관리 및 삭제\n2) 제3자 쿠키 차단\n(1) 웹 브라우저 설정 \u003e 개인정보, 검색 및 서비스 \u003e 추적 방지 \u003e 「추적방지」 여부 및 수준 선택(균형 조정 또는 엄격)\n(2) 웹 브라우저 설정 \u003e 쿠키 및 사이트 권한 \u003e 「쿠키 및 사이트 데이터 관리 및 삭제」 \u003e ‘타사 쿠키 차단’ 선택\n3) 모든 쿠키 저장 차단\n: 웹 브라우저 오른쪽 상단 “…” 선택 \u003e 새 InPrivate 창 (단축키 : Ctrl+Shift+N)\n\n\n4.모바일 단말기 맞춤형 광고 허용/차단 방법\n가. 안드로이드(Android)\n모바일 기기 설정 \u003e 보안 및 개인정보 보호 \u003e 기타 개인정보 설정 \u003e 광고 \u003e 광고ID 재설정/ 광고ID 삭제\n나. 아이폰(iOS)\n모바일 기기 설정 \u003e 개인정보 보호 및 보안 \u003e 추적 \u003e 앱 추적 허용 해제\n"])
+
+self.__next_f.push([1,"17:[\"locale\",\"ko\",\"d\"]\n1f:[]\n"])
+
+self.__next_f.push([1,"0:[\"$\",\"$L10\",null,{\"buildId\":\"1muvO6rNHPS9-k-QSomJH\",\"assetPrefix\":\"\",\"urlParts\":[\"\",\"ko\",\"privacy\",\"20251020\"],\"initialTree\":[\"\",{\"children\":[[\"locale\",\"ko\",\"d\"],{\"children\":[\"privacy\",{\"children\":[\"20251020\",{\"children\":[\"__PAGE__\",{}]}]}]}]},\"$undefined\",\"$undefined\",true],\"initialSeedData\":[\"\",{\"children\":[[\"locale\",\"ko\",\"d\"],{\"children\":[\"privacy\",{\"children\":[\"20251020\",{\"children\":[\"__PAGE__\",{},[[\"$L11\",[[\"$\",\"$L12\",null,{\"title\":\"제1조 (총칙)  \"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal\",\"children\":\"드림마크원(주)(이하 \\\"회사\\\")은 고객의 개인정보를 소중하게 생각하고 고객의 개인정보를 효과적으로 관리하고 안전하게 보호하기 위하여 최선의 노력을 다하고 있습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"회사는 『정보통신망 이용촉진 및 정보보호 등에 관한 법률』과 『개인정보보호법』 등 관련 각종 법규를 준수하고 있습니다.\\n또한, 개인정보처리방침을 제정하여 이를 준수하고 있으며, 본 처리방침을 홈페이지에 공개하여 고객이 언제나 쉽게 열람할 수 있도록 하고 있습니다.\\n\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제2조 (개인정보의 처리목적, 수집 항목, 보유 및 이용기간)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"1. 회사는 수집한 개인정보를 다음의 목적을 위해 활용합니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"$L13\",null,{\"colWidths\":[\"15%\",\"5%\"],\"scroll\":true,\"scrollScreen\":\"md\",\"scrollImg\":true,\"headers\":[[{\"content\":\"구분\",\"isHeader\":true},{\"content\":\"수집항목\",\"isHeader\":true,\"colspan\":2},{\"content\":\"수집목적\",\"isHeader\":true},{\"content\":\"보유기간\",\"isHeader\":true}]],\"rows\":[[{\"content\":\"고객정보\",\"align\":\"center\"},{\"content\":\"필수\",\"align\":\"center\"},{\"content\":\"1. 가입자 정보 :\\n상호, 대표자명, 주소, 담당자 정보 (이름, 전화번호) \\n\\n2. 납부자 정보 : \\n상호, 사업자번호, 주소, 담당자 정보 (이름, 전화번호, 이메일)\",\"align\":\"left\"},{\"content\":\"서비스 가입 및 제공, 요금정산\",\"align\":\"center\"},{\"content\":\"서비스 이용종료일까지\\n(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)\",\"align\":\"center\"}],[{\"content\":\"WebDCIM 회원가입\",\"align\":\"center\",\"rowspan\":2},{\"content\":\"필수\",\"align\":\"center\"},{\"content\":\"아이디, 비밀번호, 성명, 회사명, 회사코드, 휴대전화번호, 이메일\",\"align\":\"left\"},{\"content\":\"서비스 가입 및 제공\",\"align\":\"center\",\"rowspan\":2},{\"content\":\"미사용기간 1년 경과 시 파기\\n(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)\",\"align\":\"center\",\"rowspan\":2}],[{\"content\":\"선택\",\"align\":\"center\"},{\"content\":\"업무, 부서, 직함, 전화번호\",\"align\":\"left\",\"border\":true}],[{\"content\":\"홈페이지\",\"align\":\"center\",\"rowspan\":2},{\"content\":\"필수\",\"align\":\"center\"},{\"content\":\"성명, 이메일 주소, 전화번호\",\"align\":\"left\"},{\"content\":\"문의 접수 및 결과 회신\",\"align\":\"center\"},{\"content\":\"문의하기 등록일로부터 1년\\n(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)\",\"align\":\"center\"}],[{\"content\":\"필수\",\"align\":\"center\"},{\"content\":\"쿠키\",\"align\":\"left\"},{\"content\":\"홈페이지 보안\",\"align\":\"center\"},{\"content\":\"검증 후 즉시 파기\",\"align\":\"center\"}],[{\"content\":\"방문자정보\",\"align\":\"center\",\"rowspan\":2},{\"content\":\"필수\",\"align\":\"center\"},{\"content\":\"성명, 회사명, 연락처(전화, 휴대폰번호)\",\"align\":\"left\"},{\"content\":\"출입통제\",\"align\":\"center\",\"rowspan\":2},{\"content\":\"방문 이후 1년\\n(단, 법령에 특별한 규정이 있을 경우 관련 법령에 따라 보관)\",\"align\":\"center\"}],[{\"content\":\"필수\",\"align\":\"center\"},{\"content\":\"생체정보(정맥인식)\",\"align\":\"left\"},{\"content\":\"IDC 퇴실 시 즉시 파기\",\"align\":\"center\"}]]}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"법령에 따라 동의 없이 수집할 수 있는 자동생성 정보(로그기록, 과금정보, 결제기록 등 서비스 계약 이행과정에서 자동적으로 생성되는 정보), 요금 정산에 필요한 정보(요금내역, 미납액 등) 등을 필수동의 사항에 기재된 목적범위 내에서 수집하여 이용할 수 있습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"수집한 개인정보를 개인을 알아볼 수 없는 통계자료 등으로 가공하여 이용 또는 제공할 수 있습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"회사는 고객의 인권침해의 우려가 있는 민감한 개인정보(인종, 사상, 정치적 성향, 범죄기록, 건강상태 및 성생활 등)는 수집하지 않습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"2. 개인정보의 보유 및 이용기간\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"상법, 전자상거래 등에서의 소비자보호에 관한 법률 등 관계법령의 규정에 의하여 보존할 필요가 있는 경우 회사는 관계법령에서 정한 일정한 기간 동안 고객정보를 보관합니다. 이 경우 회사는 보관하는 정보를 그 보관의 목적으로만 이용하며 보존기간은 아래와 같습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"- 계약 또는 청약철회 등에 관한 기록\\n보존 이유 : 전자상거래 등에서의 소비자보호에 관한 법률\\n보존 기간 : 5년\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"- 대금결제 및 재화 등의 공급에 관한 기록\\n보존 이유 : 전자상거래 등에서의 소비자보호에 관한 법률\\n보존 기간 : 5년\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"- 소비자의 불만 또는 분쟁처리에 관한 기록\\n보존 이유 : 전자상거래 등에서의 소비자보호에 관한 법률\\n보존 기간 : 3년\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"- 웹사이트 방문기록\\n보존 이유 : 통신비밀보호법\\n보존 기간 : 3개월\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"- 상법에 따른 전표 또는 이와 유사한 서류\\n보존 이유 : 상법\\n보존 기간 : 5년\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제3조 (개인정보의 제3자 제공)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"회사는 고객의 개인정보를 개인정보의 처리 목적에서 명시한 범위 내에서만 처리하며, 고객의 동의, 법률의 특별한 규정 등 『개인정보 보호법』 제 17조 및 제 18조에 해당하는 경우에만 개인정보를 제 3자에게 제공하고 그 이외에는 고객의 개인정보를 제 3자에게 제공하지 않습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"다만, 관련 법령에서 정해진 규정 있는 경우와 아래의 경우에는 예외로 합니다.\\n①회원이 사전에 공개를 동의한 경우\\n②서비스 제공에 따른 요금정산을 위하여 필요한 경우\\n③홈페이지 및 회원가입 신청서에 게시한 회사 서비스 이용 약관이나 기타 회원 서비스 등 이용약관 또는 정책을 위반한 경우\\n④회사 서비스를 이용하여 타인에게 정신적, 물질적 피해를 줌으로써 그에 대한 법적인 조치를 취하기 위하여 개인정보를 공개해야 한다고 판단되는 충분한 근거가 있는 경우\\n⑤기타 법에 의해 요구된다고 선의로 판단되는 경우(EX 관련법에 의거 적법한 절차에 의한 정부/수사기관의 요청이 있는 경우 등)\\n⑥통계작성, 학술연구나 시장조사를 위해 특정 개인을 식별할 수 없는 형태로 제공하는 경우\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제4조 (개인정보처리의 위탁)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"① 당사는 서비스 향상 및 원활한 개인정보 업무처리를 위하여 다음과 같이 전문업체에 개인정보 처리업무를 위탁하고 있습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"$L13\",null,{\"scroll\":true,\"scrollScreen\":\"lg\",\"colWidths\":[\"15%\",\"25%\"],\"headers\":[[{\"content\":\"서비스\",\"isHeader\":true,\"align\":\"center\"},{\"content\":\"수탁자\",\"isHeader\":true,\"align\":\"center\"},{\"content\":\"위탁업무\",\"isHeader\":true,\"align\":\"center\"}]],\"rows\":[[{\"content\":\"IDC 운영\",\"rowspan\":4},{\"content\":\"드림라인(주)\"},{\"content\":\"통신설비, 부대시설 관련 환경설비 등의 장애처리 및 유지보수\",\"align\":\"left\"}],[{\"content\":\"드림디엔앰(주)\"},{\"content\":\"IDC 운영관리 및 출입통제\",\"align\":\"left\"}],[{\"content\":\"(주)이젠우리기술\"},{\"content\":\"DCIM 시스템 개발 및 유지보수\",\"align\":\"left\"}],[{\"content\":\"(주)이스트컨트롤\"},{\"content\":\"출입통제 시스템 개발 및 유지보수\",\"align\":\"left\"}]]}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"상기 제공내용을 제외하고, 회사는 고객의 동의없이 고객의 정보를 외부 업체에 위탁하지 않습니다. 향후 그러한 필요가 생길 경우, 위탁 대상자와 위탁 업무 내용에 대해 고객에게 통지하고 필요한 경우 사전 동의를 받도록 하겠습니다.\\n②당사는 위탁계약 체결시 관련 법령에 따라 위탁업무 수행목적 외 개인정보 이용금지, 개인정보에 대한 비밀 유지, 재위탁 제한, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고, 수탁자가 개인정보를 안전하게 이용하는지를 감독하고 있습니다.\\n③위탁업무의 내용이나 수탁자가 변경될 경우에는 지체없이 본 개인정보처리방침을 통하여 공지합니다.\\n④회원이 당사가 제공하는 서비스를 이용함에 있어 회원의 문의내용이나 불만 내용에 대하여 당사와 연관이 되어 있는 협력업체와의 관계라고 판단될 경우에는 신속한 서비스를 위해 해당 협력업체에게 회원의 개인정보 및 접수 내용을 제공할 수 있습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제5조 (정보주체 및 법정대리인의 권리∙의무 및 행사방법)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"①고객은 자신의 개인정보 처리에 관하여 아래와 같은 권리를 가질 수 있습니다.\\n\\t가.개인정보 열람(조회)을 요구할 권리\\n\\t나.개인정보 정정을 요구할 권리\\n\\t다.개인정보 처리정지를 요구할 권리\\n\\t라.개인정보 삭제요구 및 동의철회/탈퇴를 요구할 권리\\n②고객은 언제든지 본인의 개인정보를 열람하거나 정정, 동의를 철회하실 수 있습니다. 개인정보의 열람 및 정정, 동의를 철회하고자 할 경우에는 IDC운영센터(1877-0700)를 통하여 개인정보의 수집 및 활용에 대한 동의 철회, 열람, 정정이 가능하며 회사는 지체 없이 그에 필요한 조치를 취하겠습니다. 다만, 본질적 서비스 제공에 필요한 개인정보에 대한 동의를 철회하는 경우에는 불가피하게 서비스를 제공해 드리지 못할 수 있습니다.\\n③회사는 만 14세 미만 아동의 서비스 신청 및 개인정보의 제공 등에 대하여 법정대리인의 동의를 받습니다. 만 14세 미만의 법정대리인은 전화, 전자우편, FAX 등을 통해 아동의 개인정보 등의 열람, 정정, 동의 철회를 요청할 수 있으며, 이러한 요청이 있을 경우 회사는 지체 없이 필요한 조치를 취하겠습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제6조 (개인정보의 파기)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"회사는 원칙적으로 개인정보 수집 및 이용목적이 달성된 후에는 해당 정보를 지체없이 파기합니다. 파기절차 및 방법은 다음과 같습니다.\\n①파기절차\\n1. 고객님의 개인정보는 수집 및 이용목적이 달성된 후 내부 방침 및 기타 관련 법령에 의한 정보보호 사유(보유 및 이용기간 참조)에 따라 일정 기간 저장된 후 파기됩니다\\n②파기방법\\n1. 종이(서면)에 작성·출력된 개인정보: 분쇄하거나 소각 등의 방법으로 파기\\n2. DB 등 전자적 파일 형태로 저장된 개인정보: 기록을 재생할 수 없는 기술적 방법으로 삭제\\n\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제7조 (개인정보 자동 수집장치의 설치 운영 및 그 거부에 관한 사항)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"$14\"}],[\"$\",\"div\",null,{\"className\":\"h-[32px]\"}],[\"$\",\"$L13\",null,{\"scroll\":true,\"scrollScreen\":\"md\",\"headers\":[[{\"content\":\"이용목적\",\"isHeader\":true,\"align\":\"center\"},{\"content\":\"수집항목\",\"isHeader\":true,\"align\":\"center\"},{\"content\":\"이용/보유기간\",\"isHeader\":true,\"align\":\"center\"}]],\"rows\":[[{\"content\":\"접속 빈도, 반문시가 등 분석 및 타겟 마케팅\"},{\"content\":\"ID, 접속IP, 접속로그, 이용 컨텐츠 등 서비스 이용 정보\",\"rowspan\":2},{\"content\":\"브라우저의 종료 시 또는 로그아웃 시 만료\",\"rowspan\":2}],[{\"content\":\"홈페이지 서비스 개편을 위한 정보활용\",\"border\":true}]]}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제8조 (개인정보의 안전성 확보조치)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"① 기술적 보호대책\\n1. 개인정보 및 비밀번호 등 중요한 정보는 암호화하여 보호하고 있습니다.\\n2. 백신 프로그램을 이용하여 컴퓨터바이러스에 의한 피해를 방지하기 위한 조치를 취하고 있습니다\\n3. 네트워크 상의 개인정보를 안전하게 전송할 수 있도록 암호화 통신을 사용하고 있습니다.\\n4. 해킹 등에 의해 고객의 개인정보가 유출되는 것을 방지하기 위해 외부로부터 접근이 통제된 구역에 시스템을 설치하고, 침입차단시스템 및 침입탐지시스템을 설치 운영하고 있습니다.\\n② 관리적 보호대책\\n1. 개인정보 보호책임자의 지정 등 개인정보 보호 조직의 구성 및 운영에 관한 사항 등을 포함하여 개인정보 내부관리계획을 수립하고, 매년 내부관리계획 시행 여부를 점검하고 있습니다.\\n2. 개인정보에 대한 불법적인 접근을 차단하기 위해 접근 권한의 부여ㆍ변경ㆍ말소 등에 관한 기준을 수립하고 준수여부를 주기적으로 점검하고 있습니다.\\n3. 회사는 개인정보를 처리할 수 있는 자를 최소한으로 제한하고 있으며, 교육을 통하여 법규 및 정책을 준수할 수 있도록 하고 있습니다.\\n4. 개인정보를 처리하는 모든 개인정보취급자 대상으로 개인정보보호 의무와 보안에 대한 정기적인 교육을 실시하고 있습니다.\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제9조 (개인정보 관리책임 부서 및 연락처)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"회사는 고객이 안전하게 서비스를 이용할 수 있도록 개인정보보호에 최선을 다하고 있습니다. 또한, 고객의 개인정보 관련 문의사항, 불만처리 등을 위하여 개인정보 보호책임자와 담당자를 지정하고 있으며 문의사항에 대해 신속하고 성실하게 답변해드리고 있습니다.\\n1. 개인정보 보호업무 및 관련 고충사항 문의\\n\\t가. 담장부서: 정보보호파트\\n\\t나. 전화번호: 02-6007-6144\\n\\t마. 메일주소: pricvacy@dreamline.co.kr\\n\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제10조 (정보주체의 권익침해에 대한 구제 방법)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":\"①기타 개인정보침해에 대한 신고나 상담이 필요하신 경우에는 아래 기관에 문의하시기 바랍니다.\\n1. 개인정보 침해신고센터(한국인터넷진흥원 운영)\\n\\t가 .소관업무: 개인정보 침해사실 신고, 상담 신청\\n\\t나 .홈페이지/전화: https://privacy.kisa.or.kr/ (국번없이)118\\n2. 개인정보 분쟁조정위원회\\n\\t가 .소관업무: 개인정보 분쟁조정신청, 집단분쟁조정 (민사적 해결)\\n\\t나 .홈페이지/전화 www.kopico.go.kr / (국번없이) 1833-6972\\n3. 대검찰청 사이버수사과 : www.spo.go.kr/ (국번없이) 1301\\n4. 경찰청 사이버 수사국 : ecrm.police.go.kr/ (국번없이) 182\\n\"}],[\"$\",\"div\",null,{\"className\":\"h-[64px] xl:h-32\"}],[\"$\",\"$L12\",null,{\"title\":\"제11조 (개인정보처리방침의 변경에 관한 사항)\"}],[\"$\",\"div\",null,{\"data-type\":\"b2\",\"className\":\"text-lg/[160%] md:text-base/[160%] xl:text-[1.0625rem]/[160%] font-normal whitespace-break-spaces\",\"children\":[\"현 개인정보처리방침 내용 추가, 삭제 및 수정이 있을 시에는 홈페이지를 통해 고지할 것입니다.\",[\"$\",\"br\",null,{}],\"  개인개인정보처리방침 공고 일자 : 2025년 10월 17일\",[\"$\",\"br\",null,{}],\"  개인정보처리방침 시행 일자 : 2025년 10월 20일\",[\"$\",\"br\",null,{}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20181128\",\"className\":\"font-normal\",\"children\":\" - 2018년 11월 28일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20190107\",\"className\":\"font-normal\",\"children\":\" - 2019년 01월 07일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20191103\",\"className\":\"font-normal\",\"children\":\" - 2019년 11월 03일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20210122\",\"className\":\"font-normal\",\"children\":\" - 2021년 01월 22일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20210917\",\"className\":\"font-normal\",\"children\":\" - 2021년 09월 17일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20220504\",\"className\":\"font-normal\",\"children\":\" - 2022년 05월 04일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20220728\",\"className\":\"font-normal\",\"children\":\" - 2022년 07월 31일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20240901\",\"className\":\"font-normal\",\"children\":\" - 2024년 09월 01일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20250725\",\"className\":\"font-normal\",\"children\":\" - 2025년 07월 25일 개인정보처리방침\"}],[\"$\",\"br\",null,{}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20251020\",\"className\":\"font-normal\",\"children\":\" - 2025년 10월 20일 개인정보처리방침\"}]]}]],null],null],null]},[null,[\"$\",\"$L16\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"$17\",\"children\",\"privacy\",\"children\",\"20251020\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L18\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null]},[[null,\"$L19\"],null],null]},[[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/5e377b76a6aea1f2.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/65aa3619a1925c9d.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}],[\"$\",\"link\",\"2\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/730a6fae31ef01bf.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],\"$L1a\"],null],[[\"$\",\"div\",null,{\"className\":\"flex items-center justify-center h-screen w-full bg-transparent\",\"children\":[\"$\",\"div\",null,{\"className\":\"custom-loader w-[120px] h-[120px] rounded-full xl:w-80 xl:h-80\"}]}],[],[]]]},[[null,[\"$\",\"$L16\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$1b\",\"errorStyles\":[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/730a6fae31ef01bf.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],\"errorScripts\":[],\"template\":[\"$\",\"$L18\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[\"$\",\"$L1c\",null,{}],\"notFoundStyles\":[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/730a6fae31ef01bf.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]]}]],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$L1d\"],\"globalErrorComponent\":\"$1e\",\"missingSlots\":\"$W1f\"}]\n"])
+
+self.__next_f.push([1,"20:I[7364,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"5459\",\"static/chunks/app/%5Blocale%5D/privacy/layout-bc4f136ab68b8cfe.js\"],\"default\"]\n21:I[84000,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"5459\",\"static/chunks/app/%5Blocale%5D/privacy/layout-bc4f136ab68b8cfe.js\"],\"default\"]\n23:I[14888,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"GoogleAnalytics\"]\n19:[[\"$\",\"$L20\",null,{\"menu\":{\"title\":\"개인정보처리 방침\",\"subTitle\":\"고객의 개인정보를 소중하게 생각하고 고객의 개인정보를 효과적으로 관리하고 안전하게 보호하기 위하여\\n최선의 노력을 다하고 있습니다.\"}}],[\"$\",\"div\",null,{\"className\":\"flex justify-center\",\"children\":[\"$\",\"div\",null,{\"className\":\"w-full max-w-[1760px] my-[160px] px-80 xl:px-20 xl:mt-0 xl:mb-80\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex justify-between  xl:flex-col\",\"children\":[[\"$\",\"$L21\",null,{\"menuItem\":{\"category\":\"\",\"id\":\"privacy\",\"menuTitle\":\"개인정보처리 방침\",\"title\":\"개인정보처리 방침\",\"subTitle\":\"고객의 개인정보를 소중하게 생각하고 고객의 개인정보를 효과적으로 관리하고 안전하게 보호하기 위하여\\n최선의 노력을 다하고 있습니다.\",\"items\":[{\"id\":\"20251020\",\"menuTitle\":\"2025.10.20 ~ 현재 보기\"},{\"id\":\"20250725\",\"menuTitle\":\"2025.7.25 ~ 2025.10.19\"},{\"id\":\"20240901\",\"menuTitle\":\"2024.9.01 ~ 2025.7.24\"},{\"id\":\"20230911\",\"menuTitle\":\"2023.9.11 ~ 2024.8.31\"},{\"id\":\"20230728\",\"menuTitle\":\"2023.7.28 ~ 2023.9.10\"},{\"id\":\"20220504\",\"menuTitle\":\"2022.5.4 ~ 2023.7.27\"},{\"id\":\"20211224\",\"menuTitle\":\"2021.12.24 ~ 2022.5.3\"},{\"id\":\"20210917\",\"menuTitle\":\"2021.9.17 ~ 2021.12.23\"},{\"id\":\"20210122\",\"menuTitle\":\"2021.1.22 ~ 2021.9.16\"},{\"id\":\"20191103\",\"menuTitle\":\"2019.11.3 ~ 2021.1.21\"},{\"id\":\"20190107\",\"menuTitle\":\"2019.01.7 ~ 2019.11.2\"},{\"id\":\"20181128\",\"menuTitle\":\"2018.11.28 ~ 2019.1.06\"}]},\"mobileSelect\":true}],[\"$\",\"main\",nu"])
+
+self.__next_f.push([1,"ll,{\"className\":\"w-[calc(100%-340px)] xl:w-full xl:mt-48\",\"children\":[\"$\",\"$L16\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"$17\",\"children\",\"privacy\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L18\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]}]]}]}]}]]\n1a:[\"$\",\"html\",null,{\"lang\":\"ko\",\"className\":\"__variable_19feae __variable_3ff94a __variable_32e74a\",\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"Organization\\\",\\\"name\\\":\\\"드림마크원\\\",\\\"url\\\":\\\"https://www.dream-mark1.co.kr\\\",\\\"logo\\\":\\\"https://www.dream-mark1.co.kr/images/common/logo.svg\\\",\\\"address\\\":{\\\"@type\\\":\\\"PostalAddress\\\",\\\"streetAddress\\\":\\\"디지털로 31길 61 (7F, 8F)\\\",\\\"addressLocality\\\":\\\"구로구\\\",\\\"addressRegion\\\":\\\"서울시\\\",\\\"addressCountry\\\":\\\"KR\\\"},\\\"contactPoint\\\":{\\\"@type\\\":\\\"ContactPoint\\\",\\\"telephone\\\":\\\"+82-1877-0555\\\",\\\"contactType\\\":\\\"customer service\\\"},\\\"sameAs\\\":[\\\"https://blog.naver.com/dreamline_blog\\\"]}\"}}],null,[\"$\",\"meta\",null,{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1.0, viewport-fit=cover\"}],[\"$\",\"meta\",null,{\"name\":\"theme-color\",\"content\":\"#000000\"}],[\"$\",\"meta\",null,{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"black-translucent\"}],[\"$\",\"meta\",null,{\"name\":\"format-detection\",\"content\":\"telephone=no\"}],[\"$\",\"meta\",null,{\"name\":\"format-detection\",\"content\":\"email=no\"}],[\"$\",\"meta\",null,{\"name\":\"format-detection\",\"content\":\"address=no\"}]]}],[\"$\",\"body\",null,{\"children\":[\"$L22\",[\"$\",\"$L23\",null,{\"gaId\":\"G-7H2E9QF2V4\"}]]}]]}]\n"])
+
+self.__next_f.push([1,"1d:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"드림마크원(주)\"}],[\"$\",\"meta\",\"3\",{\"name\":\"description\",\"content\":\"AI 시대를 연결하는 인프라, 드림마크원\"}],[\"$\",\"meta\",\"4\",{\"name\":\"keywords\",\"content\":\"드림마크원,DREAMMARK1, 인프라, AI, 데이터센터, 네트워크, 전용회선, 해저케이블\"}],[\"$\",\"link\",\"5\",{\"rel\":\"canonical\",\"href\":\"https://dream-mark1.co.kr/ko\"}],[\"$\",\"link\",\"6\",{\"rel\":\"alternate\",\"hrefLang\":\"ko\",\"href\":\"https://dream-mark1.co.kr/ko\"}],[\"$\",\"link\",\"7\",{\"rel\":\"alternate\",\"hrefLang\":\"en\",\"href\":\"https://dream-mark1.co.kr/en\"}],[\"$\",\"link\",\"8\",{\"rel\":\"alternate\",\"hrefLang\":\"x-default\",\"href\":\"https://dream-mark1.co.kr/ko\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:title\",\"content\":\"드림마크원(주)\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:description\",\"content\":\"대한민국 ICT시장의 패러다임을 선도하는 Specialist, 드림마크원.\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:url\",\"content\":\"https://dream-mark1.co.kr\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:image\",\"content\":\"https://dream-mark1.co.kr/images/common/logo.svg\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"14\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:image:alt\",\"content\":\"DREAMMARK1\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"18\",{\"name\":\"twitter:title\",\"content\":\"드림마크원(주)\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:description\",\"content\":\"대한민국 ICT시장의 패러다임을 선도하는 Specialist, 드림마크원.\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:image\",\"content\":\"https://dream-mark1.co.kr/images/common/logo.svg\"}],[\"$\",\"meta\",\"21\",{\"name\":\"twitter:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"22\",{\"name\":\"twitter:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"23\",{\"name\":\"twitter:image:alt\",\"content\":\"DREAMMARK1\"}],[\"$\",\"link\",\"24\",{\"rel\":\"shortcut icon\",\"href\":\"/favicon/favicon.ico\"}],[\"$\",\"link\",\"25\",{\"rel\":\"icon\",\"href\":\"/favicon/favicon.svg\",\"type\":\"image/svg+xml\"}],[\"$\",\"link\",\"26\",{\"rel\":\"icon\",\"href\":\"/favicon/favicon-96x96.png\",\"sizes\":\"96x96\",\"type\":\"image/png\"}],[\"$\",\"link\",\"27\",{\"rel\":\"icon\",\"href\":\"/favicon/favicon.ico\",\"sizes\":\"any\"}],[\"$\",\"link\",\"28\",{\"rel\":\"apple-touch-icon\",\"href\":\"/favicon/apple-touch-icon.png\",\"sizes\":\"180x180\",\"type\":\"image/png\"}],[\"$\",\"meta\",\"29\",{\"name\":\"next-size-adjust\"}]]\n"])
+
+self.__next_f.push([1,"11:null\n"])
+
+self.__next_f.push([1,"24:I[10575,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"default\"]\n25:I[18947,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"default\"]\n26:\"$Sreact.suspense\"\n27:I[32809,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"default\"]\n"])
+
+self.__next_f.push([1,"22:[\"$\",\"$L24\",null,{\"locale\":\"ko\",\"now\":\"$D2026-06-22T05:37:20.848Z\",\"timeZone\":\"Asia/Seoul\",\"messages\":{\"common\":{\"won\":\"원\",\"hour\":\"시간\",\"day\":\"일\",\"minute\":\"분\",\"seconds\":\"초\",\"PCS\":\"개\",\"qnaLabel1\":\"고객명\",\"qnaPlaceholder1\":\"고객님의 성함을 입력해주세요.\",\"qnaLabel2\":\"회사명\",\"qnaPlaceholder2\":\"회사명을 입력해주세요.\",\"qnaLabel3\":\"전화번호\",\"qnaPlaceholder3\":\"전화번호를 입력해주세요.\",\"qnaLabel4\":\"이메일\",\"qnaPlaceholder4\":\"이메일을 입력해주세요. (예:abc@domain.com)\",\"qnaType\":\"문의유형\",\"qnaTypeRadio1\":\"견적문의\",\"qnaTypeRadio2\":\"서비스문의\",\"qnaTypeRadio3\":\"기타문의\",\"qnaTextareaLabel1\":\"문의내용\",\"qnaTextareaPlaceholder\":\"문의내용을 입력해주세요.\",\"qnaCheckboxLabel1\":\"개인정보 수집 및 이용에 대한 안내\",\"qnaToggleBtn1\":\"자세히보기\",\"qnaPersonalInfo\":\"드림마크원(주)(이하 \\\"회사\\\"라 함)은 개인정보보호법 등 관련 법률에 따라 개인정보 수집·이용 시 정보 주체에게 사전 고지하고 이에 대한 동의를 받습니다. \\n1. 수집하는 개인정보 항목 : 신청자, 전화번호, 이메일 \\n2. 개인정보 수집 및 이용목적 : 문의접수 및 결과 회신  \\n3. 개인정보의 보유 및 이용기간 : 문의하기 등록일로부터 1년  \\n※ 동의를 거부할 권리가 있으며, 다만 동의를 거부할 경우 서비스를 이용하실 수 없습니다.\",\"qnaSubmitBtn\":\"문의하기\",\"qnaMailSuccess\":\"문의가 정상적으로 접수되었습니다.\",\"qnaMailFail\":\"메일 전송에 실패했습니다.\",\"qnaMailError\":\"메일 전송 중 오류가 발생했습니다.\",\"contactBtn\":\"문의하기\",\"number\":\"번호\",\"title\":\"제목\",\"date\":\"날짜\",\"loading\":\"로딩 중\",\"errorOccurred\":\"에러가 발생했습니다.\",\"noData\":\"데이터가 없습니다.\",\"noSearch1\":\"검색 결과가 없습니다.\",\"noSearch2\":\"다른 검색어를 입력해 주세요.\",\"enterSearchKeyword\":\"검색어를 입력해주세요.\",\"searchBtn\":\"검색하기\",\"content\":\"내용\"},\"main\":{\"mainTitle1\":\"The Building is\",\"mainTitle2\":\"The\",\"mainTitle3\":\"DATA\",\"section2Title\":\"데이터센터 · AIDC · 네트워크까지, \\nAI Infrastructure\",\"section3Title1\":\"DATA\",\"section3Title2\":\"CENTER\",\"title1_1\":\"Why\",\"title1_2\":\"Dream Mark 1 ?\",\"contentTitle1\":\"수도권 중심 입지\",\"contentDesc1\":\"서울·경기권 데이터 허브\",\"contentTitle2\":\"기업 전용 네트워크\",\"contentDesc2\":\"전용회선을 통한 안정적 네트워크 품질\",\"contentTitle3\":\"직접설계 ·직접운영 – Full Stack DC\",\"contentDesc3\":\"Tier Ⅲ+급 설계 · Green Data Center\",\"contentTitle4\":\"해저케이블 – Global Network\",\"contentDesc4\":\"드림라인 글로벌 Backhaul 연결\",\"contentTitle5\":\"안정적 운영 체계\",\"contentDesc5\":\"전력·냉각·보안·네트워크 전 영역 운영\",\"title2_1\":\"AI Infrastructure\",\"title2_2\":\"in Numbers\"},\"datacenter\":{\"guro\":{\"mainTitle1\":\"GURO\",\"mainTitle2\":\"DATA\",\"mainTitle3\":\"CENTER\",\"label1\":\"데이터를 위한 공간 \\n안정성과 연결성을 갖춘 데이터센터\",\"label2\":\"드림마크원 \\nGURO DC\",\"text2\":\"도심 속 검증된 안정성과 연결성의 데이터센터 \\n\\n구로 데이터센터는 다중 전력 백업, 이중 네트워크 구성, 정교한 항온·항습 제어로 안정성을 갖추었습니다. \\n수도권 중심의 연결성을 기반으로 주요 기업 고객의 서비스를 제공하는 데이터센터입니다.\",\"label3\":\"서울 중심 \\nNeutral Data Center\",\"text3\":\"서울 도심에 위치하여 우수한 접근성을 보유하고 있으며, 강남·상암·판교 등 주요 업무지구와의 연계성이 뛰어납니다.\",\"label4\":\"안정성과 연속성을 강화한 도심형 인프라\",\"text4\":\"저전력부터 고전력까지 유연하게 수용 가능한 전력 설계와 변전소 이중화를 기반으로, \\n도심 환경에서도 안정적인 전력 공급과 무중단 운영을 지원합니다.\",\"button1\":\"데이터센터 투어 영상 보기\",\"label5\":\"저전력부터 고전력까지 \\n확장 가능한 전력 인프라\",\"text5\":\"저전력 워크로드부터 고전력 IT 장비까지 \\n폭넓게 수용할 수 있도록 전력 용량과 배분 구조를 설계하여, \\n다양한 서비스 환경을 안정적으로 지원합니다.\",\"label6\":\"끊김 없이 안정적인 \\n전원 공급 체계\",\"text6\":\"UPS 이중화와 예비 전력 체계는 물론, \\n변전소 이중화를 통해 예기치 못한 정전 상황에서도 \\n전력 공급이 중단되지 않도록 설계되어 있습니다.\",\"label7\":\"화재 리스크를 최소화한 \\n안전한 시설 환경\",\"text7\":\"자동 화재 탐지 설비와 비상 경보 시스템을 구축하여 화재를 \\n조기에 감지하고 대응할 수 있도록 함으로써, \\n설비와 데이터를 안전하게 보호합니다.\",\"label8\":\"24×7×365 실시간 관제로 \\n안심할 수 있는 운영 환경\",\"text8\":\"24시간 운영되는 상황실에서 설비 상태를 \\n실시간으로 모니터링하고, 이상 발생 시 즉시 장애 대응 및\\n 실시간 통보를 수행하여 서비스 연속성을 유지합니다.\",\"label9\":\"고객과 함께합니다.\"},\"incheon\":{\"mainTitle1\":\"INCHEON\",\"mainTitle2\":\"DATA\",\"mainTitle3\":\"CENTER\",\"label1\":\"AI와 GPU 환경을 위한 \\n최적화된 데이터센터\",\"label2\":\"드림마크원 \\nINCHEON DC\",\"text2\":\"AI·GPU 워크로드를 위한 데이터센터 \\n\\n인천 데이터센터는 AI·GPU 환경을 위한 대용량 전력 설계와 안정적인 이중화 전력 구조를 갖추었습니다. \\nAI 및 클라우드 연산 환경에 최적화된 냉각 효율과 확장성을 갖춘 데이터센터입니다. \\n\\n인천DC 오픈 · 2024년\",\"label3\":\"수도권 중심 \\nNeutral Data Center\",\"text3\":\"수도권 주요 업무 지역과의 우수한 접근성을 기반으로, IT·금융·글로벌 비즈니스 환경을 위한 안정적인 연결성과 저지연 네트워크를 제공합니다.\",\"label4\":\"AI·GPU 고전력 워크로드를 위한 대규모 인프라\",\"text4\":\"고밀도 AI·GPU 서버 환경을 전제로 설계된 대용량 전력·냉각 인프라를 기반으로, 랙 단위 고전력 수용부터 대규모 증설까지 안정적으로 지원합니다. \\n연산 성능과 설비 확장을 동시에 고려한 데이터센터 환경입니다.\",\"button1\":\"데이터센터 투어 영상 보기\",\"label5\":\"에너지 효율을 극대화한 고효율 운영 환경\",\"text5\":\"저 PUE 설계를 기반으로 에너지 효율을 극대화하고, 연료전지 및 태양광 등 신재생에너지를 활용하여 친환경 운영을 실현합니다.\",\"label6\":\"고전력·고밀도 연산 환경에 특화된 데이터센터\",\"text6\":\"AI·GPU 등 고전력 워크로드 운영을 전제로 설계된 전력 인프라를 갖추고 있습니다. 고전력 상면과 전자 장비 환경에서도 안정적인 연산 환경을 제공합니다.\",\"label7\":\"최소 5단계의 다중 보안 체계\",\"text7\":\"물리적 접근 통제부터 영상 감시, 출입 관리까지 최소 5단계 보안 시스템을 적용하여 데이터센터 및 고객 자산을 안전하게 보호합니다.\",\"label8\":\"이중화 기반의 안정적인 무중단 인프라\",\"text8\":\"변전소 이중화와 전기·공조·기계 설비 이원화 구성을 통해 365일 안정적인 무중단 운영 환경을 제공합니다. \\n자동 화재 탐지 설비와 비상 경보 시스템으로 화재에도 안전한 환경을 유지합니다.\",\"label9\":\"고객과 함께합니다.\"}},\"service\":{\"colocation\":{\"title1\":\"Co-location\",\"overview1\":\"Rack 단위별 선택(¼·½·Full Rack) 등 비즈니스 규모에 맞게 공간을 선택할 수 있으며 \\n전력도 유연하게 활용 가능합니다. 원스톱으로 제공되는 맞춤형 서비스입니다.\",\"overview2\":\"AI 워크로드에 최적화된 환경으로 고성능 작업을 원활하게 지원합니다.\",\"overview3\":\"다양한 네트워크를 자유롭게 연결할 수 있는 코로케이션 환경을 제공합니다. \\n글로벌 커넥티비티와 맞춤형 확장 지원으로 비즈니스 성장에 유연하게 대응합니다.\",\"conTitle1\":\"유연한 인프라 구성\",\"conDesc1\":\"¼ Rack, ½ Rack, Full Rack은 물론 Containment 까지, 비즈니스 환경에 맞춰 유연하게 선택할 수 있습니다. \\n3.3~30kW 전력 옵션과 맞춤형 구성을 지원하며, 설치부터 운영까지 원스톱으로 제공합니다.\",\"conTag1_1\":\"[Containment 지원]\",\"conTag1_2\":\"[3.3~30kW 전력]\",\"conTag1_3\":\"[Private Cage 구성]\",\"conTag1_4\":\"[맞춤형 구성]\",\"conTitle2\":\"설계부터 운영까지 \\nFull-Stack 인프라\",\"conDesc2\":\"설계부터 운영까지 전 과정을 직접 책임지는 데이터센터로 운영 리스크를 최소화하고 안정적인 서비스 품질을 제공합니다.\",\"conTag2_1\":\"[TierⅢ+급 설계]\",\"conTag2_2\":\"[Green DataCenter]\",\"conTag2_3\":\"[전력·냉각·보안·네트워크 전 영역 운영]\",\"conTitle3\":\"AI · GPU 전용 인프라\",\"conDesc3\":\"30kW 이상의 전력 공급을 지원해​ 고성능 GPU 및 AI 워크로드 환경을 안정적으로 운영할 수 있습니다. ​\\nAI·HPC 인프라에 최적화된 환경을 제공합니다.\",\"conTag3_1\":\"[30kW +]\",\"conTag3_2\":\"[GPU 서버]\",\"conTag3_3\":\"[HPC]\",\"conTitle4\":\"Neutral 코로케이션 환경\",\"conDesc4\":\"특정 통신사에 제약이 없는 중립 DC로서​ 국내 ISP, 글로벌 CSP, MSP 등 다양한 파트너와 유연하게 연동 가능합니다.\",\"conTag4_1\":\"[국내 ISP]\",\"conTag4_2\":\"[글로벌 CSP]\",\"conTag4_3\":\"[MSP]\",\"conTag4_4\":\"[멀티캐리어]\",\"conTitle5\":\"전국망 기반 \\n네트워크 서비스\",\"conDesc5\":\"드림라인의 전국 백본망을 기반으로 데이터센터 간 전용회선(DCI)과 인터넷 회선을 안정적으로 제공합니다. \\n멀티리전, 대용량 트래픽, 이중화 구성 등 유연한 네트워크 확장과 연결성을 보장합니다.\",\"conTag5_1\":\"[전용회선]\",\"conTag5_2\":\"[DCI]\",\"conTag5_3\":\"[Backbone]\"},\"leasedline\":{\"title1\":\"전용회선\",\"overview1\":\"사용자만의 독립된 전용망으로 보안을 강화하고 \\n이중화된 네트워크로 중단 없는 안정성을 제공합니다.\",\"overview2\":\"모든 전송 구간을 광케이블로 구성하여​ \\n대용량 데이터도 빠르고 안정적으로 전달됩니다.\",\"overview3\":\"설치부터 운영까지 전담 인력이 원스톱으로 지원하고 \\n24시간 관제로 장애 상황에도 신속히 대응합니다.\",\"conTitle1\":\"사용자만을 위한 전용회선\",\"conDesc1\":\"전용회선을 통해 외부 접근 없는 보안 네트워크를 구성하고 완전히 분리된 보안 네트워크를 통해 끊김 없이 안정적인 서비스를 제공합니다.\",\"conTag1_1\":\"[전용망 구성]\",\"conTag1_2\":\"[보안 격리]\",\"conTag1_3\":\"[전용회선]\",\"conTitle2\":\"안정성 높은 \\n이중화 회선 구조\",\"conDesc2\":\"이중화 된 물리망과 자동 우회 경로를 통해 \\n장애 발생 시에도 끊김 없는 무중단 네트워크를 제공합니다.\",\"conTag2_1\":\"[이중화 경로]\",\"conTag2_2\":\"[무중단 전송]\",\"conTag2_3\":\"[서비스 연속성]\",\"conTitle3\":\"광케이블 기반의 \\n안정적 전송\",\"conDesc3\":\"광케이블 중심의 전국망으로 구성되어 \\n장거리 구간도 빠르고 안정적으로 데이터가 전달됩니다.\",\"conTag3_1\":\"[광케이블]\",\"conTag3_2\":\"[전송 안정성]\",\"conTag3_3\":\"[전국 커버리지]\"},\"backhaul\":{\"title1\":\"Backhaul\"}},\"dreammark\":{\"introOverview\":{\"text1\":\"AI를 위한 인프라 공간, \u003cbr /\u003e설계부터 운영까지 책임지는 데이터센터\",\"text2\":\"드림마크원은 AI·클라우드 환경에 맞춰\u003cbr /\u003e데이터센터를 직접 설계하고 운영합니다.\u003cbr /\u003e전력, 냉각, 보안, 네트워크를 유기적으로 고려한 구조로\u003cbr /\u003eAI 인프라를 안정적으로 운영할 수 있는 환경을 제공합니다.\",\"label1\":\"VISION\",\"title1\":\"미래를 연결하는 기술\u003cbr/\u003e지속가능한 디지털 혁신을 이끌어 \u003cbr/\u003e기업의 성장을 함께합니다\",\"contTitle1\":\"수도권 중심 입지\",\"contText1\":\"서울 및 경기 주요 지역을 기반으로 한 네트워크 인프라를 통해 빠르고 안정적인 통신 환경을 제공합니다. \\n주요 통신망과 IX를 통해 클라우드·엔터프라이즈 시스템까지 최적의 연결성과 접근성을 지원합니다.\",\"contTitle2\":\"유연한 설계 · 일원화된 운영\",\"contText2\":\"고객의 환경과 목적에 따라 상면부터 전력, 네트워크, 보안까지 최적화된 구성을 제안하고, 설치부터 운영·유지보수까지 원스톱으로 지원합니다. \\n복잡한 인프라 운영을 단순하고 효율적으로 만듭니다.\",\"contTitle3\":\"24시간 멈추지 않는 운영 체계\",\"contText3\":\"365일 24시간 실시간 모니터링으로 장애를 사전 감지하고, 전담 인력이 빠르게 대응하는 체계적인 운영 구조를 갖추고 있습니다. \\n안정적인 비즈니스 운영을 위한 든든한 기술 파트너가 되겠습니다.\",\"label2\":\"Carrier Neutral Center\",\"title2\":\"네트워크 센터\",\"context4\":\"드림마크원 데이터센터는 캐리어 중립(Carrier Neutral) 센터로서, 주요 네트워크 사업자의 인터넷 엑세스 포인트(POP) 및 고객사들 간 연결을 위한 MMR(Meet-Me-Room)이 있어 별도의 망구성 없이도 사용할 수 있습니다.\",\"round1\":\"입주 고객사 별 상황에 맞는\u003cbr/\u003e서비스 제공\",\"round2\":\"복수의 통신사업자(Carrier)\u003cbr/\u003e연결을 통한 안정적인 서비스 제공\",\"round3\":\"회선 연결 시, Cross Connect Zone을\\n통한 서비스 안정성 보장\",\"title3\":\"CP, MSO 등 주요 기관들과 연동되어 있어,\u003cbr/\u003e국내 접속 환경 구축 및 대용량의 안정적인 해외 연동망을 사용하실 수 있습니다.\",\"bandLogo1\":\"CP\",\"bandLogo2\":\"MSP\",\"bandLogo3\":\"CSP\",\"bandLogo4\":\"ISP\"},\"introCeo\":{\"text1\":\"드림마크원은 안정적인 인프라를 기반으로\\n지속 가능한 데이터 환경을 만들어 나가겠습니다.\",\"title1\":\"데이터 환경을 설계하고​ 안정적인 운영을 제공하는 데이터센터, 드림마크원\",\"contTitleText1\":\"AI와 클라우드 환경의 확장과 함께 데이터센터는 데이터 서비스의 연속적인 운영을 위한 핵심 인프라로 그 역할이 확대되고 있습니다. \\n드림마크원은 데이터센터 전문 기업으로서 변화하는 데이터 환경과 고도화되는 인프라 요구에 대응하며, 데이터센터의 가치를 공간 제공이 아닌 ‘운영의 완성도’로 정의하고자 합니다. \\n설계 단계부터 전력·냉각·보안·네트워크 전 영역을 고려한 구조를 기반으로 설치, 운영, 유지보수 전 과정을 일관된 기준으로 관리하고 있습니다. \\n수도권 핵심 입지를 중심으로 한 데이터센터 인프라와 네트워크 중립 환경, 유연한 확장 구조, 그리고 24시간 365일 지속되는 운영 체계를 바탕으로 다양한 데이터 워크로드가 안정적으로 운영될 수 있는 환경을 제공합니다. \\n앞으로도 드림마크원은 AI·GPU 등 고도화된 데이터 인프라 환경에서도 운영 효율과 확장성을 중심으로 지속 가능한 데이터 인프라를 구축해 나가겠습니다.\",\"contTitleText2\":\"드림마크원 대표이사\",\"ceoName\":\"한윤재\"},\"introCi\":{\"label1\":\"Design Concept\",\"title1\":\"드림마크원의 브랜드에센스인 \\\"IDC의 탄탄한 미래\\\"에서 아이데이션을 추출한 워드마크 디자인으로​\\n 탄탄하고 안정적인 IDC 전문기업 다움을 시각화한 글꼴 디자인을 담고 있습니다.\\n\\n 시각적 강조점은 영문 AM / MA의 반전형태로서 \\\"든든하게 세운다\\\"는 의미의 아이캐칭 포인트 요소로 활용하고 있습니다.\\n ​신뢰와 전문성을 상징하는 Blue 계열 컬러를 메인컬러로 사용하여 이지적이고 첨단의 느낌을 강조하고 있습니다.\",\"text1\":\"기본형\",\"title2\":\"CI 다운로드\",\"link1\":\"PNG\",\"link1-2\":\"다운로드\",\"link2\":\"AI 다운로드\",\"label3\":\"브랜드 컬러\",\"title3\":\"신뢰와 전문성을 상징하는 Blue 계열 컬러를 메인컬러로 사용하여\u003cbr/\u003e이지적이고 첨단의 느낌을 강조하였습니다.\",\"en\":\"영문\",\"ko\":\"한글\"},\"introData\":{\"title1\":\"비즈니스 및 제휴에 필요한 자료를\u003cbr/\u003e쉽게 찾고 이용하실 수 있습니다.\",\"boxTitle1\":\"회사소개서 국문\",\"boxTitle2\":\"회사소개서 영문\",\"boxTitle3\":\"사업자등록증\",\"download\":\"다운로드\"},\"location\":{\"locationData\":[{\"category\":\"Data Center\",\"items\":[{\"name\":\"드림마크원 구로DC\",\"address\":\"서울시 구로구 디지털로 31길 61\",\"tel\":\"1877-0555\",\"mapUrl\":\"!1m18!1m12!1m3!1d3165.9337689135527!2d126.88906357738128!3d37.4858892720598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357c9e22c2bd6431%3A0x756d97f956f910d6!2z7ISc7Jq47Yq567OE7IucIOq1rOuhnOq1rCDrlJTsp4DthLjroZwzMeq4uCA2MQ!5e0!3m2!1sko!2skr!4v1765159449935!5m2!1sko!2skr\"},{\"name\":\"드림마크원 인천DC\",\"address\":\"인천광역시 서구 백범로 677번길 14\",\"tel\":\"1877-0626\",\"mapUrl\":\"!1m18!1m12!1m3!1d3166.18103530961!2d126.6773373773812!3d37.48005407206106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357b794cacd6c01f%3A0xb5ff93f996712307!2z7J247LKc6rSR7Jet7IucIOyEnOq1rCDrsLHrspTroZw2NzfrsojquLggMTQ!5e0!3m2!1sko!2skr!4v1767674585941!5m2!1sko!2skr\"}]}]},\"moral\":{\"anchorLabel1\":\"윤리강령\",\"anchorLabel2\":\"윤리강령 행동지침서\",\"anchorLabel3\":\"신문고\",\"title1\":\"우리 드림마크원 소속 전 임직원은 고객만족 및 주주가치의 극대화를 최우선으로 하는 기업의 건전한 성장을 도모하고자 임직원 윤리강령을 제정하고 이를 적극 실천할 것을 다짐합니다.\",\"title2\":\"드림마크원의 윤리강령\",\"bullet1\":\"우리는 고객이 회사의 존립기반임을 인식하고 항상 고객의 입장에서 공정한 자세로 고객의 이익창출을 위하여 진력하여야 하며, 회사 또는 직원 개인의 이익보다는 고객의 이익을 최우선으로 한다.\",\"bullet2\":\"우리는 공공이익에 위반하는 불공정거래 행위를 하지 아니하고, 공정한 영업활동을 통해 건전한 거래 질서를 확립한다.\",\"bullet3\":\"우리는 영업 및 개인활동에 있어 항상 품위를 지키고, 금융관련법규를 준하며 사회의 발전에 저해되거나 회사의 목표 및 이익에 위반하는 행위를 하지 아니한다.\",\"bullet4\":\"우리는 정직과 신뢰를 가장 중요한 가치관으로 삼고, 도덕적 윤리에 입각한 공정한 직무수행을 통하여 주어진 임무와 사명을 완수한다.\",\"bullet5\":\"우리는 건전한 사회인으로서 절제있는 생활을 영위하고 자기계발에 힘쓰며, 회사의 명예를 실추시키는 일체의 행위를 하지 아니한다.\",\"label1\":\"윤리강령 행동지침은?\",\"title3\":\"본지침은 건전한 금융질서 확립과 임직원들의 청렴 유지 등을 위하여 \u003cbr /\u003e윤리강령을 제정하고 이의 실천을 위한 세부사항을 정함을 목적으로 한다.\",\"serviceTitle1\":\"이해관계자\",\"serviceDesc1\":\"업무와 관련하여 임직원의 행위나 결정으로 인해 그 권익에 영향을 받는 개인, 법인 및 기타 단체를 말한다.\u003cbr/\u003e(고객, 기타 계약 및 거래관계에 있는 회사 및 그 직원 포함)\",\"serviceTitle2\":\"공직자등\",\"serviceDesc2\":\"『부정청탁 및 금품등 수수의 금지에 관한 법률』 제2조에 따른 공직자 또는 공적 업무 종사자를 말한다.\",\"serviceTitle3\":\"공무수행사인\",\"serviceDesc3\":\"『부정청탁 및 금품등 수수의 금지에 관한 법률』 제11조 제1항 각 호의 어느 하나에 해당하는 자를 말한다.\",\"serviceTitle4\":\"선물\",\"serviceDesc4\":\"대가없이(대가가 시장가격 또는 거래관행과 비교하여 현저하게 낮은 경우를 포함한다)제공되는 물품, 유가증권, 숙박권, 회원권, 입장권, 그 밖에 이에 준하는 것을 말한다.\",\"serviceTitle5\":\"향응\",\"serviceDesc5\":\"음식물, 골프 등의 접대 또는 교통, 숙박 등의 편의제공, 그 밖에 이에 준하는 것을 말한다.\",\"iconBtnTitle1\":\"윤리강령 행동지침서 다운로드\",\"label2\":\"드림마크원 신문고\",\"title4\":\"신문고는 비공개로 접수/처리되며, 제안자의 신원 및 제안내용은 본인의 의사에 반하여 공개되지 않도록 철저하게 비밀을 유지합니다.\",\"opinionTitle1\":\"이름\",\"opinionPlaceholder1\":\"성함을 입력해주세요.\",\"opinionTitle2\":\"이메일\",\"opinionPlaceholder2\":\"이메일을 입력해주세요. (예:abc@domain.com)\",\"checkboxLabel1\":\"익명\",\"opinionTitle3\":\"제목\",\"opinionPlaceholder3\":\"제목을 입력해주세요.\",\"opinionTitle4\":\"내용\",\"opinionPlaceholder4\":\"내용을 입력해주세요.\",\"opinionTitle5\":\"회신방법\",\"opinionRadioLabel1\":\"Email\",\"opinionRadioLabel2\":\"필요없음\",\"opinionCheckboxLabel2\":\"개인정보 수집 및 이용에 대한 안내\",\"opinionButton1\":\"자세히보기\",\"opinionSubmit\":\"제출하기\",\"personalInfo\":\"드림마크원(주)(이하 \\\"회사\\\"라 함)은 개인정보보호법 등 관련 법률에 따라 개인정보 수집·이용 시 정보 주체에게 사전 고지하고 이에 대한 동의를 받습니다.\u003cbr/\u003e1. 수집하는 개인정보 항목 : 신청자, 전화번호, 이메일\u003cbr/\u003e2. 개인정보 수집 및 이용목적 : 문의접수 및 결과 회신\u003cbr/\u003e3. 개인정보의 보유 및 이용기간 : 문의하기 등록일로부터 1년\u003cbr/\u003e※ 동의를 거부할 권리가 있으며, 다만 동의를 거부할 경우 서비스를 이용하실 수 없습니다.\",\"opinionSubmitSuccess\":\"신문고가 정상적으로 접수되었습니다. 감사합니다.\",\"opinionSubmitError\":\"오류가 발생했습니다.\\n잠시후에 다시 시도하여 주세요.\"},\"recruit\":{\"anchor1\":\"복지혜택\",\"anchor2\":\"접수방법\",\"anchor3\":\"접수방법\",\"topTitle1\":\"드림마크원과 함께 \\n새로운 경험을 시작하세요.\",\"topTitle2\":\"드림마크원의 자부심을 한껏 드높일 참신한 인재를 초빙합니다.\",\"title1\":\"드림마크원 복지혜택\",\"text1\":\"건강 및 의료지원\",\"text2\":\"경조사 및 가족 지원\",\"text3\":\"사내문화 및 여가 지원\",\"text4\":\"신입사원 입사 기념\",\"text5\":\"기타복지\",\"boxText1\":\"종합 건강검진 패키지 제공\",\"boxText2\":\"실손보험지원\",\"boxSubText2\":\"(직계가족까지)\",\"boxText3\":\"생일축하 선물지급\",\"boxText4\":\"각종 경조금/명절선물 제공\",\"boxText5\":\"상조용품/화환 지원\",\"boxText6\":\"포상휴가 및 경조휴가 제공\",\"boxText7\":\"결혼기념일 선물제공\",\"boxText8\":\"고3 수험생 자녀 격려금 제공\",\"boxText9\":\"선택적 복리후생비\",\"boxSubText9\":\"(연 100만원)\",\"boxText10\":\"사내 도서관 및 휴게실 운영\",\"boxText11\":\"사내동호회 활동금 지원\",\"boxText12\":\"간식/생수/음료/커피머신 제공\",\"boxText13\":\"리조트 기업 제휴\",\"boxText14\":\"신입사원 웰컴키트 지급\",\"boxText15\":\"노트북/겨울 근무복 지급\",\"boxText16\":\"신입사원 교육(OJT)\",\"boxText17\":\"통신비 지원\",\"boxText18\":\"식대 지원\",\"boxText19\":\"교통비 지원\",\"boxText20\":\"교육비 지원\",\"title2\":\"드림마크원 인재 채용 절차\",\"liTite1\":\"졉수방법\",\"liCont1\":\"e-mail 접수\",\"liTite2\":\"접수 이메일 주소\",\"liCont2\":\"recruit_mk1@dream-mark1.co.kr\",\"liTite3\":\"문의처\",\"liCont3\":\"드림마크원 관리팀 인사담당 : 02-6007-6025\",\"liCont3-2\":\"문의사항이 있을 경우 e-mail 및 전화로 문의해주시기 바랍니다.\",\"liTite4\":\"제출서류\",\"liCont4\":\"입사지원서 1부\",\"liCont4-2\":\"입사지원서 양식을 다운로드 후 양식대로 작성하여 e-mail을 통해 첨부파일로 발송 (지원서 상 사진첨부 필수)\",\"liCont4-3\":\"첨부파일 이름형식 : [지원분야_본인성명]입사지원서.doc\",\"liCont4-4\":\"예) [영업_홍길동]입사지원서.doc\",\"liCont4-5\":\"기타 증빙 서류는 최종 합격시 제출요망\",\"liTite5\":\"연봉수준\",\"liCont5\":\"당사 지급기준에 준함\",\"liTite6\":\"상시지원\",\"liCont6\":\"인사담당자에게 이메일로 이력서를 보내주시면, 서류 검토 후 정기·수시 채용 시 서류 검토 후 연락 드리겠습니다.\",\"stepTitle1\":\"이메일 접수\",\"stepText1\":\"방문,우편접수 불가\",\"stepTitle2\":\"서류 전형\",\"stepText2\":\"입사지원서\",\"stepTitle3\":\"면접전형\",\"stepText3\":\"실무진/경영진 면접\",\"stepTitle4\":\"채용확정\",\"stepText4\":\"입사\",\"downloadTitle\":\"입사지원서 다운로드\"}},\"contact\":{\"contactUs\":{\"label1\":\"고객명\",\"placeholder1\":\"고객님의 성함을 입력해주세요.\",\"label2\":\"회사명\",\"placeholder2\":\"회사명을 입력해주세요.\",\"label3\":\"전화번호\",\"placeholder3\":\"전화번호를 입력해주세요.\",\"label4\":\"이메일\",\"placeholder4\":\"이메일을 입력해주세요. (예:abc@domain.com)\",\"serviceChoice\":\"서비스선택\",\"placeholder5\":\"선택해주세요\",\"qnaType\":\"문의유형\",\"radioRabel1\":\"견적문의\",\"radioRabel2\":\"서비스문의\",\"radioRabel3\":\"기타문의\",\"textareaLabel1\":\"문의내용\",\"placeholder6\":\"문의내용을 입력해주세요.\",\"checkboxLabel1\":\"개인정보 수집 및 이용에 대한 안내\",\"button1\":\"자세히보기\",\"personalInfo\":\"드림마크원(주)(이하 \u0026quot;회사\u0026quot;라 함)은 개인정보보호법 등 관련 법률에 따라 개인정보 수집·이용 시 정보 주체에게 사전 고지하고 이에 대한 동의를 받습니다.\u003cbr/\u003e1. 수집하는 개인정보 항목 : 신청자, 전화번호, 이메일\u003cbr/\u003e 2. 개인정보 수집 및 이용목적 : 문의접수 및 결과 회신\u003cbr/\u003e3. 개인정보의 보유 및 이용기간 : 문의하기 등록일로부터 1년\u003cbr/\u003e※ 동의를 거부할 권리가 있으며, 다만 동의를 거부할 경우 서비스를 이용하실 수 없습니다.\",\"button2\":\"문의하기\",\"button3\":\"취소\",\"alert1\":\"서비스를 이용하기 위해서는 개인정보 수집 및 이용 동의가 필요합니다.\",\"alert2\":\"고객명을 입력해주세요.\",\"alert3\":\"전화번호를 입력해주세요.\",\"alert4\":\"문의하려는 서비스를 선택하세요.\",\"alert5\":\"문의 유형을 선택하세요.\",\"alert6\":\"내용을 입력해주세요.\"}}},\"children\":[\"$\",\"$L25\",null,{\"children\":[null,[\"$\",\"$26\",null,{\"fallback\":[\"$\",\"div\",null,{\"className\":\"fixed z-[100] w-full h-80 bg-white\"}],\"children\":[\"$\",\"$L27\",\"ko\",{\"locale\":\"ko\"}]}],[\"$\",\"$L16\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"$17\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L18\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}],\"$L28\"]}]}]\n"])
+
+self.__next_f.push([1,"29:I[13887,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"default\"]\n2a:I[65878,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"Image\"]\n2b:I[90277,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"default\"]\n2c:I[9599,[\"8592\",\"static/chunks/common-7d28e284e93da887.js\",\"1359\",\"static/chunks/1359-ac8d6f29733481c0.js\",\"1203\",\"static/chunks/app/%5Blocale%5D/layout-aa1692780c3bab13.js\"],\"default\"]\n"])
+
+self.__next_f.push([1,"28:[[\"$\",\"$L29\",null,{}],[\"$\",\"footer\",null,{\"className\":\"flex justify-center footer bg-black py-40 relative\",\"children\":[[\"$\",\"div\",null,{\"className\":\"w-full max-w-[1760px] px-80 xl:px-20\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex justify-between mb-35 md:mb-24 md:pb-24 md:border-b md:border-gray-600\",\"children\":[[\"$\",\"div\",null,{\"className\":\"h-28 md:hidden\",\"children\":[\"$\",\"$L2a\",null,{\"src\":{\"src\":\"/_next/static/media/logo-dark.fefb6a29.svg\",\"height\":28,\"width\":175,\"blurWidth\":0,\"blurHeight\":0},\"alt\":\"DREAMMARK1\",\"className\":\"w-auto h-full\"}]}],[\"$\",\"div\",null,{\"className\":\"flex items-center gap-36 text-white text-sm md:flex-col md:gap-8 md:items-start\",\"children\":[[\"$\",\"$L15\",null,{\"href\":\"/ko/dataCenter/guro\",\"children\":\"Data Center\"}],[\"$\",\"$L15\",null,{\"href\":\"/ko/service/colocation\",\"children\":\"Colocation\"}],[\"$\",\"$L15\",null,{\"href\":\"/ko/service/leasedline\",\"children\":\"Dedicated Line\"}]]}]]}],[\"$\",\"div\",null,{\"className\":\"flex flex-wrap gap-24 text-sm text-white/65 md:gap-8\",\"children\":[[\"$\",\"$L15\",null,{\"href\":\"/ko/dreammark/intro-overview\",\"children\":\"회사소개\"}],[\"$\",\"$L15\",null,{\"href\":\"/ko//dreammark/moral\",\"children\":\"윤리경영\"}],[\"$\",\"$L15\",null,{\"href\":\"/ko/dreammark/recruit\",\"children\":\"인재채용\"}],[[\"$\",\"$L15\",null,{\"href\":\"/ko/term\",\"children\":\"이용약관\"}],[\"$\",\"$L15\",null,{\"href\":\"/ko/privacy/20251020\",\"className\":\"text-white\",\"children\":\"개인정보처리방침\"}],[\"$\",\"$L15\",null,{\"href\":\"/ko/policy/management\",\"children\":\"영상 정보처리기기 운영·관리방침\"}]]]}],[\"$\",\"div\",null,{\"className\":\"flex justify-between items-center mt-8 md:mt-24\",\"children\":[[\"$\",\"div\",null,{\"className\":\"text-gray-400 text-[11px]\",\"children\":\"Copyright © 2025 DREAMMARK1 All rights reserved.\"}],[\"$\",\"$L15\",null,{\"href\":\"https://blog.naver.com/dreammark_blog\",\"target\":\"_blank\",\"className\":\"w-32 mt-[-30px] md:mt-0\",\"children\":[\"$\",\"$L2a\",null,{\"src\":{\"src\":\"/_next/static/media/icon_blog.78467cea.png\",\"height\":64,\"width\":64,\"blurDataURL\":\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAMAAADz0U65AAAAM1BMVEX8/Px6enr39/f29vb///9MaXH9/f3////7+/stLS3///9BQUFPT0+JiYldXV27u7va2tpUcCb/AAAACnRSTlMu+rW1sQC19vL9YkKmTwAAAAlwSFlzAAALEwAACxMBAJqcGAAAADxJREFUeJwVykkSwCAMAzDTJjgr8P/XMugsKCY5oYBFRBgg2zN9C9hrVTbBds9qQs6oGkdeNntZ8ZE/9AJHEAHqGl4eIAAAAABJRU5ErkJggg==\",\"blurWidth\":8,\"blurHeight\":8},\"alt\":\"blog\"}]}]]}]]}],[\"$\",\"$L2b\",null,{\"color\":\"$undefined\"}],[\"$\",\"$L2c\",null,{}]]}]]\n"])

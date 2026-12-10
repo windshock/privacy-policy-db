@@ -1,0 +1,6800 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>여기어때 N차 재수탁 공급망 — 자동 추적</title>
+  <script src="./vis-network.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      background: #0f172a;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 18px 24px 14px;
+      border-bottom: 1px solid #1e293b;
+      background: linear-gradient(135deg, #0f172a, #1a0a2e);
+    }
+    h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+    h1 span { color: #f472b6; }
+    .subtitle { color: #94a3b8; font-size: 13px; line-height: 1.6; max-width: 900px; }
+    .metrics {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px;
+    }
+    .metric {
+      border: 1px solid #334155; background: rgba(30,41,59,0.7);
+      border-radius: 8px; padding: 8px 12px; min-width: 130px;
+      backdrop-filter: blur(8px);
+    }
+    .metric .label { display: block; color: #94a3b8; font-size: 10px; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 2px; }
+    .metric .value { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .metric .value.danger { color: #f87171; }
+    .metric .value.warn { color: #fbbf24; }
+    .metric .value.ok { color: #34d399; }
+    .info-bar {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      padding: 8px 24px; background: #1e0a2e; border-bottom: 1px solid #2d1a3e;
+      font-size: 12px; color: #c4b5fd;
+    }
+    .info-bar b { color: #f472b6; }
+    .ctrl-bar {
+      display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+      padding: 8px 24px; background: #111827; border-bottom: 1px solid #1e293b;
+      font-size: 12px; color: #cbd5e1;
+    }
+    .ctrl-bar label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
+    .ctrl-bar input[type="checkbox"] { width: 16px; height: 16px; cursor: pointer; accent-color: #f472b6; }
+    .ctrl-bar .count { color: #94a3b8; font-size: 11px; }
+    .ctrl-bar .count b { color: #fbbf24; }
+    #network { flex: 1; min-height: 500px; }
+    .legend {
+      position: fixed; right: 16px; top: 180px; z-index: 10;
+      background: rgba(15,23,42,.94); border: 1px solid #334155;
+      border-radius: 10px; padding: 12px 14px;
+      font-size: 11px; line-height: 2; color: #cbd5e1;
+      backdrop-filter: blur(12px);
+    }
+    .legend b { display: block; color: #fff; font-size: 12px; margin-bottom: 4px; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><span>여기어때</span> N차 재수탁 공급망 — DB 자동 추적</h1>
+    <p class="subtitle">여기어때의 1차 수탁사(캡처)를 시작점으로, DB에 등록된 687개 기업 방침을 BFS로 횡단하여 최대 5차까지 자동 추적한 결과입니다.</p>
+    <div class="metrics">
+      <div class="metric"><span class="label">1차 수탁사</span><span class="value ok">25</span></div><div class="metric"><span class="label">2차</span><span class="value ok">58</span></div><div class="metric"><span class="label">3차</span><span class="value warn">37</span></div><div class="metric"><span class="label">4차</span><span class="value danger">39</span></div><div class="metric"><span class="label">5차</span><span class="value danger">9</span></div>
+      <div class="metric"><span class="label">총 관련 업체</span><span class="value">169</span></div>
+      <div class="metric"><span class="label">최대 깊이</span><span class="value danger">5차</span></div>
+    </div>
+  </header>
+  <div class="info-bar">
+    <span><b>데이터 소스:</b> 1차 = 사용자 캡처(수동) · 2차~5차 = parsed_all_policies_v3.json (687개사 방침 DB) BFS 횡단</span>
+  </div>
+  <div class="ctrl-bar">
+    <label><input type="checkbox" id="toggleImportant" checked> 주요 노드만 표시 <span class="count">(허브·재수탁 다수·1차 수탁사 · <b id="hiddenCount">115</b>개 숨김 해제 가능)</span></label>
+  </div>
+  <div class="legend">
+    <b>범례</b>
+    <span class="dot" style="background:#e91e63"></span>여기어때 (위탁사)<br>
+    <span class="dot" style="background:#3b82f6"></span>기능 영역 클러스터<br>
+    <span class="dot" style="background:#16836e"></span>1차 수탁사 (재수탁 없음)<br>
+    <span class="dot" style="background:#dc2626"></span>1차 수탁사 (재수탁 존재)<br>
+    <span class="dot" style="background:#2563eb"></span>2차 재수탁 (58곳)<br><span class="dot" style="background:#d97706"></span>3차 재수탁 (37곳)<br><span class="dot" style="background:#dc2626"></span>4차 재수탁 (39곳)<br><span class="dot" style="background:#7f1d1d"></span>5차 재수탁 (9곳)<br>
+    <span style="color:#fff; border:1px solid #fff; display:inline-block; width:12px; height:12px; border-radius:2px; margin-right:5px; vertical-align:middle;"></span>흰색 테두리 = Super Hub (하위 5+)<br>
+    <span style="color:#fbbf24; border:1px solid #fbbf24; display:inline-block; width:12px; height:12px; border-radius:2px; margin-right:5px; vertical-align:middle;"></span>금색 테두리 = Bridge Hub (중계 거점)<br>
+    <span style="background:#7c2d12; border:2px solid #fbbf24; display:inline-block; width:14px; height:14px; transform:rotate(45deg); margin-right:7px; vertical-align:middle;"></span>다이아몬드 = Ultimate Hub (Super + Bridge)
+  </div>
+  <div id="network"></div>
+  <script>
+    // 원본 보존 (필터링의 기준)
+    var allNodes = [
+  {
+    "id": "YGO",
+    "label": "여기어때\n(위탁사)",
+    "title": "1차 수탁사 25곳",
+    "color": "#e91e63",
+    "font": {
+      "color": "#fff",
+      "size": 22,
+      "bold": true
+    },
+    "shape": "box",
+    "size": 38,
+    "level": 0,
+    "mass": 10,
+    "borderWidth": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_messaging",
+    "label": "📨 메시징/알림\n(5곳)",
+    "color": {
+      "background": "#3b82f6",
+      "border": "#3b82f6"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 35,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_payment",
+    "label": "💳 결제\n(7곳)",
+    "color": {
+      "background": "#d4a017",
+      "border": "#d4a017"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 41,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_survey",
+    "label": "📊 서베이/조사\n(2곳)",
+    "color": {
+      "background": "#f59e0b",
+      "border": "#f59e0b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 26,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_cs",
+    "label": "🎧 고객상담/CRM\n(3곳)",
+    "color": {
+      "background": "#8b5cf6",
+      "border": "#8b5cf6"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 29,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_dev",
+    "label": "⚙️ 운영/개발\n(3곳)",
+    "color": {
+      "background": "#475569",
+      "border": "#475569"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 29,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_infra",
+    "label": "☁️ 클라우드/인프라\n(2곳)",
+    "color": {
+      "background": "#64748b",
+      "border": "#64748b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 26,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_product",
+    "label": "🏨 상품 운영\n(1곳)",
+    "color": {
+      "background": "#059669",
+      "border": "#059669"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 23,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_marketing",
+    "label": "📣 마케팅/이벤트\n(1곳)",
+    "color": {
+      "background": "#ec4899",
+      "border": "#ec4899"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 23,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "CAT_identity",
+    "label": "🔐 본인확인\n(1곳)",
+    "color": {
+      "background": "#6366f1",
+      "border": "#6366f1"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "ellipse",
+    "size": 23,
+    "level": 1,
+    "mass": 3,
+    "important": true
+  },
+  {
+    "id": "T_블룸에이아이",
+    "label": "블룸에이아이",
+    "title": "[1차] 알림톡/문자 발송\n→ 하위 2곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_CJ올리브네트웍스",
+    "label": "CJ올리브네트웍스",
+    "title": "[1차] 실시간 메시징/행동분석\n→ 하위 9곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 5,
+    "borderWidth": 2.5,
+    "important": true
+  },
+  {
+    "id": "T_카카오페이",
+    "label": "카카오페이",
+    "title": "[1차] 결제 처리 (PG)\n→ 하위 23곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 5,
+    "borderWidth": 2.5,
+    "important": true
+  },
+  {
+    "id": "T_NHN페이코",
+    "label": "NHN페이코",
+    "title": "[1차] 결제 처리 (PAYCO)\n→ 하위 3곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_헥토파이낸셜",
+    "label": "헥토파이낸셜",
+    "title": "[1차] 결제/가상계좌\n→ 하위 3곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_토스페이먼츠",
+    "label": "토스페이먼츠",
+    "title": "[1차] 결제 처리\n→ 하위 16곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 14
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 5,
+    "borderWidth": 2.5,
+    "important": true
+  },
+  {
+    "id": "T_큐앤피플",
+    "label": "큐앤피플",
+    "title": "[1차] 이용자 경험 서베이\n→ 하위 1곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_네이버파이낸셜",
+    "label": "네이버파이낸셜",
+    "title": "[1차] 결제 처리",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_비바리퍼블리카",
+    "label": "비바리퍼블리카",
+    "title": "[1차] 결제 처리 (토스)",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_나이스페이먼츠",
+    "label": "나이스페이먼츠",
+    "title": "[1차] 결제 처리",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_LG유플러스",
+    "label": "LG유플러스",
+    "title": "[1차] SMS/웹팩스\n→ 하위 3곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_신안정보통신",
+    "label": "신안정보통신",
+    "title": "[1차] 웹팩스",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_유베이스",
+    "label": "유베이스",
+    "title": "[1차] CS 상담",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_트랜스코스모스코리아",
+    "label": "트랜스코스모스코리아",
+    "title": "[1차] CS 상담",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_노츠",
+    "label": "노츠",
+    "title": "[1차] 운영/개발 유지보수",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_두루이디에스",
+    "label": "두루이디에스",
+    "title": "[1차] 운영/개발 유지보수",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_컴즈",
+    "label": "컴즈",
+    "title": "[1차] 운영/개발 유지보수",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_SK브로드밴드",
+    "label": "SK브로드밴드",
+    "title": "[1차] 전화/SMS/팩스",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_AWS",
+    "label": "AWS",
+    "title": "[1차] 클라우드 인프라",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_잡라이프",
+    "label": "잡라이프",
+    "title": "[1차] 숙소 상품 운영 대행",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_드림시커",
+    "label": "드림시커",
+    "title": "[1차] SNS/이벤트 운영",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_메가존클라우드",
+    "label": "메가존클라우드",
+    "title": "[1차] 이메일 발송\n→ 하위 1곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#991b1b"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_오픈서베이",
+    "label": "오픈서베이",
+    "title": "[1차] 고객 서베이",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_Salesforce",
+    "label": "Salesforce",
+    "title": "[1차] CRM/상담정보 관리",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_NICE평가정보",
+    "label": "NICE평가정보",
+    "title": "[1차] 본인확인",
+    "color": {
+      "background": "#16836e",
+      "border": "#0f5a4e"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_카카오",
+    "label": "카카오",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_비즈톡",
+    "label": "비즈톡",
+    "title": "[2차] 하위 3곳\n↝ 상위 3곳",
+    "color": {
+      "background": "#2563eb",
+      "border": "#fbbf24"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 3,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_Braze",
+    "label": "Braze",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_CJ텔레닉스",
+    "label": "CJ텔레닉스",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_비즈니스온커뮤니케이션",
+    "label": "비즈니스온커뮤니케이션",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_이니텍",
+    "label": "이니텍",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_써머스플랫폼",
+    "label": "써머스플랫폼",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_KG모빌리언스",
+    "label": "KG모빌리언스",
+    "title": "[2차] 하위 1곳",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_메가선불카드란",
+    "label": "메가선불카드란",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_BrazeInc",
+    "label": "BrazeInc",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_Amplitude",
+    "label": "Amplitude",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_효성아이티엑스",
+    "label": "효성아이티엑스",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_입소스",
+    "label": "입소스",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_하나은행",
+    "label": "하나은행",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_나이스디앤알",
+    "label": "나이스디앤알",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_현대카드",
+    "label": "현대카드",
+    "title": "[2차] 하위 20곳",
+    "color": {
+      "background": "#2563eb",
+      "border": "#fff"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 7,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_하나카드",
+    "label": "하나카드",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_삼성카드",
+    "label": "삼성카드",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_신한카드",
+    "label": "신한카드",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_롯데카드",
+    "label": "롯데카드",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_BC카드",
+    "label": "BC카드",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_우리카드",
+    "label": "우리카드",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_하나캐피탈",
+    "label": "하나캐피탈",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_BNK캐피탈",
+    "label": "BNK캐피탈",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_NH농협캐피탈",
+    "label": "NH농협캐피탈",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_현대캐피탈",
+    "label": "현대캐피탈",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_모딜카",
+    "label": "모딜카",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_케이티스카이라이프",
+    "label": "케이티스카이라이프",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_아이즈비전",
+    "label": "아이즈비전",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_한국케이블텔레콤",
+    "label": "한국케이블텔레콤",
+    "title": "[2차] 하위 4곳",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 20,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_유니컴즈",
+    "label": "유니컴즈",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_미디어로그",
+    "label": "미디어로그",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_SK텔링크",
+    "label": "SK텔링크",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_더즌",
+    "label": "더즌",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_NHN",
+    "label": "NHN",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_NHN클라우드",
+    "label": "NHN클라우드",
+    "title": "[2차] 하위 4곳",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 20,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_엔에이치엔",
+    "label": "엔에이치엔",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_큐오피스",
+    "label": "큐오피스",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_드림베이",
+    "label": "드림베이",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_세종텔레콤",
+    "label": "세종텔레콤",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_토스씨엑스",
+    "label": "토스씨엑스",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_애버커스",
+    "label": "애버커스",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_쿠콘",
+    "label": "쿠콘",
+    "title": "[2차] 하위 5곳\n↝ 상위 2곳",
+    "color": {
+      "background": "#7c2d12",
+      "border": "#fbbf24"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "diamond",
+    "size": 30,
+    "mass": 10,
+    "borderWidth": 4,
+    "important": true
+  },
+  {
+    "id": "T_인비즈넷",
+    "label": "인비즈넷",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_씽크에이티",
+    "label": "씽크에이티",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_미래신용정보",
+    "label": "미래신용정보",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_에스엠신용정보",
+    "label": "에스엠신용정보",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_AmazonWebServicesInc.",
+    "label": "AmazonWebServicesInc.",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_한국모바일인증",
+    "label": "한국모바일인증",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_다날",
+    "label": "다날",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_리드워크",
+    "label": "리드워크",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_코밴",
+    "label": "코밴",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_금융결제원",
+    "label": "금융결제원",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_Qualtrics",
+    "label": "Qualtrics",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_이커머스테크",
+    "label": "이커머스테크",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_LB휴넷",
+    "label": "LB휴넷",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_다우기술",
+    "label": "다우기술",
+    "title": "[2차] DB에서 추적",
+    "color": {
+      "background": "#2563eb",
+      "border": "#2563eb"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_인포뱅크",
+    "label": "인포뱅크",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_NITSoft",
+    "label": "NITSoft",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_메타엠",
+    "label": "메타엠",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_KG이니시스",
+    "label": "KG이니시스",
+    "title": "[3차] 하위 1곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_스포츠엠씨",
+    "label": "스포츠엠씨",
+    "title": "[3차] 하위 1곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_NICE신용정보",
+    "label": "NICE신용정보",
+    "title": "[3차] 하위 1곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_나라신용정보",
+    "label": "나라신용정보",
+    "title": "[3차] 하위 1곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_현대오토에버",
+    "label": "현대오토에버",
+    "title": "[3차] 하위 5곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#fff"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 4,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_LG CNS",
+    "label": "LG CNS",
+    "title": "[3차] 하위 6곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#fff"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 4.2,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_네이버클라우드",
+    "label": "네이버클라우드",
+    "title": "[3차] 하위 3곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 20,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_KT알파",
+    "label": "KT알파",
+    "title": "[3차] 하위 3곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 20,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": true
+  },
+  {
+    "id": "T_나이스정보통신",
+    "label": "나이스정보통신",
+    "title": "[3차] 하위 1곳\n↝ 상위 2곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#fbbf24"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 3,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_KIS정보통신",
+    "label": "KIS정보통신",
+    "title": "[3차] 하위 1곳\n↝ 상위 2곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#fbbf24"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 25,
+    "mass": 3,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_언레스",
+    "label": "언레스",
+    "title": "[3차] 하위 2곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_핌즈",
+    "label": "핌즈",
+    "title": "[3차] 하위 12곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#fff"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 5.4,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_베스핀글로벌",
+    "label": "베스핀글로벌",
+    "title": "[3차] 하위 2곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_티머니모빌리티",
+    "label": "티머니모빌리티",
+    "title": "[3차] 하위 1곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_KCB",
+    "label": "KCB",
+    "title": "[3차] 하위 2곳",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_라온시큐어",
+    "label": "라온시큐어",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_효성ITX",
+    "label": "효성ITX",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_나우테스",
+    "label": "나우테스",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_티시스",
+    "label": "티시스",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_에스원",
+    "label": "에스원",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_엔에이치엔엔터프라이즈",
+    "label": "엔에이치엔엔터프라이즈",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_디딤365",
+    "label": "디딤365",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_액티스데이터센터서울",
+    "label": "액티스데이터센터서울",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_비즈플레이",
+    "label": "비즈플레이",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_웹케시네트웍스",
+    "label": "웹케시네트웍스",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_KIBNET",
+    "label": "KIBNET",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_NHNKCP",
+    "label": "NHNKCP",
+    "title": "[3차] DB에서 추적",
+    "color": {
+      "background": "#d97706",
+      "border": "#d97706"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_케이에스한국고용정보",
+    "label": "케이에스한국고용정보",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_한국전자투표",
+    "label": "한국전자투표",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_SMTNT",
+    "label": "SMTNT",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_포스토피아",
+    "label": "포스토피아",
+    "title": "[4차] 하위 1곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_크레디트라인",
+    "label": "크레디트라인",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_삼양데이타시스템",
+    "label": "삼양데이타시스템",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_솔로몬텍",
+    "label": "솔로몬텍",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_케이피앤컨설팅",
+    "label": "케이피앤컨설팅",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_엠로",
+    "label": "엠로",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_타이호인스트",
+    "label": "타이호인스트",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_미래아이엔텍",
+    "label": "미래아이엔텍",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_로직큐브",
+    "label": "로직큐브",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_챔프정보",
+    "label": "챔프정보",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_코스콤",
+    "label": "코스콤",
+    "title": "[4차] 하위 1곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_한맥소프트웨어",
+    "label": "한맥소프트웨어",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_심플키",
+    "label": "심플키",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_KT",
+    "label": "KT",
+    "title": "[4차] 하위 1곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_케이티아이에스",
+    "label": "케이티아이에스",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_케이티디에스",
+    "label": "케이티디에스",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_케이알시스",
+    "label": "케이알시스",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_로젠택배",
+    "label": "로젠택배",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_CJ대한통운",
+    "label": "CJ대한통운",
+    "title": "[4차] 하위 5곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#fff"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 12
+    },
+    "shape": "box",
+    "size": 30,
+    "mass": 4,
+    "borderWidth": 2,
+    "important": true
+  },
+  {
+    "id": "T_한진택배",
+    "label": "한진택배",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_리터놀",
+    "label": "리터놀",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_롯데글로벌로지스",
+    "label": "롯데글로벌로지스",
+    "title": "[4차] 하위 1곳",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_바이너리브릿지",
+    "label": "바이너리브릿지",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_우정사업본부",
+    "label": "우정사업본부",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_일양로지스",
+    "label": "일양로지스",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_디버",
+    "label": "디버",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_디티씨",
+    "label": "디티씨",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_에이앤피개발",
+    "label": "에이앤피개발",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_CU편의점택배",
+    "label": "CU편의점택배",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_디에스엔텍",
+    "label": "디에스엔텍",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_민소프트",
+    "label": "민소프트",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_트인기술",
+    "label": "트인기술",
+    "title": "[4차] DB에서 추적",
+    "color": {
+      "background": "#dc2626",
+      "border": "#dc2626"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_우체국",
+    "label": "우체국",
+    "title": "[5차] DB에서 추적",
+    "color": {
+      "background": "#7f1d1d",
+      "border": "#7f1d1d"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_제이예스",
+    "label": "제이예스",
+    "title": "[5차] DB에서 추적",
+    "color": {
+      "background": "#7f1d1d",
+      "border": "#7f1d1d"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_성진",
+    "label": "성진",
+    "title": "[5차] DB에서 추적",
+    "color": {
+      "background": "#7f1d1d",
+      "border": "#7f1d1d"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_맨토스파워",
+    "label": "맨토스파워",
+    "title": "[5차] DB에서 추적",
+    "color": {
+      "background": "#7f1d1d",
+      "border": "#7f1d1d"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_택배위탁집배점",
+    "label": "택배위탁집배점",
+    "title": "[5차] DB에서 추적",
+    "color": {
+      "background": "#7f1d1d",
+      "border": "#7f1d1d"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  },
+  {
+    "id": "T_코리아종합물류",
+    "label": "코리아종합물류",
+    "title": "[5차] DB에서 추적",
+    "color": {
+      "background": "#7f1d1d",
+      "border": "#7f1d1d"
+    },
+    "font": {
+      "color": "#fff",
+      "size": 9
+    },
+    "shape": "box",
+    "size": 15,
+    "mass": 1,
+    "borderWidth": 1,
+    "important": false
+  }
+];
+    var allEdges = [
+  {
+    "from": "YGO",
+    "to": "CAT_messaging",
+    "color": {
+      "color": "#3b82f6",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_payment",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_survey",
+    "color": {
+      "color": "#f59e0b",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_cs",
+    "color": {
+      "color": "#8b5cf6",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_dev",
+    "color": {
+      "color": "#475569",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_infra",
+    "color": {
+      "color": "#64748b",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_product",
+    "color": {
+      "color": "#059669",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_marketing",
+    "color": {
+      "color": "#ec4899",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "YGO",
+    "to": "CAT_identity",
+    "color": {
+      "color": "#6366f1",
+      "opacity": 0.5
+    },
+    "width": 2.5,
+    "arrows": "to",
+    "smooth": {
+      "type": "cubicBezier",
+      "forceDirection": "horizontal",
+      "roundness": 0.3
+    }
+  },
+  {
+    "from": "CAT_messaging",
+    "to": "T_블룸에이아이",
+    "label": "알림톡/문자 발송",
+    "arrows": "to",
+    "color": {
+      "color": "#3b82f6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_messaging",
+    "to": "T_CJ올리브네트웍스",
+    "label": "실시간 메시징/행동분석",
+    "arrows": "to",
+    "color": {
+      "color": "#3b82f6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_카카오페이",
+    "label": "결제 처리 (PG)",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_NHN페이코",
+    "label": "결제 처리 (PAYCO)",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_헥토파이낸셜",
+    "label": "결제/가상계좌",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_토스페이먼츠",
+    "label": "결제 처리",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_survey",
+    "to": "T_큐앤피플",
+    "label": "이용자 경험 서베이",
+    "arrows": "to",
+    "color": {
+      "color": "#f59e0b",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_네이버파이낸셜",
+    "label": "결제 처리",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_비바리퍼블리카",
+    "label": "결제 처리 (토스)",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_payment",
+    "to": "T_나이스페이먼츠",
+    "label": "결제 처리",
+    "arrows": "to",
+    "color": {
+      "color": "#d4a017",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_messaging",
+    "to": "T_LG유플러스",
+    "label": "SMS/웹팩스",
+    "arrows": "to",
+    "color": {
+      "color": "#3b82f6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_messaging",
+    "to": "T_신안정보통신",
+    "label": "웹팩스",
+    "arrows": "to",
+    "color": {
+      "color": "#3b82f6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_cs",
+    "to": "T_유베이스",
+    "label": "CS 상담",
+    "arrows": "to",
+    "color": {
+      "color": "#8b5cf6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_cs",
+    "to": "T_트랜스코스모스코리아",
+    "label": "CS 상담",
+    "arrows": "to",
+    "color": {
+      "color": "#8b5cf6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_dev",
+    "to": "T_노츠",
+    "label": "운영/개발 유지보수",
+    "arrows": "to",
+    "color": {
+      "color": "#475569",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_dev",
+    "to": "T_두루이디에스",
+    "label": "운영/개발 유지보수",
+    "arrows": "to",
+    "color": {
+      "color": "#475569",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_dev",
+    "to": "T_컴즈",
+    "label": "운영/개발 유지보수",
+    "arrows": "to",
+    "color": {
+      "color": "#475569",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_messaging",
+    "to": "T_SK브로드밴드",
+    "label": "전화/SMS/팩스",
+    "arrows": "to",
+    "color": {
+      "color": "#3b82f6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_infra",
+    "to": "T_AWS",
+    "label": "클라우드 인프라",
+    "arrows": "to",
+    "color": {
+      "color": "#64748b",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_product",
+    "to": "T_잡라이프",
+    "label": "숙소 상품 운영 대행",
+    "arrows": "to",
+    "color": {
+      "color": "#059669",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_marketing",
+    "to": "T_드림시커",
+    "label": "SNS/이벤트 운영",
+    "arrows": "to",
+    "color": {
+      "color": "#ec4899",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_infra",
+    "to": "T_메가존클라우드",
+    "label": "이메일 발송",
+    "arrows": "to",
+    "color": {
+      "color": "#64748b",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_survey",
+    "to": "T_오픈서베이",
+    "label": "고객 서베이",
+    "arrows": "to",
+    "color": {
+      "color": "#f59e0b",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_cs",
+    "to": "T_Salesforce",
+    "label": "CRM/상담정보 관리",
+    "arrows": "to",
+    "color": {
+      "color": "#8b5cf6",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "CAT_identity",
+    "to": "T_NICE평가정보",
+    "label": "본인확인",
+    "arrows": "to",
+    "color": {
+      "color": "#6366f1",
+      "opacity": 0.7
+    },
+    "font": {
+      "color": "#ccc",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5
+  },
+  {
+    "from": "T_블룸에이아이",
+    "to": "T_카카오",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_블룸에이아이",
+    "to": "T_비즈톡",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_Braze",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_CJ텔레닉스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_비즈니스온커뮤니케이션",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_이니텍",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_써머스플랫폼",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_KG모빌리언스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_메가선불카드란",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_BrazeInc",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_CJ올리브네트웍스",
+    "to": "T_Amplitude",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_효성아이티엑스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_입소스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_하나은행",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_나이스디앤알",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_현대카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_하나카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_삼성카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_신한카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_롯데카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_BC카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_우리카드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_하나캐피탈",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_BNK캐피탈",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_NH농협캐피탈",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_현대캐피탈",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_모딜카",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_케이티스카이라이프",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_아이즈비전",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_한국케이블텔레콤",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_유니컴즈",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_미디어로그",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_SK텔링크",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_카카오페이",
+    "to": "T_더즌",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_NHN페이코",
+    "to": "T_NHN",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_NHN페이코",
+    "to": "T_NHN클라우드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_NHN페이코",
+    "to": "T_엔에이치엔",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_헥토파이낸셜",
+    "to": "T_큐오피스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_헥토파이낸셜",
+    "to": "T_드림베이",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_헥토파이낸셜",
+    "to": "T_세종텔레콤",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_토스씨엑스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_애버커스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_쿠콘",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_인비즈넷",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_씽크에이티",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_미래신용정보",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_에스엠신용정보",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_AmazonWebServicesInc.",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_한국모바일인증",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_다날",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_리드워크",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_코밴",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_금융결제원",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_미디어로그",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_헥토파이낸셜",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_토스페이먼츠",
+    "to": "T_비즈톡",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_큐앤피플",
+    "to": "T_Qualtrics",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_LG유플러스",
+    "to": "T_이커머스테크",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_LG유플러스",
+    "to": "T_LB휴넷",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_LG유플러스",
+    "to": "T_미디어로그",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_메가존클라우드",
+    "to": "T_다우기술",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2563eb",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      6,
+      4
+    ]
+  },
+  {
+    "from": "T_비즈톡",
+    "to": "T_카카오",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_비즈톡",
+    "to": "T_인포뱅크",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_비즈톡",
+    "to": "T_NITSoft",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KG모빌리언스",
+    "to": "T_메타엠",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_KG이니시스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_스포츠엠씨",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_NICE신용정보",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_나라신용정보",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_현대오토에버",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_LG CNS",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_네이버클라우드",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_KT알파",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_나이스정보통신",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_KIS정보통신",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_언레스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_핌즈",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_베스핀글로벌",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_티머니모빌리티",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_KCB",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_라온시큐어",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_쿠콘",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_효성ITX",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_유베이스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대카드",
+    "to": "T_토스페이먼츠",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_한국케이블텔레콤",
+    "to": "T_나이스페이먼츠",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_한국케이블텔레콤",
+    "to": "T_나우테스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_한국케이블텔레콤",
+    "to": "T_티시스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_한국케이블텔레콤",
+    "to": "T_에스원",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_NHN클라우드",
+    "to": "T_엔에이치엔",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_NHN클라우드",
+    "to": "T_엔에이치엔엔터프라이즈",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_NHN클라우드",
+    "to": "T_디딤365",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_NHN클라우드",
+    "to": "T_액티스데이터센터서울",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_쿠콘",
+    "to": "T_비즈플레이",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_쿠콘",
+    "to": "T_웹케시네트웍스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_쿠콘",
+    "to": "T_KIBNET",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_쿠콘",
+    "to": "T_NHNKCP",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_쿠콘",
+    "to": "T_금융결제원",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#d97706",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KG이니시스",
+    "to": "T_케이에스한국고용정보",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_스포츠엠씨",
+    "to": "T_한국전자투표",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_NICE신용정보",
+    "to": "T_SMTNT",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_나라신용정보",
+    "to": "T_포스토피아",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대오토에버",
+    "to": "T_크레디트라인",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대오토에버",
+    "to": "T_삼양데이타시스템",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대오토에버",
+    "to": "T_솔로몬텍",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대오토에버",
+    "to": "T_케이피앤컨설팅",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_현대오토에버",
+    "to": "T_엠로",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_LG CNS",
+    "to": "T_크레디트라인",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_LG CNS",
+    "to": "T_삼양데이타시스템",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_LG CNS",
+    "to": "T_타이호인스트",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_LG CNS",
+    "to": "T_미래아이엔텍",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_LG CNS",
+    "to": "T_로직큐브",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_LG CNS",
+    "to": "T_챔프정보",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_네이버클라우드",
+    "to": "T_코스콤",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_네이버클라우드",
+    "to": "T_한맥소프트웨어",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_네이버클라우드",
+    "to": "T_심플키",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KT알파",
+    "to": "T_KT",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KT알파",
+    "to": "T_케이티아이에스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KT알파",
+    "to": "T_케이티디에스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_나이스정보통신",
+    "to": "T_KIS정보통신",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KIS정보통신",
+    "to": "T_나이스정보통신",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_언레스",
+    "to": "T_카카오",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_언레스",
+    "to": "T_케이알시스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_로젠택배",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_CJ대한통운",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_한진택배",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_리터놀",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_롯데글로벌로지스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_바이너리브릿지",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_우정사업본부",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_일양로지스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_디버",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_디티씨",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_에이앤피개발",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_핌즈",
+    "to": "T_CU편의점택배",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_베스핀글로벌",
+    "to": "T_디에스엔텍",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_베스핀글로벌",
+    "to": "T_민소프트",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_티머니모빌리티",
+    "to": "T_트인기술",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KCB",
+    "to": "T_비즈톡",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KCB",
+    "to": "T_카카오",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#dc2626",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_포스토피아",
+    "to": "T_우체국",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_코스콤",
+    "to": "T_메가존클라우드",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_KT",
+    "to": "T_제이예스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_CJ대한통운",
+    "to": "T_CJ올리브네트웍스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_CJ대한통운",
+    "to": "T_CJ텔레닉스",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_CJ대한통운",
+    "to": "T_성진",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_CJ대한통운",
+    "to": "T_맨토스파워",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_CJ대한통운",
+    "to": "T_택배위탁집배점",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  },
+  {
+    "from": "T_롯데글로벌로지스",
+    "to": "T_코리아종합물류",
+    "label": "",
+    "arrows": "to",
+    "color": {
+      "color": "#7f1d1d",
+      "opacity": 0.75
+    },
+    "font": {
+      "color": "#fca5a5",
+      "size": 9,
+      "strokeWidth": 2,
+      "strokeColor": "#111827"
+    },
+    "width": 1.5,
+    "dashes": [
+      3,
+      3
+    ]
+  }
+];
+    var nodesDS = new vis.DataSet();
+    var edgesDS = new vis.DataSet();
+    var container = document.getElementById('network');
+    var network = new vis.Network(container, { nodes: nodesDS, edges: edgesDS }, {
+      layout: {
+        randomSeed: 42,
+        improvedLayout: true,
+      },
+      nodes: {
+        borderWidth: 1.5,
+        shadow: { enabled: true, color: 'rgba(0,0,0,0.4)', size: 10, x: 3, y: 3 },
+        margin: { top: 8, bottom: 8, left: 10, right: 10 },
+        widthConstraint: { maximum: 160 },
+      },
+      edges: {
+        smooth: { type: 'continuous' },
+        font: { color: '#94a3b8', size: 10, strokeColor: '#0f172a', strokeWidth: 3, align: 'horizontal' },
+        arrows: { to: { enabled: true, scaleFactor: 0.7 } },
+      },
+      physics: {
+        barnesHut: {
+          gravitationalConstant: -4500,
+          centralGravity: 0.6,
+          springLength: 70,
+          springConstant: 0.08,
+          damping: 0.4,
+          avoidOverlap: 0.15,
+        },
+        stabilization: {
+          iterations: 800,
+          fit: true,
+        },
+        maxVelocity: 30,
+        timestep: 0.35,
+        adaptiveTimestep: true,
+      },
+      interaction: {
+        hover: true,
+        tooltipDelay: 100,
+        navigationButtons: true,
+        keyboard: true,
+      },
+    });
+
+    // importantOnly=true 면 주요 노드만, false면 전체.
+    // 엣지는 양단 노드가 모두 보일 때만 표시.
+    function applyFilter(importantOnly) {
+      var visibleIds = new Set();
+      var visNodes = [];
+      for (var i = 0; i < allNodes.length; i++) {
+        var n = allNodes[i];
+        if (!importantOnly || n.important) {
+          visNodes.push(n);
+          visibleIds.add(n.id);
+        }
+      }
+      var visEdges = [];
+      for (var j = 0; j < allEdges.length; j++) {
+        var e = allEdges[j];
+        if (visibleIds.has(e.from) && visibleIds.has(e.to)) {
+          visEdges.push(e);
+        }
+      }
+      // physics 켜고 안정화 → 끝나면 확 멈춤
+      network.setOptions({ physics: true });
+      nodesDS.clear();
+      edgesDS.clear();
+      nodesDS.add(visNodes);
+      edgesDS.add(visEdges);
+      network.stabilize();
+    }
+
+    // 안정화 완료 → physics 끄기 (더 이상 안 돈다)
+    network.on('stabilizationIterationsDone', function() {
+      network.setOptions({ physics: false });
+      network.fit({ animation: { duration: 400, easingFunction: 'easeInOutQuad' } });
+    });
+
+    var toggle = document.getElementById('toggleImportant');
+    toggle.addEventListener('change', function() {
+      applyFilter(toggle.checked);
+    });
+
+    // 초기 로드: 주요 노드만 표시 (체크박스 기본값과 일치)
+    applyFilter(true);
+  </script>
+</body>
+</html>

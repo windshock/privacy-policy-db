@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SK플래닛 중심 수탁 네트워크</title>
+  <script src="./vis-network.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #111827;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 16px 22px 12px;
+      border-bottom: 1px solid #263244;
+      background: #0f172a;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      font-weight: 760;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      margin: 0;
+      color: #a8b3c4;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .metrics {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .metric {
+      border: 1px solid #2d3a4f;
+      background: #151f33;
+      border-radius: 8px;
+      padding: 8px 11px;
+      min-width: 118px;
+    }
+    .metric span {
+      display: block;
+      color: #91a0b5;
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+    .metric strong {
+      font-size: 18px;
+      font-variant-numeric: tabular-nums;
+    }
+    #network {
+      flex: 1;
+      min-height: 640px;
+      background: #111827;
+    }
+    .legend {
+      position: absolute;
+      right: 18px;
+      top: 150px;
+      z-index: 2;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid #2d3a4f;
+      border-radius: 8px;
+      padding: 10px 12px;
+      color: #dbe3ef;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    .legend b {
+      display: block;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SK플래닛 중심 수탁 네트워크</h1>
+    <p class="subtitle">SK플래닛으로 들어오는 위탁 원청과, SK플래닛에서 다시 나가는 주요 재위탁처를 한 화면에 배치했다. 제3자 제공은 제외했고, 긴 꼬리 서비스 파트너는 개별 노드 대신 집계 노드로 묶었다.</p>
+    <div class="metrics">
+      <div class="metric"><span>직접 위탁 원청</span><strong>6</strong></div>
+      <div class="metric"><span>수탁 원청 합계</span><strong>6</strong></div>
+      <div class="metric"><span>주요 재위탁처</span><strong>13</strong></div>
+      <div class="metric"><span>기타 파트너</span><strong>19</strong></div>
+    </div>
+  </header>
+  <div class="legend">
+    <b>범례</b>
+    파랑: 위탁 원청<br>
+    주황: SK플래닛<br>
+    초록: 주요 재위탁처<br>
+    갈색 집계: 기타 서비스 파트너
+  </div>
+  <div id="network"></div>
+  <script>
+    const nodes = new vis.DataSet([
+  {
+    "id": "S_manufacturing",
+    "label": "제조/유통\n2곳",
+    "group": "sector",
+    "color": "#2f855a",
+    "font": {
+      "color": "#ffffff",
+      "size": 17
+    },
+    "shape": "dot",
+    "size": 32,
+    "level": 0
+  },
+  {
+    "id": "S_public",
+    "label": "공공/기타\n3곳",
+    "group": "sector",
+    "color": "#718096",
+    "font": {
+      "color": "#ffffff",
+      "size": 17
+    },
+    "shape": "dot",
+    "size": 34,
+    "level": 0
+  },
+  {
+    "id": "S_finance",
+    "label": "금융\n1곳",
+    "group": "sector",
+    "color": "#b7791f",
+    "font": {
+      "color": "#ffffff",
+      "size": 17
+    },
+    "shape": "dot",
+    "size": 30,
+    "level": 0
+  },
+  {
+    "id": "SKP",
+    "label": "SK플래닛\n수탁/중간 플랫폼",
+    "title": "직접 위탁 6곳 · 주요 재위탁 13곳",
+    "group": "skp",
+    "color": "#cf5a33",
+    "font": {
+      "color": "#ffffff",
+      "size": 25
+    },
+    "shape": "box",
+    "size": 34,
+    "level": 2,
+    "mass": 8
+  },
+  {
+    "id": "O_대한항공",
+    "label": "대한항공",
+    "title": "위탁 원청 · 제조/유통",
+    "group": "origin",
+    "color": "#2568b8",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 1
+  },
+  {
+    "id": "O_SK에너지",
+    "label": "SK에너지",
+    "title": "위탁 원청 · 제조/유통",
+    "group": "origin",
+    "color": "#2568b8",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 1
+  },
+  {
+    "id": "O_고려대부속안산병원",
+    "label": "고려대부속안산병원",
+    "title": "위탁 원청 · 공공/기타",
+    "group": "origin",
+    "color": "#2568b8",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 1
+  },
+  {
+    "id": "O_고려대학교구로병원",
+    "label": "고려대학교구로병원",
+    "title": "위탁 원청 · 공공/기타",
+    "group": "origin",
+    "color": "#2568b8",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 1
+  },
+  {
+    "id": "O_고려대학교의료원",
+    "label": "고려대학교의료원",
+    "title": "위탁 원청 · 공공/기타",
+    "group": "origin",
+    "color": "#2568b8",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 1
+  },
+  {
+    "id": "O_신한은행",
+    "label": "신한은행",
+    "title": "위탁 원청 · 금융",
+    "group": "origin",
+    "color": "#2568b8",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 1
+  },
+  {
+    "id": "D_SK브로드밴드",
+    "label": "SK브로드밴드",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_AWS",
+    "label": "AWS",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_마이크로소프트",
+    "label": "마이크로소프트",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_NHN KCP",
+    "label": "NHN KCP",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_다날",
+    "label": "다날",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_KG모빌리언스",
+    "label": "KG모빌리언스",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_다우기술",
+    "label": "다우기술",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_SK텔레콤",
+    "label": "SK텔레콤",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_티맵모빌리티",
+    "label": "티맵모빌리티",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_코스콤",
+    "label": "코스콤",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_인포뱅크",
+    "label": "인포뱅크",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_네이버클라우드",
+    "label": "네이버클라우드",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_SK가스",
+    "label": "SK가스",
+    "title": "SK플래닛의 주요 수탁/재수탁처",
+    "group": "downstream",
+    "color": "#16836e",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "box",
+    "level": 3
+  },
+  {
+    "id": "D_tail_aggregate",
+    "label": "기타 서비스 파트너\n19곳",
+    "title": "게임엔, 넥서스커뮤니티, 대원씨앤씨, 두타위즈, 아바티, 알체라, 애니툰, 애드팝콘, 와이드브레인, 유스비, 청람커뮤니케이션즈, 키쏠엘앤씨, 테크랩스, 테크트리, 텐큐브, 포오스, 폴리큐브, 하이픈, 휴먼웍스",
+    "group": "aggregate",
+    "color": "#8a6f3d",
+    "font": {
+      "color": "#ffffff",
+      "size": 13
+    },
+    "shape": "database",
+    "level": 3
+  }
+]);
+    const edges = new vis.DataSet([
+  {
+    "from": "S_manufacturing",
+    "to": "O_대한항공",
+    "arrows": "to",
+    "color": {
+      "color": "#2f855a",
+      "opacity": 0.6
+    },
+    "value": 1
+  },
+  {
+    "from": "O_대한항공",
+    "to": "SKP",
+    "label": "위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2568b8",
+      "opacity": 0.82
+    },
+    "value": 2.2
+  },
+  {
+    "from": "S_manufacturing",
+    "to": "O_SK에너지",
+    "arrows": "to",
+    "color": {
+      "color": "#2f855a",
+      "opacity": 0.6
+    },
+    "value": 1
+  },
+  {
+    "from": "O_SK에너지",
+    "to": "SKP",
+    "label": "위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2568b8",
+      "opacity": 0.82
+    },
+    "value": 2.2
+  },
+  {
+    "from": "S_public",
+    "to": "O_고려대부속안산병원",
+    "arrows": "to",
+    "color": {
+      "color": "#718096",
+      "opacity": 0.6
+    },
+    "value": 1
+  },
+  {
+    "from": "O_고려대부속안산병원",
+    "to": "SKP",
+    "label": "위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2568b8",
+      "opacity": 0.82
+    },
+    "value": 2.2
+  },
+  {
+    "from": "S_public",
+    "to": "O_고려대학교구로병원",
+    "arrows": "to",
+    "color": {
+      "color": "#718096",
+      "opacity": 0.6
+    },
+    "value": 1
+  },
+  {
+    "from": "O_고려대학교구로병원",
+    "to": "SKP",
+    "label": "위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2568b8",
+      "opacity": 0.82
+    },
+    "value": 2.2
+  },
+  {
+    "from": "S_public",
+    "to": "O_고려대학교의료원",
+    "arrows": "to",
+    "color": {
+      "color": "#718096",
+      "opacity": 0.6
+    },
+    "value": 1
+  },
+  {
+    "from": "O_고려대학교의료원",
+    "to": "SKP",
+    "label": "위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2568b8",
+      "opacity": 0.82
+    },
+    "value": 2.2
+  },
+  {
+    "from": "S_finance",
+    "to": "O_신한은행",
+    "arrows": "to",
+    "color": {
+      "color": "#b7791f",
+      "opacity": 0.6
+    },
+    "value": 1
+  },
+  {
+    "from": "O_신한은행",
+    "to": "SKP",
+    "label": "위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#2568b8",
+      "opacity": 0.82
+    },
+    "value": 2.2
+  },
+  {
+    "from": "SKP",
+    "to": "D_SK브로드밴드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_AWS",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_마이크로소프트",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_NHN KCP",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_다날",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_KG모빌리언스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_다우기술",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_SK텔레콤",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_티맵모빌리티",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_코스콤",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_인포뱅크",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_네이버클라우드",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_SK가스",
+    "label": "재위탁",
+    "arrows": "to",
+    "color": {
+      "color": "#16836e",
+      "opacity": 0.82
+    },
+    "value": 2
+  },
+  {
+    "from": "SKP",
+    "to": "D_tail_aggregate",
+    "label": "19곳",
+    "arrows": "to",
+    "dashes": true,
+    "color": {
+      "color": "#8a6f3d",
+      "opacity": 0.75
+    },
+    "value": 2.5
+  }
+]);
+    const container = document.getElementById('network');
+    const network = new vis.Network(container, { nodes, edges }, {
+      layout: {
+        hierarchical: {
+          enabled: true,
+          direction: 'LR',
+          sortMethod: 'directed',
+          levelSeparation: 230,
+          nodeSpacing: 130,
+          treeSpacing: 170,
+        },
+      },
+      nodes: {
+        borderWidth: 1.5,
+        shadow: { enabled: true, color: 'rgba(0,0,0,0.25)', size: 8 },
+        margin: 10,
+        widthConstraint: { maximum: 150 },
+      },
+      edges: {
+        smooth: { type: 'cubicBezier', forceDirection: 'horizontal', roundness: 0.35 },
+        font: { color: '#dbe3ef', size: 11, strokeColor: '#111827', strokeWidth: 3 },
+        arrows: { to: { enabled: true, scaleFactor: 0.75 } },
+      },
+      physics: false,
+      interaction: {
+        hover: true,
+        tooltipDelay: 120,
+        navigationButtons: true,
+      },
+    });
+    network.once('afterDrawing', () => network.fit({ animation: false }));
+  </script>
+</body>
+</html>

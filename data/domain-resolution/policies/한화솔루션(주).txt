@@ -1,0 +1,699 @@
+Title: Live Content
+
+Description: Fetched live
+
+Source: https://www.hanwhasolutions.com/ko/privacy.do
+
+---
+
+
+
+
+<!doctype html>
+<html lang="ko" class="no-js no-set">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="index, follow">
+<meta name="Subject" content="한화솔루션">
+<meta name="title" content="한화솔루션">
+<meta name="author" content="https://www.hanwhasolutions.com">
+<meta name="description" content="차별화된 기술과 혁신으로 다양한 분야의 솔루션을 제공합니다.">
+<meta name="keywords" content="차별화된 기술과 혁신으로 다양한 분야의 솔루션을 제공합니다.">
+<meta property="og:title" content="한화솔루션">
+<meta property="og:url" content="https://www.hanwhasolutions.com">
+<meta property="og:type" content="website">
+<meta property="og:description" content="차별화된 기술과 혁신으로 다양한 분야의 솔루션을 제공합니다.">
+<meta property="og:site_name" content="한화솔루션">
+<meta name="naver-site-verification" content="083ec094633b529947db37895664effa0a9fac3f">
+<meta name="google-site-verification" content="vrcuk-C_qEMGKBpx-uCkA3IRJXHB6ZQgsiHUvVS726o">
+<link rel="canonical" href="https://www.hanwhasolutions.com">
+<title>한화솔루션</title>
+<link rel="shortcut icon" type="image/x-icon" href="/static/favicon.ico" />
+<link rel="stylesheet" href="/static/ko/css/common.css">
+<link rel="stylesheet" href="/static/ko/css/gate.css">
+<link rel="stylesheet" href="/static/ko/css/jquery.mCustomScrollbar.css">
+<script type="text/javascript" src="/static/ko/js/vendor.js"></script>
+<script type="text/javascript" src="/static/ko/js/gate/libs.js"></script>
+<script type="text/javascript" src="/static/ko/js/ui.hcc.js"></script>
+<script type="text/javascript" src="/static/ko/js/gate/ui.solution.js"></script>
+
+<script type="text/javascript">
+var productCategory = ['', ''];
+</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WGKCE3HQ8G"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WGKCE3HQ8G');
+</script>
+
+	<link rel="stylesheet" href="/static/ko/css/etc.css">
+</head>
+<body>
+<div class="wrap">
+	<!-- header | visual | LNB // -->
+	<div id="skipNav"><a href="#container" data-rel="anchorani"><span>Skip to Contents</span></a></div>
+	<div class="header inVis">
+    <header>
+      <h1>
+        <a href="/ko/">
+          <svg x="0px" y="0px" viewBox="0 0 160 46" style="enable-background:new 0 0 160 46;" xml:space="preserve">
+            <g>
+              <path class="st0" d="M18.7,23.6c-0.7-6,5.6-10.8,14-10.7c8.4,0.1,15.7,5,16.4,10.9c0.7,6-5.6,10.8-14,10.7
+        		C26.7,34.5,19.4,29.6,18.7,23.6 M50.7,25.4c-0.8-7.4-9.2-13.5-18.9-13.6c-9.7-0.1-16.9,5.9-16.1,13.3c0.8,7.4,9.2,13.5,18.9,13.6
+        		C44.2,38.8,51.4,32.8,50.7,25.4" />
+              <path class="st1" d="M36.1,38.9c-4.8,5-12.4,5.4-17,0.9c-4.7-4.5-4.6-12.1,0.2-17.1c4.8-5,12.4-5.4,17.1-0.9
+        		C40.9,26.3,40.9,33.9,36.1,38.9 M18.5,22.6c-5.5,5.8-5.6,14.7-0.2,19.9c5.4,5.2,14.3,4.7,19.8-1.1c5.5-5.8,5.6-14.7,0.2-19.8
+        		C32.9,16.3,24,16.8,18.5,22.6" />
+              <path class="st2"
+                d="M19,4c9.9-3.7,19.7,0,21.8,8.4c2.2,8.3-4.1,18.1-14,21.8C17,37.8,7.2,34.1,5,25.8C2.8,17.4,9.1,7.7,19,4
+        		 M9.8,7.1C-0.5,15.3-3.1,27,4,33.4c7,6.4,21.1,5,31.3-3.1C45.5,22.2,48.2,10.4,41.1,4C34.1-2.4,20.1-1,9.8,7.1" />
+              <g>
+                <g>
+                  <path class="st3" d="M69.1,18.5H57.6v-1.8h11.5V18.5z M63.4,26.6c-1.5,0-2.7-0.4-3.6-1.1c-0.9-0.7-1.4-1.6-1.4-2.6
+        				c0-1,0.5-1.9,1.4-2.6c0.9-0.7,2.1-1.1,3.6-1.1c1.5,0,2.6,0.4,3.6,1.1c0.9,0.8,1.4,1.6,1.4,2.6c0,1-0.5,1.9-1.4,2.6
+        				C66,26.2,64.8,26.6,63.4,26.6z M64.2,30.9h10v2H63.6c-2.3,0-3.4-1.1-3.4-3.2v-2.1h2.6v1.8C62.8,30.4,63.2,30.9,64.2,30.9z
+        				 M60.4,14.1h5.9V16h-5.9V14.1z M63.4,24.8c0.7,0,1.2-0.2,1.7-0.6c0.5-0.4,0.7-0.8,0.7-1.4c0-0.5-0.2-1-0.7-1.4
+        				c-0.5-0.4-1.1-0.6-1.7-0.6c-0.7,0-1.2,0.2-1.7,0.6c-0.5,0.4-0.7,0.8-0.7,1.4c0,0.6,0.2,1,0.7,1.4C62.1,24.6,62.7,24.8,63.4,24.8z
+        				 M74.1,19.2h2.7v2h-2.7v6.5h-2.6V14.5h2.6V19.2z" />
+                  <path class="st3" d="M83.5,26.5c-0.9-0.2-1.7-0.5-2.3-1c-0.9-0.7-1.3-1.6-1.3-2.6c0-1,0.5-1.9,1.4-2.6c0.9-0.7,2.1-1.1,3.6-1.1
+        				c1.5,0,2.6,0.4,3.6,1.1c0.9,0.8,1.4,1.6,1.4,2.6c0,1-0.5,1.9-1.3,2.6c-0.6,0.5-1.4,0.9-2.3,1v1.9h2.9c2.6,0,3.9-1,3.9-3v-11h2.6
+        				v6.2h2.7v2h-2.7v10.2h-2.6v-3.5c-0.8,0.7-1.9,1-3.4,1H78.5v-2h5V26.5z M90.4,18.5H78.9v-1.8h11.5V18.5z M81.8,14.1h5.9V16h-5.9
+        				V14.1z M84.7,24.8c0.7,0,1.2-0.2,1.7-0.6c0.5-0.4,0.7-0.8,0.7-1.4c0-0.5-0.2-1-0.7-1.4c-0.5-0.4-1.1-0.6-1.7-0.6
+        				c-0.7,0-1.2,0.2-1.7,0.6c-0.5,0.4-0.7,0.8-0.7,1.4c0,0.6,0.2,1,0.7,1.4C83.5,24.6,84,24.8,84.7,24.8z" />
+                </g>
+                <path class="st3" d="M110.4,20.2v2h8.1v1.9H99.7v-1.9h8.1v-2H110.4z M110.4,14.6c0,1.3,0.7,2.4,2.2,3.3c1.3,0.8,2.9,1.3,4.6,1.3
+        			V21c-2.1,0-4.1-0.5-6-1.5c-0.9-0.4-1.5-0.9-2-1.5c-0.5,0.6-1.2,1.1-2.1,1.5c-1.9,1-3.9,1.5-6,1.5v-1.9c1.8,0,3.3-0.5,4.6-1.3
+        			c1.4-0.9,2.2-2,2.2-3.3v-0.1h2.6V14.6z M101.9,29.8v-1.8h11.7v-1h-11.7v-1.8h13.7c0.3,0,0.5,0.2,0.5,0.5v4.1h-11.7v0.2
+        			c0,0.6,0.4,0.9,1.2,0.9h10.6v1.9h-10.9C103.1,32.8,101.9,31.8,101.9,29.8z" />
+                <path class="st3" d="M139.6,27.7h-8.1v5.1h-2.6v-5.1h-8.1v-2h18.8V27.7z M122.8,21.2v-2.9h12v-1.7h-12v-1.9h13.6c0.6,0,1,0.3,1,1
+        			v4.6h-12V21c0,0.7,0.4,1,1.2,1h11.1V24h-11.5C123.9,24,122.8,23.1,122.8,21.2z" />
+                <path class="st3" d="M149,15.9c0,2.6,0.6,4.6,1.8,6c0.9,1.1,1.9,1.8,3,2.2v2c-1.7-0.3-3.2-1.1-4.6-2.5c-0.6-0.6-1.1-1.2-1.5-1.9
+        			c-0.4,0.7-0.9,1.4-1.5,1.9c-1.4,1.4-3,2.3-4.6,2.5v-2c1-0.3,2.1-1.1,3-2.2c1.2-1.4,1.8-3.4,1.8-6v-1.2h2.5V15.9z M149.6,30.8h10v2
+        			H149c-2.3,0-3.4-1.1-3.4-3.2v-2.9h2.6v2.5C148.1,30.3,148.6,30.8,149.6,30.8z M156.8,14.5h2.6v13.2h-2.6v-5.3h-4.6v-2h4.6v-1.8
+        			h-4.6v-2h4.6V14.5z" />
+              </g>
+            </g>
+          </svg>
+        </a>
+      </h1>
+
+		<!-- 메뉴 -->
+		<nav class="grid-box">
+			<ul>
+				<li class="">
+                    <a href="/ko/company/about">회사소개</a>
+
+                    <!-- 2뎁스 -->
+					<div class="inner">
+						<div class="box">
+							<ul>
+								<li class=""><a href="/ko/company/about"><span><i class="txt-hanwha light">한화솔루션</i> 소개</span></a></li>
+								<li class=""><a href="/ko/company/talented_greatchallenger"><span>인재상</span></a></li>
+							</ul>
+						</div>
+					</div>
+					<!-- /2뎁스 -->
+                </li>
+
+				<li class="">
+					<a href="/ko/company/investors/earnings-release/list">투자정보</a>
+
+					<!-- 2뎁스 -->
+					<div class="inner">
+						<div class="box">
+							<ul>
+								<li class=""><a href="/ko/company/investors/earnings-release/list"><span>실적발표</span></a></li>
+								<li class=""><a href="/ko/company/investors/ir-schedule/list"><span>IR일정</span></a></li>
+								<li class=""><a href="/ko/company/investors/financial-information-tab1"><span>재무정보</span></a></li>
+								<li class=""><a href="/ko/company/investors/stock-information-tab1"><span>주식정보</span></a></li>
+								<li class=""><a href="/ko/company/investors/official-data"><span>공시자료</span></a></li>
+								<li class=""><a href="/ko/company/investors/corporate-structure-tab1"><span>기업지배구조</span></a></li>
+							</ul>
+						</div>
+					</div>
+					<!-- /2뎁스 -->
+				</li>
+
+                <li class="">
+                    <a href="/ko/cs/news/list"><span>미디어센터</span></a>
+
+                    <!-- 2뎁스 -->
+					<div class="inner">
+						<div class="box">
+							<ul>
+								<li class=""><a href="/ko/cs/news/list"><span>보도자료</span></a></li>								
+								<li class=""><a href="/ko/cs/notice/list"><span>공지사항</span></a></li>
+								<li class=""><a href="/ko/cs/story/list"><span>솔루션 아카이브</span></a></li>
+								<!-- <li><a href="https://www.hanwhaenergyinnovation.com/index_kr.html" target="_blank"><span>미래 수소도시 투어하기</span></a></li> -->
+							</ul>
+						</div>
+					</div>
+					<!-- /2뎁스 -->
+                </li>
+
+                <li class="">
+                    <a href="/ko/sustainability/sustainable-management"><span>지속가능경영</span></a>
+
+                    <!-- 2뎁스 -->
+					<div class="inner">
+						<div class="box">
+							<ul>
+								<li class=""><a href="/ko/sustainability/sustainable-management/"><span>지속가능경영</span></a></li>
+								<li class=""><a href="/ko/sustainability/sustainable-report/"><span>지속가능경영보고서</span></a></li>
+								<li class=""><a href="/ko/sustainability/environ-management/"><span>안전보건환경경영</span></a></li>
+                                <li class=""><a href="/ko/sustainability/ethical-management/"><span>윤리경영</span></a></li>
+								<li class=""><a href="/ko/sustainability/green-archive/"><span>나눔경영</span></a></li>
+								<li class=""><a href="/ko/sustainability/sustainable_partnerships/"><span>상생경영</span></a></li>
+							</ul>
+						</div>
+					</div>
+					<!-- /2뎁스 -->
+                </li>
+			</ul>
+		</nav>
+		<!-- /메뉴 -->
+
+		<div class="nation">
+			<div class="nation-box">
+				<a class="on" href="javascript:app.langChange('ko');">KOR</a>
+				<a class="" href="javascript:app.langChange('en');">ENG</a>
+				<a class="" href="javascript:app.langChange('cn');">CHN</a>
+			</div>
+		</div>
+    </header>
+	<div class="visualWrap">
+		<div class="visual" data-fit="true" data-size="1920_450">
+		<img src="/static/ko/images/cs/vis_newsnotice.jpg" alt="" /></div>
+		<div class="txt">
+			<h1>개인정보처리방침</h1>
+			<span class="descript">Privacy</span>
+		</div>
+	</div>
+	</div>
+	<!-- // header | visual | LNB -->
+
+	<!-- container // -->
+	<div id="container" class="container">
+		<h1 class="title-1 aC"><i class="txt-hanwha light">한화솔루션</i> 윤리경영 개인정보처리방침</h1>
+		<div class="contWrap">
+			<div class="terms_box">
+				<div class="terms_sec">
+					<p class="tt1">
+						한화솔루션㈜ (이하 ‘회사’)는 「개인정보보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리방침(이하 ‘본 방침’)을 수립·공개 합니다. ‘회사’는 개인정보처리방침을 개정하는 경우 웹사이트 공지사항(또는 개별공지)을 통하여 공지할 것이며, 본 방침은 2025년 4월 1일부터 시행됩니다.
+					</p>
+					<div class="index_list_wrap">
+						<ol class="index_list">
+							<li>제1조 개인정보의 처리 목적</li>
+							<li>제2조 처리하는 개인정보의 항목, 목적 및 수집방법</li>
+							<li>제3조 개인정보의 보유 기간</li>
+							<li>제4조 개인정보의 파기에 관한 사항</li>
+							<li>제5조 개인정보의 제3자 제공</li>
+							<li>제6조 개인정보처리의 위탁에 관한 사항</li>
+							<li>제7조 정보주체와 법정대리인의 권리·의무 및 행사방법</li>
+						</ol>
+						<ol class="index_list">							
+							<li>제8조 개인정보의 처리에 대한 동의 철회</li>
+							<li>제9조 개인정보의 안전성 확보조치에 관한 사항</li>
+							<li>제10조 개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항</li>
+							<li>제11조 개인정보 처리방침의 변경에 관한 사항</li>
+							<li>제12조 개인정보 보호책임자에 관한 사항</li>
+							<li>제13조 정보주체의 권익침해에 대한 구제방법</li>
+						</ol>
+					</div>
+				</div>
+				<div class="terms_sec">
+					<h5>제1조 개인정보의 처리 목적</h5>
+					<p class="tt3">
+						‘회사’는 다음의 목적을 위하여 개인정보를 처리합니다. 처리하고 있는 개인정보는 본 방침에 기재된 목적 이외의 용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는 「개인정보보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행할 예정입니다.
+					</p>
+				</div>
+				<div class="terms_sec">
+					<h5>제2조 처리하는 개인정보의 항목, 목적 및 수집방법</h5>
+					<p class="tt3">
+						‘회사’는 다음의 개인정보 항목을 처리하고 있습니다.
+					</p>
+					<div class="tb-1 tbData cmgt-1">
+						<table>
+							<caption>지배구조 모범규준과의 차이 상세</caption>
+							<colgroup>
+								<col width="20%">
+								<col width="20%">
+								<col width="30%">
+								<col width="*">
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col">구분</th>
+									<th scope="col">수집방법</th>
+									<th scope="col">처리하는 개인정보 항목</th>
+									<th scope="col">개인정보 처리 목적</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>제보자</td>
+									<td>온라인</td>
+									<td>(필수) 성명, 이메일, 전화번호</td>
+									<td>제보 내용에 대한 사실관계 확인,<br>제보 처리, 제보 처리 결과 안내</td>
+								</tr>
+								<tr>
+									<td>공통</td>
+									<td>온라인</td>
+									<td>쿠키(cookie)</td>
+									<td>사용자 서비스 개선</td>
+								</tr>								
+							</tbody>
+						</table>
+					</div>
+				</div>
+				<div class="terms_sec">
+					<h5>제3조 개인정보의 보유 기간</h5>
+					<ol class="list_c">
+						<li>
+							<p class="tt5">
+								<span class="num">1</span>정보주체의 개인정보는 다음 내용에 따라 보존/파기 됩니다.
+							</p>
+							<ol>
+								<li>가. 보존항목 : 개인정보 수집 시 수집한 항목</li>
+								<li>나. 보존기간 : 제보시점으로부터 목적 달성 (제보처리 종결) 시 까지</li>
+								<li>다. 기간 경과 시 : 지체 없이 파기</li>
+							</ol>
+						</li>
+						<li>
+						<p class="list3">
+							<span class="num">2</span>위 보유기간에도 불구하고 계속 보유하여야 할 필요가 있을 경우 ‘회사’는 정보주체의 동의를 받겠습니다. 다만, ‘회사’는 관계법령의 규정에 의하여 보존할 필요가 있는 경우는 해당 법령에서 정한 바에 의하여 개인정보를 보관할 수 있습니다.
+						</p></li>
+					</ol>
+					<div class="tb-1 tbData cmgt-1">
+						<table>
+							<caption>지배구조 모범규준과의 차이 상세</caption>
+							<colgroup>
+								<col width="*">
+								<col width="20%">
+								<col width="30%">
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col">보유 항목</th>
+									<th scope="col">보유 기간</th>
+									<th scope="col">법적 근거</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="ex_left">계약 또는 청약철회 등에 관한 기록</td>
+									<td>5년</td>
+									<td rowspan="4">전자상거래 등에서의<br>소비자보호에 관한 법률</td>
+								</tr>
+								<tr>
+									<td class="ex_left">대금결제 및 재화 등의 공급에 관한 기록</td>
+									<td>5년</td>
+								</tr>
+								<tr>
+								  <td class="ex_left">소비자의 불만 또는 분쟁처리에 관한 기록</td>
+								  <td>3년</td>
+							  	</tr>
+								<tr>
+								  <td class="ex_left">표시/광고에 관한 기록</td>
+								  <td>6개월</td>
+							  	</tr>
+								<tr>
+								  <td class="ex_left">신용정보의 수집/처리 및 이용 등에 관한 기록</td>
+								  <td>3년</td>
+								  <td>신용정보의 이용 및 보호에 관한 법률</td>
+							  	</tr>
+								<tr>
+								  <td class="ex_left">상업장부와 영업에 관한 중요서류/전표 또는 이와 유사한 서류</td>
+								  <td>10년/5년</td>
+								  <td>상법</td>
+							  	</tr>
+								<tr>
+								  <td class="ex_left">이용자의 인터넷 등 로그 기록/이용자의 접속지 추적자료</td>
+								  <td>3개월</td>
+								  <td rowspan="2">통신비밀보호법</td>
+							  	</tr>
+								<tr>
+								  <td class="ex_left">그 외의 통신사실 확인 자료</td>
+								  <td>12개월</td>
+							  	</tr>								
+							</tbody>
+						</table>
+					</div>
+				</div>
+				<div class="terms_sec">
+					<h5>제4조 개인정보의 파기에 관한 사항</h5>
+					<ol class="list_c">
+						<li>
+							<span class="num">1</span>‘회사’는 수집한 개인정보의 처리목적이 달성되거나 그 보유기간이 종료되는 경우 정보주체의 동의, 이용약관, 관련 법령에 따라 보관이 필요한 경우를 제외하고 해당 정보를 지체 없이 파기합니다. 단, 관련 법령에 따라 보존할 필요가 있는 경우 회사는 해당 정보를 별도의 데이터베이스(DB)로 옮기거나 다른 장소에 보관합니다.
+						</li>
+						<li>
+							<span class="num">2</span>전자적 파일형태로 저장된 개인정보는 기록을 재생할 수 없는 기술적 방법을 사용하여 삭제하고, 종이에 출력된 개인정보는 분쇄기로 분쇄하거나 소각을 통하여 파기합니다.
+						</li>
+					</ol>
+				</div>
+				<div class="terms_sec">
+					<h5>제5조 개인정보의 제3자 제공</h5>
+					<ol class="list_c">
+						<li>
+							<span class="num">1</span>‘회사’는 제2조에서 고지한 범위 내에서 개인정보를 이용하며, 동 범위를 초과하여 개인정보를 이용하거나 제3자에게 제공·공개하지 않습니다.
+						</li>
+						<li>
+							<p class="tt5">
+								<span class="num">2</span>다만, 아래의 경우에는 예외로 합니다.
+							</p>
+							<ol class="list8">
+								<li>가. 정보주체로부터 별도의 동의를 받는 경우</li>
+								<li>나. 법률에 특별한 규정이 있거나 법령상 의무를 준수하기 위하여 불가피한 경우</li>
+								<li>다. 명백히 정보주체 또는 제3자의 급박한 생명, 신체, 재산의 이익을 위하여 필요하다고 인정되는 경우</li>
+								<li>라. 회사의 정당한 이익을 달성하기 위하여 필요한 경우로서 명백하게 정보주체의 권리보다 우선하는 경우</li>
+								<li>마. 공중위생 등 공공의 안전과 안녕을 위하여 긴급히 필요한 경우</li>
+							</ol>
+						</li>
+					</ol>
+				</div>
+				<div class="terms_sec">
+					<h5>제6조 개인정보처리의 위탁에 관한 사항</h5>
+					<ol class="list_c">
+						<li class="tt4">
+							<span class="num">1</span>‘회사’는 원활한 개인정보 업무처리를 위하여 다음과 같이 개인정보 처리업무를 위탁하고 있습니다.
+							<div class="tb-1 tbData cmgt-1">
+								<table>
+									<caption>지배구조 모범규준과의 차이 상세</caption>
+									<colgroup>
+										<col width="50%">
+										<col width="25%">
+										<col width="*">
+									</colgroup>
+									<thead>
+										<tr>
+											<th scope="col">위탁업무 내용</th>
+											<th scope="col">위탁 대상자</th>
+											<th scope="col">재위탁 대상자</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>홈페이지 위탁 운영</td>
+											<td>한화시스템㈜ / ICT</td>
+											<td>-</td>
+										</tr>				
+									</tbody>
+								</table>								
+							</div>
+							<p class="mt-15">※ 보유 및 이용기간 : 위탁 계약 종료 시 까지</p>
+						</li>
+						<li>
+							<span class="num">2</span>‘회사’는 위탁계약 체결 시 「개인정보보호법」 제26조에 따라 위탁업무 수행목적 외 개인정보 처리금지, 기술적·관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리·감독, 손해배상 등 책임에 관한 사항을 명확히 하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다.
+						</li>
+						<li>
+							<span class="num">3</span>위탁업무의 내용이나 수탁자가 변경될 경우에는 지체 없이 본 방침을 통하여 공개하도록 하겠습니다.
+						</li>
+					</ol>
+				</div>
+				<div class="terms_sec">
+					<h5>제7조 정보주체와 법정대리인의 권리·의무 및 행사방법</h5>
+					<ol class="list_c">
+						<li>
+							<span class="num">1</span>정보주체는 ‘회사’에 대해 언제든지 개인정보 열람, 정정, 삭제, 처리정지 요구 등의 권리를 행사할 수 있습니다.
+						</li>
+						<li>
+							<span class="num">2</span>제1항에 따른 권리 행사는 「개인정보보호법」 시행령 제41조제1항에 따라 ‘회사’에 대해 서면, 전자우편, 모사전송(FAX) 등을 통하여 하실 수 있으며 ‘회사’는 이에 대해 「개인정보보호법」 제35조 제3항의 기간 내에 조치하겠습니다.
+						</li>
+						<li>
+							<span class="num">3</span>제1항에 따른 권리 행사는 정보주체의 법정 대리인이나 위임을 받은 자 등 대리인을 통하여 하실 수 있습니다. 이 경우 개인정보 처리 방법에 관한 고시 별지 제11호 서식에 따른 위임장을 제출하셔야 합니다.
+						</li>
+						<li>
+							<span class="num">4</span>개인정보 열람 및 처리정지 요구는 「개인정보보호법」 제35조 제4항, 제37조 제2항에 의하여 정보주체의 권리가 제한 될 수 있습니다.
+						</li>
+						<li>
+							<span class="num">5</span>개인정보의 정정 및 삭제 요구는 다른 법령에서 그 개인정보가 수집 대상으로 명시되어 있는 경우에는 그 삭제를 요구할 수 없습니다.
+						</li>
+						<li>
+							<span class="num">6</span>‘회사’는 정보주체 권리에 따른 열람의 요구, 정정·삭제의 요구, 처리정지의 요구 시 열람 등 요구를 한 자가 본인이거나 정당한 대리인인지를 확인합니다.
+						</li>
+					</ol>
+				</div>
+				<div class="terms_sec">
+					<h5>제8조 개인정보의 처리에 대한 동의 철회</h5>
+					<p class="tt3">
+						모든 정보주체는 「개인정보보호법」 제37조에 따라 개인정보의 수집, 이용, 제공에 대해 동의하신 내용을 언제든지 철회하실 수 있습니다. 동의 철회는 개인정보보호책임자에게 서면, 전화 등으로 연락하시면 즉시 개인정보의 삭제 등 필요한 조치를 하겠습니다. 동의 철회를 하고 개인정보를 파기하는 등의 조치를 취한 경우에는 그 사실을 고객께 지체 없이 통지하도록 하겠습니다.
+					</p>
+				</div>
+				<div class="terms_sec">
+					<h5>제9조 개인정보의 안전성 확보조치에 관한 사항</h5>
+					<p class="tt5">
+						‘회사’는 개인정보의 안전성 확보를 위해 다음과 같은 조치를 취하고 있습니다.
+					</p>
+					<ol class="list8">
+						<li>
+							가. 정기적인 자체 감사 실시<br>
+							개인정보 취급 관련 안전성 확보를 위해 정기적으로 자체 감사를 실시하고 있습니다.
+						</li>
+						<li>
+							나. 내부관리계획의 수립 및 시행<br>
+							개인정보의 안전한 처리를 위하여 내부관리계획을 수립하고 시행하고 있습니다.
+						</li>
+						<li>
+							다. 해킹 등에 대비한 기술적 대책<br>
+							해킹이나 컴퓨터 바이러스 등에 의한 개인정보 유출 및 훼손을 막기 위하여 보안프로그램을 설치하고 주기적인 갱신·점검을 하며 외부로부터 접근이 통제된 구역에 시스템을 설치하고 기술적/물리적으로 감시 및 차단하고 있습니다.
+						</li>
+						<li>
+							라. 개인정보에 대한 접근 제한 <br>
+							개인정보를 처리하는 데이터베이스시스템에 대한 접근 권한의 부여/변경/말소를 통하여 개인정보에 대한 접근통제 등 필요한 조치를 하고 있으며, 침입차단시스템을 이용하여 외부로부터의 무단접근을 통제하고 있습니다.
+						</li>
+						<li>
+							마. 개인정보처리시스템의 물리적 보호조치<br>
+							개인정보처리시스템을 안전하게 운영할 수 있도록 구성 장비 등은 물리적 보관 장소를 별도로 두고, 이에 대한 출입통제 절차를 수립하여 운영하며, 개인정보가 포함된 서류, 보조저장매체 등을 잠금장치가 있는 안전한 장소에 보관하고 있습니다.
+						</li>
+						<li>
+							바. 개인정보의 암호화<br>
+							정보주체의 중요 개인정보는 암호화 되어 저장 및 관리되고 있습니다. 또한 중요한 데이터는 저장 및 전송 시 암호화하여 사용하는 등의 별도 보안기능을 사용하고 있습니다.
+						</li>
+						<li>
+							사. 접속기록의 보관 및 위변조 방지 <br>
+							개인정보처리시스템에 접속한 기록(웹 로그, 요약정보 등)을 최소 2년 이상 보관, 관리하고 있으며, 접속 기록이 위변조 및 도난, 분실되지 않도록 관리하고 있습니다.
+						</li>
+					</ol>
+				</div>
+				<div class="terms_sec">
+					<h5>제10조 개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항</h5>
+					<ol class="list_c">
+						<li>
+							<span class="num">1</span>‘회사’는 개별적인 맞춤서비스를 제공하기 위해 이용정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)‘를 사용합니다.
+						</li>
+						<li>
+							<p class="tt5">
+								<span class="num">2</span>쿠키는 웹사이트를 운영하는데 이용되는 서버(http)가 이용자의 컴퓨터 브라우저에게 보내는 소량의 정보이며 이용자들의 PC 컴퓨터 내의 하드디스크에 저장되기도 합니다.
+							</p>
+							<ol class="list8">
+								<li>가. 쿠키의 사용 목적 : 이용자가 방문한 각 서비스와 웹 사이트들에 대한 방문 및 이용형태, 인기 검색어, 보안접속 여부, 등을 파악하여 이용자에게 최적화된 정보 제공을 위해 사용됩니다.</li>
+								<li>나. 쿠키의 설치·운영 및 거부 : 웹브라우저 상단의 도구>인터넷 옵션>개인정보 메뉴의 옵션 설정을 통해 쿠키저장을 거부 할 수 있습니다.</li>
+								<li>다. 쿠키 저장을 거부할 경우 맞춤형 서비스 이용에 어려움이 발생할 수 있습니다.</li>
+							</ol>
+						</li>
+					</ol>
+				</div>
+				<div class="terms_sec">
+					<h5>제11조 개인정보 처리방침의 변경에 관한 사항</h5>
+					<p class="tt3">
+						본 방침은 시행일로부터 적용되며, 법령 및 방침의 변경에 따라 내용의 추가, 삭제 및 정정이 있는 경우에는 변경사항의 시행 7일 전부터 공지사항을 통하여 고지할 것입니다.
+					</p>
+				</div>
+				<div class="terms_sec">
+					<h5>제12조 개인정보 보호책임자에 관한 사항</h5>
+					<ol class="list_c">
+						<li>
+							<p class="tt5">
+								<span class="num">1</span>‘회사’는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만처리 및 피해구제 등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.
+							</p>
+							<ol>
+								<li>
+									<p>가. 개인정보 보호책임자</p>
+									<ol class="list3">
+										<li>담당부서 : 정보보호사무국</li>
+										<li>성명 : 주성진</li>
+										<li>직급 : 상무</li>
+										<li>E-mail : -</li>
+									</ol>
+								</li>
+								<li>
+									<p>나. 개인정보 보호 담당자</p>
+									<ol class="list3">
+										<li>담당부서 : 정보보호사무국</li>
+										<li>성명 : 이광재</li>
+										<li>직급 : 프로</li>
+										<li>E-mail : kay.lee @ hanwha.com</li>
+									</ol>
+								</li>
+							</ol>
+						</li>
+						<li>
+							<p class="list3">
+								<span class="num">2</span>정보주체는 ‘회사’의 서비스(또는 사업)을 이용하시면서 발생한 모든 개인정보 보호 관련 문의, 불만처리, 피해구제 등에 관한 사항을 개인정보 보호책임자 및 담당부서로 문의할 수 있습니다. ‘회사’는 정보주체의 문의에 대해 지체 없이 답변 및 처리해드릴 것입니다.
+							</p>
+						</li>
+					</ol>
+				</div>				
+				<div class="terms_sec last">
+					<h5>제13조 정보주체의 권익침해에 대한 구제방법</h5>
+					<p class="tt5">
+						아래의 기관은 ‘회사’와는 별개의 기관으로서, 회사의 자체적인 개인정보 불만처리, 피해구제 결과에 만족하지 못하시거나 보다 자세한 도움이 필요하시면 문의하여 주시기 바랍니다.
+					</p>
+					<ol>
+						<li>
+							<p>▶ 개인정보침해신고센터</p>
+							<ol class="list3">
+								<li>- 홈페이지 : <a href="https://privacy.kisa.or.kr" target="_blank">privacy.kisa.or.kr</a></li>
+								<li>- 전화 : (국번없이) 118</li>
+							</ol>
+						</li>
+						<li>
+							<p>▶ 경찰청 사이버수사국</p>
+							<ol class="list3">
+								<li>- 홈페이지 : <a href="https://ecrm.police.go.kr" target="_blank">ecrm.police.go.kr</a></li>
+								<li>- 전화 : (국번없이) 182</li>
+							</ol>
+						</li>
+						<li>
+							<p>▶ 개인정보 분쟁조정위원회</p>
+							<ol class="list3">
+								<li>- 홈페이지 : <a href="https://www.kopico.go.kr" target="_blank">www.kopico.go.kr</a></li>
+								<li>- 전화 : 1833.6972</li>
+							</ol>
+						</li>
+						<li>
+							<p>▶ 대검찰청 사이버수사과</p>
+							<ol class="list3">
+								<li>- 홈페이지 : <a href="https://www.spo.go.kr" target="_blank">www.spo.go.kr</a></li>
+								<li>- 전화 : (국번없이) 1301</li>
+							</ol>
+						</li>
+					</ol>
+				</div>
+
+				<div class="personal_pre">		
+<select id="privacy_select" name="privacy_select" title="개인정보 처리방침 버전 선택">
+    <option value="">- 버전 선택 -</option>
+    <option value="/ko/privacy">개인정보처리방침(V1.0)</option>
+    <!-- 
+    <option value="/ko/1.1/privacy">개인정보처리방침(V1.1)</option>
+    <option value="/ko/1.0/privacy">개인정보처리방침(V1.0)</option>
+    -->
+</select>
+
+<script>
+    document.getElementById('privacy_select').addEventListener('change', function() {
+      let url = this.value;
+      if (url) {
+        setTimeout(() => {
+          location.href = url;
+        }, 100); // 100ms 딜레이 추가
+      }
+    });
+</script> 				</div>
+
+			</div>
+		</div>
+	</div>
+	<!-- // container -->
+
+	<!-- footer // -->
+  <footer>
+	<div class="license">COPYRIGHT 2020 <span class="txt-hanwha light">한화솔루션</span> 공식 홈페이지</div>
+	<div class="contact_us">
+        <ul>
+			<li><a href="/ko/privacy" class="fc-orange">개인정보처리방침</a></li>
+            <li><a href="/ko/opensourcing">신규거래제안</a></li>
+            <li><a href="/ko/cs/contactus">고객문의</a></li>
+        </ul>
+    </div>
+    <div class="familysite">
+      <span>family site</span>
+      <div class="scroll">
+        <ul>
+					<li><a href="https://www.hanwha.co.kr" target="_blank">한화그룹</a></li>
+					<li><a href="https://www.hanwhacorp.co.kr" target="_blank">㈜한화</a></li>
+					<li><a href="https://www.hanwhaaerospace.com" target="_blank">한화에어로스페이스</a></li>
+					<li><a href="http://www.hanwhasystems.com" target="_blank">한화시스템</a></li>
+					<li><a href="https://www.hanwhavision.com/ko/" target="_blank">한화비전</a></li>
+					<li><a href="https://www.hanwhasemitech.com/ko/" target="_blank">한화세미텍</a></li>
+					<li><a href="https://www.hanwhamomentum.com/" target="_blank">한화모멘텀</a></li>
+					<li><a href="https://hanwharobotics.co.kr/?lang=ko" target="_blank">한화로보틱스</a></li>
+
+					<li><a href="https://www.hanwhaocean.com" target="_blank">한화오션</a></li>
+					<li><a href="https://www.hanwha-energy.com" target="_blank">한화에너지</a></li>
+					<li><a href="https://www.hanwhaimpact.com" target="_blank">한화임팩트</a></li>
+					<li><a href="https://www.hanwhapower.com/kr/" target="_blank">한화파워</a></li>
+					<li><a href="https://www.htpchem.com" target="_blank">한화토탈에너지스</a></li>
+					<li><a href="https://www.hanwha-engine.com/" target="_blank">한화엔진</a></li>
+					<li><a href="https://www.hwam.co.kr" target="_blank">한화첨단소재</a></li>
+					<li><a href="https://www.yncc.co.kr" target="_blank">여천NCC</a></li>
+
+					<li><a href="https://www.hanwhalife.com" target="_blank">한화생명</a></li>
+					<li><a href="https://www.hwgeneralins.com" target="_blank">한화손보</a></li>
+					<li><a href="https://www.hanwhafund.co.kr" target="_blank">한화자산운용</a></li>
+					<li><a href="https://www.hanwhawm.com" target="_blank">한화투자증권</a></li>					
+					<li><a href="https://www.hanwhasbank.com" target="_blank">한화저축은행</a></li>
+					<li><a href="https://www.hanwhalifefs.com/" target="_blank">한화생명금융서비스</a></li>
+
+					<li><a href="https://www.hwrc.co.kr" target="_blank">한화호텔&리조트</a></li>
+					<li><a href="https://www.hanwhagalleria.co.kr/" target="_blank">한화갤러리아</a></li>
+					<li><a href="https://www.hanwhaconnect.co.kr" target="_blank">한화커넥트</a></li>
+        </ul>		  
+      </div>
+    </div>    
+  </footer>
+	<!-- // footer -->
+
+</div>
+
+<script type="text/x-lodash-template" id="product-option-template">
+<%
+	_.forEach(items, function(item) {
+%>
+	<li><button type="button" class="opt" data-code="<%= item.code %>"><%= item.codeName %></button></li>
+<%
+	});
+%>
+</script>
+
+<script type="text/x-lodash-template" id="product-option-mobile-template">
+<%
+	_.forEach(items, function(item) {
+%>
+	<option value="<%= item.code %>" data-code="<%= item.code %>"><%= item.codeName %></option>
+<%
+	});
+%>
+</script>
+
+<script src="//unpkg.com/lodash@4.17.23/lodash.min.js" type="text/javascript"></script>
+<script src="//unpkg.com/moment@2.19.2/min/moment.min.js" type="text/javascript"></script>
+<script src="//developers.kakao.com/sdk/js/kakao.min.js"></script>
+<script src="/static/js/app/index.js" type="text/javascript"></script>
+<script src="/static/js/app/stock.js" type="text/javascript"></script>
+<script src="/static/js/app/sns/facebook.js" type="text/javascript"></script>
+<script src="/static/js/app/sns/kakao.js" type="text/javascript"></script>
+<script src="/static/js/ko/common.js" type="text/javascript"></script>
+<script>
+	app.init({
+		lang: 'ko',
+		staticContext: '/static',
+	});
+
+	app.sns.facebook.initShare('v2.10', '300746420444142');
+	app.sns.kakao.init('d54083785229f2dcc8499a13c5abd13c');
+</script>
+<script>	
+</script>
+</body>
+</html>
+
+
