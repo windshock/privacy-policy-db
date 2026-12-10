@@ -1,49 +1,36 @@
-# Known Limitations
+# 알려진 한계
 
-This file lists current limitations that affect interpretation, reproducibility, and operations.
+결과를 해석하거나 다시 만들 때 영향을 주는 현재 한계다. DetonGap 시절의 항목(탐지 엔진, 이메일 태그, DNS 수치)은 원본 레포 `intranetDomain`에 남아 있어 이 문서에서 뺐다.
 
-## Repository State
+## 원문
 
-- The working tree is currently uncommitted and contains both structural changes and generated data.
-- Root-level engine files appear deleted because they were moved under `apps/intranet-server/`.
-- Untracked artifacts include generated reports, temp files, logs, binaries, local lead data, and OS metadata.
-- Commit scope should be curated carefully.
+- 레거시 원문 647개는 수집일이 기록되지 않았다. 원본 레포 최초 커밋 시각(2026-06-30)이 상한일 뿐이다. 현재 유효한 방침이라는 보장이 없다.
+- 출처 URL이 있는 원문은 258개뿐이다. 5개는 검색 그라운딩 리디렉트 주소만 있다.
+- 원문에는 메뉴·팝업 같은 페이지 잡음, 다른 문서, 웹에서 복사된 프롬프트 인젝션 문구가 섞일 수 있다. 문서 품질은 휴리스틱(`heuristic-v2`)으로 판정했고, `unknown` 9개는 아직 수동 판정하지 않았다.
+- 원문은 텍스트로 평탄화돼 표 구조가 없다. 표 열(수탁사·업무)은 3단계 새 수집기에서 보존한다.
+- 원문과 중간 산출물에는 연락처 같은 개인정보나 내부 조사 메모가 있을 수 있다. 공개 게시 전에 개별 검토가 필요하다.
 
-## Dataset Limits
+## 레거시 추출 결과
 
-- The original target list has 862 companies, but resolved runtime tags cover 861 companies plus 8 legacy vendor test tags.
-- Email coverage is high but not complete. Current tag coverage is 743 / 861.
-- Email discovery is based on public privacy/contact pages and may include generic privacy offices rather than security owners.
-- DNS posture can change at any time. Re-run `scripts/domain/fingerprintMx.js` before publishing current numbers.
-- `dmarc = p=none` means policy is published but not enforcement. It is not equivalent to "no DMARC record".
+- `parse_to_json_v3.js`는 정규식·키워드 구간·정적 사전을 쓴다. 위탁 업무와 제3자 제공 목적은 대부분 자리표시자다.
+- 추출 0건은 수탁사 0건을 뜻하지 않는다. 이미지, 외부 목록, 복잡한 표, 파서가 모르는 표현일 수 있다.
+- 같은 회사의 여러 버전·서비스 방침이 따로 들어 있어, 레코드 수 기준으로 세면 부풀려질 수 있다.
+- 1,054개 초기 레코드와 현재 687개의 레코드 단위 대응은 복원할 수 없다.
+- 레거시 수집 스크립트 다수가 원본 레포나 `~/.gemini` 임시 파일의 절대경로에 의존한다. 그대로는 재실행할 수 없다(`reports/baseline-20261210.md`).
 
-## Flow-Map Parser Limits
+## DB와 근거
 
-- `scripts/parse_to_json_v3.js` uses regexes, keyword sections, and a static ecosystem dictionary.
-- `task` and `purpose` values in `parsed_all_policies_v3.json` are placeholders.
-- Zero extracted trustees does not prove zero trustees. It may mean the policy uses images, external lists, complex tables, or wording outside the parser's coverage.
-- Hub counts are mentions across parsed source records, not necessarily distinct legal contracts.
-- Duplicate policy versions for the same company can inflate counts unless explicitly deduplicated for a specific analysis.
-- The parser reads raw text files that may contain page chrome, navigation text, unrelated content, or prompt-injection text copied from public websites.
+- 자동 근거 위치는 이름 문자열 일치로 찾는다. `exact`는 이름이 원문에 한 번 나온다는 뜻일 뿐, 위탁 관계를 확인했다는 뜻이 아니다. 확인은 `review`의 `verified`로만 기록한다.
+- `ambiguous` 근거는 주장 유형과 같은 절(앞 3,000자 안의 '위탁'/'제3자' 표지)의 위치를 고른다. 절 제목이 없는 문서에서는 틀릴 수 있다.
+- 회사명은 `canonicalName` 정규화 결과가 같을 때만 같은 조직으로 본다. 같은 이름의 다른 법인이 합쳐지거나, 표기가 다른 같은 법인이 갈라질 수 있다.
+- `query --as-of`는 수집일(상한) 필터만 한다. 출처별 최신 캡처 선택은 아직 없다.
+- 시범 검토 10건(`reviewer=claude-pilot`)은 AI가 원문 인용을 대조한 결과다. 사람이 다시 확인하기 전까지는 시범 기록으로 본다.
+- "수탁사의 방침 URL을 찾지 못함"은 회사가 폐업했거나 도메인이 만료됐다는 증거가 아니다. 좀비 수탁사 판정은 별도로 검증해야 한다.
 
-## Flow-Map Report Limits
+## URL 탐색
 
-- Generated visualization HTML embeds data at generation time and can become stale.
-- `top_extracted_companies.txt`, `all_aliases.txt`, and final narrative reports should be regenerated after `parsed_all_policies_v3.json` changes.
-- "Missing policy URL" is not evidence that a company is closed or that its domain expired.
-- "Zombie trustee" findings must be separately validated. The previously cited `(주)두인디지텍` example is not confirmed as a zombie trustee as of 2026-06-22 because `usbclub.co.kr` resolves and serves a current company page.
+- `ppdb discover`는 정적 HTML만 본다. JS로 그리는 푸터(예: 신한은행)나 WAF 차단(예: 대한항공 HTTP 403)은 실패로 기록하고 우회하지 않는다. 이런 사례는 3단계 Playwright 수집과 Ego Lite 예외 처리 대상이다.
 
-## Detonation Engine Limits
+## 레거시 시각화·보고서
 
-- The server binds ports 80 and 443 directly.
-- The server automatically refreshes cloudflared every 10 minutes and resends email unless `--exe_mode` is set.
-- Runtime RSA keys and PINs are ephemeral; restarting invalidates previously sent URLs.
-- The IV timing gate is in-memory and process-local.
-- `blocked_ips.json` loading compares objects and strings inconsistently in current code; block-list behavior should be tested before relying on it operationally.
-- `poisoning_mode` is research-only and legally sensitive.
-
-## Documentation Limits
-
-- Some older documents were written as handoff notes and contain historical assumptions.
-- README values should be treated as summary values. Use `docs/runbooks/reproduce-datasets.md` for current recalculation commands.
-- If a report is used externally, include the calculation date and commit/state identifier.
+- `docs/flow-map/`의 HTML과 보고서는 생성 시점의 레거시 JSON을 포함하므로 낡을 수 있다. 외부에 쓸 때는 계산 날짜와 커밋을 함께 적는다.

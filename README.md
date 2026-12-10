@@ -1,36 +1,55 @@
 # Privacy Policy DB
 
-기업 개인정보처리방침에서 위탁·재위탁 관계를 추출하고, 기업에서 수탁사로 가는 공급망 분석과 수탁사에서 원청·서비스를 찾는 역방향 조회를 수행한다. 공개 근거에 나타난 사업 관계, 개인정보 처리, 시스템 운영, 자산 소유는 별도 주장으로 관리한다.
+기업 개인정보처리방침에서 위탁·재위탁·제3자 제공 관계를 모아 **원문 근거와 시점을 확인할 수 있는 DB**로 관리한다. 기업에서 수탁사로 가는 조회와, 수탁사에서 원청을 찾는 역방향 조회를 함께 제공한다. 공개 근거에 나타난 사업 관계, 개인정보 처리, 시스템 운영, 자산 소유는 서로 다른 주장으로 관리한다. 계획과 진행 상황은 `PLAN.md`에 있다.
 
-## 데이터 출처와 재현
+## 빠른 시작
 
-- 원본: `../intranetDomain` (분리 당시 커밋은 `docs/migration.md` 참고).
-- `data/domain-resolution/policies/`: 수집된 방침 원문 파일 649개. 파싱 결과의 1,054개 방침 레코드는 파일 수와 다른 단위다. 기존 원문은 수집일·시행일이 일관되게 기록되지 않아 현재 유효성을 보장하지 않는다.
-- `docs/flow-map/parsed_all_policies_v3.json`: 기존 파싱 결과의 분리 시점 사본. 파서 재실행 시 기존 보강 결과가 바뀔 수 있으므로 스냅샷을 먼저 만든다.
-- `scripts/`: 원래 경로와 상대경로를 유지한 분석/파싱 코드. 수집용 일부 스크립트는 원본 DetonGap의 이메일 데이터에 의존하므로 독립 실행 전 경로 확인이 필요하다.
-- `docs/flow-map/`: 보고서·시각화·중간 산출물. 숫자는 파싱 후보 그래프의 값이며 실제 위탁 계약의 확정값이 아니다.
-- `case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md`: 공개자료 수동 조사. 이 자료를 정답 전체로 취급하지 않는다.
+Python 3.11 이상의 표준 라이브러리만 쓴다. 저장소 루트에서 실행한다.
+
+```sh
+python3 -m ppdb build                         # 빈 DB부터 적재 → 검토·탐색 기록 재적용 → 무결성 검사
+python3 -m ppdb query SK플래닛                 # 유입·유출 주장 (md, 기본값)
+python3 -m ppdb query SK플래닛 --direction incoming --format csv
+python3 -m ppdb query SK플래닛 --status verified --format json
+python3 -m ppdb show <claim_id>               # 주장 하나의 근거 위치·원문 맥락·검토 이력
+python3 -m ppdb review <claim_id> --decision verified --reviewer <이름> --quote '<원문에서 복사한 문자열>'
+python3 -m ppdb audit                         # 기준선 실사 보고서 reports/baseline-YYYYMMDD.{md,json}
+python3 -m ppdb discover --company SK에너지    # 방침 URL 탐색. 외부 사이트에 요청한다
+python3 -m unittest discover tests            # 테스트(합성 픽스처)
+```
+
+- DB는 `data/db/policy.sqlite`이며 git에서 제외한다. 언제든 `build`로 다시 만든다.
+- 검토(`data/reviews/reviews.jsonl`)와 URL 탐색 결과(`data/discovery/policy_sources.jsonl`)는 다시 만들 수 없는 기록이라 커밋한다. `build`가 DB에 재적용한다.
+- 자동 이관된 주장은 모두 `candidate`다. `verified`는 원문 인용과 위치를 첨부한 검토가 있을 때만 붙는다.
+- 조회 결과의 빈 값에는 사유가 붙는다. 예: `(파서 자리표시자)`, `(출처 URL 미기록)`, `≤ 2026-06-30…`(수집일 상한).
+
+## 현재 데이터 (2026-12-10)
+
+- 원문 `data/domain-resolution/policies/`: 파일 649개 = `.txt` 647개 + 수집 스크립트 2개. 출처 URL이 있는 원문은 258개다. 수집일은 원본 레포 최초 커밋 시각(2026-06-30)이 상한이다.
+- 레거시 입력 `docs/flow-map/parsed_all_policies_v3.json`: 레코드 687개(원문 있음 632, 수동 입력 `ground_truth*` 55), 위탁 후보 3,038건, 제3자 제공 후보 820건. 예전 README의 1,054개는 노이즈 퍼지 전 초기 수집 단계의 수이며, 레코드 단위 대응은 복원할 수 없다.
+- DB: 주장 3,838건(위탁 2,882, 재위탁 141, 제3자 제공 815). 자동 근거 위치 결과는 `exact` 2,321, `ambiguous` 1,160, `not_found` 63, 원문 없음 294이다. 검토 10건은 SK플래닛 유입 시범 검토다.
+- 방침 URL 탐색: 924개 조직 중 444곳에서 URL 후보를 확보했다(정적 HTML 기준, `reports/discovery-20261210.md`).
+- 자세한 수치와 목록: `reports/baseline-20261210.md`.
+
+조회 결과는 공개 방침에 기재된 **후보**다. 실제 계약이나 현재 운영 여부의 확정값이 아니다. 한계는 `docs/known-limitations.md`, 테이블과 값의 의미는 `docs/data-dictionary.md`에 정리했다.
+
+## 구성
+
+- `ppdb/`: DB 도구(적재, 검사, 조회, 검토, 실사, URL 탐색). 스키마 정본은 `database/migrations/*.sql`이다.
+- `scripts/lib/companyName.js`, `scripts/lib/company_aliases.json`: 회사명 정규화. 별칭 사전은 JS와 Python이 함께 쓴다.
+- `scripts/`, `docs/flow-map/`: 레거시 수집·파싱·시각화 코드와 산출물(원래 상대경로 유지). 다수가 원본 레포 절대경로에 의존한다. 숫자는 파싱 후보 그래프의 값이다.
+- `case-studies/skplanet/`: 공개자료 수동 조사(2026-12-09)와 12개 서비스 후보. 이 자료를 정답 전체로 취급하지 않는다.
+- `collectors/snapshot.js`: 새 원문을 SHA-256 주소로 `data/snapshots/`에 보존하는 레거시 도구. `ppdb capture`로 대체할 예정이다.
+- 원본: `../intranetDomain` 커밋 `edcc911`에서 분리했다(`docs/migration.md`). DetonGap의 이메일·태그·실행 앱은 원본 레포에 남아 있다.
+
+## 레거시 명령
+
+DB 도입 전의 조회·보고서 명령이다. 파싱 JSON을 직접 읽는다.
 
 ```sh
 node analysis/reverse-discovery/query.js SK플래닛 --format md
-node analysis/reverse-discovery/query.js SK플래닛 --format json
-node analysis/reverse-discovery/query.js SK플래닛 --format csv
 node analysis/reverse-discovery/compare-skplanet.js
 node collectors/snapshot.js path/to/policy.txt https://example.org/privacy '회사명' 2026-12-10
 node scripts/analyze_depth_weighted_risk.js
 node scripts/build_sector_map_html.js
 ```
-
-역방향 조회의 `incoming`은 해당 기업을 수탁사 또는 제3자 제공처로 기재한 원청, `outgoing`은 해당 기업의 방침에 기재된 상대다. 각 행의 `kind`가 두 관계를 구분한다. 원문 경로가 없는 행이나 업무가 비어 있는 행은 추가 검증 대상으로 남긴다. 현재 파싱 결과에는 원문 근거의 위치·인용과 정책 시행일이 구조화되지 않았으므로 해당 필드를 추정해 채우지 않는다.
-
-## 신규 데이터 모델
-
-`database/schema.json`은 회사, 서비스, 자산, 방침 스냅샷, 관계를 구분한다. 하나의 자산은 여러 서비스에 연결될 수 있다. `collectors/snapshot.js`는 원문을 SHA-256 주소로 불변 보존하고 수집 이벤트를 `data/snapshots/manifest.jsonl`에 추가한다. 이전 방침의 삭제·추가 판정에는 동일 URL의 두 시점 스냅샷과 검증된 파서가 필요하다.
-
-## SK플래닛 검증
-
-`case-studies/skplanet/services.json`은 수동 보고서의 12개 서비스/사업 행을 근거 등급과 함께 옮긴 후보 목록이다. `node analysis/reverse-discovery/query.js SK플래닛 --format md` 결과와 대조하여 기존 정책 DB에 없는 기관·서비스, 과거 관계, 동일 시스템의 중복 여부를 확인한다. 공개 서비스 후보를 곧바로 사내 자산으로 등록하지 않는다.
-
-`reports/skplanet-initial-comparison.{md,json,csv}`는 수동 보고서의 기관 10개와 기존 SK플래닛 유입 관계를 이름으로 대조한 결과다. 초기 실행에서는 0개가 일치했다. 이는 수집·파싱 공백을 뜻할 수 있으며 관계가 없다는 증거가 아니다.
-
-DetonGap의 `data/domain-resolution/emails.json`, 태그, 실행 앱은 원본 레포에 남아 있다. 이 프로젝트는 이메일/태그 정본을 쓰지 않으며, 필요한 경우 `exports/detongap/`에 검토된 데이터만 내보낸다.

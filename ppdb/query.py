@@ -1,0 +1,124 @@
+"""기업 기준 양방향 조회와 주장 상세."""
+import csv
+import io
+import json
+
+from .names import canonical_name
+
+LOW_QUALITY = ("not_policy", "error_page", "wrong_company")
+COLUMNS = ["direction", "from_name", "to_name", "kind", "task_or_purpose", "status", "grade", "quote",
+           "source_url", "collected_at", "effective_at", "doc_quality", "raw_path", "claim_id"]
+
+
+def _reason_task(row):
+    value = row["task"] or row["purpose"]
+    if value:
+        return value
+    return {"placeholder": "(파서 자리표시자)", "missing": "(기재 없음)"}.get(row["task_status"], "(해당 없음)")
+
+
+def _collected(row):
+    if row["collected_at_kind"] == "unknown" or not row["collected_at"]:
+        return "(수집일 미상)" if row["capture_id"] else "(원문 없음)"
+    prefix = "≤ " if row["collected_at_kind"] == "upper_bound" else ""
+    return prefix + row["collected_at"]
+
+
+def _url(row):
+    if row["source_url"]:
+        return row["source_url"]
+    if not row["capture_id"]:
+        return "(원문 없음)"
+    return {"header_redirect": "(검색 리디렉트만 기록됨)"}.get(row["url_basis"], "(출처 URL 미기록)")
+
+
+def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=None, include_low_quality=False):
+    target = canonical_name(company)
+    org = conn.execute("SELECT org_id, canonical_name FROM organization WHERE canonical_name = ?", (target,)).fetchone()
+    if not org:
+        return {"query": company, "canonical": target, "found": False, "rows": [], "excluded": {}}
+    sql = ("SELECT r.direction, d.*, e.quote AS ev_quote, e.locator_status FROM org_relations r "
+           "JOIN claim_detail d ON d.claim_id = r.claim_id "
+           "LEFT JOIN evidence e ON e.evidence_id = (SELECT e2.evidence_id FROM evidence e2 WHERE e2.claim_id = d.claim_id "
+           "ORDER BY (e2.method LIKE 'manual%') DESC, e2.locator_status = 'exact' DESC LIMIT 1) "
+           "WHERE r.org_id = ?")
+    params = [org["org_id"]]
+    if direction != "both":
+        sql += " AND r.direction = ?"
+        params.append(direction)
+    if kinds:
+        sql += f" AND d.kind IN ({','.join('?' * len(kinds))})"
+        params += kinds
+    if statuses:
+        sql += f" AND d.status IN ({','.join('?' * len(statuses))})"
+        params += statuses
+    sql += " ORDER BY r.direction, d.kind, d.from_name, d.to_name, d.claim_id"
+    rows, excluded = [], {"low_quality": 0, "not_collected_by_as_of": 0}
+    for row in conn.execute(sql, params):
+        if not include_low_quality and row["doc_quality"] in LOW_QUALITY:
+            excluded["low_quality"] += 1
+            continue
+        if as_of:
+            # 상한만 아는 수집일은 그 상한이 기준일 이전일 때만 "기준일에 이미 수집됨"으로 본다.
+            if not row["collected_at"] or row["collected_at"][:10] > as_of:
+                excluded["not_collected_by_as_of"] += 1
+                continue
+        quote = row["ev_quote"] if row["locator_status"] in ("exact", "ambiguous") else None
+        rows.append({
+            "direction": row["direction"], "from_name": row["from_name"], "to_name": row["to_name"],
+            "to_name_raw": row["to_name_raw"], "kind": row["kind"], "task_or_purpose": _reason_task(row),
+            "status": row["status"], "grade": row["grade"],
+            "quote": quote or {"not_found": "(원문에서 이름을 찾지 못함)", "no_raw": "(원문 없음)"}.get(
+                row["locator_status"], "(근거 없음)"),
+            "locator_status": row["locator_status"], "source_url": _url(row), "collected_at": _collected(row),
+            "effective_at": row["effective_at"] or "(시행일 미추출)", "doc_quality": row["doc_quality"],
+            "raw_path": row["raw_path"] or "(원문 없음)", "origin": row["origin"], "claim_id": row["claim_id"],
+        })
+    return {"query": company, "canonical": org["canonical_name"], "org_id": org["org_id"], "found": True,
+            "scope": "public_source_claims", "as_of": as_of, "rows": rows, "excluded": excluded}
+
+
+def render(result, fmt):
+    if fmt == "json":
+        return json.dumps(result, ensure_ascii=False, indent=2)
+    if fmt == "csv":
+        buf = io.StringIO()
+        writer = csv.DictWriter(buf, fieldnames=COLUMNS, extrasaction="ignore", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(result["rows"])
+        return buf.getvalue()
+    if not result["found"]:
+        return f"# {result['query']}\n\nDB에 `{result['canonical']}` 조직이 없다.\n"
+    esc = lambda v: str(v).replace("|", "/").replace("\n", " ")
+    out = [f"# {result['canonical']} 공개 방침 관계 주장", "",
+           "자동 이관된 주장은 `candidate`다. `verified`만 원문 대조를 거쳤다. 제3자 제공은 위탁과 별도 유형이다.", ""]
+    ex = result["excluded"]
+    if any(ex.values()):
+        out += [f"제외: 품질 미달 원문 {ex['low_quality']}건(`--include-low-quality`로 표시), "
+                f"기준일 이전 수집 확인 불가 {ex['not_collected_by_as_of']}건.", ""]
+    for direction, title in (("incoming", "유입 — 다른 기업 방침에 기재됨"), ("outgoing", "유출 — 자기 방침에 기재한 상대")):
+        rows = [r for r in result["rows"] if r["direction"] == direction]
+        out += [f"## {title} ({len(rows)})", "",
+                "| 원천 | 대상 | 유형 | 업무·목적 | 상태 | 근거 등급 | 인용 | URL | 수집일 | 원문 품질 | claim |",
+                "|---|---|---|---|---|---|---|---|---|---|---|"]
+        out += [f"| {esc(r['from_name'])} | {esc(r['to_name'])} | {r['kind']} | {esc(r['task_or_purpose'])} | "
+                f"{r['status']} | {r['grade']} | {esc(r['quote'])[:120]} | {esc(r['source_url'])} | "
+                f"{esc(r['collected_at'])} | {r['doc_quality']} | `{r['claim_id']}` |" for r in rows]
+        out.append("")
+    return "\n".join(out)
+
+
+def show_claim(conn, claim_id, root, context=2):
+    claim = conn.execute("SELECT * FROM claim_detail WHERE claim_id = ?", (claim_id,)).fetchone()
+    if not claim:
+        return None
+    evidence = [dict(r) for r in conn.execute("SELECT * FROM evidence WHERE claim_id = ? ORDER BY evidence_id", (claim_id,))]
+    reviews = [dict(r) for r in conn.execute("SELECT * FROM review WHERE claim_id = ? ORDER BY review_id", (claim_id,))]
+    text = (root / claim["raw_path"]).read_text(encoding="utf-8") if claim["raw_path"] else None
+    for ev in evidence:
+        if text is not None and ev["char_start"] is not None:
+            lines = text.split("\n")
+            line_no = text.count("\n", 0, ev["char_start"])
+            ev["line"] = line_no + 1
+            ev["context"] = "\n".join(lines[max(0, line_no - context): line_no + context + 1])
+    return {"claim": dict(claim), "evidence": evidence, "reviews": reviews}

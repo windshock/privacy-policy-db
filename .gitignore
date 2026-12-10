@@ -6,3 +6,6 @@ exports/
 data/domain-resolution/needs_email_pass2.csv
 data/domain-resolution/needs_email_pass2.json
 docs/flow-map/*.log
+data/db/
+data/db/*.building
+__pycache__/
