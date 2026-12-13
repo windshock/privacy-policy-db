@@ -216,7 +216,8 @@ def discover_org(org_id, info, fetcher, network=True):
                           "checked_at": now()})
         if links:
             continue
-        for path in KNOWN_PATHS:
+        # 렌더링 모드에서는 흔한 경로를 다시 열지 않는다(정적 탐색에서 이미 시도했고, 렌더링은 느리다).
+        for path in (KNOWN_PATHS if mode == "static" else ()):
             page = fetcher.get(urljoin(home["final_url"] if home["text"] else f"https://{domain}/", path))
             if page["status"] == 200 and POLICY_TITLE.search(page["text"]):
                 found.append({"org_id": org_id, "url": page["final_url"], "discovered_via": "known_path",
@@ -257,17 +258,25 @@ def run(conn, out_path: Path, limit=None, only=None, workers=8, network=True, ro
         items = [i for i in items if i[0] in orgs_without_link(out_path)]
     if limit:
         items = items[:limit]
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    rows = []
+
+    def save(batch):  # 조직마다 바로 기록해 중단돼도 결과가 남는다
+        rows.extend(batch)
+        with out_path.open("a", encoding="utf-8") as f:
+            for row in batch:
+                f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
     if render:
         with RenderFetcher() as rf:  # Playwright 동기 API는 스레드 간 공유할 수 없다
-            rows = [r for kv in items for r in discover_org(kv[0], kv[1], rf, network)]
+            for n, kv in enumerate(items, 1):
+                save([r for r in discover_org(kv[0], kv[1], rf, network) if r["discovered_via"] != "legacy_header"])
+                print(f"[{n}/{len(items)}] {kv[0]}", flush=True)
     else:
         fetcher = fetcher or Fetcher()
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            rows = [r for batch in pool.map(lambda kv: discover_org(kv[0], kv[1], fetcher, network), items) for r in batch]
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    with out_path.open("a", encoding="utf-8") as f:
-        for row in rows:
-            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            for batch in pool.map(lambda kv: discover_org(kv[0], kv[1], fetcher, network), items):
+                save(batch)
     return items, rows
 
 
