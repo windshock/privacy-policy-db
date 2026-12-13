@@ -12,8 +12,23 @@
 | `data/reviews/reviews.jsonl` | 원본(사람 기록) | 검토 기록. 추가만 한다. `ppdb review`가 쓴다 |
 | `data/discovery/policy_sources.jsonl` | 원본(관측 기록) | URL 탐색 결과. 추가만 한다. `ppdb discover`가 쓴다 |
 | `scripts/lib/company_aliases.json` | 원본(규칙) | 회사명 별칭과 무효 토큰. JS `companyName.js`와 Python `ppdb.names`가 함께 쓴다 |
+| `data/discovery/seeds.jsonl` | 원본(사람 기록) | 역방향 시드. `url`이 있으면 방침 URL(`discovered_via=manual`), `domain`만 있으면 `discover` 대상 도메인 |
+| `data/discovery/pilot-*.json` | 원본(기록) | 시범 수집 대상과 선정 이유(`ppdb pilot select`) |
+| `data/legacy/quality_overrides.jsonl` | 원본(사람 기록) | 레거시 원문의 수동 품질 판정. SHA-256이 같을 때만 적용 |
+| `data/captures/<capture_id>/` | 원본(관측 기록) | 캡처 번들. `meta.json`·`text.txt`·`tables.json`은 커밋하고 `raw/`(WARC·DOM·스크린샷)는 git에서 뺀다 |
+| `case-studies/<name>/case_claims.json` | 원본(사람 기록) | 수동 조사 행을 구조화한 것(상대 기관, 관계 유형, 출처) |
 | `data/db/policy.sqlite` | 파생(git 제외) | `python3 -m ppdb build`로 위 원본에서 다시 만든다 |
 | `reports/baseline-*.{md,json}` | 파생 | `python3 -m ppdb audit` 결과 |
+
+## 캡처 번들
+
+| 파일 | 내용 |
+|---|---|
+| `meta.json` | 요청·최종 URL, HTTP 상태, 수집 시각(UTC, `exact`), 수집기·브라우저 버전, User-Agent, 상태(`ok`/`failed`)와 실패 사유, 품질 판정, 모든 파일의 SHA-256·크기·커밋 여부 |
+| `text.txt` | 숨김 요소와 모든 frame을 포함한 DOM 텍스트. 표 셀은 탭, 행은 줄바꿈으로 잇는다. 하위 frame은 `[frame N: URL]` 줄로 시작한다 |
+| `tables.json` | 표마다 `frame`, `index`, `caption`, `header_row`(th 기준), `rows`(rowspan·colspan을 펼친 격자) |
+| `raw/capture.warc.gz` | WARC/1.1. 문서·XHR·fetch·PDF 응답 본문(이미지·스크립트·스타일 제외). 레코드마다 gzip 멤버 하나 |
+| `raw/dom.html`, `raw/screenshot.jpg` | frame별 DOM HTML, 첫 화면 JPEG |
 
 ## DB 테이블
 
@@ -51,6 +66,8 @@
   - `task_status`: 업무(위탁) 또는 목적(제3자 제공)의 기재 상태. `present`, `placeholder`(파서 자리표시자), `missing`, `not_applicable`.
   - `origin`: `legacy_parser_v3`, `legacy_manual_entry`, `extractor`, `manual_research`. `origin_detail`은 레거시 `recovered_by` 같은 세부 경로다.
   - `claim_id`는 `(레거시 레코드, 섹션, 항목 순번, 원래 이름)`의 해시라 재적재해도 같다.
+  - 추출기 주장(`origin=extractor`, `extractor_version=table-v1`)의 `origin_detail`은 JSON이다: `table`, `frame`, `row`, `header`(열 이름), `service`(서비스 열 값), `parent`(재위탁의 상위 수탁자), `header_from_table`(머리글을 앞 표에서 이어받은 경우).
+  - 수동 조사 주장(`origin=manual_research`)은 `source_ref`에 보고서 절을, `origin_detail`에 사례 행 ID·서비스·우선순위를 둔다. 근거 등급은 `secondary`다.
 - `evidence`: 근거 위치. `char_start`/`char_end`는 UTF-8로 읽은 원문의 유니코드 코드포인트 오프셋이다(줄 번호는 `\n` 기준).
   - `locator_status`: `exact`(한 곳), `ambiguous`(여러 곳, 주장 유형과 같은 절의 위치를 고름), `not_found`, `no_raw`.
   - `method`: 자동 위치는 `legacy-name-locator-v2`, 검토자가 준 인용은 `manual_review`.
@@ -65,6 +82,8 @@
 | `claim_detail` | 주장 + 상태 + 등급 + 캡처 시점 + 원문 품질 |
 | `edge` | `(from, to, kind)`별 주장 수, 상태별 수, 최초·최종 수집일 |
 | `org_relations` | 조직 기준 `incoming`/`outgoing`. 두 방향 모두 같은 `claim_id`를 가리킨다 |
+
+`ppdb query`는 여기에 `via`(경유)를 더한다. 다른 기업 방침에서 이 조직이 `parent`(상위 수탁자)로 적힌 재위탁 주장이다. 예: SKT 방침의 "SK플래닛 → 아슈리온코리아" 재위탁.
 
 ## 레거시 파일
 

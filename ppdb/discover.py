@@ -115,6 +115,49 @@ class Fetcher:
             return {"status": None, "final_url": url, "text": "", "error": f"{type(exc).__name__}: {exc}"[:200]}
 
 
+class RenderFetcher:
+    """Playwright로 렌더링한 HTML을 돌려준다. JS로 푸터를 그리는 사이트용. 스레드 하나에서만 쓴다."""
+    label = "rendered"
+
+    def __init__(self, min_interval=1.0, timeout=20000):
+        self.min_interval, self.timeout, self._last = min_interval, timeout, {}
+
+    def __enter__(self):
+        from playwright.sync_api import sync_playwright
+        from .collect import COLLECTOR_VERSION
+        self._pw = sync_playwright().start()
+        self._browser = self._pw.chromium.launch(headless=True)
+        probe = self._browser.new_context()
+        ua = f"{probe.new_page().evaluate('navigator.userAgent')} {COLLECTOR_VERSION}"
+        probe.close()
+        self._context = self._browser.new_context(locale="ko-KR", user_agent=ua)
+        return self
+
+    def __exit__(self, *exc):
+        self._browser.close()
+        self._pw.stop()
+
+    def get(self, url):
+        host = urlsplit(url).hostname or ""
+        wait = self._last.get(host, 0) + self.min_interval - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        self._last[host] = time.monotonic()
+        page = self._context.new_page()
+        try:
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=self.timeout)
+            try:
+                page.wait_for_load_state("networkidle", timeout=8000)
+            except Exception:
+                pass
+            html = "".join(f.content() for f in page.frames if not f.is_detached())
+            return {"status": resp.status if resp else None, "final_url": page.url, "text": html}
+        except Exception as exc:
+            return {"status": None, "final_url": url, "text": "", "error": f"{type(exc).__name__}: {str(exc).splitlines()[0]}"[:200]}
+        finally:
+            page.close()
+
+
 def targets(root: Path = ROOT, conn=None):
     """org_id -> {name, domains, header_urls}. 도메인은 results.json과 원문 DOMAIN 헤더에서 모은다."""
     out = {}
@@ -152,6 +195,7 @@ def targets(root: Path = ROOT, conn=None):
 
 
 def discover_org(org_id, info, fetcher, network=True):
+    mode = getattr(fetcher, "label", "static")
     now = lambda: datetime.now(timezone.utc).isoformat(timespec="seconds")
     found = [{"org_id": org_id, "url": u, "discovered_via": "legacy_header",
               "domain_match": int(any(host_matches(u, d) for d in info["domains"])) if info["domains"] else None,
@@ -168,7 +212,7 @@ def discover_org(org_id, info, fetcher, network=True):
             match = host_matches(url, domain) or host_matches(home["final_url"], urlsplit(url).hostname or "")
             found.append({"org_id": org_id, "url": url, "discovered_via": "footer_link", "domain_match": int(match),
                           "status": "active" if match else "candidate",
-                          "note": f"링크 문구 '{text}'; 홈 {home['final_url']} HTTP {home['status']}",
+                          "note": f"링크 문구 '{text}'; 홈 {home['final_url']} HTTP {home['status']} ({mode})",
                           "checked_at": now()})
         if links:
             continue
@@ -183,22 +227,43 @@ def discover_org(org_id, info, fetcher, network=True):
             reason = home.get("error") or (f"HTTP {home['status']}" if home["status"] else "응답 없음")
             found.append({"org_id": org_id, "url": f"https://{domain}/", "discovered_via": "footer_link",
                           "domain_match": 1, "status": "gone" if home["status"] is None else "rejected",
-                          "note": f"방침 링크 못 찾음({reason}). 정적 HTML만 확인했으므로 JS 렌더링 필요 가능",
+                          "note": f"방침 링크 못 찾음({reason}). " + ("정적 HTML만 확인했으므로 JS 렌더링 필요 가능"
+                                                                     if mode == "static" else "렌더링 후에도 링크 없음"),
                           "checked_at": now()})
     return found
 
 
-def run(conn, out_path: Path, limit=None, only=None, workers=8, network=True, root: Path = ROOT, fetcher=None):
+def orgs_without_link(path: Path):
+    """탐색 기록상 푸터·흔한 경로로 URL을 못 찾은 조직(도메인 응답은 있었음)."""
+    if not path.exists():
+        return set()
+    found, failed = set(), set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        r = json.loads(line) if line.strip() else None
+        if not r or r["discovered_via"] == "legacy_header":
+            continue
+        (found if r["status"] in ("active", "candidate") else failed if r["status"] == "rejected" else set()).add(r["org_id"])
+    return failed - found
+
+
+def run(conn, out_path: Path, limit=None, only=None, workers=8, network=True, root: Path = ROOT, fetcher=None,
+        render=False, missing_only=False):
     all_targets = targets(root, conn)
     items = sorted(all_targets.items())
     if only:
         wanted = {f"org:{canonical_name(n)}" for n in only}
         items = [i for i in items if i[0] in wanted]
+    if missing_only:
+        items = [i for i in items if i[0] in orgs_without_link(out_path)]
     if limit:
         items = items[:limit]
-    fetcher = fetcher or Fetcher()
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        rows = [r for batch in pool.map(lambda kv: discover_org(kv[0], kv[1], fetcher, network), items) for r in batch]
+    if render:
+        with RenderFetcher() as rf:  # Playwright 동기 API는 스레드 간 공유할 수 없다
+            rows = [r for kv in items for r in discover_org(kv[0], kv[1], rf, network)]
+    else:
+        fetcher = fetcher or Fetcher()
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            rows = [r for batch in pool.map(lambda kv: discover_org(kv[0], kv[1], fetcher, network), items) for r in batch]
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("a", encoding="utf-8") as f:
         for row in rows:

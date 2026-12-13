@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, check, collect, db, discover, extract, legacy, query, reviews
+from . import audit, casestudy, check, collect, db, discover, extract, legacy, pilot, query, reviews
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -100,7 +100,8 @@ def cmd_review(args):
 
 def cmd_discover(args):
     conn = db.connect(args.db)
-    items, rows = discover.run(conn, DISCOVERY, args.limit, args.company, args.workers, not args.offline, ROOT)
+    items, rows = discover.run(conn, DISCOVERY, args.limit, args.company, args.workers, not args.offline, ROOT,
+                               render=args.render, missing_only=args.missing_only)
     stats = discover.summarize(items, rows)
     n = discover.load(conn, DISCOVERY)
     print(json.dumps(stats, ensure_ascii=False), f"-> {DISCOVERY} ({len(rows)} rows; {n} sources in DB)")
@@ -157,6 +158,32 @@ def cmd_case_report(args):
     print(dict(Counter(r["verdict"] for r in result["rows"])), f"-> {stem}.{{md,json}}")
 
 
+def cmd_pilot(args):
+    conn = db.connect(args.db)
+    path = ROOT / "data/discovery" / f"pilot-{args.name}.json"
+    if args.action == "select":
+        chosen = pilot.select(conn, ROOT)
+        path.write_text(json.dumps({"name": args.name, "selected": chosen}, ensure_ascii=False, indent=1) + "\n",
+                        encoding="utf-8")
+        from collections import Counter
+        print(len(chosen), dict(Counter(c["reason"].split(":")[0] for c in chosen)), f"-> {path}")
+        return 0
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if args.action == "collect":
+        with collect.Collector(screenshot=not args.no_screenshot) as collector:
+            for item in data["selected"]:
+                meta = collector.capture(item["org_id"], item["url"], None, "discovered")
+                print(f"{meta['status']:6} {meta.get('doc_quality', '-'):12} tables={meta.get('tables', 0):<3} "
+                      f"{item['org_id']} {item['url']} {meta.get('failure_reason') or ''}", flush=True)
+        print(f"{collect.load_bundles(conn, collect.CAPTURES, ROOT)} capture bundle(s) in DB; run build to extract")
+        return 0
+    result = pilot.report(conn, data, ROOT)
+    stem = ROOT / "reports" / f"pilot-{args.name}"
+    stem.with_suffix(".json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    stem.with_suffix(".md").write_text(pilot.render(result, args.name), encoding="utf-8")
+    print(json.dumps(result["summary"], ensure_ascii=False), f"-> {stem}.{{md,json}}")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -177,6 +204,8 @@ def main(argv=None):
     d.add_argument("--limit", type=int)
     d.add_argument("--workers", type=int, default=8)
     d.add_argument("--offline", action="store_true", help="네트워크 없이 레거시 헤더 URL만 기록")
+    d.add_argument("--render", action="store_true", help="Playwright로 렌더링한 HTML에서 링크를 찾는다(JS 푸터용, 순차 실행)")
+    d.add_argument("--missing-only", action="store_true", help="이전 탐색에서 링크를 못 찾은 조직만")
     d.set_defaults(func=cmd_discover)
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
@@ -189,6 +218,11 @@ def main(argv=None):
     cr.add_argument("case", nargs="?", default="skplanet")
     cr.add_argument("--date", default=date.today().isoformat())
     cr.set_defaults(func=cmd_case_report)
+    pi = sub.add_parser("pilot", help="시범 수집: select(대상 선정) → collect → report")
+    pi.add_argument("action", choices=["select", "collect", "report"])
+    pi.add_argument("--name", default=date.today().strftime("%Y%m%d"))
+    pi.add_argument("--no-screenshot", action="store_true")
+    pi.set_defaults(func=cmd_pilot)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")
