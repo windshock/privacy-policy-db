@@ -235,3 +235,25 @@ def summarize(items, rows):
     }
     stats["orgs_with_any_url"] = sum(1 for rs in by_org.values() if any(r["status"] in ("active", "candidate") for r in rs))
     return stats
+
+
+def load_seeds(conn, path: Path):
+    """역방향 시드(수동 조사 등에서 온 방침 URL)를 policy_source(discovered_via=manual)로 적재한다."""
+    if not path.exists():
+        return 0
+    n = 0
+    with conn:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            canon = canonical_name(row["org_name"])
+            org_id = f"org:{canon}"
+            conn.execute("INSERT OR IGNORE INTO organization (org_id, canonical_name) VALUES (?, ?)", (org_id, canon))
+            note = (f"seed for {row['seed_for']} ({row['seed_reason']}, {row['version_hint']}); "
+                    f"{row['source_ref']} (added {row['added_at']})")
+            conn.execute("INSERT OR IGNORE INTO policy_source (source_id, org_id, url, discovered_via, domain_match, "
+                         "status, note) VALUES (?, ?, ?, 'manual', NULL, 'candidate', ?)",
+                         (stable_id("src", org_id, row["url"]), org_id, row["url"], note))
+            n += 1
+    return n

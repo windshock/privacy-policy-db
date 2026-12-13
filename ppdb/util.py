@@ -7,8 +7,10 @@ DEFAULT_DB = ROOT / "data/db/policy.sqlite"
 LEGACY_JSON = ROOT / "docs/flow-map/parsed_all_policies_v3.json"
 POLICIES_DIR = ROOT / "data/domain-resolution/policies"
 PROVENANCE = ROOT / "data/legacy/origin-provenance.json"
+QUALITY_OVERRIDES = ROOT / "data/legacy/quality_overrides.jsonl"
 REVIEWS = ROOT / "data/reviews/reviews.jsonl"
 DISCOVERY = ROOT / "data/discovery/policy_sources.jsonl"
+SEEDS = ROOT / "data/discovery/seeds.jsonl"
 MIGRATIONS = ROOT / "database/migrations"
 
 

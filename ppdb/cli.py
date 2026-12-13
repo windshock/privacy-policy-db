@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 
 from . import audit, check, db, discover, legacy, query, reviews
-from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, REVIEWS, ROOT
+from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
 def cmd_init(args):
@@ -28,7 +28,7 @@ def cmd_audit(args):
 def cmd_import_legacy(args):
     conn = db.connect(args.db)
     db.migrate(conn)
-    run_id, counts = legacy.import_legacy(conn, Path(args.json), POLICIES_DIR, PROVENANCE, ROOT)
+    run_id, counts = legacy.import_legacy(conn, Path(args.json), POLICIES_DIR, PROVENANCE, ROOT, QUALITY_OVERRIDES)
     print(run_id, json.dumps(counts, ensure_ascii=False, sort_keys=True))
 
 
@@ -52,9 +52,10 @@ def cmd_build(args):
         tmp.unlink()
     conn = db.connect(tmp)
     db.migrate(conn)
-    run_id, counts = legacy.import_legacy(conn, Path(args.json), POLICIES_DIR, PROVENANCE, ROOT)
+    run_id, counts = legacy.import_legacy(conn, Path(args.json), POLICIES_DIR, PROVENANCE, ROOT, QUALITY_OVERRIDES)
     replayed = reviews.replay(conn, REVIEWS, ROOT)
     sources = discover.load(conn, DISCOVERY)
+    sources += discover.load_seeds(conn, SEEDS)
     failures = check.run_checks(conn, ROOT)
     conn.close()
     for f in failures:

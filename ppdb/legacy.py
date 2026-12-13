@@ -11,7 +11,7 @@ from pathlib import Path
 
 from . import VERSION
 from .names import ALIASES, canonical_name
-from .rawtext import classify, parse_header, source_url
+from .rawtext import judge, load_overrides, parse_header, source_url
 from .util import ROOT, dumps, git_blob_sha1, rel, sha256_bytes, stable_id
 
 PLACEHOLDER_TASK = "위탁 업무 (자동추출)"
@@ -105,12 +105,14 @@ def load_provenance(path: Path):
     return {}, None
 
 
-def import_legacy(conn, json_path: Path, policies_dir: Path, provenance_path: Path = None, root: Path = ROOT):
+def import_legacy(conn, json_path: Path, policies_dir: Path, provenance_path: Path = None, root: Path = ROOT,
+                  overrides_path: Path = None):
     raw = json_path.read_bytes()
     input_sha = sha256_bytes(raw)
     records = json.loads(raw)
     run_id = f"legacy:{input_sha[:12]}"
     provenance, origin_repo = load_provenance(provenance_path)
+    overrides = load_overrides(overrides_path)
     counts = Counter()
     docs = {}
 
@@ -120,7 +122,7 @@ def import_legacy(conn, json_path: Path, policies_dir: Path, provenance_path: Pa
             data = path.read_bytes()
             text = data.decode("utf-8")
             sha = sha256_bytes(data)
-            quality, basis = classify(text)
+            quality, basis = judge(text, sha, overrides)
             conn.execute("INSERT OR IGNORE INTO document (sha256, raw_path, bytes, doc_quality, quality_basis) "
                          "VALUES (?, ?, ?, ?, ?)", (sha, rel(path, root), len(data), quality, basis))
             docs[source_file] = (sha, text, data)

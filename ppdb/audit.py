@@ -8,7 +8,7 @@ from pathlib import Path
 
 from . import VERSION
 from .names import canonical_name
-from .rawtext import classify, effective_candidates, parse_header, source_url
+from .rawtext import effective_candidates, judge, load_overrides, parse_header, source_url
 from .util import ROOT, git_blob_sha1, rel, sha256_bytes
 
 POLICY_PREFIX = "data/domain-resolution/policies"
@@ -81,6 +81,7 @@ def run_audit(root: Path = ROOT, legacy_json: Path = None, policies_dir: Path = 
     elif provenance_out and provenance_out.exists():
         provenance = json.loads(provenance_out.read_text(encoding="utf-8"))
 
+    overrides = load_overrides(root / "data/legacy/quality_overrides.jsonl")
     all_files = sorted(p.name for p in policies_dir.iterdir() if p.is_file())
     txt_files = [f for f in all_files if f.endswith(".txt")]
     files = {}
@@ -89,7 +90,7 @@ def run_audit(root: Path = ROOT, legacy_json: Path = None, policies_dir: Path = 
         text = data.decode("utf-8")
         header = parse_header(text)
         url, url_basis = source_url(header)
-        quality, basis = classify(text)
+        quality, basis = judge(text, sha256_bytes(data), overrides)
         prov = (provenance or {}).get("files", {}).get(f"{POLICY_PREFIX}/{name}")
         files[name] = {
             "sha256": sha256_bytes(data), "bytes": len(data), "url": url, "url_basis": url_basis,

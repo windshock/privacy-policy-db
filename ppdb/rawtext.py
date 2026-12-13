@@ -67,6 +67,27 @@ def classify(text: str):
     return quality, basis
 
 
+def load_overrides(path):
+    """수동 품질 판정. 원문 SHA-256이 같을 때만 적용한다(내용이 바뀌면 다시 판정)."""
+    import json
+    from pathlib import Path
+    path = Path(path) if path else None
+    if not path or not path.exists():
+        return {}
+    rows = (json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
+    return {row["sha256"]: row for row in rows}
+
+
+def judge(text: str, sha256: str, overrides: dict):
+    """(doc_quality, quality_basis). 수동 판정이 있으면 휴리스틱보다 우선한다."""
+    quality, basis = classify(text)
+    manual = overrides.get(sha256)
+    if manual:
+        return manual["doc_quality"], (f"manual({manual['reviewer']} {manual['reviewed_at']}): {manual['note']}"
+                                       f"; was {basis}")
+    return quality, basis
+
+
 EFFECTIVE_HINT = re.compile(r"(시행\s*일자?|시행일|적용\s*일자?|공고\s*일자?)[^\n]{0,40}?"
                             r"(\d{4})\s*[.\-년/]\s*(\d{1,2})\s*[.\-월/]\s*(\d{1,2})")
 
