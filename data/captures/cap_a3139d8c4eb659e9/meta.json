@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_a3139d8c4eb659e9",
+ "org_id": "org:행복ICT",
+ "source_id": "src_dd0c0a07d918f572",
+ "requested_url": "https://www.happyict.co.kr/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-13T22:55:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.happyict.co.kr/privacy.do",
+ "http_status": 200,
+ "title": "행복ICT 개인정보취급방침 | 개인정보의 수집·이용·보호 안내",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.happyict.co.kr/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c959520a1ff393b2c4c994bcc7f743edafba8a8a009f11e5029eb8163a68cb5b",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "c959520a1ff393b2c4c994bcc7f743edafba8a8a009f11e5029eb8163a68cb5b",
+   "bytes": 4093,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ea4133127591c8bcd049a1bcb1f3c7fbd0c52f738cd81bc1553d5e4b58ae9af7",
+   "bytes": 15014,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "07cab7b3f59a1ce77a469374f572482c06ed3ba4f180199fec2049c70511f88f",
+   "bytes": 46836,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "04b847e211bca0b54d49a90c35ed73e910f9054c81cf122d5a73f748110ee639",
+   "bytes": 6270,
+   "committed": false
+  }
+ }
+}

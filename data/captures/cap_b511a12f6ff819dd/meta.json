@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_b511a12f6ff819dd",
+ "org_id": "org:솔레오",
+ "source_id": null,
+ "requested_url": "https://soleo.kr/",
+ "url_basis": "manual",
+ "collected_at": "2026-12-13T22:55:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://soleo.kr/",
+ "http_status": 200,
+ "title": "(주)솔레오 :: SOLEO",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://soleo.kr/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1adc2115b688f3c802db32d26c90c483a3b919c1b10386fbbddd4092ec991c04",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "1adc2115b688f3c802db32d26c90c483a3b919c1b10386fbbddd4092ec991c04",
+   "bytes": 6316,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3c55e8a152de90c087b2d5fa10fcecea23b753dbf90859d1ebe017e247631a5f",
+   "bytes": 376,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bf945b78e64a423bbdce9b64d496c8b41d45f77ee8143eae7ffdfe4ef1b4a35f",
+   "bytes": 128897,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "5e03e682fc5b3ce208b70ee95a56f9c26f9e50c5567c289830fa49f070e5a6aa",
+   "bytes": 42983,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b1a48a5bf7636bebbd141c27276b823e120a2a43d16fc829cf98c5680bc41acf",
+   "bytes": 34161,
+   "committed": false
+  }
+ }
+}

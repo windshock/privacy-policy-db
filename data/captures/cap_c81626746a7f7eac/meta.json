@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_c81626746a7f7eac",
+ "org_id": "org:행복커넥트",
+ "source_id": "src_b61e21d77226bab1",
+ "requested_url": "http://happyconnect.co.kr/html/sub5_1.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-13T22:55:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://happyconnect.co.kr/html/sub5_1.php",
+ "http_status": 200,
+ "title": "재단법인 행복커넥트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://happyconnect.co.kr/html/sub5_1.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9ee0e965ce560e7fdfcb3fbbf3087d203c9d84f1ddc38ea9deede6dd1e3a32e7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9ee0e965ce560e7fdfcb3fbbf3087d203c9d84f1ddc38ea9deede6dd1e3a32e7",
+   "bytes": 5301,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "70516e6024044ad52f5c809926bd8471d70e34cd9aaa3ee895be614b5d570800",
+   "bytes": 361,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "86c104f98ce457bdf3860ebacd65ac7967ea356900b5f4750c5cbdd49a6c8474",
+   "bytes": 19225,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "bbb2f6966fd0da415c193f87dcf8f8caece6ec729a12b8c95baaa596747a27fe",
+   "bytes": 65251,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "814c35acf6f184b07298ceb5a6c3cd3959259fee258ad673d67ae5edfc9c9f78",
+   "bytes": 6095,
+   "committed": false
+  }
+ }
+}

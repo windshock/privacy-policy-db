@@ -131,6 +131,13 @@ def targets(root: Path = ROOT, conn=None):
             e = entry(row.get("company"))
             if e is not None and row.get("domain") and row["domain"] not in e["domains"]:
                 e["domains"].append(row["domain"])
+    seeds = root / "data/discovery/seeds.jsonl"
+    if seeds.exists():
+        for line in seeds.read_text(encoding="utf-8").splitlines():
+            row = json.loads(line) if line.strip() else {}
+            e = entry(row.get("org_name")) if row.get("domain") else None
+            if e is not None and row["domain"] not in e["domains"]:
+                e["domains"].append(row["domain"])
     if conn is not None:
         for row in conn.execute("SELECT c.org_id, d.raw_path FROM capture c JOIN document d ON d.sha256 = c.sha256"):
             header = parse_header((root / row["raw_path"]).read_text(encoding="utf-8"))
@@ -247,6 +254,8 @@ def load_seeds(conn, path: Path):
             if not line.strip():
                 continue
             row = json.loads(line)
+            if not row.get("url"):
+                continue  # 도메인만 있는 시드는 discover 대상이다
             canon = canonical_name(row["org_name"])
             org_id = f"org:{canon}"
             conn.execute("INSERT OR IGNORE INTO organization (org_id, canonical_name) VALUES (?, ?)", (org_id, canon))

@@ -34,11 +34,11 @@ TEXT = """개인정보 처리방침
 """
 
 
-def write_bundle(root, capture_id="cap_test0000000001", org="org:가상상사"):
+def write_bundle(root, capture_id="cap_test0000000001", org="org:가상상사", text=TEXT, tables=TABLES):
     bundle = root / "data/captures" / capture_id
     bundle.mkdir(parents=True)
-    text = TEXT.encode("utf-8")
-    tables = json.dumps(TABLES, ensure_ascii=False).encode("utf-8")
+    text = text.encode("utf-8")
+    tables = json.dumps(tables, ensure_ascii=False).encode("utf-8")
     (bundle / "text.txt").write_bytes(text)
     (bundle / "tables.json").write_bytes(tables)
     files = {n: {"sha256": hashlib.sha256(b).hexdigest(), "bytes": len(b), "committed": True}
@@ -97,6 +97,37 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(sorted(r["to_name"] for r in result["rows"]), ["가상센터", "가상재수탁"])
         incoming = query.relations(self.conn, "가상플래닛", "incoming")
         self.assertEqual(len(incoming["rows"]), 2)
+
+
+class CaseVerdictTest(unittest.TestCase):
+    def test_verdict_order_and_service_scope(self):
+        from ppdb import casestudy
+        fx = Fixture()
+        try:
+            write_bundle(fx.root)
+            write_bundle(fx.root, "cap_test0000000002", "org:가상무관",
+                         "개인정보 처리방침\n처리 목적, 보유 기간, 파기, 정보주체, 보호책임자, 위탁\n수탁업체\t위탁업무\n가상다른\t배송\n",
+                         [{"frame": 0, "header_row": 0, "rows": [["수탁업체", "위탁업무"], ["가상다른", "배송"]]}])
+            case_dir = fx.root / "case-studies/test"
+            case_dir.mkdir(parents=True)
+            rows = [("R1", "서비스A", ["가상상사"], "outsourcing"), ("R2", "다른서비스", ["가상상사"], "construction"),
+                    ("R3", "없는서비스", ["없는기관"], "outsourcing"), ("R4", "처리", ["가상무관"], "outsourcing"),
+                    ("R5", "후보", ["가상무관"], None)]
+            (case_dir / "case_claims.json").write_text(json.dumps({"subject": "가상플래닛", "rows": [
+                {"id": i, "service": svc, "counterparties": cps, "kind": k, "relation": "-", "priority": None,
+                 "direction": "counterparty_to_skp", "source_ref": "test"} for i, svc, cps, k in rows]},
+                ensure_ascii=False), encoding="utf-8")
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            self.assertEqual(casestudy.load(conn, "test", fx.root), 4)
+            got = {r["id"]: r["verdict"] for r in casestudy.verdicts(conn, "test", fx.root)["rows"]}
+            self.assertEqual(got, {"R1": "db_confirmed", "R2": "business_only", "R3": "collection_gap",
+                                   "R4": "needs_internal_check", "R5": "business_only"})
+            self.assertEqual(check.run_checks(conn, fx.root), [])
+            conn.close()
+        finally:
+            fx.close()
 
 
 if __name__ == "__main__":

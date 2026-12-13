@@ -1,0 +1,739 @@
+{
+ "subject": "SK플래닛",
+ "rows": [
+  {
+   "id": "S01",
+   "service": "행복커뮤니티 / 인공지능 돌봄",
+   "kind": "operation",
+   "relation": "서버 운영",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S01, §6",
+   "verdict": "db_confirmed",
+   "counterparties": [
+    {
+     "counterparty": "SK텔레콤",
+     "org_id": "org:SK텔레콤",
+     "verdict": "db_confirmed",
+     "policy_docs": 2,
+     "docs_naming_subject": 2,
+     "claims": 95,
+     "service_scoped": true,
+     "verified": 0,
+     "service_matched_claims": 2,
+     "latest_collected_at": "2026-12-13T22:46:42+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_f2e3d0430bd73e40",
+       "kind": "outsourcing",
+       "task_or_purpose": "서비스에 필요한 서버 운용",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_2ce2580ba66346da",
+       "kind": "outsourcing",
+       "task_or_purpose": "서비스에 필요한 서버 운용",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=91",
+       "collected_at": "2026-12-13T22:46:42+00:00"
+      }
+     ]
+    },
+    {
+     "counterparty": "행복커넥트",
+     "org_id": "org:행복커넥트",
+     "verdict": "needs_internal_check",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "service": "해피해빗 / 에코시스템",
+   "kind": "construction",
+   "relation": "2023~24 운영, 2025년 이후 개발·운영 실적",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S02",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복커넥트",
+     "org_id": "org:행복커넥트",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    },
+    {
+     "counterparty": "SK텔레콤",
+     "org_id": "org:SK텔레콤",
+     "verdict": "business_only",
+     "policy_docs": 2,
+     "docs_naming_subject": 2,
+     "claims": 95,
+     "service_scoped": true,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:42+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_68fa271cd75ac65e",
+       "kind": "outsourcing",
+       "task_or_purpose": "개인정보 이용, 처리 위탁 및 정보∙광고 수신 동의 고객에 대한 SK텔레콤과 제휴사의 상품∙서비스 광고/홍보/프로모션/이벤트 제공 활동",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_b02eea63bddf1209",
+       "kind": "outsourcing",
+       "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_cbf97c554a7c8688",
+       "kind": "outsourcing",
+       "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "service": "해피해빗 에코얼라이언스",
+   "kind": "construction",
+   "relation": "2023.01 운영 실적(S02 중복 가능)",
+   "priority": "P2",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S03",
+   "verdict": "collection_gap",
+   "counterparties": [
+    {
+     "counterparty": "솔레오",
+     "org_id": "org:솔레오",
+     "verdict": "collection_gap",
+     "policy_docs": 0,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "service": "실버프렌드 / 시니어 AI 메모리 케어",
+   "kind": "construction",
+   "relation": "2025년 그림 생성 기술 협력",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S04",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "SK하이닉스",
+     "org_id": "org:SK하이닉스",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "service": "스마트 병실 / 동탄성심병원",
+   "kind": "construction",
+   "relation": "클라우드 기반 EMR/PACS 연계 구축(2023.02 개소)",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S05",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "한림대학교의료원",
+     "org_id": "org:한림대학교의료원",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "service": "대안신용평가 공동사업",
+   "kind": "partnership",
+   "relation": "2023.11 고객 데이터 활용 모델 공동개발 계약",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S06, §6",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "크레파스솔루션",
+     "org_id": "org:크레파스솔루션",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "service": "행복두끼 기부",
+   "kind": "partnership",
+   "relation": "결제수단 OK캐쉬백·SK pay 연계",
+   "priority": "P2",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S07, §6",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복나래",
+     "org_id": "org:행복나래",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "service": "행복얼라이언스 서포터즈",
+   "kind": "partnership",
+   "relation": "2017년 Syrup 멤버십 연계(과거)",
+   "priority": "P3",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S08",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복나래",
+     "org_id": "org:행복나래",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "service": "OK캐쉬백 기부금 처리 (밀알복지재단)",
+   "kind": "outsourcing",
+   "relation": "기부금영수증 관련 개인정보 수집·전달",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S09, §6",
+   "verdict": "db_confirmed",
+   "counterparties": [
+    {
+     "counterparty": "밀알복지재단",
+     "org_id": "org:밀알복지재단",
+     "verdict": "db_confirmed",
+     "policy_docs": 3,
+     "docs_naming_subject": 3,
+     "claims": 3,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:49+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_38a3a3ac60324cf0",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
+       "source_url": "https://www.miral.org/etc/privacy_250331.do",
+       "collected_at": "2026-12-13T22:46:49+00:00"
+      },
+      {
+       "claim_id": "clm_18603a16cd2a9466",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
+       "source_url": "https://www.miral.org/etc/privacy_230529.do",
+       "collected_at": "2026-12-13T22:46:46+00:00"
+      },
+      {
+       "claim_id": "clm_6b161656474ddc97",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금의 세제혜택을 위하여 국세청 전자기부금영수증 등록 및 기부금영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
+       "source_url": "https://www.miral.org/etc/privacy.do",
+       "collected_at": "2026-12-13T22:46:44+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "service": "OK캐쉬백 기부금 처리 (플랜코리아·세이브더칠드런)",
+   "kind": "outsourcing",
+   "relation": "기부금 관련 개인정보 수집·전달",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S10, §6",
+   "verdict": "db_confirmed",
+   "counterparties": [
+    {
+     "counterparty": "플랜코리아",
+     "org_id": "org:플랜코리아",
+     "verdict": "db_confirmed",
+     "policy_docs": 1,
+     "docs_naming_subject": 1,
+     "claims": 1,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:56+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_7f3679c91ce57e74",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
+       "source_url": "https://www.plankorea.or.kr/additional/privacy-policy/",
+       "collected_at": "2026-12-13T22:46:56+00:00"
+      }
+     ]
+    },
+    {
+     "counterparty": "세이브더칠드런",
+     "org_id": "org:세이브더칠드런",
+     "verdict": "db_confirmed",
+     "policy_docs": 1,
+     "docs_naming_subject": 1,
+     "claims": 1,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:51+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_6abc3393a5739521",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
+       "source_url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1",
+       "collected_at": "2026-12-13T22:46:51+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "service": "행복충전 / 행복1톤",
+   "kind": "operation",
+   "relation": "앱 및 고객 DB 운영, 프로모션·이벤트 운영",
+   "priority": "P1",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S11, §6",
+   "verdict": "db_confirmed",
+   "counterparties": [
+    {
+     "counterparty": "SK가스",
+     "org_id": "org:SK가스",
+     "verdict": "db_confirmed",
+     "policy_docs": 1,
+     "docs_naming_subject": 1,
+     "claims": 10,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:39+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_2b5011c2206403bf",
+       "kind": "third_party_provision",
+       "task_or_purpose": "· OK 캐쉬백 서비스 가입 및 서비스 제공 · OK 캐쉬백 제휴 가맹점과의 각종 포인트 정산 · OK 캐쉬백 서비스 제공 관련 고지사항 전달, 본인의사 확인, 서비스 관련 상담, 불만 처리 등 원활한 의사소통 경로",
+       "source_url": "https://www.happylpg.com/etc/privacy.aspx",
+       "collected_at": "2026-12-13T22:46:39+00:00"
+      },
+      {
+       "claim_id": "clm_a9ea96b4eee5db40",
+       "kind": "outsourcing",
+       "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
+       "source_url": "https://www.happylpg.com/etc/privacy.aspx",
+       "collected_at": "2026-12-13T22:46:39+00:00"
+      },
+      {
+       "claim_id": "clm_d9cc2a23d5370429",
+       "kind": "outsourcing",
+       "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
+       "source_url": "https://www.happylpg.com/etc/privacy.aspx",
+       "collected_at": "2026-12-13T22:46:39+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "service": "SK플래닛 공식 웹사이트",
+   "kind": "construction",
+   "relation": "행복ICT의 콘텐츠 업데이트·유지보수(과거)",
+   "priority": "P3",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S12",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복ICT",
+     "org_id": "org:행복ICT",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C01",
+   "service": "착한셔틀",
+   "kind": null,
+   "relation": "SKP 관여 미확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C01",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복커넥트",
+     "org_id": "org:행복커넥트",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "service": "AI 안부든든",
+   "kind": null,
+   "relation": "SKP는 수탁사로 확인되지 않음",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C02",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복커넥트",
+     "org_id": "org:행복커넥트",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    },
+    {
+     "counterparty": "SK텔레콤",
+     "org_id": "org:SK텔레콤",
+     "verdict": "business_only",
+     "policy_docs": 2,
+     "docs_naming_subject": 2,
+     "claims": 95,
+     "service_scoped": true,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:42+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_68fa271cd75ac65e",
+       "kind": "outsourcing",
+       "task_or_purpose": "개인정보 이용, 처리 위탁 및 정보∙광고 수신 동의 고객에 대한 SK텔레콤과 제휴사의 상품∙서비스 광고/홍보/프로모션/이벤트 제공 활동",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_b02eea63bddf1209",
+       "kind": "outsourcing",
+       "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_cbf97c554a7c8688",
+       "kind": "outsourcing",
+       "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "service": "AI 콜 케어 / AI 콜",
+   "kind": null,
+   "relation": "SKT 방침 AI 콜 항목과 동일 사업인지 확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C03",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "SK텔레콤",
+     "org_id": "org:SK텔레콤",
+     "verdict": "business_only",
+     "policy_docs": 2,
+     "docs_naming_subject": 2,
+     "claims": 95,
+     "service_scoped": true,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": "2026-12-13T22:46:42+00:00",
+     "examples": [
+      {
+       "claim_id": "clm_68fa271cd75ac65e",
+       "kind": "outsourcing",
+       "task_or_purpose": "개인정보 이용, 처리 위탁 및 정보∙광고 수신 동의 고객에 대한 SK텔레콤과 제휴사의 상품∙서비스 광고/홍보/프로모션/이벤트 제공 활동",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_b02eea63bddf1209",
+       "kind": "outsourcing",
+       "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      },
+      {
+       "claim_id": "clm_cbf97c554a7c8688",
+       "kind": "outsourcing",
+       "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
+       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+       "collected_at": "2026-12-13T22:46:40+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "service": "도란도란 / 기존 실버프렌드",
+   "kind": null,
+   "relation": "이관·폐기 범위와 SKP 책임 확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C04",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "SK하이닉스",
+     "org_id": "org:SK하이닉스",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "service": "스마트 병실 확대 / HICU",
+   "kind": null,
+   "relation": "산하 병원 적용·SKP 운영 범위 미확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C05",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "한림대학교의료원",
+     "org_id": "org:한림대학교의료원",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "service": "SCM·사회적 가치 플랫폼",
+   "kind": null,
+   "relation": "SKP 연계·운영 관여 미확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C06",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복나래",
+     "org_id": "org:행복나래",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "service": "T-together / GiveU / WithU",
+   "kind": null,
+   "relation": "직접 관계 근거 미확보",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C07",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복ICT",
+     "org_id": "org:행복ICT",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "service": "포용적 금융 플랫폼 / 청년5.5",
+   "kind": null,
+   "relation": "SKP 데이터 연계 여부 미확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C08",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "행복나눔재단",
+     "org_id": "org:행복나눔재단",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    },
+    {
+     "counterparty": "크레파스솔루션",
+     "org_id": "org:크레파스솔루션",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "service": "행복그린넷·장애인표준사업장 IT 서비스",
+   "kind": null,
+   "relation": "공통 CI 관계만 확인",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C09",
+   "verdict": "collection_gap",
+   "counterparties": [
+    {
+     "counterparty": "행복그린넷",
+     "org_id": "org:행복그린넷",
+     "verdict": "collection_gap",
+     "policy_docs": 0,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "service": "기타 NGO 기부 연계(굿네이버스 등)",
+   "kind": null,
+   "relation": "최신 수탁·데이터 제공 관계 재확인 필요",
+   "priority": null,
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C10",
+   "verdict": "business_only",
+   "counterparties": [
+    {
+     "counterparty": "굿네이버스",
+     "org_id": "org:굿네이버스",
+     "verdict": "business_only",
+     "policy_docs": 1,
+     "docs_naming_subject": 0,
+     "claims": 0,
+     "service_scoped": false,
+     "verified": 0,
+     "service_matched_claims": 0,
+     "latest_collected_at": null,
+     "examples": []
+    }
+   ]
+  }
+ ]
+}

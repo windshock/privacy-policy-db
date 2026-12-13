@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, check, collect, db, discover, extract, legacy, query, reviews
+from . import audit, casestudy, check, collect, db, discover, extract, legacy, query, reviews
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -57,6 +57,7 @@ def cmd_build(args):
     sources += discover.load_seeds(conn, SEEDS)
     bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
     extracted = extract.run(conn, ROOT)
+    case_claims = casestudy.load(conn, "skplanet", ROOT)
     replayed = reviews.replay(conn, REVIEWS, ROOT)
     failures = check.run_checks(conn, ROOT)
     conn.close()
@@ -67,7 +68,7 @@ def cmd_build(args):
         return 1
     os.replace(tmp, target)
     claims = sum(v for k, v in counts.items() if k.startswith("claims_"))
-    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, {sum(v for k, v in extracted.items() if k.startswith('claims_'))} extracted claims, check ok")
+    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, {sum(v for k, v in extracted.items() if k.startswith('claims_'))} extracted claims, {case_claims} case claims, check ok")
     print(json.dumps(counts, ensure_ascii=False, sort_keys=True))
     return 0
 
@@ -146,6 +147,16 @@ def cmd_collect(args):
     print(f"{n} capture bundle(s) in DB")
 
 
+def cmd_case_report(args):
+    conn = db.connect(args.db)
+    result = casestudy.verdicts(conn, args.case, ROOT)
+    stem = ROOT / "reports" / f"{args.case}-case-verdicts-{args.date.replace('-', '')}"
+    stem.with_suffix(".json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    stem.with_suffix(".md").write_text(casestudy.render(result, args.date), encoding="utf-8")
+    from collections import Counter
+    print(dict(Counter(r["verdict"] for r in result["rows"])), f"-> {stem}.{{md,json}}")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -174,6 +185,10 @@ def main(argv=None):
     co.add_argument("--limit", type=int)
     co.add_argument("--no-screenshot", action="store_true")
     co.set_defaults(func=cmd_collect)
+    cr = sub.add_parser("case-report", help="수동 조사 사례별 판정 보고서")
+    cr.add_argument("case", nargs="?", default="skplanet")
+    cr.add_argument("--date", default=date.today().isoformat())
+    cr.set_defaults(func=cmd_case_report)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")
