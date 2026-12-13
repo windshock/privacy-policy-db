@@ -9,3 +9,4 @@ docs/flow-map/*.log
 data/db/
 data/db/*.building
 __pycache__/
+data/captures/*/raw/

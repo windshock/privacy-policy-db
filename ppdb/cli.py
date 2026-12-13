@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, check, db, discover, legacy, query, reviews
+from . import audit, check, collect, db, discover, legacy, query, reviews
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -56,6 +56,7 @@ def cmd_build(args):
     replayed = reviews.replay(conn, REVIEWS, ROOT)
     sources = discover.load(conn, DISCOVERY)
     sources += discover.load_seeds(conn, SEEDS)
+    bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
     failures = check.run_checks(conn, ROOT)
     conn.close()
     for f in failures:
@@ -65,7 +66,7 @@ def cmd_build(args):
         return 1
     os.replace(tmp, target)
     claims = sum(v for k, v in counts.items() if k.startswith("claims_"))
-    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, check ok")
+    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, check ok")
     print(json.dumps(counts, ensure_ascii=False, sort_keys=True))
     return 0
 
@@ -103,6 +104,47 @@ def cmd_discover(args):
     print(json.dumps(stats, ensure_ascii=False), f"-> {DISCOVERY} ({len(rows)} rows; {n} sources in DB)")
 
 
+def cmd_collect(args):
+    conn = db.connect(args.db)
+    db.migrate(conn)
+    discover.load_seeds(conn, SEEDS)
+    if args.url:
+        if not args.company or len(args.company) != 1:
+            print("--url에는 --company 하나가 필요하다", file=sys.stderr)
+            return 2
+        from .names import canonical_name
+        targets = [(f"org:{canonical_name(args.company[0])}", u, None, "manual") for u in args.url]
+    else:
+        sql = ("SELECT org_id, url, source_id, discovered_via FROM policy_source WHERE status IN ('active', 'candidate')")
+        params = []
+        if args.via:
+            sql += f" AND discovered_via IN ({','.join('?' * len(args.via))})"
+            params += args.via
+        if args.company:
+            from .names import canonical_name
+            orgs = [f"org:{canonical_name(c)}" for c in args.company]
+            sql += f" AND org_id IN ({','.join('?' * len(orgs))})"
+            params += orgs
+        rows = conn.execute(sql + " ORDER BY org_id, discovered_via, url", params).fetchall()
+        seen, targets = set(), []
+        for r in rows:
+            if r["url"] not in seen:
+                seen.add(r["url"])
+                via = r["discovered_via"]
+                targets.append((r["org_id"], r["url"], r["source_id"], "manual" if via == "manual" else
+                                "header" if via == "legacy_header" else "discovered"))
+        if args.limit:
+            targets = targets[:args.limit]
+    print(f"collecting {len(targets)} URL(s)", flush=True)
+    with collect.Collector(screenshot=not args.no_screenshot) as collector:
+        for org_id, url, source_id, basis in targets:
+            meta = collector.capture(org_id, url, source_id, basis)
+            print(f"{meta['status']:6} {meta.get('doc_quality', '-'):12} tables={meta.get('tables', 0):<3} "
+                  f"{org_id} {url} {meta.get('failure_reason') or ''}", flush=True)
+    n = collect.load_bundles(conn, collect.CAPTURES, ROOT)
+    print(f"{n} capture bundle(s) in DB")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -124,6 +166,13 @@ def main(argv=None):
     d.add_argument("--workers", type=int, default=8)
     d.add_argument("--offline", action="store_true", help="네트워크 없이 레거시 헤더 URL만 기록")
     d.set_defaults(func=cmd_discover)
+    co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
+    co.add_argument("--company", action="append")
+    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual"])
+    co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
+    co.add_argument("--limit", type=int)
+    co.add_argument("--no-screenshot", action="store_true")
+    co.set_defaults(func=cmd_collect)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

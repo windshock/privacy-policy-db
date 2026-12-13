@@ -1,0 +1,281 @@
+"""방침 페이지 캡처(Playwright). 번들 하나 = data/captures/<capture_id>/.
+
+커밋하는 파일: meta.json, text.txt, tables.json
+git에서 빼는 파일: raw/capture.warc.gz, raw/dom.html, raw/screenshot.jpg (meta.json에 해시만 남긴다)
+
+텍스트는 숨김 요소까지 포함한 DOM 순회 결과다. 표 셀은 탭, 행은 줄바꿈으로 이어 붙여 레거시 원문과
+같은 모양을 유지한다. 차단·캡차·로그인 요구는 우회하지 않고 실패로 기록한다.
+"""
+import gzip
+import hashlib
+import io
+import json
+import time
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from . import VERSION
+from .rawtext import classify
+from .util import ROOT, rel, sha256_bytes, stable_id
+
+COLLECTOR_VERSION = f"ppdb-collect/{VERSION}"
+CAPTURES = ROOT / "data/captures"
+BODY_TYPES = {"document", "xhr", "fetch"}
+MAX_BODY = 5_000_000
+
+# 숨김 여부와 관계없이 DOM 텍스트를 모은다. 표는 rowspan/colspan을 펼친 격자로도 돌려준다.
+EXTRACT_JS = r"""
+() => {
+  const SKIP = new Set(['SCRIPT','STYLE','NOSCRIPT','TEMPLATE','SVG','CANVAS','IFRAME','OBJECT']);
+  const BLOCK = new Set(['ADDRESS','ARTICLE','ASIDE','BLOCKQUOTE','BR','CAPTION','DD','DETAILS','DIV','DL','DT',
+    'FIELDSET','FIGCAPTION','FIGURE','FOOTER','FORM','H1','H2','H3','H4','H5','H6','HEADER','HR','LI','MAIN','NAV',
+    'OL','OPTION','P','PRE','SECTION','SELECT','SUMMARY','TABLE','TBODY','TFOOT','THEAD','TR','UL']);
+  const parts = [];
+  const walk = (n) => {
+    if (n.nodeType === 3) { parts.push(n.nodeValue); return; }
+    if (n.nodeType !== 1 || SKIP.has(n.tagName)) return;
+    const tag = n.tagName;
+    if (BLOCK.has(tag)) parts.push('\n');
+    if (tag === 'IMG' && n.alt) parts.push(' ' + n.alt + ' ');
+    for (const c of n.childNodes) walk(c);
+    if (n.shadowRoot) for (const c of n.shadowRoot.childNodes) walk(c);
+    if (tag === 'TD' || tag === 'TH') parts.push('\t');
+    if (BLOCK.has(tag)) parts.push('\n');
+  };
+  if (document.body) walk(document.body);
+  const cellText = (c) => {
+    const p = []; const w = (n) => { if (n.nodeType === 3) p.push(n.nodeValue);
+      else if (n.nodeType === 1 && !SKIP.has(n.tagName)) { if (BLOCK.has(n.tagName)) p.push(' '); for (const k of n.childNodes) w(k); } };
+    w(c); return p.join('').replace(/\s+/g, ' ').trim();
+  };
+  const tables = [...document.querySelectorAll('table')].map((t, index) => {
+    const grid = [];
+    [...t.rows].forEach((row, r) => {
+      grid[r] = grid[r] || [];
+      let c = 0;
+      for (const cell of row.cells) {
+        while (grid[r][c] !== undefined) c++;
+        const text = cellText(cell);
+        const rs = Math.max(1, Math.min(cell.rowSpan || 1, 50)), cs = Math.max(1, Math.min(cell.colSpan || 1, 20));
+        for (let i = 0; i < rs; i++) for (let j = 0; j < cs; j++) {
+          grid[r + i] = grid[r + i] || [];
+          grid[r + i][c + j] = text;
+        }
+        c += cs;
+      }
+    });
+    const header = [...t.rows].findIndex(row => [...row.cells].some(c => c.tagName === 'TH'));
+    return {index, caption: t.caption ? cellText(t.caption) : null,
+            header_row: header, rows: grid.map(r => [...r].map(v => v === undefined ? '' : v))};
+  });
+  return {title: document.title, text: parts.join(''), tables};
+}
+"""
+
+
+def normalize_text(raw: str) -> str:
+    lines = []
+    for line in raw.replace("\r", "").split("\n"):
+        cells = [" ".join(c.split()) for c in line.split("\t")]
+        while cells and not cells[-1]:
+            cells.pop()
+        line = "\t".join(cells).strip(" ")
+        if line or (lines and lines[-1]):
+            lines.append(line)
+    return "\n".join(lines).strip() + "\n"
+
+
+class WarcWriter:
+    """WARC/1.1 최소 구현. 레코드마다 gzip 멤버 하나."""
+
+    def __init__(self):
+        self.buf = io.BytesIO()
+
+    def record(self, rtype, uri, block: bytes, content_type, date=None, extra=None):
+        headers = {
+            "WARC-Type": rtype, "WARC-Record-ID": f"<urn:uuid:{uuid.uuid4()}>",
+            "WARC-Date": date or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "Content-Type": content_type, "Content-Length": str(len(block)),
+            "WARC-Block-Digest": "sha256:" + hashlib.sha256(block).hexdigest(),
+        }
+        if uri:
+            headers["WARC-Target-URI"] = uri
+        headers.update(extra or {})
+        head = "WARC/1.1\r\n" + "".join(f"{k}: {v}\r\n" for k, v in headers.items()) + "\r\n"
+        with gzip.GzipFile(fileobj=self.buf, mode="ab", mtime=0) as gz:
+            gz.write(head.encode("utf-8") + block + b"\r\n\r\n")
+
+    def response(self, uri, status, reason, headers, body, date=None):
+        head = f"HTTP/1.1 {status} {reason or ''}\r\n" + "".join(
+            f"{k}: {v}\r\n" for k, v in headers.items() if k.lower() not in ("content-encoding", "transfer-encoding"))
+        self.record("response", uri, head.encode("utf-8", "replace") + b"\r\n" + body,
+                    "application/http;msgtype=response", date)
+
+    def getvalue(self):
+        return self.buf.getvalue()
+
+
+def _write(path: Path, data: bytes, committed: bool, files: dict, bundle: Path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    files[path.relative_to(bundle).as_posix()] = {"sha256": sha256_bytes(data), "bytes": len(data), "committed": committed}
+
+
+class Collector:
+    def __init__(self, out_dir: Path = CAPTURES, min_interval=1.0, nav_timeout=30000, screenshot=True):
+        self.out_dir, self.min_interval, self.nav_timeout, self.screenshot = out_dir, min_interval, nav_timeout, screenshot
+        self._last = {}
+        self._pw = self._browser = None
+
+    def __enter__(self):
+        from playwright.sync_api import sync_playwright
+        self._pw = sync_playwright().start()
+        self._browser = self._pw.chromium.launch(headless=True)
+        probe = self._browser.new_context()
+        self.user_agent = f"{probe.new_page().evaluate('navigator.userAgent')} {COLLECTOR_VERSION}"
+        probe.close()
+        return self
+
+    def __exit__(self, *exc):
+        if self._browser:
+            self._browser.close()
+        if self._pw:
+            self._pw.stop()
+
+    def _pace(self, url):
+        host = urlsplit(url).hostname or ""
+        wait = self._last.get(host, 0) + self.min_interval - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        self._last[host] = time.monotonic()
+
+    def capture(self, org_id: str, url: str, source_id: str = None, url_basis: str = "discovered"):
+        self._pace(url)
+        collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        capture_id = stable_id("cap", "playwright", org_id, url, collected_at)
+        bundle = self.out_dir / capture_id
+        files, meta = {}, {
+            "capture_id": capture_id, "org_id": org_id, "source_id": source_id, "requested_url": url,
+            "url_basis": url_basis, "collected_at": collected_at, "collector_version": COLLECTOR_VERSION,
+            "browser": self._browser.version, "method": "playwright", "warc_scope": sorted(BODY_TYPES | {"pdf"}),
+        }
+        context = self._browser.new_context(locale="ko-KR", viewport={"width": 1280, "height": 900},
+                                            user_agent=self.user_agent)
+        meta["user_agent"] = self.user_agent
+        page = context.new_page()
+        responses = []
+        page.on("response", lambda r: responses.append((r, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))))
+        try:
+            main = page.goto(url, wait_until="domcontentloaded", timeout=self.nav_timeout)
+            try:
+                page.wait_for_load_state("networkidle", timeout=10000)
+            except Exception:
+                meta["networkidle"] = False
+            status = main.status if main else None
+            meta.update(final_url=page.url, http_status=status)
+            frames = []
+            for i, frame in enumerate(page.frames):
+                try:
+                    data = frame.evaluate(EXTRACT_JS)
+                except Exception as exc:  # 분리된 frame 등
+                    frames.append({"index": i, "url": frame.url, "error": str(exc)[:200]})
+                    continue
+                frames.append({"index": i, "url": frame.url, **data})
+            text_parts, tables = [], []
+            for fr in frames:
+                if "text" not in fr:
+                    continue
+                body = normalize_text(fr["text"])
+                if fr["index"] > 0:
+                    if not body.strip():
+                        continue
+                    body = f"[frame {fr['index']}: {fr['url']}]\n{body}"
+                text_parts.append(body)
+                tables += [{"frame": fr["index"], **t} for t in fr["tables"]]
+            text = "\n".join(text_parts)
+            meta["title"] = frames[0].get("title") if frames else None
+            meta["frames"] = [{"index": f["index"], "url": f["url"], **({"error": f["error"]} if "error" in f else {})}
+                              for f in frames]
+            if status is None or status >= 400:
+                meta.update(status="failed", failure_reason=f"HTTP {status}")
+            elif not text.strip():
+                meta.update(status="failed", failure_reason="빈 본문")
+            else:
+                meta["status"] = "ok"
+            text_bytes = text.encode("utf-8")
+            meta["text_sha256"] = sha256_bytes(text_bytes)
+            quality, basis = classify(text)
+            meta.update(doc_quality=quality, quality_basis=basis, tables=len(tables))
+            _write(bundle / "text.txt", text_bytes, True, files, bundle)
+            _write(bundle / "tables.json", (json.dumps(tables, ensure_ascii=False, indent=1) + "\n").encode("utf-8"),
+                   True, files, bundle)
+            dom = "".join(f"<!-- ppdb frame {i}: {f.url} -->\n{f.content()}\n" for i, f in enumerate(page.frames)
+                          if not f.is_detached())
+            _write(bundle / "raw/dom.html", dom.encode("utf-8"), False, files, bundle)
+            if self.screenshot:
+                _write(bundle / "raw/screenshot.jpg", page.screenshot(type="jpeg", quality=50), False, files, bundle)
+        except Exception as exc:
+            meta.update(status="failed", failure_reason=f"{type(exc).__name__}: {str(exc).splitlines()[0][:200]}")
+        warc = WarcWriter()
+        warc.record("warcinfo", None, json.dumps({"software": COLLECTOR_VERSION, "browser": meta["browser"],
+                                                  "capture_id": capture_id}).encode(), "application/json")
+        recorded = 0
+        for resp, date in responses:
+            rtype = resp.request.resource_type
+            ctype = resp.headers.get("content-type", "")
+            if rtype not in BODY_TYPES and "pdf" not in ctype:
+                continue
+            try:
+                body = resp.body()[:MAX_BODY]
+            except Exception:
+                continue  # 리디렉트 응답 등 본문 없음
+            warc.response(resp.url, resp.status, resp.status_text, resp.headers, body, date)
+            recorded += 1
+        meta["warc_responses"] = recorded
+        _write(bundle / "raw/capture.warc.gz", warc.getvalue(), False, files, bundle)
+        context.close()
+        meta["files"] = files
+        (bundle / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return meta
+
+
+def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
+    """커밋된 번들(meta.json, text.txt)을 capture/document/capture_artifact로 적재한다."""
+    if not captures_dir.exists():
+        return 0
+    n = 0
+    with conn:
+        for meta_path in sorted(captures_dir.glob("*/meta.json")):
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            bundle = meta_path.parent
+            text_path = bundle / "text.txt"
+            sha = None
+            if meta.get("status") == "ok" and text_path.exists():
+                data = text_path.read_bytes()
+                sha = sha256_bytes(data)
+                if sha != meta.get("text_sha256"):
+                    raise ValueError(f"{text_path}: 해시가 meta.json과 다르다")
+                conn.execute("INSERT OR IGNORE INTO document (sha256, raw_path, bytes, doc_quality, quality_basis) "
+                             "VALUES (?, ?, ?, ?, ?)",
+                             (sha, rel(text_path, root), len(data), meta["doc_quality"], meta["quality_basis"]))
+            canon = meta["org_id"][4:]
+            conn.execute("INSERT OR IGNORE INTO organization (org_id, canonical_name) VALUES (?, ?)", (meta["org_id"], canon))
+            conn.execute(
+                "INSERT OR IGNORE INTO capture (capture_id, sha256, org_id, method, collector_version, status, "
+                "failure_reason, source_url, url_basis, final_url, http_status, collected_at, collected_at_kind, "
+                "collected_at_basis, effective_at_basis, bundle_path) VALUES (?, ?, ?, 'playwright', ?, ?, ?, ?, ?, ?, ?, "
+                "?, 'exact', 'collector clock (UTC)', 'not_extracted', ?)",
+                (meta["capture_id"], sha, meta["org_id"], meta["collector_version"],
+                 "ok" if sha else "failed", meta.get("failure_reason") if not sha else None,
+                 meta["requested_url"], meta.get("url_basis", "discovered"), meta.get("final_url"), meta.get("http_status"),
+                 meta["collected_at"], rel(bundle, root)))
+            kinds = {"text.txt": "text", "tables.json": "tables_json", "raw/dom.html": "dom_html",
+                     "raw/screenshot.jpg": "screenshot", "raw/capture.warc.gz": "warc"}
+            for name, info in meta.get("files", {}).items():
+                if name in kinds:
+                    conn.execute("INSERT OR IGNORE INTO capture_artifact (capture_id, kind, sha256, path) VALUES (?, ?, ?, ?)",
+                                 (meta["capture_id"], kinds[name], info["sha256"], rel(bundle / name, root)))
+            n += 1
+    return n
