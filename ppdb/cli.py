@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, check, collect, db, discover, legacy, query, reviews
+from . import audit, check, collect, db, discover, extract, legacy, query, reviews
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -53,10 +53,11 @@ def cmd_build(args):
     conn = db.connect(tmp)
     db.migrate(conn)
     run_id, counts = legacy.import_legacy(conn, Path(args.json), POLICIES_DIR, PROVENANCE, ROOT, QUALITY_OVERRIDES)
-    replayed = reviews.replay(conn, REVIEWS, ROOT)
     sources = discover.load(conn, DISCOVERY)
     sources += discover.load_seeds(conn, SEEDS)
     bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
+    extracted = extract.run(conn, ROOT)
+    replayed = reviews.replay(conn, REVIEWS, ROOT)
     failures = check.run_checks(conn, ROOT)
     conn.close()
     for f in failures:
@@ -66,7 +67,7 @@ def cmd_build(args):
         return 1
     os.replace(tmp, target)
     claims = sum(v for k, v in counts.items() if k.startswith("claims_"))
-    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, check ok")
+    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, {sum(v for k, v in extracted.items() if k.startswith('claims_'))} extracted claims, check ok")
     print(json.dumps(counts, ensure_ascii=False, sort_keys=True))
     return 0
 
@@ -177,7 +178,7 @@ def main(argv=None):
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")
     q.add_argument("company")
-    q.add_argument("--direction", choices=["incoming", "outgoing", "both"], default="both")
+    q.add_argument("--direction", choices=["incoming", "outgoing", "via", "both"], default="both")
     q.add_argument("--kind", action="append")
     q.add_argument("--status", action="append", choices=["candidate", "needs_review", "verified", "rejected"])
     q.add_argument("--as-of", help="YYYY-MM-DD. 이 날짜까지 수집이 확인된 캡처의 주장만")

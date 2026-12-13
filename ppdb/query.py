@@ -6,7 +6,7 @@ import json
 from .names import canonical_name
 
 LOW_QUALITY = ("not_policy", "error_page", "wrong_company")
-COLUMNS = ["direction", "from_name", "to_name", "kind", "task_or_purpose", "status", "grade", "quote",
+COLUMNS = ["direction", "from_name", "to_name", "kind", "task_or_purpose", "service", "parent", "status", "grade", "quote",
            "source_url", "collected_at", "effective_at", "doc_quality", "raw_path", "claim_id"]
 
 
@@ -32,18 +32,20 @@ def _url(row):
     return {"header_redirect": "(검색 리디렉트만 기록됨)"}.get(row["url_basis"], "(출처 URL 미기록)")
 
 
+EVIDENCE_SELECT = "SELECT r.direction, d.*, e.quote AS ev_quote, e.locator_status"
+BEST_EVIDENCE = ("(SELECT e2.evidence_id FROM evidence e2 WHERE e2.claim_id = d.claim_id "
+                 "ORDER BY (e2.method LIKE 'manual%') DESC, e2.locator_status = 'exact' DESC LIMIT 1)")
+
+
 def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=None, include_low_quality=False):
     target = canonical_name(company)
     org = conn.execute("SELECT org_id, canonical_name FROM organization WHERE canonical_name = ?", (target,)).fetchone()
     if not org:
         return {"query": company, "canonical": target, "found": False, "rows": [], "excluded": {}}
-    sql = ("SELECT r.direction, d.*, e.quote AS ev_quote, e.locator_status FROM org_relations r "
-           "JOIN claim_detail d ON d.claim_id = r.claim_id "
-           "LEFT JOIN evidence e ON e.evidence_id = (SELECT e2.evidence_id FROM evidence e2 WHERE e2.claim_id = d.claim_id "
-           "ORDER BY (e2.method LIKE 'manual%') DESC, e2.locator_status = 'exact' DESC LIMIT 1) "
-           "WHERE r.org_id = ?")
+    sql = (EVIDENCE_SELECT + " FROM org_relations r JOIN claim_detail d ON d.claim_id = r.claim_id "
+           "LEFT JOIN evidence e ON e.evidence_id = " + BEST_EVIDENCE + " WHERE r.org_id = ?")
     params = [org["org_id"]]
-    if direction != "both":
+    if direction in ("incoming", "outgoing"):
         sql += " AND r.direction = ?"
         params.append(direction)
     if kinds:
@@ -52,9 +54,19 @@ def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=
     if statuses:
         sql += f" AND d.status IN ({','.join('?' * len(statuses))})"
         params += statuses
-    sql += " ORDER BY r.direction, d.kind, d.from_name, d.to_name, d.claim_id"
     rows, excluded = [], {"low_quality": 0, "not_collected_by_as_of": 0}
-    for row in conn.execute(sql, params):
+    found = list(conn.execute(sql, params))
+    if direction in ("both", "via"):
+        # 재위탁 경유: 다른 기업 방침에서 이 조직이 상위 수탁자(parent)로 기재된 재위탁 주장
+        via_sql = (EVIDENCE_SELECT.replace("r.direction", "'via' AS direction") +
+                   " FROM claim_detail d LEFT JOIN evidence e ON e.evidence_id = " + BEST_EVIDENCE +
+                   " WHERE d.kind = 'sub_outsourcing' AND json_extract(d.origin_detail, '$.parent') IS NOT NULL")
+        found += [r for r in conn.execute(via_sql)
+                  if canonical_name(json.loads(r["origin_detail"]).get("parent")) == org["canonical_name"]
+                  and (not statuses or r["status"] in statuses)]
+    for row in found:
+        if direction == "via" and row["direction"] != "via":
+            continue
         if not include_low_quality and row["doc_quality"] in LOW_QUALITY:
             excluded["low_quality"] += 1
             continue
@@ -64,9 +76,11 @@ def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=
                 excluded["not_collected_by_as_of"] += 1
                 continue
         quote = row["ev_quote"] if row["locator_status"] in ("exact", "ambiguous") else None
+        detail = json.loads(row["origin_detail"]) if row["origin_detail"] and row["origin_detail"].startswith("{") else {}
         rows.append({
             "direction": row["direction"], "from_name": row["from_name"], "to_name": row["to_name"],
             "to_name_raw": row["to_name_raw"], "kind": row["kind"], "task_or_purpose": _reason_task(row),
+            "service": detail.get("service"), "parent": detail.get("parent"),
             "status": row["status"], "grade": row["grade"],
             "quote": quote or {"not_found": "(원문에서 이름을 찾지 못함)", "no_raw": "(원문 없음)"}.get(
                 row["locator_status"], "(근거 없음)"),
@@ -74,6 +88,8 @@ def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=
             "effective_at": row["effective_at"] or "(시행일 미추출)", "doc_quality": row["doc_quality"],
             "raw_path": row["raw_path"] or "(원문 없음)", "origin": row["origin"], "claim_id": row["claim_id"],
         })
+    order = {"incoming": 0, "outgoing": 1, "via": 2}
+    rows.sort(key=lambda r: (order[r["direction"]], r["kind"], r["from_name"], r["to_name"], r["claim_id"]))
     return {"query": company, "canonical": org["canonical_name"], "org_id": org["org_id"], "found": True,
             "scope": "public_source_claims", "as_of": as_of, "rows": rows, "excluded": excluded}
 
@@ -96,12 +112,16 @@ def render(result, fmt):
     if any(ex.values()):
         out += [f"제외: 품질 미달 원문 {ex['low_quality']}건(`--include-low-quality`로 표시), "
                 f"기준일 이전 수집 확인 불가 {ex['not_collected_by_as_of']}건.", ""]
-    for direction, title in (("incoming", "유입 — 다른 기업 방침에 기재됨"), ("outgoing", "유출 — 자기 방침에 기재한 상대")):
+    for direction, title in (("incoming", "유입 — 다른 기업 방침에 기재됨"), ("outgoing", "유출 — 자기 방침에 기재한 상대"),
+                             ("via", "경유 — 다른 기업 방침에서 이 조직이 다시 맡긴 곳(재위탁)")):
         rows = [r for r in result["rows"] if r["direction"] == direction]
+        if direction == "via" and not rows:
+            continue
         out += [f"## {title} ({len(rows)})", "",
-                "| 원천 | 대상 | 유형 | 업무·목적 | 상태 | 근거 등급 | 인용 | URL | 수집일 | 원문 품질 | claim |",
-                "|---|---|---|---|---|---|---|---|---|---|---|"]
-        out += [f"| {esc(r['from_name'])} | {esc(r['to_name'])} | {r['kind']} | {esc(r['task_or_purpose'])} | "
+                "| 원천 | 대상 | 유형 | 서비스 | 상위 수탁자 | 업무·목적 | 상태 | 근거 등급 | 인용 | URL | 수집일 | 원문 품질 | claim |",
+                "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+        out += [f"| {esc(r['from_name'])} | {esc(r['to_name'])} | {r['kind']} | {esc(r['service'] or '')[:30]} | "
+                f"{esc(r['parent'] or '')} | {esc(r['task_or_purpose'])[:80]} | "
                 f"{r['status']} | {r['grade']} | {esc(r['quote'])[:120]} | {esc(r['source_url'])} | "
                 f"{esc(r['collected_at'])} | {r['doc_quality']} | `{r['claim_id']}` |" for r in rows]
         out.append("")

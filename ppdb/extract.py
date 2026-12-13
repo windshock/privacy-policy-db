@@ -1,0 +1,220 @@
+"""표 기반 관계 추출기(table-v1). 새 캡처의 tables.json에서 위탁·재위탁·제3자 제공 표를 찾아 주장을 만든다.
+
+주장은 번들에서 결정적으로 다시 만들어지는 파생물이라 build 때마다 생성한다. 모든 주장은 candidate다.
+"""
+import json
+import re
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .legacy import _section_score, ensure_org, name_variants
+from .names import canonical_name
+from .util import ROOT, dumps, stable_id
+
+VERSION = "table-v1"
+RUN_ID = f"extract:{VERSION}"
+
+SUB_COL = re.compile(r"재\s*위탁(?!\s*(업무|내용|하는))|재\s*수탁")
+NAME_COL = re.compile(r"위탁\s*받는\s*자|수탁|위탁\s*협력\s*회사|위탁\s*업체|업체\s*명|회사\s*명|"
+                      r"제공\s*받는\s*자(?!의)|제공\s*대상|제공\s*기관|이전\s*받는\s*자(?!의)")
+TASK_COL = re.compile(r"업무|목적|내용")
+ITEMS_COL = re.compile(r"항목|종류|제공되는\s*개인정보")
+SERVICE_COL = re.compile(r"구분|서비스")
+OUTSOURCING_HINT = re.compile(r"위탁|수탁")
+PROVISION_HINT = re.compile(r"제공|이전")
+SPLIT = re.compile(r"\s*(?:,|/|、|ㆍ|·|;|\s-\s)\s*")
+NOT_NAME = re.compile(r"^(해당\s*없음|없음|-|–|—|미정|기타|등)$|[.。]$|\d{4}\s*[.년]")
+
+
+def header_index(rows):
+    """앞 3행 중 열 이름 키워드가 가장 많이 맞는 행."""
+    best, best_score = None, 0
+    for i, row in enumerate(rows[:3]):
+        score = sum(bool(NAME_COL.search(c) or SUB_COL.search(c) or TASK_COL.search(c) or ITEMS_COL.search(c))
+                    for c in row if len(c) <= 40)
+        if score > best_score:
+            best, best_score = i, score
+    return best if best_score >= 2 else None
+
+
+def classify_table(header):
+    """[(kind, name_col, parent_col, task_col)]. 수탁자 열과 재수탁자 열이 함께 있으면 둘 다 만든다."""
+    cols = [(i, c) for i, c in enumerate(header) if len(c) <= 40]
+    sub = next((i for i, c in cols if SUB_COL.search(c) and not TASK_COL.search(c)), None)
+    names = [i for i, c in cols if NAME_COL.search(c) and not SUB_COL.search(c)]
+    tasks = [i for i, c in cols if TASK_COL.search(c) and i not in names and i != sub]
+    sub_tasks = [i for i in tasks if SUB_COL.search(header[i]) or re.search(r"재\s*위탁", header[i])]
+    own_tasks = [i for i in tasks if i not in sub_tasks]
+    specs = []
+    joined = " ".join(c for _, c in cols)
+    if names:
+        if OUTSOURCING_HINT.search(joined):
+            kind = "outsourcing"
+        elif PROVISION_HINT.search(header[names[0]]) or PROVISION_HINT.search(joined):
+            kind = "third_party_provision"
+        else:
+            kind = None
+        if kind:
+            prefer = "업무" if kind == "outsourcing" else "목적"
+            task = next((i for i in own_tasks if prefer in header[i]), own_tasks[0] if own_tasks else None)
+            specs.append((kind, names[0], None, task))
+    if sub is not None:
+        specs.append(("sub_outsourcing", sub, names[0] if names else None, sub_tasks[0] if sub_tasks else None))
+    return specs
+
+
+def pick(header, regex, exclude, prefer=None):
+    cands = [i for i, c in enumerate(header) if i not in exclude and len(c) <= 40 and regex.search(c)]
+    if prefer:
+        preferred = [i for i in cands if prefer.search(header[i])]
+        if preferred:
+            return preferred[0]
+    return cands[0] if cands else None
+
+
+def split_names(cell: str):
+    out = []
+    for part in SPLIT.split(cell):
+        part = part.strip(" -•∙*·\t")
+        if 2 <= len(part) <= 60 and not NOT_NAME.search(part):
+            out.append(part)
+    return out
+
+
+def locate_row(text: str, name: str, kind: str, hint: str):
+    """이름 위치. 같은 줄에 업무·목적 셀 앞부분이 있으면 그 줄을 우선한다."""
+    variants = name_variants(name)
+    hits = []
+    for v in sorted(variants, key=len, reverse=True):
+        start = text.find(v)
+        while start >= 0:
+            if not any(s <= start < e for s, e in hits):
+                hits.append((start, start + len(v)))
+            start = text.find(v, start + 1)
+    if not hits:
+        return "not_found", None, None, None
+    hits.sort()
+
+    def line_of(pos):
+        a = text.rfind("\n", 0, pos) + 1
+        b = text.find("\n", pos)
+        return text[a: b if b >= 0 else len(text)]
+
+    hint = (hint or "")[:15]
+    chosen = (next((h for h in hits if hint and hint in line_of(h[0])), None)
+              or next((h for h in hits if _section_score(text, h[0], kind)), None) or hits[0])
+    return ("exact" if len(hits) == 1 else "ambiguous"), chosen[0], chosen[1], line_of(chosen[0]).strip()[:300]
+
+
+def sub_header_spec(sub_header):
+    """2단 머리글의 아래 행에서 (재수탁자 열, 재위탁 업무 열)을 찾는다."""
+    if not sub_header or any(len(c) > 40 for c in sub_header):
+        return None
+    sub = next((i for i, c in enumerate(sub_header) if SUB_COL.search(c) and not TASK_COL.search(c)), None)
+    task = next((i for i, c in enumerate(sub_header) if re.search(r"재\s*(위탁|수탁)", c) and TASK_COL.search(c)), None)
+    return (sub, task) if sub is not None and task is not None else None
+
+
+def row_claims(specs, sub_spec, row):
+    """한 행에서 (kind, 이름 셀, 업무·목적, 상위 수탁자) 목록."""
+    cell = lambda i: row[i].strip() if i is not None and i < len(row) else ""
+    out = []
+    for kind, name_col, parent_col, task_col in specs:
+        if sub_spec and kind == "outsourcing":
+            sub_col, sub_task = sub_spec
+            if cell(sub_col) == cell(sub_task) or not cell(sub_task):
+                out.append((kind, cell(name_col), cell(sub_col) or None, None))  # colspan 행: 수탁자 행
+            else:
+                out.append(("sub_outsourcing", cell(sub_col), cell(sub_task) or None, cell(name_col) or None))
+            continue
+        out.append((kind, cell(name_col), cell(task_col) or None, cell(parent_col) or None))
+    return out
+
+
+def extract_capture(conn, capture, text: str, tables: list, counts: Counter):
+    from_org = capture["org_id"]
+    previous = None  # 머리글만 있는 표 다음에 본문 표가 오는 경우를 잇는다
+    for t_index, table in enumerate(tables):
+        rows = table.get("rows") or []
+        if not rows:
+            continue
+        h = header_index(rows)
+        if h is not None:
+            header = rows[h]
+            specs = classify_table(header)
+            sub_spec = sub_header_spec(rows[h + 1]) if h + 1 < len(rows) else None
+            start = h + 2 if sub_spec else h + 1
+        elif (previous and previous["frame"] == table.get("frame") and previous["index"] == t_index - 1
+              and len(previous["header"]) == len(rows[0])):
+            header, specs, sub_spec, start = previous["header"], previous["specs"], previous["sub_spec"], 0
+            counts["tables_inherited_header"] += 1
+        else:
+            counts["tables_no_header"] += 1
+            previous = None
+            continue
+        previous = ({"frame": table.get("frame"), "index": t_index, "header": header, "specs": specs,
+                     "sub_spec": sub_spec} if specs else None)
+        if not specs:
+            counts["tables_unclassified"] += 1
+            continue
+        for kind, *_ in specs:
+            counts[f"tables_{kind}"] += 1
+        if sub_spec:
+            counts["tables_two_level_header"] += 1
+        used = {c for spec in specs for c in spec[1:] if c is not None} | (set(sub_spec) if sub_spec else set())
+        items_col = pick(header, ITEMS_COL, used)
+        service_col = pick(header, SERVICE_COL, used | {items_col})
+        for r_index in range(start, len(rows)):
+            row = rows[r_index]
+            if row == header:
+                continue
+            cell = lambda i: row[i].strip() if i is not None and i < len(row) else ""
+            for kind, name_cell, task_value, parent in row_claims(specs, sub_spec, row):
+                for p_index, name in enumerate(split_names(name_cell)):
+                    to_org = ensure_org(conn, name, VERSION)
+                    if not to_org or to_org == from_org:
+                        counts["rows_skipped_name"] += 1
+                        continue
+                    detail = {"table": t_index, "frame": table.get("frame"), "row": r_index, "header": header}
+                    if start == 0:
+                        detail["header_from_table"] = t_index - 1
+                    if cell(service_col):
+                        detail["service"] = cell(service_col)
+                    if parent:
+                        detail["parent"] = parent
+                    claim_id = stable_id("clm", capture["capture_id"], VERSION, t_index, kind, r_index, p_index, name)
+                    is_tp = kind == "third_party_provision"
+                    conn.execute(
+                        "INSERT OR IGNORE INTO claim (claim_id, run_id, from_org_id, to_org_id, to_name_raw, kind, task, "
+                        "task_status, purpose, data_categories, origin, origin_detail, extractor_version, capture_id, "
+                        "item_index) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'extractor', ?, ?, ?, ?)",
+                        (claim_id, RUN_ID, from_org, to_org, name, kind, None if is_tp else task_value,
+                         "present" if task_value else "missing", task_value if is_tp else None,
+                         cell(items_col) or None, dumps(detail), VERSION, capture["capture_id"], r_index))
+                    status, start_pos, end_pos, quote = locate_row(text, name, kind, task_value)
+                    conn.execute("INSERT OR IGNORE INTO evidence (evidence_id, claim_id, capture_id, quote, char_start, "
+                                 "char_end, locator_status, method) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                                 (stable_id("ev", claim_id, VERSION), claim_id, capture["capture_id"], quote, start_pos,
+                                  end_pos, status, f"{VERSION}-locator"))
+                    counts[f"claims_{kind}"] += 1
+                    counts[f"evidence_{status}"] += 1
+
+
+def run(conn, root: Path = ROOT):
+    counts = Counter()
+    with conn:
+        conn.execute("INSERT OR IGNORE INTO import_run (run_id, kind, input_path, input_sha256, tool_version, started_at) "
+                     "VALUES (?, 'extract', 'data/captures', NULL, ?, ?)",
+                     (RUN_ID, VERSION, datetime.now(timezone.utc).isoformat(timespec="seconds")))
+        for cap in conn.execute("SELECT c.capture_id, c.org_id, c.bundle_path, d.raw_path FROM capture c "
+                                "JOIN document d ON d.sha256 = c.sha256 WHERE c.method != 'legacy' AND c.status = 'ok' "
+                                "ORDER BY c.capture_id").fetchall():
+            tables_path = root / cap["bundle_path"] / "tables.json"
+            if not tables_path.exists():
+                continue
+            text = (root / cap["raw_path"]).read_text(encoding="utf-8")
+            extract_capture(conn, cap, text, json.loads(tables_path.read_text(encoding="utf-8")), counts)
+            counts["captures"] += 1
+        conn.execute("UPDATE import_run SET counts_json = ? WHERE run_id = ?", (dumps(dict(counts)), RUN_ID))
+    return dict(counts)

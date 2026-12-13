@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_d31b70fc66369c90",
+ "org_id": "org:크레파스솔루션",
+ "source_id": "src_c998cf11064929f1",
+ "requested_url": "https://www.crepass.com/board/board.php?bbsid=privacy&idx=13",
+ "url_basis": "manual",
+ "collected_at": "2026-12-13T22:46:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.crepass.com/board/board.php?bbsid=privacy&idx=13",
+ "http_status": 200,
+ "title": "크레파스솔루션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.crepass.com/board/board.php?bbsid=privacy&idx=13"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "239db109c3c5de1a3c8ef8ab0abb4fe3ddf5cecd45fdb31753edf017a7466260",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "239db109c3c5de1a3c8ef8ab0abb4fe3ddf5cecd45fdb31753edf017a7466260",
+   "bytes": 19270,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "11d490c02008420aaf1c3b6b845c219af82d4c2f9a1a18d19621c53a504b2d71",
+   "bytes": 7898,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f54e9982fcc8590d9e311d7f552e8b4b019728bbfa6bdd9b03df442ca2b52114",
+   "bytes": 244032,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "99f80ea4dc61f97c7c0284f4ee7b46e6e8d13bbe2ae2f457f8bf2b3557ffc64b",
+   "bytes": 41137,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "52c8611345e363e3b0ce576948931289ce3cfec84b2451730a78a5b363fd063e",
+   "bytes": 17977,
+   "committed": false
+  }
+ }
+}
