@@ -20,8 +20,8 @@
   - 제3자 제공 항목 키는 `recipient`, `purpose`다.
 - README의 1,054개는 초기 수집 레코드 수다. `docs/flow-map/n_tier_ecosystem_final_report.md`에 따르면 노이즈 페이지를 퍼지해 줄어들었다. 원본 레포 이력이 단일 커밋이고 그 단계의 목록 파일도 남아 있지 않아, 레코드 단위 대응은 복원할 수 없다.
 - 수집일: 원문에 기록되지 않았다. 원문 647개는 모두 원본 레포 `../intranetDomain`의 커밋 `df5e533`(2026-06-30T13:14:22+09:00)에 처음 들어갔고, 현재 파일과 git blob이 일치한다. 이 시각을 수집일 상한으로 쓴다(`data/legacy/origin-provenance.json`).
-- 기존 코드: `database/schema.json`은 개념 모델일 뿐이다. `collectors/snapshot.js`는 새 원문만 해시로 보존한다. `analysis/reverse-discovery/query.js`는 파싱 JSON을 직접 읽는다. `tests/`는 비어 있다. `docs/known-limitations.md`의 대부분(Detonation Engine, 이메일 태그, 미커밋 상태)은 DetonGap 시절 내용이다.
-- 실행 환경: Node v20.19.3(내장 `node:sqlite` 없음), Python 3.14.7 / SQLite 3.53.4(JSON 함수, `STRICT` 테이블 지원).
+- 착수 전 코드(2026-12-10, 이후 대체됨): `database/schema.json`은 개념 모델일 뿐이었다. `collectors/snapshot.js`는 새 원문만 해시로 보존한다. `analysis/reverse-discovery/query.js`는 파싱 JSON을 직접 읽는다. `tests/`는 비어 있다. `docs/known-limitations.md`의 대부분(Detonation Engine, 이메일 태그, 미커밋 상태)은 DetonGap 시절 내용이다.
+- 실행 환경: Node v20.19.3(내장 `node:sqlite` 없음), Python 3.14.7 / SQLite 3.53.4(JSON 함수, `STRICT` 테이블 지원). Python Playwright 1.58과 캐시된 Chromium 145가 로컬에서 실행된다(2026-12-14 확인). 로컬 디스크 여유는 약 2.7GB다.
 
 ## 데이터 원칙
 
@@ -46,9 +46,10 @@
 | 회사명 정규화 | `scripts/lib/companyName.js`의 `canonicalName` 규칙을 Python으로 옮기고, 같은 입력에 같은 결과가 나오는지 테스트한다. 정확히 같은 정규화 결과만 같은 조직으로 본다. 그보다 느슨한 유사 이름은 `org_alias`의 `proposed`로만 남긴다 | 다른 법인이 자동으로 합쳐지지 않게 한다 |
 | 테스트 | `python3 -m unittest discover tests`. 합성 원문·합성 JSON 픽스처로 적재, 멱등성, FK, 근거 위치 계산을 검사 | 실데이터 없이 CI 수준 검증 |
 | 레거시 코드 | 기존 Node 스크립트는 읽기 전용 레거시로 둔다. `query.js`와 `snapshot.js`는 `ppdb query`/`ppdb capture`로 대체한 뒤 README에서 안내를 바꾼다 | 이중 정본을 피한다 |
-| 수집기(주력) | Python Playwright로 만든 `ppdb collect`. 도메인별 속도 제한과 재시도가 있는 단순 비동기 대기열을 쓴다. Crawlee는 규모가 커질 때 다시 검토한다 | 대상이 약 900개 회사라 프레임워크 없이 충분하다. `ppdb`와 언어를 맞춘다 |
-| 증거 형식 | 캡처마다 번들 하나: WARC(`warcio`로 본문·XHR·PDF 응답 기록), 전체 frame DOM HTML, 표 JSON, 본문 텍스트, 스크린샷, 메타데이터 | 요청·응답·시각을 표준 형식으로 남겨 캡처 근거를 소급할 필요가 없게 한다. 표 구조를 보존해 정규식 파싱 의존을 줄인다 |
-| 실행 위치 | DFIRtx dev 클러스터의 Job(새 네임스페이스 `ppdb-collect`). 이미지는 공식 Playwright Python 이미지를 쓴다. 번들은 NAS export 아래 `ppdb/` 폴더에 전용 NFS PV로 저장한다 | 로컬 디스크 여유가 적다. 기존 StorageClass `nfs-zoekt`, `nfs-mlx`는 다른 프로젝트 전용이다 |
+| 수집기(주력) | Python Playwright로 만든 `ppdb collect`. 도메인별 속도 제한이 있는 단순 대기열을 쓴다. Crawlee는 규모가 커질 때 다시 검토한다. Playwright는 수집 명령에만 필요한 선택 의존성이고, 나머지 `ppdb`는 표준 라이브러리만 쓴다 | 대상이 약 900개 회사라 프레임워크 없이 충분하다. `ppdb`와 언어를 맞춘다 |
+| 증거 형식 | 캡처마다 번들 하나: WARC/1.1(표준 라이브러리로 직접 기록. 본문·XHR·PDF 응답), 전체 frame DOM HTML, 표 JSON, 본문 텍스트, 화면 스크린샷, 메타데이터 | 요청·응답·시각을 표준 형식으로 남겨 캡처 근거를 소급할 필요가 없게 한다. 표 구조를 보존해 정규식 파싱 의존을 줄인다 |
+| 실행 위치 | 시범(≤ 100 URL)은 로컬에서 실행한다. 전체 수집과 정기 수집은 DFIRtx dev 클러스터의 Job으로 돌린다(새 네임스페이스 `ppdb-collect`, 공식 Playwright Python 이미지, NAS `ppdb/` 폴더의 전용 NFS PV). 클러스터 자원 생성은 착수 전에 사용자 확인을 받는다 | 시범은 빨리 돌려 보고 규칙을 고쳐야 한다. 로컬 디스크는 여유가 적어 대량 수집을 감당하지 못한다. 기존 StorageClass `nfs-zoekt`, `nfs-mlx`는 다른 프로젝트 전용이다 |
+| 번들 저장 | `data/captures/<capture_id>/`에 `meta.json`, `text.txt`, `tables.json`을 두고 커밋한다(공개 방침 본문, 작음). WARC·DOM HTML·스크린샷은 `raw/` 하위에 두고 git에서 뺀다. 지금은 로컬, 클러스터 전환 후 NAS에 둔다. `meta.json`에 모든 파일의 SHA-256을 기록한다 | 다른 환경에서도 `build`로 캡처와 주장을 재현할 수 있다. 큰 원본은 해시로 무결성만 연결한다 |
 | 수집기(예외 처리) | Ego Lite(로컬 macOS). 자동 수집이 실패한 사례에만 쓰고, 빈 프로필로 사람이 함께 검토한다 | 로그인이 필요 없고 재현성이 중요한 배치 수집에는 맞지 않다 |
 | 과거 버전 | 방침 페이지의 "이전 방침" 목록과 Wayback Machine CDX API | 시점별 변경 비교에 필요한 이력을 얻는다 |
 
@@ -108,7 +109,7 @@
 5. 제3자 제공 항목은 `kind=third_party_provision`, `to=recipient`, `purpose=purpose`로 이관한다.
 6. `from`과 `to`의 정규화 결과가 같은 항목은 건너뛴다. 대신 그 건수를 `import_run.counts_json`에 남긴다.
 7. 수탁사의 `domain`/`dns_status`/`zombie`/`recovered_by`는 `org_observation`으로 옮긴다. `observed_at`은 `unknown`, `source`는 `legacy_parser_v3`로 둔다.
-8. 원문이 있으면 상대 이름(원래 표기, 정규화 표기 순)을 원문에서 찾아 `evidence`를 만든다. 일치가 한 곳이면 `exact`, 여러 곳이면 `ambiguous`(첫 위치 기록), 없으면 `not_found`다. 이 단계에서는 어떤 주장도 `verified`가 되지 않는다.
+8. 원문이 있으면 상대 이름(원래 표기, 정규화 표기, 같은 표준명의 별칭)을 원문에서 찾아 `evidence`를 만든다. 일치가 한 곳이면 `exact`, 여러 곳이면 `ambiguous`, 없으면 `not_found`다. `ambiguous`일 때는 주장 유형과 같은 절(위탁·재위탁·제3자 제공)에 있는 위치를 고른다. 이 단계에서는 어떤 주장도 `verified`가 되지 않는다.
 9. 문서 품질이 `not_policy`, `error_page`, `wrong_company`인 원문에서 나온 주장도 이관은 한다. 다만 조회 기본값에서는 제외하고 `--include-low-quality`로만 보이게 한다.
 
 ## 작업 단계
@@ -157,7 +158,7 @@
   - 본문·XHR·PDF 응답과 시각을 WARC로 기록한다. 번들을 저장한 뒤 `ppdb capture`로 DB에 등록한다(`collected_at_kind=exact`).
 - [ ] **과거 버전**: 방침 페이지의 "이전 방침" 선택 목록이나 링크를 버전마다 별도 캡처로 저장한다. 표시된 시행 기간을 `effective_at` 후보로 기록한다. Wayback Machine CDX API의 보관본은 `method=wayback`으로 두고, 보관 시각을 수집일로 기록한다.
 - [ ] **수집 예절과 실패 처리**:
-  - 도메인별로 초당 1회 이하로 요청한다. User-Agent는 수집 목적을 밝히는 고정값을 쓴다.
+  - 도메인별로 초당 1회 이하로 요청한다. User-Agent는 브라우저 기본값에 수집기 식별자(`ppdb-collect/<버전>`)를 덧붙인다.
   - WAF 차단, 캡차, 로그인 요구는 우회하지 않는다. 실패 사유를 기록하고 예외 처리 대상으로 넘긴다.
   - 수집 실패와 품질 미달은 캡처 상태로만 남긴다. 관계 종료로 해석하지 않는다.
 - [ ] **예외 처리 경로 (Ego Lite)**:
@@ -168,7 +169,7 @@
 - [ ] **클러스터 실행**:
   - 수집 이미지와 Job 매니페스트를 만들고, NAS `ppdb/` 폴더용 PV/PVC를 만든다.
   - 번들은 클러스터에서 만들고 해시를 검증한 뒤 로컬로 가져온다. 큰 파일은 `kubectl exec -i` 표준입력으로 옮기지 않는다(약 32 KB에서 잘림).
-- [ ] **시범 수집**: 50개 회사로 먼저 돌린다. 업종을 섞고, 레거시에서 노이즈·누락이 있었던 회사와 SK플래닛 관련 기관을 포함한다. 레거시 원문과 비교해 다음을 보고한다: URL 확보율, `doc_quality=policy` 비율, 표 추출 성공률, 실패 사유 분포.
+- [ ] **시범 수집**(로컬): 50개 회사로 먼저 돌린다. 역방향 시드 URL을 먼저 넣는다. 업종을 섞고, 레거시에서 노이즈·누락이 있었던 회사와 SK플래닛 관련 기관을 포함한다. 레거시 원문과 비교해 다음을 보고한다: URL 확보율, `doc_quality=policy` 비율, 표 추출 성공률, 실패 사유 분포.
 
 **완료 기준:** 시범 50개 회사에서 모든 캡처에 URL 탐색 경로, WARC, 수집 시각, 번들 해시가 남는다. 방침 문서 비율과 표 추출률이 레거시보다 높거나, 그렇지 않으면 그 원인이 보고된다. 같은 회사를 다시 수집하면 새 캡처가 추가되고, 내용이 같으면 같은 문서 해시를 가리킨다. 이후 전체 대상을 수집한다.
 
@@ -199,6 +200,16 @@
 - [ ] 공개 자료로 확인할 수 없는 현재 계약, 운영 책임, 내부 자산대장 등록 여부는 `needs_internal_check`로 두고, 내부 확인 항목을 보고한다.
 
 **완료 기준:** 사례 행마다 사례 판정(`db_confirmed`, `collection_gap`, `parsing_gap`, `business_only`, `needs_internal_check`) 하나와 그 근거가 붙는다. 공개 근거만으로 보안관리 누락을 확정하지 않는다.
+
+## 두 번째 작업 묶음 (2026-12-14 재검토)
+
+목표는 SK플래닛 역방향 조회에서 "원문으로 확인된 원청"을 처음으로 보는 것이다. 가장 짧은 경로부터 진행한다.
+
+1. **시드:** 수동 조사 보고서에 있는 기관 방침 URL을 `data/discovery/seeds.jsonl`로 옮긴다(`discovered_via=manual`, 출처는 보고서 절). 대상은 밀알복지재단, 플랜코리아, 세이브더칠드런, SK가스 행복충전, SKT, 크레파스솔루션, 행복얼라이언스 등이다. 레거시 문서 품질 `unknown` 9개의 수동 판정도 이때 `data/legacy/quality_overrides.jsonl`로 기록한다.
+2. **수집기:** `ppdb collect`를 만든다(위 "번들 저장" 결정). 합성 페이지로 테스트한 뒤, 시드와 시범 대상 50개사를 로컬에서 수집한다.
+3. **표 기반 추출기:** 새 캡처의 `tables.json`에서 위탁·재위탁·제3자 제공 표를 찾아 주장을 만든다(`origin=extractor`). 업무·목적 열과 원문 위치를 함께 남긴다. 표가 없으면 목록형 텍스트 규칙을 쓴다.
+4. **SK플래닛 사례:** `services.json`을 `service`/`claim(origin=manual_research)`으로 옮긴다. S01~S12와 C01~C08 각각에 사례 판정을 붙인 보고서를 만든다.
+5. **사용자 확인이 필요한 것:** 전체 수집을 위한 클러스터 네임스페이스·NAS PV 생성. 시범 결과를 보고 요청한다.
 
 ## 첫 작업 묶음
 
