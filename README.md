@@ -27,7 +27,7 @@ python3 -m unittest discover tests            # 테스트(합성 픽스처)
 
 - 원문 `data/domain-resolution/policies/`: 파일 649개 = `.txt` 647개 + 수집 스크립트 2개. 출처 URL이 있는 원문은 258개다. 수집일은 원본 레포 최초 커밋 시각(2026-06-30)이 상한이다.
 - 레거시 입력 `docs/flow-map/parsed_all_policies_v3.json`: 레코드 687개(원문 있음 632, 수동 입력 `ground_truth*` 55), 위탁 후보 3,038건, 제3자 제공 후보 820건. 예전 README의 1,054개는 노이즈 퍼지 전 초기 수집 단계의 수이며, 레코드 단위 대응은 복원할 수 없다.
-- DB: 주장 3,838건(위탁 2,882, 재위탁 141, 제3자 제공 815). 자동 근거 위치 결과는 `exact` 2,321, `ambiguous` 1,160, `not_found` 63, 원문 없음 294이다. 검토 10건은 SK플래닛 유입 시범 검토다.
+- DB: 주장 3,838건(위탁 2,882, 재위탁 141, 제3자 제공 815). 자동 근거 위치 결과는 `exact` 2,321, `ambiguous` 1,160, `not_found` 63, 원문 없음 294이다. SK플래닛 유입 주장 10건은 시범 검토를 거쳐 모두 `verified`다.
 - 방침 URL 탐색: 924개 조직 중 444곳에서 URL 후보를 확보했다(정적 HTML 기준, `reports/discovery-20261210.md`).
 - 자세한 수치와 목록: `reports/baseline-20261210.md`.
 
