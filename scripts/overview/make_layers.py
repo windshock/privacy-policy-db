@@ -165,6 +165,10 @@ def build():
         b = bands.setdefault(band, {"owner": holder, "net": o.get("netname") or "", "kind": owner_kind(text), "hosts": set()})
         b["hosts"].add(h)
         edges.append((f"host:{h}", f"band:{band}", "dns", ""))
+    # 그림의 호스트와 이어지지 않아도 SK플래닛이 쓰는 대역(ppdb assets-bands)은 모두 서버층에 넣는다
+    for band, sb in SUBJECT_BANDS.items():
+        holder = re.sub(r"^AS\d+\s+", "", sb.get("owner") or "?").split(" - ")[-1][:28]
+        bands.setdefault(band, {"owner": holder, "net": "", "kind": "out_subject", "hosts": set()})
     return principals, services, hosts, bands, edges
 
 
@@ -189,8 +193,8 @@ def layout(principals, services, hosts, bands, edges):
     for _ in range(4):
         for ci in (3, 4):
             prev = {n: i for i, n in enumerate(cols[ci - 1])}
-            cols[ci] = sorted(cols[ci], key=lambda n: sum(prev.get(m, 0) for m in adj[n] if m in prev) /
-                              max(1, len([m for m in adj[n] if m in prev])))
+            cols[ci] = sorted(cols[ci], key=lambda n: (sum(prev.get(m, 0) for m in adj[n] if m in prev) /
+                              len([m for m in adj[n] if m in prev])) if any(m in prev for m in adj[n]) else 1e6)
     return cols
 
 
@@ -263,11 +267,12 @@ def render(principals, services, hosts, bands, edges, cols):
             subj = n[5:] in SUBJECT_BANDS
             kind = "out_subject" if subj else b["kind"]
             divs.append(f'<div class="nd band {kind} {"shared" if shared else ""}" style="left:{x}px;top:{y}px;width:{Wd[4]}px">'
-                        f'{e(n[5:])}<span>{e(b["owner"])} · {len(b["hosts"])}</span></div>')
+                        f'{e(n[5:])}<span>{(f"<b class=skp>SK플래닛 근거 {len(SUBJECT_BANDS[n[5:]]["seed_hosts"])}</b> · ") if subj else ""}'
+                        f'{e(b["owner"])} · {len(b["hosts"])}</span></div>')
     heads = [(0, "① 방침 관계층: 원청", "남의 방침에서 SK플래닛을 적은 곳(역방향 조회)"),
              (2, "② 서비스층", "방침의 서비스 열·업무"),
              (3, "③ 도메인층: 호스트", "앱스토어·방침 URL·이름 추측·인증서"),
-             (4, "④ 서버층: IP 대역(/24)", "공개 DNS·RIPEstat·KRNIC · 숫자=호스트 수")]
+             (4, "④ 서버층: IP 대역(/24)", "공개 DNS·RIPEstat·KRNIC · 끝 숫자=그림의 호스트 수 · 파랑=SK플래닛 대역")]
     for ci, t, s in heads:
         divs.append(f'<div class="colh" style="left:{X[ci]}px;width:{Wd[ci] + (150 if ci == 0 else 0)}px"><b>{e(t)}</b><span>{e(s)}</span></div>')
     legend = """
@@ -307,6 +312,7 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:8px;a
 .band.out_subject{{border-left-color:#2a78d6}}.band.out_skt{{border-left-color:#1baf7a}}.band.out_cloud{{border-left-color:#9a988f}}.band.out_other{{border-left-color:#6250d6}}
 .band.shared{{border-top:2px solid #eb6834;border-right:2px solid #eb6834;border-bottom:2px solid #eb6834;background:#fdf6f1}}
 .host.inband{{border:2px solid #2a78d6}}
+.skp{{color:#1d5fae;font-weight:800}}
 .hub{{position:absolute;background:#0b2a4f;color:#fff;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:22px;font-weight:800}}
 .hub small{{font-size:13px;font-weight:600;color:#cfe0f5;margin-top:6px}}
 .foot{{position:absolute;left:40px;bottom:24px;font-size:13px;color:#7a7873;width:1900px;line-height:1.6}}
