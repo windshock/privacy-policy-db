@@ -24,11 +24,34 @@ POLICY = """<!doctype html><html><head><meta charset="utf-8"><title>개인정보
 <script>fetch('/api.json').then(r => r.json()).then(j => { document.getElementById('xhr').textContent = j.name; });</script>
 </body></html>"""
 POLICY = POLICY.replace("<!--ROWS-->", "".join(f"<tr><td>가상{i}</td></tr>" for i in range(1, 60)))
+def tiny_pdf(text):
+    """글꼴 하나와 ASCII 문장 하나만 있는 최소 PDF."""
+    stream = f"BT /F1 12 Tf 72 720 Td ({text}) Tj ET".encode()
+    objs = [b"<< /Type /Catalog /Pages 2 0 R >>", b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>",
+            b"<< /Length %d >>stream\n" % len(stream) + stream + b"\nendstream",
+            b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]
+    out, offsets = b"%PDF-1.4\n", []
+    for i, o in enumerate(objs, 1):
+        offsets.append(len(out))
+        out += b"%d 0 obj\n" % i + o + b"\nendobj\n"
+    xref = len(out)
+    out += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objs) + 1) + b"".join(b"%010d 00000 n \n" % o for o in offsets)
+    return out + b"trailer\n<< /Size %d /Root 1 0 R >>\nstartxref\n%d\n%%%%EOF\n" % (len(objs) + 1, xref)
+
+
 FRAME = "<html><body><p>제3자 제공: 가상프레임</p></body></html>"
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
+        if self.path == "/old.pdf":
+            body = tiny_pdf("Trustee Alpha    Delivery")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/pdf")
+            self.end_headers()
+            self.wfile.write(body)
+            return
         routes = {"/policy": (POLICY, "text/html; charset=utf-8"), "/frame": (FRAME, "text/html; charset=utf-8"),
                   "/api.json": (json.dumps({"name": "XHR가상"}), "application/json")}
         if self.path not in routes:
@@ -69,6 +92,7 @@ class CollectTest(unittest.TestCase):
         with collect.Collector(out_dir=cls.out, min_interval=0) as c:
             cls.ok = c.capture("org:가상상사", cls.base + "/policy", None, "manual")
             cls.bad = c.capture("org:가상상사", cls.base + "/missing", None, "manual")
+            cls.pdf = c.capture("org:가상상사", cls.base + "/old.pdf", None, "manual")
 
     @classmethod
     def tearDownClass(cls):
@@ -103,6 +127,13 @@ class CollectTest(unittest.TestCase):
         meta = json.loads((bundle / "meta.json").read_text(encoding="utf-8"))
         self.assertEqual(meta["tables_regenerated"][0]["reason"], "test")
 
+    @unittest.skipUnless(__import__("shutil").which("pdftotext"), "pdftotext 없음")
+    def test_pdf_capture(self):
+        self.assertEqual((self.pdf["status"], self.pdf["kind"]), ("ok", "pdf"))
+        text = (self.out / self.pdf["capture_id"] / "text.txt").read_text(encoding="utf-8")
+        self.assertIn("Trustee Alpha\tDelivery", text)  # 공백 2칸 이상 → 탭
+        self.assertFalse(self.pdf["files"]["raw/document.pdf"]["committed"])
+
     def test_warc_and_hashes(self):
         bundle = self.out / self.ok["capture_id"]
         warc = gzip.decompress((bundle / "raw/capture.warc.gz").read_bytes())
@@ -118,14 +149,14 @@ class CollectTest(unittest.TestCase):
     def test_failure_and_load(self):
         self.assertEqual((self.bad["status"], self.bad["failure_reason"]), ("failed", "HTTP 404"))
         conn = self.fx.connect("collect.sqlite")
-        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 2)
+        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 3)
         rows = {r["capture_id"]: r for r in conn.execute("SELECT * FROM capture")}
         ok, bad = rows[self.ok["capture_id"]], rows[self.bad["capture_id"]]
         self.assertEqual((ok["status"], ok["collected_at_kind"], ok["url_basis"]), ("ok", "exact", "manual"))
         self.assertEqual((bad["status"], bad["sha256"]), ("failed", None))
         self.assertEqual(check.run_checks(conn, self.fx.root), [])
-        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 2)  # 재적재해도 행이 늘지 않는다
-        self.assertEqual(conn.execute("SELECT COUNT(*) FROM capture").fetchone()[0], 2)
+        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 3)  # 재적재해도 행이 늘지 않는다
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM capture").fetchone()[0], 3)
         conn.close()
 
 

@@ -155,6 +155,38 @@ class Collector:
             time.sleep(wait)
         self._last[host] = time.monotonic()
 
+    def capture_pdf(self, org_id, url, source_id, url_basis, meta, bundle, files, context):
+        """PDF 방침: 원본을 raw/document.pdf로 두고 pdftotext -layout으로 텍스트를 만든다(poppler 필요)."""
+        import shutil
+        import subprocess
+        import tempfile
+        resp = context.request.get(url, timeout=self.nav_timeout)
+        meta.update(final_url=resp.url, http_status=resp.status, title=None, frames=[], kind="pdf")
+        if resp.status >= 400:
+            meta.update(status="failed", failure_reason=f"HTTP {resp.status}")
+            return
+        body = resp.body()
+        _write(bundle / "raw/document.pdf", body, False, files, bundle)
+        if not shutil.which("pdftotext"):
+            meta.update(status="failed", failure_reason="pdftotext 없음(poppler 필요)")
+            return
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as tmp:
+            tmp.write(body)
+            tmp.flush()
+            out = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", tmp.name, "-"], capture_output=True, timeout=60)
+        # -layout은 열을 공백으로 맞춘다. 공백 2칸 이상을 탭으로 바꿔 표처럼 읽을 수 있게 한다(text-v1).
+        raw_text = out.stdout.decode("utf-8", "replace").replace("\f", "\n")
+        text = normalize_text("\n".join(re.sub(r" {2,}", "\t", line.strip()) for line in raw_text.split("\n")))
+        meta["status"] = "ok" if text.strip() else "failed"
+        if not text.strip():
+            meta["failure_reason"] = "PDF에서 텍스트를 뽑지 못함(이미지 PDF일 수 있음)"
+        data = text.encode("utf-8")
+        quality, basis = classify(text)
+        meta.update(text_sha256=sha256_bytes(data), doc_quality=quality, quality_basis=basis, tables=0,
+                    pdf_converter=subprocess.run(["pdftotext", "-v"], capture_output=True).stderr.decode().splitlines()[0])
+        _write(bundle / "text.txt", data, True, files, bundle)
+        _write(bundle / "tables.json", b"[]\n", True, files, bundle)
+
     def capture(self, org_id: str, url: str, source_id: str = None, url_basis: str = "discovered"):
         self._pace(url)
         collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -168,6 +200,16 @@ class Collector:
         context = self._browser.new_context(locale="ko-KR", viewport={"width": 1280, "height": 900},
                                             user_agent=self.user_agent)
         meta["user_agent"] = self.user_agent
+        if urlsplit(url).path.lower().endswith(".pdf"):
+            try:
+                self.capture_pdf(org_id, url, source_id, url_basis, meta, bundle, files, context)
+            except Exception as exc:
+                meta.update(status="failed", failure_reason=f"{type(exc).__name__}: {str(exc).splitlines()[0][:200]}")
+            context.close()
+            meta["files"] = files
+            bundle.mkdir(parents=True, exist_ok=True)
+            (bundle / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            return meta
         page = context.new_page()
         page.set_default_timeout(20000)  # content()·evaluate() 등이 무한정 기다리지 않게 한다
         responses = []
@@ -280,7 +322,7 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
                  "ok" if sha else "failed", meta.get("failure_reason") if not sha else None,
                  meta["requested_url"], meta.get("url_basis", "discovered"), meta.get("final_url"), meta.get("http_status"),
                  meta["collected_at"], effective, effective_basis, rel(bundle, root)))
-            kinds = {"text.txt": "text", "tables.json": "tables_json", "raw/dom.html": "dom_html",
+            kinds = {"text.txt": "text", "tables.json": "tables_json", "raw/dom.html": "dom_html", "raw/document.pdf": "pdf",
                      "raw/screenshot.jpg": "screenshot", "raw/capture.warc.gz": "warc"}
             for name, info in meta.get("files", {}).items():
                 if name in kinds:

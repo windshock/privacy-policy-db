@@ -115,7 +115,7 @@ class VersionLinkTest(unittest.TestCase):
                '<select><option value="91">2025-09-24 ~ 2025-10-27 적용</option><option value="x y">기타</option></select>')
         found = versions.find_versions("https://a.test/etc/privacy.do", dom, ["https://a.test/etc/privacy.do?seqNo=5"])
         self.assertEqual([(u, h) for u, _, h in found], [
-            ("https://a.test/etc/privacy_230529.do", "link"), ("https://a.test/files/old.pdf", "skipped_pdf"),
+            ("https://a.test/etc/privacy_230529.do", "link"), ("https://a.test/files/old.pdf", "pdf"),
             ("https://a.test/etc/privacy.do?seqNo=91", "option_param")])
         m = versions.LABEL_DATE.search("이전 개인정보처리방침 (2026년 9월 8일~2026년 11월 2일)")
         self.assertEqual(m.groups(), ("2026", "9", "8"))

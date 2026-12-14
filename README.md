@@ -4,7 +4,7 @@
 
 ## 빠른 시작
 
-Python 3.11 이상의 표준 라이브러리만 쓴다. 단 `collect`와 `discover --render`에는 Playwright(Python)와 Chromium이 필요하다. 저장소 루트에서 실행한다.
+Python 3.11 이상의 표준 라이브러리만 쓴다. 단 `collect`와 `discover --render`에는 Playwright(Python)와 Chromium이, PDF 방침 수집에는 `pdftotext`(poppler)가 필요하다. 저장소 루트에서 실행한다.
 
 ```sh
 python3 -m ppdb build                         # 빈 DB부터 적재 → 검토·탐색 기록 재적용 → 무결성 검사

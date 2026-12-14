@@ -44,7 +44,7 @@ class _Links(HTMLParser):
 
 
 def find_versions(page_url: str, dom: str, sibling_urls=()):
-    """[(url, label, how)] — how는 link, option_url, option_param, skipped_pdf 중 하나."""
+    """[(url, label, how)] — how는 link, option_url, option_param, pdf 중 하나(예전 기록의 skipped_pdf는 수집하지 않은 PDF)."""
     parser = _Links()
     try:
         parser.feed(dom)
@@ -59,7 +59,7 @@ def find_versions(page_url: str, dom: str, sibling_urls=()):
         if urlsplit(url).hostname != host or url in seen:
             continue
         seen.add(url)
-        out.append((url, text[:80], "skipped_pdf" if url.lower().endswith(".pdf") else "link"))
+        out.append((url, text[:80], "pdf" if url.lower().endswith(".pdf") else "link"))
     # 같은 계열 URL에 붙어 있던 쿼리 파라미터(예: seqNo=91)를 선택 목록 값에 적용한다.
     params = {k for u in sibling_urls if family(u) == family(page_url) for k, _ in parse_qsl(urlsplit(u).query)}
     params -= {k for k, _ in parse_qsl(urlsplit(page_url).query)}
@@ -92,8 +92,8 @@ def run(conn, root: Path, orgs, out_path: Path, max_versions=12):
         if not dom_path.exists():
             continue
         found = find_versions(c["final_url"] or c["source_url"], dom_path.read_text(encoding="utf-8"), all_urls)
-        kept = [f for f in found if f[2] != "skipped_pdf"][:max_versions]
-        for url, label, how in kept + [f for f in found if f[2] == "skipped_pdf"]:
+        kept = found[:max_versions]
+        for url, label, how in kept:
             rows.append({"org_id": c["org_id"], "url": url, "label": label, "how": how, "from_capture": c["capture_id"],
                          "status": "rejected" if how == "skipped_pdf" else "candidate", "checked_at": now})
     with out_path.open("a", encoding="utf-8") as f:
@@ -132,7 +132,7 @@ def apply_label_dates(conn, path: Path):
         if line.strip():
             r = json.loads(line)
             m = LABEL_DATE.search(r["label"])
-            if m and r["how"] != "skipped_pdf":
+            if m:
                 y, mo, d = (int(x) for x in m.groups())
                 if 1 <= mo <= 12 and 1 <= d <= 31:
                     labels[r["url"]] = (f"{y:04d}-{mo:02d}-{d:02d}", r["label"])
