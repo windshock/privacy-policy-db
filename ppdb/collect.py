@@ -10,6 +10,7 @@ import gzip
 import hashlib
 import io
 import json
+import re
 import time
 import uuid
 from datetime import datetime, timezone
@@ -17,7 +18,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from . import VERSION
-from .rawtext import classify
+from .rawtext import classify, effective_date
 from .util import ROOT, rel, sha256_bytes, stable_id
 
 COLLECTOR_VERSION = f"ppdb-collect/{VERSION}"
@@ -58,7 +59,10 @@ EXTRACT_JS = r"""
       for (const cell of row.cells) {
         while (grid[r][c] !== undefined) c++;
         const text = cellText(cell);
-        const rs = Math.max(1, Math.min(cell.rowSpan || 1, 50)), cs = Math.max(1, Math.min(cell.colSpan || 1, 20));
+        // HTML 상한: rowspan 65534(0이면 표 끝까지), colspan 1000
+        const left = t.rows.length - r;
+        const rs = cell.rowSpan === 0 ? left : Math.max(1, Math.min(cell.rowSpan || 1, 65534, left));
+        const cs = Math.max(1, Math.min(cell.colSpan || 1, 1000));
         for (let i = 0; i < rs; i++) for (let j = 0; j < cs; j++) {
           grid[r + i] = grid[r + i] || [];
           grid[r + i][c + j] = text;
@@ -251,9 +255,11 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             bundle = meta_path.parent
             text_path = bundle / "text.txt"
-            sha = None
+            sha, effective, effective_basis = None, None, "not_extracted"
             if meta.get("status") == "ok" and text_path.exists():
                 data = text_path.read_bytes()
+                effective, basis = effective_date(data.decode("utf-8"), meta["collected_at"])
+                effective_basis = basis or "no_date_phrase"
                 sha = sha256_bytes(data)
                 if sha != meta.get("text_sha256"):
                     raise ValueError(f"{text_path}: 해시가 meta.json과 다르다")
@@ -265,12 +271,12 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
             conn.execute(
                 "INSERT OR IGNORE INTO capture (capture_id, sha256, org_id, method, collector_version, status, "
                 "failure_reason, source_url, url_basis, final_url, http_status, collected_at, collected_at_kind, "
-                "collected_at_basis, effective_at_basis, bundle_path) VALUES (?, ?, ?, 'playwright', ?, ?, ?, ?, ?, ?, ?, "
-                "?, 'exact', 'collector clock (UTC)', 'not_extracted', ?)",
+                "collected_at_basis, effective_at, effective_at_basis, bundle_path) VALUES (?, ?, ?, 'playwright', ?, ?, ?, ?, "
+                "?, ?, ?, ?, 'exact', 'collector clock (UTC)', ?, ?, ?)",
                 (meta["capture_id"], sha, meta["org_id"], meta["collector_version"],
                  "ok" if sha else "failed", meta.get("failure_reason") if not sha else None,
                  meta["requested_url"], meta.get("url_basis", "discovered"), meta.get("final_url"), meta.get("http_status"),
-                 meta["collected_at"], rel(bundle, root)))
+                 meta["collected_at"], effective, effective_basis, rel(bundle, root)))
             kinds = {"text.txt": "text", "tables.json": "tables_json", "raw/dom.html": "dom_html",
                      "raw/screenshot.jpg": "screenshot", "raw/capture.warc.gz": "warc"}
             for name, info in meta.get("files", {}).items():
@@ -279,3 +285,51 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
                                  (meta["capture_id"], kinds[name], info["sha256"], rel(bundle / name, root)))
             n += 1
     return n
+
+
+FRAME_MARK = re.compile(r"<!-- ppdb frame (\d+): (.*?) -->\n")
+
+
+def retable(captures_dir: Path = CAPTURES, reason: str = "", only=None):
+    """raw/dom.html에서 tables.json을 다시 만든다(페이지 스크립트 끔). text.txt와 문서 해시는 바꾸지 않는다.
+    표 추출 JS를 고쳤을 때 다시 수집하지 않고 기존 번들을 고치는 용도다. 바뀐 번들 수를 돌려준다."""
+    from playwright.sync_api import sync_playwright
+    changed = 0
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(java_script_enabled=False)
+        for meta_path in sorted(captures_dir.glob("*/meta.json")):
+            bundle = meta_path.parent
+            if only and bundle.name not in only:
+                continue
+            dom_path, tables_path = bundle / "raw/dom.html", bundle / "tables.json"
+            if not dom_path.exists() or not tables_path.exists():
+                continue
+            dom = dom_path.read_text(encoding="utf-8")
+            marks = list(FRAME_MARK.finditer(dom))
+            tables = []
+            for i, m in enumerate(marks):
+                html = dom[m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(dom)]
+                page = context.new_page()
+                try:
+                    page.set_content(html, wait_until="domcontentloaded", timeout=30000)
+                    tables += [{"frame": int(m.group(1)), **t} for t in page.evaluate(EXTRACT_JS)["tables"]]
+                except Exception:
+                    pass  # 깨진 frame은 건너뛴다
+                finally:
+                    page.close()
+            data = (json.dumps(tables, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+            if data == tables_path.read_bytes():
+                continue
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            tables_path.write_bytes(data)
+            meta["files"]["tables.json"] = {"sha256": sha256_bytes(data), "bytes": len(data), "committed": True}
+            meta["tables"] = len(tables)
+            meta.setdefault("tables_regenerated", []).append({
+                "from": "raw/dom.html", "dom_sha256": meta["files"].get("raw/dom.html", {}).get("sha256"),
+                "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "collector_version": COLLECTOR_VERSION,
+                "reason": reason})
+            meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            changed += 1
+        browser.close()
+    return changed

@@ -105,6 +105,65 @@ class NameFilterTest(unittest.TestCase):
         self.assertEqual(extract.classify_table(["쿠키명", "제공받는 자", "목적"]), [])
 
 
+class EffectiveDateTest(unittest.TestCase):
+    def test_prefers_enforcement_over_announcement(self):
+        from ppdb.rawtext import effective_date
+        text = "개인정보 처리방침 공고 일자: 2026년 11월 25일\n개인정보 처리방침 시행 일자: 2026년 12월 01일\n"
+        self.assertEqual(effective_date(text)[0], "2026-12-01")
+        self.assertEqual(effective_date(text, "2026-11-30T00:00:00+00:00")[0], "2026-11-25")  # 수집일 이후 날짜는 쓰지 않는다
+        self.assertEqual(effective_date("날짜 없음"), (None, None))
+
+
+class VersionDiffTest(unittest.TestCase):
+    def test_family_and_changes(self):
+        from ppdb import changes
+        self.assertEqual(changes.family("https://www.a.test/etc/privacy_230529.do"), changes.family("https://a.test/etc/privacy.do"))
+        self.assertEqual(changes.family("https://a.test/view.do?seqNo=91"), changes.family("https://a.test/view.do"))
+        fx = Fixture()
+        try:
+            v1 = TEXT.replace("가상물류\t배송", "가상물류\t배송\n가상옛업체\t보관") + "개인정보처리방침 시행일자 : 2023년 05월 29일\n"
+            t1 = [dict(TABLES[0], rows=TABLES[0]["rows"] + [["가상옛업체", "보관"]])] + TABLES[1:]
+            v2 = TEXT.replace("가상물류\t배송", "가상물류\t배송 및 반품") + "개인정보처리방침 시행일자 : 2026년 12월 01일\n"
+            t2 = [dict(TABLES[0], rows=[["수탁업체", "위탁업무"], ["가상물류", "배송 및 반품"]])] + TABLES[1:]
+            write_bundle(fx.root, "cap_v1", text=v1, tables=t1)
+            write_bundle(fx.root, "cap_v2", text=v2, tables=t2)
+            for cid, url in (("cap_v1", "https://a.test/etc/privacy_230529.do"), ("cap_v2", "https://a.test/etc/privacy.do")):
+                meta_path = fx.root / "data/captures" / cid / "meta.json"
+                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                meta["requested_url"] = url
+                meta_path.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            changes.run(conn)
+            got = {(r["to_name"], r["change_type"]) for r in changes.report(conn, "org:가상상사")}
+            self.assertEqual(got, {("가상옛업체", "removed"), ("가상물류", "changed")})
+            eff = {r[0]: r[1] for r in conn.execute("SELECT capture_id, effective_at FROM capture")}
+            self.assertEqual(eff, {"cap_v1": "2023-05-29", "cap_v2": "2026-12-01"})
+            conn.close()
+        finally:
+            fx.close()
+
+
+class AmbiguousHeaderTest(unittest.TestCase):
+    def test_section_decides_kind(self):
+        fx = Fixture()
+        try:
+            text = ("개인정보 처리방침\n5. 개인정보의 제3자 제공\n제공대상\n이용목적\n가상카드\t포인트\n"
+                    "6. 수집한 개인정보의 위탁\n제공대상\n이용목적\n가상물류\t배송\n")
+            tables = [{"frame": 0, "header_row": 0, "rows": [["제공대상", "개인정보 이용목적"], ["가상카드", "포인트"]]},
+                      {"frame": 0, "header_row": 0, "rows": [["제공대상", "개인정보 이용목적"], ["가상물류", "배송"]]}]
+            write_bundle(fx.root, text=text, tables=tables)
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            kinds = dict(conn.execute("SELECT to_name_raw, kind FROM claim WHERE origin = 'extractor'").fetchall())
+            self.assertEqual(kinds, {"가상카드": "third_party_provision", "가상물류": "outsourcing"})
+            conn.close()
+        finally:
+            fx.close()
+
+
 class CaseVerdictTest(unittest.TestCase):
     def test_verdict_order_and_service_scope(self):
         from ppdb import casestudy

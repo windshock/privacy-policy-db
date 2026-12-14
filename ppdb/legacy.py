@@ -11,7 +11,7 @@ from pathlib import Path
 
 from . import VERSION
 from .names import ALIASES, canonical_name
-from .rawtext import judge, load_overrides, parse_header, source_url
+from .rawtext import effective_date, judge, load_overrides, parse_header, source_url
 from .util import ROOT, dumps, git_blob_sha1, rel, sha256_bytes, stable_id
 
 PLACEHOLDER_TASK = "위탁 업무 (자동추출)"
@@ -134,12 +134,13 @@ def import_legacy(conn, json_path: Path, policies_dir: Path, provenance_path: Pa
                          f"origin {Path(origin_repo or '').name or 'repo'}@{prov['added_commit'][:7]} 최초 커밋, blob 일치")
         else:
             collected = (None, "unknown", "원본 레포 이력 없음 또는 내용 불일치")
+        effective, effective_basis = effective_date(text, collected[0])
         capture_id = stable_id("cap", "legacy", sha, org_id, source_file)
         conn.execute(
             "INSERT OR IGNORE INTO capture (capture_id, sha256, org_id, method, collector_version, status, source_url, "
-            "url_basis, collected_at, collected_at_kind, collected_at_basis, effective_at_basis) "
-            "VALUES (?, ?, ?, 'legacy', NULL, 'ok', ?, ?, ?, ?, ?, 'not_extracted')",
-            (capture_id, sha, org_id, url, url_basis, *collected))
+            "url_basis, collected_at, collected_at_kind, collected_at_basis, effective_at, effective_at_basis) "
+            "VALUES (?, ?, ?, 'legacy', NULL, 'ok', ?, ?, ?, ?, ?, ?, ?)",
+            (capture_id, sha, org_id, url, url_basis, *collected, effective, effective_basis or "no_date_phrase"))
         conn.execute("INSERT OR IGNORE INTO capture_artifact (capture_id, kind, sha256, path) VALUES (?, 'raw_text', ?, ?)",
                      (capture_id, sha, rel(path, root)))
         return capture_id, text

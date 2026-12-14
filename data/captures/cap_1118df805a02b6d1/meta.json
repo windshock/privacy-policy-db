@@ -37,8 +37,8 @@
    "committed": true
   },
   "tables.json": {
-   "sha256": "dd206cfe6f30e3979e472fc4d0768a6ba5c2899b629027dc54cd149bee9554ef",
-   "bytes": 619767,
+   "sha256": "a7f20c12ade1aa1e44f1a895fa9b4c69099624757d974bbc4e35782d5896a756",
+   "bytes": 633096,
    "committed": true
   },
   "raw/dom.html": {
@@ -56,5 +56,14 @@
    "bytes": 160734,
    "committed": false
   }
- }
+ },
+ "tables_regenerated": [
+  {
+   "from": "raw/dom.html",
+   "dom_sha256": "1037dfeb0684e06d2203e41abf679bc01455ff9c23a8c8f0834080cd2489c702",
+   "at": "2026-12-14T00:17:21+00:00",
+   "collector_version": "ppdb-collect/0.1.0",
+   "reason": "rowspan cap 50 → HTML 상한(65534, 0=끝까지)"
+  }
+ ]
 }

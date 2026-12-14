@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, check, collect, db, discover, extract, legacy, pilot, query, reviews
+from . import audit, casestudy, changes, check, collect, db, discover, extract, legacy, pilot, query, reviews
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -58,6 +58,7 @@ def cmd_build(args):
     bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
     extracted = extract.run(conn, ROOT)
     case_claims = casestudy.load(conn, "skplanet", ROOT)
+    change_count = changes.run(conn)
     replayed = reviews.replay(conn, REVIEWS, ROOT)
     failures = check.run_checks(conn, ROOT)
     conn.close()
@@ -68,7 +69,7 @@ def cmd_build(args):
         return 1
     os.replace(tmp, target)
     claims = sum(v for k, v in counts.items() if k.startswith("claims_"))
-    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, {sum(v for k, v in extracted.items() if k.startswith('claims_'))} extracted claims, {case_claims} case claims, check ok")
+    print(f"{target}: {run_id}, {claims} claims, {replayed} reviews replayed, {sources} policy sources, {bundles} captures, {sum(v for k, v in extracted.items() if k.startswith('claims_'))} extracted claims, {case_claims} case claims, {change_count} change candidates, check ok")
     print(json.dumps(counts, ensure_ascii=False, sort_keys=True))
     return 0
 
@@ -118,8 +119,12 @@ def cmd_collect(args):
         from .names import canonical_name
         targets = [(f"org:{canonical_name(args.company[0])}", u, None, "manual") for u in args.url]
     else:
-        sql = ("SELECT org_id, url, source_id, discovered_via FROM policy_source WHERE status IN ('active', 'candidate')")
-        params = []
+        statuses = args.status or ["active", "candidate"]
+        sql = (f"SELECT org_id, url, source_id, discovered_via FROM policy_source p "
+               f"WHERE status IN ({','.join('?' * len(statuses))})")
+        params = list(statuses)
+        if args.skip_collected:
+            sql += " AND NOT EXISTS (SELECT 1 FROM capture c WHERE c.method = 'playwright' AND c.source_url = p.url)"
         if args.via:
             sql += f" AND discovered_via IN ({','.join('?' * len(args.via))})"
             params += args.via
@@ -184,6 +189,26 @@ def cmd_pilot(args):
     print(json.dumps(result["summary"], ensure_ascii=False), f"-> {stem}.{{md,json}}")
 
 
+def cmd_diff(args):
+    from .names import canonical_name
+    conn = db.connect(args.db)
+    org = f"org:{canonical_name(args.company)}"
+    groups = changes.versions(conn, org)
+    for fam, caps in groups.items():
+        print(f"## {fam}: " + " → ".join(f"{c['effective_at'] or '(시행일 미상)'}" for c in caps))
+    rows = changes.report(conn, org)
+    if not rows:
+        print("변경 후보 없음 (버전이 하나뿐이거나 추출 주장이 같다)")
+    for r in rows:
+        print(f"{r['change_type']:8} {r['kind']:22} {r['to_name']:<20} "
+              f"{r['prev_eff'] or r['prev_col'][:10]} → {r['next_eff'] or r['next_col'][:10]}  {r['source_url']}")
+
+
+def cmd_retable(args):
+    n = collect.retable(collect.CAPTURES, args.reason, set(args.capture) if args.capture else None)
+    print(f"tables.json regenerated in {n} bundle(s); run build to re-extract")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -212,6 +237,8 @@ def main(argv=None):
     co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual"])
     co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
     co.add_argument("--limit", type=int)
+    co.add_argument("--status", action="append", choices=["active", "candidate"])
+    co.add_argument("--skip-collected", action="store_true", help="이미 캡처한 URL은 건너뛴다")
     co.add_argument("--no-screenshot", action="store_true")
     co.set_defaults(func=cmd_collect)
     cr = sub.add_parser("case-report", help="수동 조사 사례별 판정 보고서")
@@ -223,6 +250,13 @@ def main(argv=None):
     pi.add_argument("--name", default=date.today().strftime("%Y%m%d"))
     pi.add_argument("--no-screenshot", action="store_true")
     pi.set_defaults(func=cmd_pilot)
+    df = sub.add_parser("diff", help="같은 방침 계열의 버전 간 변경 후보")
+    df.add_argument("company")
+    df.set_defaults(func=cmd_diff)
+    rt = sub.add_parser("retable", help="raw/dom.html에서 tables.json을 다시 만든다(표 추출 JS 수정 후)")
+    rt.add_argument("--reason", required=True)
+    rt.add_argument("--capture", action="append")
+    rt.set_defaults(func=cmd_retable)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

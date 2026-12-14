@@ -23,6 +23,7 @@ ITEMS_COL = re.compile(r"항목|종류|제공되는\s*개인정보")
 SERVICE_COL = re.compile(r"구분|서비스")
 OUTSOURCING_HINT = re.compile(r"위탁|수탁")
 PROVISION_HINT = re.compile(r"제공|이전")
+AMBIGUOUS_NAME = re.compile(r"제공\s*대상|업체\s*명|회사\s*명|^업체$")
 SPLIT = re.compile(r"\s*(?:,|/|、|ㆍ|·|;|\s-\s)\s*")
 NOT_NAME = re.compile(r"^(해당\s*없음|없음|-|–|—|미정|기타|등)$|[.。]$|\d{4}\s*[.년]|"
                       r"^\d+\s*(년|개월|달|주|일|시간)|까지$|추적|쿠키|cookie", re.I)
@@ -157,6 +158,24 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter):
             counts["tables_no_header"] += 1
             previous = None
             continue
+        kind_basis = "header"
+        if h is not None and specs and specs[0][0] == "third_party_provision" and AMBIGUOUS_NAME.search(header[specs[0][1]]):
+            # '제공대상'처럼 모호한 머리글은 표가 놓인 절(위탁/제3자 제공)로 유형을 정한다.
+            name_head = header[specs[0][1]]
+            nth = 0
+            for t in tables[:t_index]:
+                rows_t = t.get("rows") or []
+                hh = header_index(rows_t)
+                nth += hh is not None and name_head in rows_t[hh]
+            pos = -1
+            for _ in range(nth + 1):  # 같은 머리글 셀이 앞 표에 몇 번 나왔는지로 이 표의 위치를 찾는다
+                pos = text.find(name_head, pos + 1)
+                if pos < 0:
+                    break
+            if pos >= 0 and _section_score(text, pos, "outsourcing"):
+                specs = [("outsourcing",) + tuple(specs[0][1:])] + specs[1:]
+                kind_basis = "section"
+                counts["tables_kind_from_section"] += 1
         previous = ({"frame": table.get("frame"), "index": t_index, "header": header, "specs": specs,
                      "sub_spec": sub_spec} if specs else None)
         if not specs:
@@ -181,6 +200,8 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter):
                         counts["rows_skipped_name"] += 1
                         continue
                     detail = {"table": t_index, "frame": table.get("frame"), "row": r_index, "header": header}
+                    if kind_basis != "header":
+                        detail["kind_basis"] = kind_basis
                     if start == 0:
                         detail["header_from_table"] = t_index - 1
                     if cell(service_col):

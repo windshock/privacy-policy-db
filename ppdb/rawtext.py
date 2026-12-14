@@ -100,3 +100,22 @@ def effective_candidates(text: str):
         if 1990 <= y <= 2100 and 1 <= mo <= 12 and 1 <= d <= 31:
             out.append((f"{y:04d}-{mo:02d}-{d:02d}", m.start()))
     return out
+
+
+def effective_date(text: str, not_after: str = None):
+    """(YYYY-MM-DD, 근거 문구) 또는 (None, None). '시행' 표현을 '공고·적용'보다 우선한다.
+    같은 종류의 날짜가 여러 개면 not_after(수집일) 이전 중 가장 늦은 날짜를 쓴다. 확정값이 아니라 후보다."""
+    found = []
+    for m in EFFECTIVE_HINT.finditer(text):
+        y, mo, d = int(m.group(2)), int(m.group(3)), int(m.group(4))
+        if 1990 <= y <= 2100 and 1 <= mo <= 12 and 1 <= d <= 31:
+            date = f"{y:04d}-{mo:02d}-{d:02d}"
+            if not_after and date > not_after[:10]:
+                continue
+            found.append((0 if "시행" in m.group(1) else 1, date, m.group(0).strip()))
+    if not found:
+        return None, None
+    best_rank = min(f[0] for f in found)
+    date, snippet = max((f[1], f[2]) for f in found if f[0] == best_rank)
+    distinct = len({f[1] for f in found if f[0] == best_rank})
+    return date, f"text: '{snippet[:80]}'" + (f" (같은 종류 날짜 {distinct}개 중 최신)" if distinct > 1 else "")

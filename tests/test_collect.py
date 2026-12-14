@@ -16,11 +16,14 @@ POLICY = """<!doctype html><html><head><meta charset="utf-8"><title>개인정보
 <table><tr><th>수탁업체</th><th>위탁업무</th></tr>
 <tr><td rowspan="2">가상물류</td><td>배송</td></tr><tr><td>반품</td></tr>
 <tr><td>가상콜센터</td><td>상담</td></tr></table>
+<table id="big"><tr><th>구분</th><th>수탁업체</th></tr>
+<tr><td rowspan="60">긴서비스</td><td>가상0</td></tr><!--ROWS--></table>
 <div style="display:none" id="acc">숨김수탁사 <b>가상숨김</b></div>
 <div id="xhr"></div>
 <iframe src="/frame"></iframe>
 <script>fetch('/api.json').then(r => r.json()).then(j => { document.getElementById('xhr').textContent = j.name; });</script>
 </body></html>"""
+POLICY = POLICY.replace("<!--ROWS-->", "".join(f"<tr><td>가상{i}</td></tr>" for i in range(1, 60)))
 FRAME = "<html><body><p>제3자 제공: 가상프레임</p></body></html>"
 
 
@@ -87,6 +90,18 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(tables[0]["rows"], [["수탁업체", "위탁업무"], ["가상물류", "배송"], ["가상물류", "반품"],
                                              ["가상콜센터", "상담"]])
         self.assertEqual(tables[0]["header_row"], 0)
+
+    def test_long_rowspan_and_retable(self):
+        bundle = self.out / self.ok["capture_id"]
+        tables = json.loads((bundle / "tables.json").read_text(encoding="utf-8"))
+        self.assertEqual(tables[1]["rows"][-1], ["긴서비스", "가상59"])
+        before_text = (bundle / "text.txt").read_bytes()
+        (bundle / "tables.json").write_text("[]\n", encoding="utf-8")  # 손상된 표를 흉내 낸다
+        self.assertEqual(collect.retable(self.out, "test", {self.ok["capture_id"]}), 1)
+        self.assertEqual(json.loads((bundle / "tables.json").read_text(encoding="utf-8")), tables)
+        self.assertEqual((bundle / "text.txt").read_bytes(), before_text)
+        meta = json.loads((bundle / "meta.json").read_text(encoding="utf-8"))
+        self.assertEqual(meta["tables_regenerated"][0]["reason"], "test")
 
     def test_warc_and_hashes(self):
         bundle = self.out / self.ok["capture_id"]
