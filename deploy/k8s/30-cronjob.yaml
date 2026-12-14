@@ -21,9 +21,11 @@ spec:
             command: ["bash", "-c", "curl -fsSL https://raw.githubusercontent.com/windshock/privacy-policy-db/main/deploy/k8s/run.sh | bash"]
             env:
             - {name: PPDB_REF, value: "main"}
+            - {name: PPDB_PUSH, value: "1"}
             - {name: PPDB_CMD, value: "collect --via footer_link --via known_path --via manual --status active --status candidate --no-screenshot"}
             resources: {requests: {cpu: 500m, memory: 1Gi, ephemeral-storage: 1Gi}, limits: {memory: 3Gi, ephemeral-storage: 4Gi}}
-            volumeMounts: [{name: data, mountPath: /data}, {name: shm, mountPath: /dev/shm}]
+            volumeMounts: [{name: data, mountPath: /data}, {name: shm, mountPath: /dev/shm}, {name: git-key, mountPath: /etc/ppdb-git, readOnly: true}]
           volumes:
           - {name: data, persistentVolumeClaim: {claimName: ppdb-data}}
           - {name: shm, emptyDir: {medium: Memory, sizeLimit: 1Gi}}
+          - {name: git-key, secret: {secretName: ppdb-git-deploy-key, defaultMode: 0400}}
