@@ -76,7 +76,7 @@ def cmd_build(args):
 
 def cmd_query(args):
     result = query.relations(db.connect(args.db), args.company, args.direction, args.kind, args.status,
-                             args.as_of, args.include_low_quality)
+                             args.as_of, args.include_low_quality, args.effective_on)
     print(query.render(result, args.format), end="" if args.format == "csv" else "\n")
     return 0 if result["found"] else 1
 
@@ -275,7 +275,8 @@ def main(argv=None):
     q.add_argument("--direction", choices=["incoming", "outgoing", "via", "both"], default="both")
     q.add_argument("--kind", action="append")
     q.add_argument("--status", action="append", choices=["candidate", "needs_review", "verified", "rejected"])
-    q.add_argument("--as-of", help="YYYY-MM-DD. 이 날짜까지 수집이 확인된 캡처의 주장만")
+    q.add_argument("--as-of", help="YYYY-MM-DD. 이 날짜까지 수집된 캡처 중 출처별 최신 것만")
+    q.add_argument("--effective-on", help="YYYY-MM-DD. 이 날짜에 시행 중이던 버전(시행일 기준)만")
     q.add_argument("--include-low-quality", action="store_true")
     q.add_argument("--format", choices=["md", "json", "csv"], default="md")
     q.set_defaults(func=cmd_query)

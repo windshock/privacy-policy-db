@@ -183,10 +183,10 @@
 
 ### 5. 양방향 조회와 시점별 변경
 
-- [ ] (구현됨. 단 `--as-of`는 아직 수집일 필터만 하고 "출처별 최신 캡처 선택"은 남음) `ppdb query <회사> --direction incoming|outgoing|both --kind ... --status ... --as-of <날짜> --format md|json|csv`. `--as-of`는 그 날짜 이전 캡처 중 가장 최근 것만 쓴다.
+- [x] (2026-12-14: `--as-of`는 수집일 기준 출처별 최신 캡처, `--effective-on`은 시행일 기준 그날 시행 중이던 버전) `ppdb query <회사> --direction incoming|outgoing|both --kind ... --status ... --as-of <날짜> --format md|json|csv`. `--as-of`는 그 날짜 이전 캡처 중 가장 최근 것만 쓴다.
 - [x] 결과에 업무, 관련 서비스, 근거 인용, URL, 시행일·수집일(종류 포함), 검토 상태, 근거 등급을 표시한다. 값이 없으면 공란 대신 사유(`placeholder`, `no_raw`, `unknown` 등)를 표시한다. — 관련 서비스는 6단계 이관 후 표시
 - [ ] 정기 수집: `ppdb collect`를 주기적으로 실행할 클러스터 CronJob을 둔다. 수동 원문은 `ppdb capture <파일> <URL> <회사> [--effective-at]`로 등록한다. 기존 `data/snapshots/` 해시 저장소 형식은 유지한다.
-- [ ] `ppdb diff <org> <url>`: 같은 URL의 연속 캡처 두 개에서 같은 추출기 버전으로 뽑은 주장을 비교해 `change_candidate`를 만든다. 수집 실패, 품질 미달, 추출 실패인 캡처는 비교에서 빼고 관계 종료로 해석하지 않는다.
+- [x] (`ppdb diff <회사>`, 2026-12-14. 방침 계열 = 호스트 + 날짜 접미사·쿼리를 뺀 경로) `ppdb diff <org> <url>`: 같은 URL의 연속 캡처 두 개에서 같은 추출기 버전으로 뽑은 주장을 비교해 `change_candidate`를 만든다. 수집 실패, 품질 미달, 추출 실패인 캡처는 비교에서 빼고 관계 종료로 해석하지 않는다.
 - [ ] 기존 그래프·위험도 산출물을 DB 기준으로 다시 만든다. 산출물에 입력 `import_run`과 계산 규칙을 기록한다.
 
 **완료 기준:** 같은 기업을 정방향·역방향으로 조회하면 같은 `claim_id`와 근거에 도달한다. 합성 픽스처의 두 버전 방침에서 변경 후보를 재현할 수 있다.

@@ -32,12 +32,41 @@ def _url(row):
     return {"header_redirect": "(검색 리디렉트만 기록됨)"}.get(row["url_basis"], "(출처 URL 미기록)")
 
 
+def latest_captures(conn, as_of):
+    """기준일까지 수집된 캡처 중 (조직, 방침 계열)마다 가장 최근 것. 레거시 원문은 파일마다 하나의 출처로 본다."""
+    from .changes import family
+    best = {}
+    for c in conn.execute("SELECT capture_id, org_id, source_url, collected_at, effective_at, method, bundle_path "
+                          "FROM capture WHERE status = 'ok' AND collected_at IS NOT NULL AND substr(collected_at, 1, 10) <= ?",
+                          (as_of,)):
+        src = family(c["source_url"]) if c["method"] != "legacy" else f"legacy:{c['capture_id']}"
+        key = (c["org_id"], src)
+        rank = (c["effective_at"] or "", c["collected_at"])
+        if key not in best or rank > best[key][0]:
+            best[key] = (rank, c["capture_id"])
+    return {cid for _, cid in best.values()}
+
+
+def effective_captures(conn, date):
+    """(조직, 방침 계열)마다 시행일이 date 이전인 버전 중 가장 최근 것. 시행일을 모르는 캡처는 고르지 않는다."""
+    from .changes import family
+    best = {}
+    for c in conn.execute("SELECT capture_id, org_id, source_url, effective_at, collected_at, method FROM capture "
+                          "WHERE status = 'ok' AND effective_at IS NOT NULL AND effective_at <= ?", (date,)):
+        src = family(c["source_url"]) if c["method"] != "legacy" else f"legacy:{c['capture_id']}"
+        key = (c["org_id"], src)
+        if key not in best or (c["effective_at"], c["collected_at"]) > best[key][0]:
+            best[key] = ((c["effective_at"], c["collected_at"]), c["capture_id"])
+    return {cid for _, cid in best.values()}
+
+
 EVIDENCE_SELECT = "SELECT r.direction, d.*, e.quote AS ev_quote, e.locator_status"
 BEST_EVIDENCE = ("(SELECT e2.evidence_id FROM evidence e2 WHERE e2.claim_id = d.claim_id "
                  "ORDER BY (e2.method LIKE 'manual%') DESC, e2.locator_status = 'exact' DESC LIMIT 1)")
 
 
-def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=None, include_low_quality=False):
+def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=None, include_low_quality=False,
+              effective_on=None):
     target = canonical_name(company)
     org = conn.execute("SELECT org_id, canonical_name FROM organization WHERE canonical_name = ?", (target,)).fetchone()
     if not org:
@@ -54,7 +83,10 @@ def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=
     if statuses:
         sql += f" AND d.status IN ({','.join('?' * len(statuses))})"
         params += statuses
-    rows, excluded = [], {"low_quality": 0, "not_collected_by_as_of": 0}
+    rows, excluded = [], {"low_quality": 0, "not_collected_by_as_of": 0, "superseded_by_as_of": 0}
+    latest = latest_captures(conn, as_of) if as_of else None
+    in_force = effective_captures(conn, effective_on) if effective_on else None
+    excluded["not_in_force"] = 0
     found = list(conn.execute(sql, params))
     if direction in ("both", "via"):
         # 재위탁 경유: 다른 기업 방침에서 이 조직이 상위 수탁자(parent)로 기재된 재위탁 주장
@@ -75,6 +107,12 @@ def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=
             if not row["collected_at"] or row["collected_at"][:10] > as_of:
                 excluded["not_collected_by_as_of"] += 1
                 continue
+            if row["capture_id"] and row["capture_id"] not in latest:
+                excluded["superseded_by_as_of"] += 1  # 같은 출처의 더 최근 캡처가 기준일 이전에 있다
+                continue
+        if effective_on and row["capture_id"] not in in_force:
+            excluded["not_in_force"] += 1  # 그날 시행 중이던 버전이 아니거나 시행일을 모른다
+            continue
         quote = row["ev_quote"] if row["locator_status"] in ("exact", "ambiguous") else None
         detail = json.loads(row["origin_detail"]) if row["origin_detail"] and row["origin_detail"].startswith("{") else {}
         rows.append({
@@ -91,7 +129,7 @@ def relations(conn, company, direction="both", kinds=None, statuses=None, as_of=
     order = {"incoming": 0, "outgoing": 1, "via": 2}
     rows.sort(key=lambda r: (order[r["direction"]], r["kind"], r["from_name"], r["to_name"], r["claim_id"]))
     return {"query": company, "canonical": org["canonical_name"], "org_id": org["org_id"], "found": True,
-            "scope": "public_source_claims", "as_of": as_of, "rows": rows, "excluded": excluded}
+            "scope": "public_source_claims", "as_of": as_of, "effective_on": effective_on, "rows": rows, "excluded": excluded}
 
 
 def render(result, fmt):
@@ -111,7 +149,9 @@ def render(result, fmt):
     ex = result["excluded"]
     if any(ex.values()):
         out += [f"제외: 품질 미달 원문 {ex['low_quality']}건(`--include-low-quality`로 표시), "
-                f"기준일 이전 수집 확인 불가 {ex['not_collected_by_as_of']}건.", ""]
+                f"기준일 이전 수집 확인 불가 {ex['not_collected_by_as_of']}건, "
+                f"기준일 이전의 더 최근 버전으로 대체 {ex.get('superseded_by_as_of', 0)}건, "
+                f"지정일에 시행 중이 아니거나 시행일 미상 {ex.get('not_in_force', 0)}건.", ""]
     for direction, title in (("incoming", "유입 — 다른 기업 방침에 기재됨"), ("outgoing", "유출 — 자기 방침에 기재한 상대"),
                              ("via", "경유 — 다른 기업 방침에서 이 조직이 다시 맡긴 곳(재위탁)")):
         rows = [r for r in result["rows"] if r["direction"] == direction]

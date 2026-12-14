@@ -148,6 +148,12 @@ class VersionDiffTest(unittest.TestCase):
             self.assertEqual(got, {("가상옛업체", "removed"), ("가상물류", "changed")})
             eff = {r[0]: r[1] for r in conn.execute("SELECT capture_id, effective_at FROM capture")}
             self.assertEqual(eff, {"cap_v1": "2023-05-29", "cap_v2": "2026-12-01"})
+            from ppdb import query
+            names = lambda **kw: sorted(r["to_name"] for r in query.relations(conn, "가상상사", "outgoing", **kw)["rows"]
+                                        if r["kind"] == "outsourcing")
+            self.assertIn("가상옛업체", names(effective_on="2024-01-01"))
+            self.assertNotIn("가상옛업체", names(effective_on="2026-12-10"))
+            self.assertNotIn("가상옛업체", names(as_of="2026-12-14"))  # 같은 계열의 최신 버전만 쓴다
             conn.close()
         finally:
             fx.close()

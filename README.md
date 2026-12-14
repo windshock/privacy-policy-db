@@ -18,6 +18,7 @@ python3 -m ppdb discover --company SK에너지    # 방침 URL 탐색. 외부 �
 python3 -m ppdb discover --render --missing-only  # JS로 그리는 푸터 사이트를 렌더링해 다시 탐색
 python3 -m ppdb collect --via manual          # 방침 페이지 캡처(Playwright 필요). data/captures/에 번들 생성
 python3 -m ppdb query SK플래닛 --direction via # SK플래닛이 다시 맡긴 곳(다른 기업 방침의 재위탁 표)
+python3 -m ppdb query 밀알복지재단 --effective-on 2024-01-01  # 그날 시행 중이던 방침 버전 기준(--as-of는 수집일 기준 최신 버전)
 python3 -m ppdb case-report skplanet          # 수동 조사 사례별 판정 보고서
 python3 -m ppdb pilot select|collect|report   # 시범 수집
 python3 -m ppdb diff 밀알복지재단               # 같은 방침의 버전 간 변경 후보(시행일 순)
