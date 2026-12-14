@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>privacy-policy-db 한눈에 보기 — SK플래닛 사례</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f4f3ef;
+  --surface-1: #fcfcfb;
+  --border: #e2e0da;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #7a7873;
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --accent-soft: #e8f0fb;
+  --warn-soft: #fdf0e9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--surface-0); font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; color: var(--text-primary); }
+.viz-root { width: 1600px; padding: 48px 56px 40px; }
+h1 { font-size: 40px; font-weight: 800; letter-spacing: -0.5px; }
+.sub { font-size: 20px; color: var(--text-secondary); margin-top: 10px; line-height: 1.5; }
+.q { margin-top: 22px; background: var(--surface-1); border: 1px solid var(--border); border-left: 6px solid var(--series-1); border-radius: 12px; padding: 18px 24px; font-size: 22px; line-height: 1.5; }
+.q b { font-weight: 800; }
+h2 { font-size: 24px; font-weight: 800; margin: 34px 0 14px; display: flex; align-items: center; gap: 10px; }
+h2 .n { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: var(--text-primary); color: #fff; font-size: 18px; align-items: center; justify-content: center; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; }
+/* pipeline */
+.pipe { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; position: relative; }
+.step { background: var(--surface-1); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 16px; position: relative; }
+.step:not(:last-child)::after { content: "→"; position: absolute; right: -14px; top: 38%; font-size: 22px; color: var(--text-muted); transform: translateX(50%); }
+.step .t { font-size: 13px; font-weight: 700; color: var(--series-1); letter-spacing: 0.5px; }
+.step h3 { font-size: 20px; font-weight: 800; margin: 6px 0 8px; }
+.step p { font-size: 15px; color: var(--text-secondary); line-height: 1.5; }
+.step .k { margin-top: 10px; font-size: 15px; color: var(--text-primary); font-weight: 700; }
+.step.new { border: 2px solid var(--series-2); }
+.step.new .t { color: var(--series-2); }
+.loopnote { margin-top: 10px; font-size: 15px; color: var(--text-muted); }
+/* tiles */
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.tile .v { font-size: 46px; font-weight: 800; letter-spacing: -1px; line-height: 1.1; }
+.tile .v small { font-size: 22px; font-weight: 700; color: var(--text-secondary); margin-left: 4px; }
+.tile .l { font-size: 16px; color: var(--text-secondary); margin-top: 8px; line-height: 1.45; }
+.tile .from { font-size: 15px; color: var(--text-muted); margin-top: 6px; }
+/* two columns */
+.cols { display: grid; grid-template-columns: 1.05fr 1fr; gap: 16px; }
+.lbl { font-size: 17px; font-weight: 800; margin-bottom: 12px; }
+.bar { display: flex; height: 44px; border-radius: 6px; overflow: hidden; gap: 2px; background: var(--surface-1); }
+.seg { display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 800; font-size: 18px; }
+.seg:first-child { border-radius: 4px 0 0 4px; } .seg:last-child { border-radius: 0 4px 4px 0; }
+.legend { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; margin-top: 14px; font-size: 15px; color: var(--text-secondary); line-height: 1.4; }
+.legend span.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.legend b { color: var(--text-primary); }
+.timeline { margin-top: 4px; }
+.tl { display: grid; grid-template-columns: 190px 1fr; gap: 10px; align-items: center; margin: 10px 0; font-size: 15px; }
+.tl .name { font-weight: 700; }
+.track { position: relative; height: 26px; background: #efeee9; border-radius: 4px; }
+.span { position: absolute; top: 4px; height: 18px; border-radius: 4px; background: var(--series-1); }
+.span.x { background: repeating-linear-gradient(45deg, #c9c7c0 0 4px, transparent 4px 8px); }
+.tick { position: absolute; top: 30px; font-size: 12px; color: var(--text-muted); transform: translateX(-50%); }
+.tl .note { grid-column: 2; font-size: 14px; color: var(--text-secondary); margin-top: -4px; }
+.ul { list-style: none; font-size: 16px; line-height: 1.6; color: var(--text-secondary); }
+.ul li { padding-left: 18px; position: relative; margin: 6px 0; }
+.ul li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); }
+.ul b { color: var(--text-primary); }
+.found { background: var(--warn-soft); border-color: #f3c7b1; }
+.graphs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.graphs h4 { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+.graphs p { font-size: 15px; color: var(--text-secondary); line-height: 1.5; }
+.lim { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+.lim .v { font-size: 30px; font-weight: 800; }
+.lim .l { font-size: 15px; color: var(--text-secondary); margin-top: 4px; line-height: 1.45; }
+.next { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.next .p { font-size: 14px; font-weight: 800; color: var(--series-1); }
+.next h4 { font-size: 17px; font-weight: 800; margin: 4px 0 6px; }
+.next p { font-size: 14.5px; color: var(--text-secondary); line-height: 1.5; }
+.foot { margin-top: 26px; font-size: 13.5px; color: var(--text-muted); line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+
+<h1>개인정보처리방침으로 기업 관계를 읽는다 — SK플래닛 사례</h1>
+<p class="sub">privacy-policy-db · 2026-12-15 기준 · 공개 자료만 사용(개인정보처리방침, 앱스토어, 인증서 공개 로그, 공개 DNS)</p>
+
+<div class="q">
+  출발 질문: <b>"SK플래닛이 다른 회사 이름으로 운영하거나 개인정보를 맡아 처리하는 서비스는 무엇이고, 그중 우리가 놓친 것은 없는가?"</b><br>
+  회사마다 자기 방침에 "누구에게 맡기는지"를 적는다. 그래서 <b>남의 방침을 모아 거꾸로 읽으면</b> 우리 이름이 나오는 곳을 찾을 수 있다.
+</div>
+
+<h2><span class="n">1</span>어떻게 찾나</h2>
+<div class="pipe">
+  <div class="step">
+    <div class="t">수집</div>
+    <h3>방침 원문 모으기</h3>
+    <p>공시 862개사·수탁사·제휴사의 방침을 브라우저로 캡처. 과거 버전·첨부 PDF·웹 보관본까지.</p>
+    <div class="k">캡처 1,648개 · 534곳</div>
+  </div>
+  <div class="step">
+    <div class="t">추출</div>
+    <h3>위탁·제공 관계 뽑기</h3>
+    <p>표에서 "누구에게 · 무슨 업무"를 뽑고 원문 인용·시행일을 함께 저장.</p>
+    <div class="k">관계 주장 약 11.3만 건</div>
+  </div>
+  <div class="step">
+    <div class="t">역방향 조회</div>
+    <h3>"누가 SK플래닛에 맡기나"</h3>
+    <p>모든 방침에서 SK플래닛이 수탁자·제공받는 자로 나오는 곳을 찾음.</p>
+    <div class="k">원청 21곳 · 서비스 단위까지</div>
+  </div>
+  <div class="step new">
+    <div class="t">사업 + 기술 정보</div>
+    <h3>서비스 → 도메인 → 서버</h3>
+    <p>SK플래닛 명의 인증서 공개 기록, 사업 단어로 만든 이름의 공개 DNS 확인.</p>
+    <div class="k">몰랐던 자산 후보 발굴</div>
+  </div>
+  <div class="step">
+    <div class="t">내부 대조</div>
+    <h3>자산대장과 맞추기</h3>
+    <p>공개 근거는 후보까지. 계약·운영 책임·자산 등록은 내부 자료로 확정.</p>
+    <div class="k">사람이 판단</div>
+  </div>
+</div>
+<p class="loopnote">매주 월요일 클러스터가 다시 수집해 변경을 저장소에 자동 커밋한다. 방침 변경(신규 위탁·종료)은 버전 비교로 잡힌다.</p>
+
+<h2><span class="n">2</span>SK플래닛 기준으로 알게 된 것</h2>
+<div class="tiles">
+  <div class="card tile"><div class="v">9 → 21<small>곳</small></div><div class="l">방침에 SK플래닛을 적은 원청 기관</div><div class="from">이전 레거시 파서 9곳</div></div>
+  <div class="card tile"><div class="v">16<small>곳</small></div><div class="l">수동 조사에 없던 기관<br>(현대백화점, 홈플러스, 삼성전자, KT, 11번가 등)</div><div class="from">16곳 중 13곳은 SK플래닛을 모르고 넓게 모은 데서 나옴</div></div>
+  <div class="card tile"><div class="v">1 → 11<small>개</small></div><div class="l">SK텔레콤 방침에서 SK플래닛이 맡은 서비스<br>(NUGU, T ARS, 휴대폰 보험, V컬러링 등)</div><div class="from">수동 조사는 행복커뮤니티 1개만 알았음</div></div>
+  <div class="card tile found"><div class="v">1<small>건</small></div><div class="l">기존 자산관리에서 몰랐던 외부 도메인 호스트(사용자 확인)</div><div class="from">SK플래닛 명의 인증서 공개 기록에서만 나옴</div></div>
+</div>
+
+<div class="cols" style="margin-top:16px">
+  <div class="card">
+    <div class="lbl">수동 조사 22행을 공개 방침으로 판정하면</div>
+    <div class="bar">
+      <div class="seg" style="flex:4; background:var(--series-1)">4</div>
+      <div class="seg" style="flex:7; background:var(--series-2)">7</div>
+      <div class="seg" style="flex:9; background:var(--series-3)">9</div>
+      <div class="seg" style="flex:2; background:var(--series-4)">2</div>
+    </div>
+    <div class="legend">
+      <div><span class="sw" style="background:var(--series-1)"></span><b>4 방침에서 확인</b> 행복커뮤니티, 기부금 처리(밀알·플랜코리아·세이브더칠드런), 행복충전</div>
+      <div><span class="sw" style="background:var(--series-2)"></span><b>7 사업 관계만</b> 구축·공동사업이라 방침에 이름이 없음</div>
+      <div><span class="sw" style="background:var(--series-3)"></span><b>9 관여 미확인 후보</b> SK플래닛 관여 자체를 아직 확인 못 함</div>
+      <div><span class="sw" style="background:var(--series-4)"></span><b>2 수집 공백</b> 상대 기관 방침을 못 구함</div>
+    </div>
+    <ul class="ul" style="margin-top:16px; font-size:15px">
+      <li>"방침에서 확인" 4건은 수동 조사가 가장 강한 근거로 본 4건과 일치한다.</li>
+      <li>"사업 관계만"은 관계가 없다는 뜻이 아니다. 구축·협력은 방침에 적을 의무가 없어 보도자료·사업 실적으로 채워야 한다.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="lbl">언제부터 방침에 적혀 있었나 (버전별 원문 확인)</div>
+    <div class="timeline">
+      <div class="tl"><div class="name">SKT · 행복커뮤니티</div><div class="track"><div class="span" style="left:21%; right:0"></div><div class="span x" style="left:9%; width:5%"></div></div></div>
+      <div class="tl"><div class="note">2019-10-17 목록부터 서버 운용 수탁자. 2019-06 목록엔 SK브로드밴드만. 빗금 = 목록이 팝업이라 판단 불가</div></div>
+      <div class="tl"><div class="name">밀알복지재단</div><div class="track"><div class="span" style="left:5%; right:0"></div></div></div>
+      <div class="tl"><div class="note">수집한 가장 이른 2018-06 버전부터 현재까지 기부금 처리 위탁</div></div>
+      <div class="tl"><div class="name">세이브더칠드런</div><div class="track"><div class="span" style="left:12%; right:0"></div></div></div>
+      <div class="tl"><div class="note">2023-05에 빠진 것처럼 보였으나 목록을 별도 페이지로 옮긴 것. 현재도 기재(정정)</div></div>
+      <div class="tl"><div class="name">SK가스 · 행복충전</div><div class="track"><div class="span" style="left:25%; right:0"></div></div></div>
+      <div class="tl"><div class="note">웹 보관본 기준 2020-01부터 앱·고객 DB 운영</div></div>
+      <div class="tl"><div class="name"></div><div class="track" style="background:none; height:14px"><span class="tick" style="left:0; top:0">2018</span><span class="tick" style="left:22%; top:0">2020</span><span class="tick" style="left:47%; top:0">2022</span><span class="tick" style="left:72%; top:0">2024</span><span class="tick" style="left:97%; top:0">2026</span></div></div>
+    </div>
+  </div>
+</div>
+
+<h2><span class="n">3</span>몰랐던 것을 찾은 방법은 따로 있었다</h2>
+<div class="cols">
+  <div class="card">
+    <div class="lbl">경로별 성과</div>
+    <ul class="ul">
+      <li><b>방침 원문 · 앱스토어 · DNS/WHOIS</b> → 대부분 이미 아는 서비스를 다시 확인</li>
+      <li><b>SK플래닛 명의 인증서 공개 기록(조직명 검색)</b> → 남의 도메인인데 SK플래닛이 7년째 인증서를 관리하는 호스트. <b>몰랐던 자산 1건</b></li>
+      <li><b>사업 단어로 이름 추측 + 공개 DNS</b> → 와일드카드 인증서 뒤라 기록에 없는 이미 알던 진입점을 다시 찾음(방법 검증). 같은 대역 대조로 협력 기관 도메인의 관리 서버 후보 발견</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="lbl">주의: 공개 근거는 "후보"까지</div>
+    <ul class="ul">
+      <li>방침 기재 = 그 시점에 그렇게 <b>적혀 있었다</b>는 사실. 계약·운영 책임은 내부 확인</li>
+      <li>IP 소유자는 운영 주체가 아님. SK플래닛 서버도 SKT·SKB 대역이나 클라우드에 있음</li>
+      <li>자산 목록(호스트·IP)은 공격 표면 지도라 <b>비공개 저장소에만</b> 둠</li>
+      <li>대상 서버에 스캔하지 않음. 공개 기록 조회만</li>
+    </ul>
+  </div>
+</div>
+
+<h2><span class="n">4</span>지금의 한계와 다음 단계</h2>
+<div class="graphs">
+  <div class="card"><h4>기업 관계 그래프</h4><p>공개자료에서 확인된 기업 간 관계. 지금 DB의 대부분.</p></div>
+  <div class="card"><h4>개인정보 흐름 그래프</h4><p>A가 B에 맡긴 데이터를 B가 C에 다시 맡긴다고 A의 방침에 적힌 경우만. B 자신의 방침만으로는 흐름이 아님.</p></div>
+  <div class="card"><h4>시스템 의존성 그래프</h4><p>서비스 ↔ 도메인 ↔ 서버. 사업+기술 정보로 만들고 내부 자료로 확정.</p></div>
+</div>
+<div class="lim">
+  <div class="card"><div class="v">203 / 7,573</div><div class="l">상대 기관 중 자체 방침을 확보한 곳(2.68%). 카카오·CJ대한통운·금융결제원 같은 허브가 비어 있어 SPOF 순위는 아직 편향됨</div></div>
+  <div class="card"><div class="v">10건</div><div class="l">사람이 원문으로 확인한 관계(나머지 11만여 건은 후보). 정밀도·재현율 약 90%는 AI 판정</div></div>
+  <div class="card"><div class="v">매주 자동</div><div class="l">이미 아는 방침의 재수집·추출·커밋. 새 수탁사를 수집 대상에 자동으로 넣는 순환은 아직 없음</div></div>
+</div>
+<div class="next" style="margin-top:14px">
+  <div class="card"><div class="p">P0</div><h4>정확도 · 허브 수집 순환</h4><p>미확인 후보 분리, 허브 수탁사 자동 수집, 허브 우선 vs 업종 표본 비교 실험</p></div>
+  <div class="card"><div class="p">P1</div><h4>사업 정보 · 자산 정기 운영</h4><p>보도자료·사업 실적 통합, 서비스 단위 매핑, 자산 발굴 정기 실행(새 후보만 알림)</p></div>
+  <div class="card"><div class="p">P2</div><h4>안정성 · 영향도 · 변경</h4><p>수집 확대에 따른 SPOF 순위 변화, 사고 영향 범위, 주간 변경 리포트</p></div>
+  <div class="card"><div class="p">P3</div><h4>API · MCP 연계</h4><p>asm, spofInCybersecurity, secbot에서 조회</p></div>
+</div>
+
+<p class="foot">근거: reports/skplanet-case-verdicts-20261214.md, reports/skplanet-case-timeline-20261214.md, PLAN.md(네 번째 작업 묶음). 수치는 DB(python3 -m ppdb build) 기준. 자산 발굴 세부 결과는 비공개 저장 위치에만 있음.</p>
+</div>
+</body>
+</html>
