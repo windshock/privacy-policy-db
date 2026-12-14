@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_3ff31abb46a48693",
+ "org_id": "org:플랜코리아",
+ "source_id": "src_0c3a8fe4cac6a7cf",
+ "requested_url": "https://www.plankorea.or.kr/additional/privacy-policy/",
+ "url_basis": "manual",
+ "collected_at": "2026-12-13T22:46:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.plankorea.or.kr/additional/privacy-policy/",
+ "http_status": 200,
+ "title": "개인정보처리방침 - plankorea",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.plankorea.or.kr/additional/privacy-policy/"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2e01ac2f15da7c2089d97f45817ad3cb3e1a3dc78b8ec3e394a17dcfe10b645e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "2e01ac2f15da7c2089d97f45817ad3cb3e1a3dc78b8ec3e394a17dcfe10b645e",
+   "bytes": 26054,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "70355212c849cec68275f3a9e857bf36557e68b197331b6fc5782759cf5031e4",
+   "bytes": 5650,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "469f40c32c0823f7892eaeca120811aaf67ddb07a7d3f15bc9bd0a84dc297568",
+   "bytes": 281624,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "9165dbf98a8b846efe10721e590b197d299f531018af196dbf4470a3f6db931b",
+   "bytes": 65363,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5345ff6738691a77a55561458a245984e264ab0483009743e0fec08e6d1d1fa9",
+   "bytes": 47835,
+   "committed": false
+  }
+ }
+}

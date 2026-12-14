@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_593ecd7d297c2740",
+ "org_id": "org:당근마켓",
+ "source_id": "src_84ec8a659e154b0f",
+ "requested_url": "https://privacy-policy.daangn.com/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:08+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy-policy.daangn.com/",
+ "http_status": 200,
+ "title": "당근 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy-policy.daangn.com/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4ceae5119aff62fa85fca105ecb2ed09bf868943a014b87c4d6de83122362a0c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 4,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "4ceae5119aff62fa85fca105ecb2ed09bf868943a014b87c4d6de83122362a0c",
+   "bytes": 59863,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "654e28230a3acf6d6e44badf593d06909446aa755b0181af1accd84c60387cb1",
+   "bytes": 14535,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b3f467a23169e80ef4bad0148ddc3e92f5b0ce45222e1e4e1d665991ba3a0391",
+   "bytes": 104626,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "67c6d683b7807fa4279094899c8f046b56809d998b01397faf7393ad18e326eb",
+   "bytes": 30477,
+   "committed": false
+  }
+ }
+}

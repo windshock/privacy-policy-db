@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_4926c28a5e959309",
+ "org_id": "org:현대백화점",
+ "source_id": "src_9709f91061cd0ff2",
+ "requested_url": "https://www.ehyundai.com/newPortal/member/HD/HD005000_M.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:43:52+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ehyundai.com/newPortal/member/HD/HD005000_M.do",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 현대백화점",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ehyundai.com/newPortal/member/HD/HD005000_M.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c078ee97cac1605c46ea9eb04e4bc5393e730ef7efd80b8b204aaa78465e431b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 282,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "c078ee97cac1605c46ea9eb04e4bc5393e730ef7efd80b8b204aaa78465e431b",
+   "bytes": 1328856,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "63b083bfb89d911a24ed05f285c4e48d5a2e9721bf10092a61ab382c8a9a4158",
+   "bytes": 586317,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9d648286f5dac118df359e33694695c90c98ea2d178cc5f0fe79846a467b406c",
+   "bytes": 2484659,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "891bf1e6e1f2b046f8a0cfb60fcc7df0129431b6c1830b02efe2c6a64d68cb6d",
+   "bytes": 485129,
+   "committed": false
+  }
+ }
+}

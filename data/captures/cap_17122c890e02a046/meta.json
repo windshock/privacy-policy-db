@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_17122c890e02a046",
+ "org_id": "org:넥스틸",
+ "source_id": "src_df146839a8d2919b",
+ "requested_url": "https://nexteel.co.kr/website/en/sub.html?menuId=f&page=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:28:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nexteel.co.kr/website/en/sub.html?menuId=f&page=privacy",
+ "http_status": 200,
+ "title": "NEXTEEL",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nexteel.co.kr/website/en/sub.html?menuId=f&page=privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bdf1bb51dcff5c02c227ac59ccf9139c3a42fface3f2c2a020c3f3d40fa06b30",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "bdf1bb51dcff5c02c227ac59ccf9139c3a42fface3f2c2a020c3f3d40fa06b30",
+   "bytes": 1980,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a15868eb5a0b840b4ac169940ee3ffa59e6f223742c280415a978a6b19554646",
+   "bytes": 15670,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a709db8561f89e366fd04d1c9f0278666d167fd71fd37a911e77a3ef587797a0",
+   "bytes": 6110,
+   "committed": false
+  }
+ }
+}

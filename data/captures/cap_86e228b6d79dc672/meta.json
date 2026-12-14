@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_86e228b6d79dc672",
+ "org_id": "org:롯데케미칼",
+ "source_id": "src_94e41370da350d9d",
+ "requested_url": "https://lottechem.com/ko/utility/privacy/main.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lottechem.com/ko/utility/privacy/main.do",
+ "http_status": 200,
+ "title": "롯데케미칼 | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lottechem.com/ko/utility/privacy/main.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5df9e4e0bb038f85536757c5cdb48cac151c0afa774d1c99a0902f9c059c5f5b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "5df9e4e0bb038f85536757c5cdb48cac151c0afa774d1c99a0902f9c059c5f5b",
+   "bytes": 27102,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "bc84a16d8171a43609a43b8e154b1c561fe6eef0ffdfa776682177a227228d2b",
+   "bytes": 355,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6ec19cfd018644b22212bca692a8628790c4d0111ee1a85a2d94a7c8e842b960",
+   "bytes": 73444,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4acc7a47154d5220d18009b1d645cb1772557a5ebf7a294fce718c0dd033b08f",
+   "bytes": 17397,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_c613b6352c54d3d4",
+ "org_id": "org:한미글로벌건축사사무소",
+ "source_id": "src_18a397ec0d209f6e",
+ "requested_url": "https://www.hanmiglobal.com/kr/customer/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanmiglobal.com/kr/customer/privacy.asp",
+ "http_status": 200,
+ "title": "HanmiGlobal 한미글로벌",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanmiglobal.com/kr/customer/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0e5a13c3312d74b5aa323cc8efd999499b5e87781a6ad687c56c31f371f2fe74",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "0e5a13c3312d74b5aa323cc8efd999499b5e87781a6ad687c56c31f371f2fe74",
+   "bytes": 17150,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a56968336ba999c65598ef40dc8ba261fdd28a4f842f87eeac8db14ea6db3a1c",
+   "bytes": 93719,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "63559392bcee3cb7fda3471033f99ffb54e6194b60083dd2a2a4ba6d7c029b04",
+   "bytes": 17470,
+   "committed": false
+  }
+ }
+}

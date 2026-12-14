@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_bac6ab7087c160d6",
+ "org_id": "org:밀알복지재단",
+ "source_id": "src_fb3af18ac066e801",
+ "requested_url": "https://www.miral.org/etc/privacy.do",
+ "url_basis": "manual",
+ "collected_at": "2026-12-13T22:46:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.miral.org/etc/privacy.do",
+ "http_status": 200,
+ "title": "밀알복지재단 | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.miral.org/etc/privacy.do"
+  },
+  {
+   "index": 1,
+   "url": "https://15539357.fls.doubleclick.net/activityi;dc_pre=CN29g5q70ZgDFYpxwwYdBoISRw;src=15539357;type=pagev0;cat=pagev0;rcb=7;ord=914976450847;npa=0;auiddc=1481190555.1797202005;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=macOS;uapv=10_15_7;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c91h1v9223140641z8811059643za20gzb811059643zd811059643xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115616985~115938466~115938468~118131809~119404697~120213116~120385422~123322201~124411062~124706729~124706737~124896446;epver=2;dc_random=1797202005_6-CpmbFuedVP-Pqn9ySKgzjXVVRUDaeyUA;_dc_test=1;~oref=https%3A%2F%2Fwww.miral.org%2Fetc%2Fprivacy.do?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d36cae78cccd09ba0a9eca1ca80c505d4271c888aef70d95a2d8404ee259986f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "d36cae78cccd09ba0a9eca1ca80c505d4271c888aef70d95a2d8404ee259986f",
+   "bytes": 32169,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d483ba1037acd8fc3adaa52f62f513eb0ce89c449288efe153588e64862379b1",
+   "bytes": 8280,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4ea84816518d439d04682be7993f287350b8116f39a5db8f48f7073a8d7eac9f",
+   "bytes": 148448,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "8aed3ee1aaf8aa8f35fb297b173369834e56024718ad29e5f0df54a6d835ad45",
+   "bytes": 70480,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "70aadd45e7a8e8f0dc67b8c2dcc4fdffd8d9b229f4a17a35145ef0f57937e75b",
+   "bytes": 29663,
+   "committed": false
+  }
+ }
+}

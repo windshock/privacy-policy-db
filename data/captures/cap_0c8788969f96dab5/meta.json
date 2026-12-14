@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_0c8788969f96dab5",
+ "org_id": "org:이노그리드",
+ "source_id": null,
+ "requested_url": "https://innogrid.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:12:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://innogrid.com/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 이노그리드 고객지원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://innogrid.com/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "611dbb6df4a3eb37ad59cd06b19ba28ce28a9df47a7c8b755c45836c12ed7c24",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 2,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "611dbb6df4a3eb37ad59cd06b19ba28ce28a9df47a7c8b755c45836c12ed7c24",
+   "bytes": 22064,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b7776022865b8c7fa6661ba40d3ef1db6f026be72478bb251d70fabcb784e861",
+   "bytes": 1125,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "077a73bae8947c565f12e931b9cb67e94c0019e207a474c8252b8b603bcc5a9a",
+   "bytes": 128005,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "a9edf1d311c9d871f1a2d446a3287e89985bd4b7a4b88b1cff4df3311c70d760",
+   "bytes": 82596,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fcf6444bc470633d8e9376c47af7e6e89d8f11153214cedd2e95e503aa05fe36",
+   "bytes": 107338,
+   "committed": false
+  }
+ }
+}

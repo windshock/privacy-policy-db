@@ -1,0 +1,87 @@
+{
+ "capture_id": "cap_1767475b1282b14b",
+ "org_id": "org:콜마비앤에이치",
+ "source_id": "src_cf50980a50a774b7",
+ "requested_url": "https://kolmarbnh.co.kr/privacyv3",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:40:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kolmarbnh.co.kr/privacyv3/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - Kolmar BNH",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kolmarbnh.co.kr/privacyv3/"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://kolmarbnh.co.kr/_/service_worker/6b40/sw_iframe.html?origin=https%3A%2F%2Fkolmarbnh.co.kr&1p=1"
+  },
+  {
+   "index": 3,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lftdz8qAAAAAM4be0p92oBJzd_vIxeykg4FcWDE&co=aHR0cHM6Ly9rb2xtYXJibmguY28ua3I6NDQz&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=4nfy9wtojujo"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lftdz8qAAAAAM4be0p92oBJzd_vIxeykg4FcWDE&co=aHR0cHM6Ly9rb2xtYXJibmguY28ua3I6NDQz&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=xypfkac1giy0"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  },
+  {
+   "index": 8,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ba468c9411d60a1e8dd4d9fc7216aa322271dab6b9d142d61b9e72a0d47988f7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "ba468c9411d60a1e8dd4d9fc7216aa322271dab6b9d142d61b9e72a0d47988f7",
+   "bytes": 15945,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "624f17ad6fb8c1c3d0e21efd01c8d8e063ab03ee1b23eff3248bd5e96a53a95f",
+   "bytes": 3978,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2b4cb8a87af808d93d0ffa2bcd5843de567b280b7c495870f43f41ff14e746de",
+   "bytes": 691824,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a8ba974ceef84947f113ef770eb94815ab81dd15e5375886a81c0808b061b56c",
+   "bytes": 222827,
+   "committed": false
+  }
+ }
+}

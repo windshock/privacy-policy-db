@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_934ecd1293786496",
+ "org_id": "org:롯데푸드",
+ "source_id": "src_04552971d41d712f",
+ "requested_url": "http://lottewellfood.co.kr/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:38+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://lottewellfood.co.kr/policy/privacy",
+ "http_status": 200,
+ "title": "롯데웰푸드",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://lottewellfood.co.kr/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e8ae2b6745b1baeaf5354905932dc0cea51895e664993af950af7ec0abd5e01c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 30,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e8ae2b6745b1baeaf5354905932dc0cea51895e664993af950af7ec0abd5e01c",
+   "bytes": 53790,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e5e3c748c856c7819e097e42ac92cfdf8df482b5fdb89c6765aea9d7123b4d1a",
+   "bytes": 42031,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "35f3d61ce05d47dab0b05b136fd5ccfd140ccb2344864be5f9d3db36fc436cf4",
+   "bytes": 316019,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3e25a7d4b8b75ffd8d0c83b37029999fb00bc78a9e320be7a44d6864bd3671e3",
+   "bytes": 31355,
+   "committed": false
+  }
+ }
+}

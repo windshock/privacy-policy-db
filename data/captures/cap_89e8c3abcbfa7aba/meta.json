@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_89e8c3abcbfa7aba",
+ "org_id": "org:행복나눔재단",
+ "source_id": "src_e056825462a242d4",
+ "requested_url": "https://skhappiness.org/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-13T22:55:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://skhappiness.org/privacy/",
+ "http_status": 200,
+ "title": "행복나눔재단 - 개인정보처리방침(v2)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://skhappiness.org/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8f18c2912d028f754e38157d16817491090a83d9d37d817a0f91dc176780bf9b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8f18c2912d028f754e38157d16817491090a83d9d37d817a0f91dc176780bf9b",
+   "bytes": 19562,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ef6878dbd31a92a56f136457050714c25b814282200aeaf2914a7cde64aee0a7",
+   "bytes": 1054,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "53f63a57db278a6fb198b6597dbf0cff39b24f9149fff2f588adc883bcf2dee8",
+   "bytes": 122434,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "ee0919876ab8d6c114a492712aa0e9e86162d8b186087e109340326c11c0da4d",
+   "bytes": 98429,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bc93148c10d7c50bcfcd66895e4df243de30e0108946c136f401f48c0f7a56f8",
+   "bytes": 29096,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_337ce15457f0bce4",
+ "org_id": "org:윤성에프앤씨",
+ "source_id": "src_608a84d62149c7eb",
+ "requested_url": "https://www.ysfc.co.kr/other/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:38:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ysfc.co.kr/other/privacy.php",
+ "http_status": 200,
+ "title": "윤성에프앤씨 - Yunsung F&C",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ysfc.co.kr/other/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1af763b0fba153e74c5ad50fc4226cdfb0222b5999608b220ec84441201646ba",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "1af763b0fba153e74c5ad50fc4226cdfb0222b5999608b220ec84441201646ba",
+   "bytes": 8390,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6e50d42eab49e660368c963c890c3d2d1c9d2e7994131dbf13890f66753568a6",
+   "bytes": 22833,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f2d69a2c7e15e902c6c9932fffbd1fede5b3960a0aceab8ce5369ebedd964bfd",
+   "bytes": 9272,
+   "committed": false
+  }
+ }
+}

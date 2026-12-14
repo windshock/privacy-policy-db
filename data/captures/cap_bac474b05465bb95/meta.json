@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_bac474b05465bb95",
+ "org_id": "org:캠시스",
+ "source_id": "src_6a4d56310cda234d",
+ "requested_url": "https://cammsys.net/doc/private",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://cammsys.net/doc/private",
+ "http_status": 200,
+ "title": "CAMMSYS",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://cammsys.net/doc/private"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "110a1024b53ff666d0b34bf74b402a5c778185c3e5da09c3bbb4949fd55d06f3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "110a1024b53ff666d0b34bf74b402a5c778185c3e5da09c3bbb4949fd55d06f3",
+   "bytes": 18493,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "bfd9651b764cfe147e6ebdaf643c9fb3e6bc7fd36c3f086156c50f13f9eef028",
+   "bytes": 1385,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "effef3f5612429a9a0b7a15df265b87b880bbf7ca7cc62b0e299a31a0d12fb4e",
+   "bytes": 82147,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "124102a244c1287856831d81d7a1e46edbe415e6175a82c0985cff25dfa7ac3a",
+   "bytes": 11957,
+   "committed": false
+  }
+ }
+}

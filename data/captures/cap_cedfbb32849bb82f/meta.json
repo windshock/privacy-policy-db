@@ -1,0 +1,46 @@
+{
+ "capture_id": "cap_cedfbb32849bb82f",
+ "org_id": "org:행복나래",
+ "source_id": "src_f9e748f4561989f7",
+ "requested_url": "https://happyalliance.org/resources/files/개인정보처리방침_개정안_14차_20260424.pdf",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T01:06:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://happyalliance.org/resources/files/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_%EA%B0%9C%EC%A0%95%EC%95%88_14%EC%B0%A8_20260424.pdf",
+ "http_status": 200,
+ "title": null,
+ "frames": [],
+ "kind": "pdf",
+ "status": "ok",
+ "text_sha256": "dd19d0083b00836590f372db76dbf2752c35581637af0c9601e7c56991961ed6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "pdf_converter": "pdftotext version 25.06.0",
+ "files": {
+  "raw/document.pdf": {
+   "sha256": "a810b13da6d56c3ef5619cb6a2dc3794e1965683a366122d7b18abc531a9e414",
+   "bytes": 471548,
+   "committed": false
+  },
+  "text.txt": {
+   "sha256": "dd19d0083b00836590f372db76dbf2752c35581637af0c9601e7c56991961ed6",
+   "bytes": 16505,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  }
+ }
+}

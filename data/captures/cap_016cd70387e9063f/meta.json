@@ -1,0 +1,71 @@
+{
+ "capture_id": "cap_016cd70387e9063f",
+ "org_id": "org:Google",
+ "source_id": "src_a6652dabac8b087a",
+ "requested_url": "https://www.google.com/intl/ko/policies/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:15:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://policies.google.com/privacy?hl=ko",
+ "http_status": 200,
+ "title": "개인정보처리방침 – 개인정보 보호 및 약관 – Google",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://policies.google.com/privacy?hl=ko"
+  },
+  {
+   "index": 1,
+   "url": "https://www.youtube-nocookie.com/embed/nTN9HQgnlh8?rel=0&showinfo=0&theme=light&version=3&hl=ko&cc_lang_pref=ko&cc_load_policy=1"
+  },
+  {
+   "index": 2,
+   "url": "https://www.youtube-nocookie.com/embed/t0XI2Pp-jOw?rel=0&showinfo=0&theme=light&version=3&hl=ko&cc_lang_pref=ko&cc_load_policy=1"
+  },
+  {
+   "index": 3,
+   "url": "https://www.youtube-nocookie.com/embed/W4XrdDk_qrw?rel=0&showinfo=0&theme=light&version=3&hl=ko&cc_lang_pref=ko&cc_load_policy=1"
+  },
+  {
+   "index": 4,
+   "url": "https://www.youtube-nocookie.com/embed/GNW0vU0j_oU?rel=0&showinfo=0&theme=light&version=3&hl=ko&cc_lang_pref=ko&cc_load_policy=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7fe625a6a279418138f08a302194c2291a98a004a125b926b38e49699f7d49a8",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,third_party,title",
+ "tables": 0,
+ "warc_responses": 11,
+ "files": {
+  "text.txt": {
+   "sha256": "7fe625a6a279418138f08a302194c2291a98a004a125b926b38e49699f7d49a8",
+   "bytes": 70077,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "28b95b911c1d186a86b13e6ead5d08c5457bb607655fecaba899968b7cb19188",
+   "bytes": 2478529,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "19c7890a6595744f4558d93842d01b8b0ff8a04383612c5279601aaabf7080c2",
+   "bytes": 389289,
+   "committed": false
+  }
+ }
+}

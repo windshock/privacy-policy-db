@@ -1,0 +1,675 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": "Table by personal information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Data Recipient",
+    "Data Provided",
+    "Purpose of Data",
+    "Retention Period"
+   ],
+   [
+    "Multicampus Co., Ltd.",
+    "Name, Date of Birth, Test Date, Registration Number, Score",
+    "Personal identification required when checking OPIc score",
+    "Immediately disposed of once score is confirmed"
+   ],
+   [
+    "Korea TOEIC Committee",
+    "Name, Date of Birth, Test Date, Registration Number, Score",
+    "Personal identification required when checking TOEIC Speaking Test score",
+    "Immediately disposed of once score is confirmed"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": "Table by Commissioning of Personal Information Handling Service",
+  "header_row": 0,
+  "rows": [
+   [
+    "Information Recipient",
+    "Description of Commissioned Service"
+   ],
+   [
+    "Doosan Corporation Digital Innovation",
+    "Operation & Management of company’s IT systems, including website (Maintenance)"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 2,
+  "caption": "Table by personal information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Data Recipient",
+    "Data Provided",
+    "Purpose of Data",
+    "Retention Period"
+   ],
+   [
+    "Multicampus Co., Ltd.",
+    "Name, Date of Birth, Test Date, Registration Number, Score",
+    "Personal identification required when checking OPIc score",
+    "Immediately disposed of once score is confirmed"
+   ],
+   [
+    "Korea TOEIC Committee",
+    "Name, Date of Birth, Test Date, Registration Number, Score",
+    "Personal identification required when checking TOEIC Speaking Test score",
+    "Immediately disposed of once score is confirmed"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 3,
+  "caption": "Table by Commissioning of Personal Information Handling Service",
+  "header_row": 0,
+  "rows": [
+   [
+    "Information Recipient",
+    "Description of Commissioned Service"
+   ],
+   [
+    "Doosan Corporation Digital Innovation",
+    "Operation & Management of company’s IT systems, including website (Maintenance)"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 4,
+  "caption": "Table by collect data",
+  "header_row": 0,
+  "rows": [
+   [
+    "Classification",
+    "Essential items"
+   ],
+   [
+    "Items of personal information collected",
+    "– name in full, phone number, e-mail address, organization"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 5,
+  "caption": "Table by Purposes of collection or use of personal information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Classification",
+    "Classification",
+    "Items of personal information",
+    "Purposes of use"
+   ],
+   [
+    "tour application",
+    "Essential item",
+    "Name of visiting organization, Address, Phone number, Name of applicant, Mobile phone number of the applicant, e-mail address of the applicant",
+    "For identifying the organization, reviewing or replying to tour applications, or providing useful information"
+   ],
+   [
+    "Contact Us",
+    "Essential Items",
+    "Name, e-mail address, phone number, company name",
+    "For replying to questions about or requests for products or services or providing useful information"
+   ],
+   [
+    "suggestion uploading",
+    "Essential items",
+    "Name, e-mail address, organization",
+    "For replying to suggestions or providing useful information"
+   ],
+   [
+    "Voice from Power Group Customers",
+    "Essential items",
+    "Name in full, name of power generating company, office phone number, e-mail address",
+    "For identifying the organization, replying to questions about or requests for products or services, or maintaining records"
+   ],
+   [
+    "Technical Support Center for Power Group Companies",
+    "Essential items",
+    "Name in full, name of power generating company, office phone number, e-mail address",
+    "For identifying the organization or replying to requests for technical support"
+   ],
+   [
+    "Cyber Report Center",
+    "Essential items",
+    "Name in full, mobile phone number, e-mail address",
+    "For replying to reports"
+   ],
+   [
+    "Win-Win Call Center",
+    "Essential items",
+    "Company name, position, name in full, e-mail address, phone number",
+    "For identifying the organization or replying to questions or requests"
+   ],
+   [
+    "Subscription to Newsletter",
+    "Essential items",
+    "Name, e-mail address, phone number",
+    "For providing Newsletter"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 6,
+  "caption": "Table by Period of retention and use of personal information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Items retained",
+    "periods retained",
+    "statutory grounds"
+   ],
+   [
+    "User’s Internet log data / Data for tracking users’ access place",
+    "3 months",
+    "Act on the Protection of Communication Confidentiality"
+   ],
+   [
+    "Data for verifying communication",
+    "12 months",
+    ""
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 7,
+  "caption": "Table by Entrustment of the collected personal information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Name of the vendor entrusted",
+    "Details of duties or services entrusted"
+   ],
+   [
+    "Doosan Corporation Information & Communications",
+    "Operation, improvement, repair or maintenance of the relevant system"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 8,
+  "caption": "02. Installation and Operation Status of Video Information Processing Devices",
+  "header_row": 0,
+  "rows": [
+   [
+    "Category",
+    "No. of Devices1)",
+    "Installation Location",
+    "Recording Area"
+   ],
+   [
+    "Changwon Headquarters",
+    "460",
+    "Inside/outside buildings, entrances, areas around facilities, parking lots, etc.",
+    "Inside/outside buildings, common areas, entrances, parking lots, etc."
+   ],
+   [
+    "Bundang Doosan Tower",
+    "457",
+    "Inside/outside buildings, entrances, areas around facilities, parking lots, etc.",
+    "Inside/outside buildings, common areas, entrances, parking lots, etc."
+   ],
+   [
+    "Dongtan Nuclear I&C",
+    "51",
+    "Inside/outside buildings, entrances, areas around facilities, parking lots, etc.",
+    "Inside/outside buildings, common areas, entrances, parking lots, etc."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 9,
+  "caption": "03. Recording Hours, Data Retention Period, Storage Location, and Processing Method of Video Information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Recording Hours",
+    "Retention Period2)",
+    "Storage Location"
+   ],
+   [
+    "24 hours",
+    "30 days from the recording date",
+    "Changwon: Management Office (2F Main Building, Central Gate, inside dormitory, guesthouse front desk), CCTV installation locations ※ Recording target: Changwon site (general areas within the site, inside/outside guesthouse, dormitory, dormitory parking tower)"
+   ],
+   [
+    "24 hours",
+    "30 days from the recording date",
+    "Bundang: Integrated Control Center"
+   ],
+   [
+    "24 hours",
+    "60 days from the recording date",
+    "Bundang: Bundang Doosan Tower Data Center ※ Recording target: Inside the Bundang Doosan Tower Data Center"
+   ],
+   [
+    "24 hours",
+    "60 days from the recording date",
+    "Dongtan: Nuclear I&C Computer Room ※ Recording target: Inside the Dongtan I&C Computer Room"
+   ],
+   [
+    "24 hours",
+    "90 days from the recording date",
+    "Changwon: Management Office (2F Main Building), CCTV installation locations ※ Recording target: Key facilities at the Changwon site (1F and 2F Main Building, inside Company elevators, basement of Main Building, 8F and 12F Main Building, rooftop stairs, major road intersections within the site, West Gate, North Gate, Nuclear New Building, port facilities)"
+   ],
+   [
+    "24 hours",
+    "12 months from the recording date",
+    "Changwon: Management Office (2F Main Building, Central Gate), CCTV installation locations ※ Recording target: Key facilities at the Changwon site (Main Gate, Central Gate, Rear Gate, Main Building rooftop, armory)"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 10,
+  "caption": "04. Persons Responsible for Management, Responsible Departments, and Persons Authorized to Access Video Information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Installation Location",
+    "Classification",
+    "Name",
+    "Position",
+    "Department/Affiliation",
+    "Contact"
+   ],
+   [
+    "Changwon Headquarters",
+    "Person Responsible for Management",
+    "Cho Sung-woo",
+    "Senior Manager",
+    "General Administration Team",
+    "055-278-7170"
+   ],
+   [
+    "Changwon Headquarters",
+    "Person Responsible for Management",
+    "Shin Kyung-chul",
+    "Senior Manager",
+    "Smart Infrastructure Management Team",
+    "055-278-7315"
+   ],
+   [
+    "Changwon Headquarters",
+    "Authorized Access Person",
+    "Hong Hyeon-jong",
+    "Senior Manager",
+    "General Administration Team",
+    "055-278-7175"
+   ],
+   [
+    "Changwon Headquarters",
+    "Authorized Access Person",
+    "Kim Min-hyeong",
+    "Senior Manager",
+    "Smart Infrastructure Management Team",
+    "055-278-7308"
+   ],
+   [
+    "Changwon Headquarters",
+    "Authorized Access Person",
+    "Lee Sang-rok",
+    "Senior Manager",
+    "General Administration Team",
+    "055-278-7172"
+   ],
+   [
+    "Changwon Headquarters",
+    "Authorized Access Person",
+    "Yoo Jun-hyoung",
+    "Senior Manager",
+    "General Administration Team",
+    "055-278-4613"
+   ],
+   [
+    "Bundang Doosan Tower",
+    "Person Responsible for Management",
+    "Jung Won-jong",
+    "Senior Manager",
+    "General Administration Team",
+    "031-5179-3065"
+   ],
+   [
+    "Bundang Doosan Tower",
+    "Person Responsible for Management",
+    "Yoon Dong-su",
+    "General Manager",
+    "Doosan Cuvex Co., Ltd. IBS FM",
+    "031-5179-3961"
+   ],
+   [
+    "Bundang Doosan Tower",
+    "Authorized Access Person",
+    "Yoon Jong-hyuk",
+    "Deputy General Manager",
+    "Doosan Cuvex Co., Ltd. IBS FM",
+    "031-5179-3971"
+   ],
+   [
+    "Dongtan Nuclear I&C",
+    "Person Responsible for Management",
+    "Yoon Sang-pil",
+    "Team Leader",
+    "Nuclear I&C Production Test Team",
+    "031-270-7088"
+   ],
+   [
+    "Dongtan Nuclear I&C",
+    "Authorized Access Person",
+    "Seo Byeong-gyu",
+    "Senior Manager",
+    "Nuclear I&C Production Test Team",
+    "031-270-7653"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 11,
+  "caption": "05. Outsourcing of Installation and Management of Video Information Processing Devices",
+  "header_row": 0,
+  "rows": [
+   [
+    "Contractor",
+    "Contact Person",
+    "Contact"
+   ],
+   [
+    "STEC Prime Co., Ltd.",
+    "Choi Young-joo, Head of Security (Changwon Headquarters)",
+    "055-278-8911"
+   ],
+   [
+    "Doosan Cuvex",
+    "Shin Seung-gyu, Manager (Changwon Dormitory and Guesthouse)",
+    "055-259-2103"
+   ],
+   [
+    "Doosan Cuvex",
+    "Hyun Dong-su, Manager (Changwon Dormitory and Guesthouse)",
+    "055-259-2155"
+   ],
+   [
+    "Doosan Cuvex",
+    "Yoon Dong-soo, General Manager (Bundang Doosan Tower)",
+    "031-5179-3961"
+   ],
+   [
+    "Doosan Cuvex",
+    "Yoon Jong-hyuck, Deputy General Manager (Bundang Doosan Tower)",
+    "031-5179-3971"
+   ],
+   [
+    "Doosan Cuvex",
+    "Cho Jae-du, Senior Manager (Dongtan Nuclear I&C)",
+    "031-5179-3905"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 12,
+  "caption": "06. Method and Location for Viewing Personal Video Information",
+  "header_row": 0,
+  "rows": [
+   [
+    "Category",
+    "Category",
+    "Required Documents"
+   ],
+   [
+    "Individual",
+    "Oneself",
+    "Identification document (Resident Registration Card, driver’s license, or passport) Personal Video Information Access, etc. Request Form3)"
+   ],
+   [
+    "Individual",
+    "Legitimate Representative",
+    "Identification documents of the principal and representative, power of attorney, and one copy of the principal’s certificate of registered seal impression Personal Video Information Access, etc. Request Form3)"
+   ],
+   [
+    "Public Institution (Court or Investigative Agency)",
+    "Public Institution (Court or Investigative Agency)",
+    "One copy (front/back) of the public official’s ID card; court warrant or production order One official cooperation request letter from the investigative agency (official seal of the head of the agency required)"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 13,
+  "caption": "",
+  "header_row": 0,
+  "rows": [
+   [
+    "Classification",
+    "Installation Count1)",
+    "Location",
+    "Shooting Scope"
+   ],
+   [
+    "Changwon Headquarters",
+    "274 units",
+    "Inside /Outside the buildings, entranceways, around the facilities, parking lots, etc.",
+    "Inside/Outside the buildings, common areas inside the buildings, entranceways, parking lots, etc."
+   ],
+   [
+    "Bundang Doosan Tower",
+    "430 units",
+    "Inside /Outside the buildings, entranceways, around the facilities, parking lots, etc.",
+    "Inside/Outside the buildings, common areas inside the buildings, entranceways, parking lots, etc."
+   ],
+   [
+    "Dongtan Nuclear I&C",
+    "39 units",
+    "Inside /Outside the buildings, entranceways, around the facilities, parking lots, etc.",
+    "Inside/Outside the buildings, common areas inside the buildings, entranceways, parking lots, etc."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 14,
+  "caption": "",
+  "header_row": 0,
+  "rows": [
+   [
+    "Shooting Time",
+    "Retention Period2)",
+    "Data Storing Location"
+   ],
+   [
+    "24 hours",
+    "For 30 days from shooting date",
+    "Changwon : Administrative Office (Main Bldg 2nd floor, Main Gate, inside Employee Dormitory) CCTV installation Location,"
+   ],
+   [
+    "24 hours",
+    "For 30 days from shooting date",
+    "Bundang : Central Control Center"
+   ],
+   [
+    "24 hours",
+    "For 30 days from shooting date",
+    "Dongtan : Nuclear I&C System Control Room"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 15,
+  "caption": "",
+  "header_row": 0,
+  "rows": [
+   [
+    "Installation Location",
+    "Classification",
+    "Name",
+    "Position",
+    "Organization",
+    "Contact Number"
+   ],
+   [
+    "Changwon Headquarters",
+    "Administrator",
+    "Kiseung Kim",
+    "General Manager",
+    "General Administration Team",
+    "+82-55-278-7240"
+   ],
+   [
+    "Changwon Headquarters",
+    "Administrator",
+    "Kyungchul Shin",
+    "General Manager",
+    "Facility Operating Team",
+    "+82-55-278-7315"
+   ],
+   [
+    "Changwon Headquarters",
+    "Access Authorizer",
+    "Hyeonjong Hong",
+    "General Manager",
+    "General Administration Team",
+    "+82-55-278-7170"
+   ],
+   [
+    "Changwon Headquarters",
+    "Access Authorizer",
+    "Sangrok Lee",
+    "General Manager",
+    "General Administration Team",
+    "+82-55-278-7172"
+   ],
+   [
+    "Changwon Headquarters",
+    "Access Authorizer",
+    "Hyunjoong Kim",
+    "",
+    "General Administration Team",
+    "+82-55-278-7173"
+   ],
+   [
+    "Changwon Headquarters",
+    "Access Authorizer",
+    "Taehyeon Kwon",
+    "Senior Manager",
+    "General Administration Team",
+    "+82-55-278-7239"
+   ],
+   [
+    "Bundang Doosan Tower",
+    "Administrator",
+    "Dongsu Yoon",
+    "General Managerss",
+    "Doosan Cuvex IBS FM",
+    "+82-31-5179-3961"
+   ],
+   [
+    "Bundang Doosan Tower",
+    "Access Authorizer",
+    "Jonghyuck Yoon",
+    "Manager",
+    "Doosan Cuvex IBS FM",
+    "+82-31-5179-3971"
+   ],
+   [
+    "Dongtan Nuclear I&C",
+    "Administrator",
+    "Sangpil Yoon",
+    "General Manager",
+    "Nuclear I&C Manufacturing/ Test Team",
+    "+82-31-270-7088"
+   ],
+   [
+    "Dongtan Nuclear I&C",
+    "Access Authorizer",
+    "Byeonggyu Seo",
+    "Manager",
+    "Nuclear I&C Manufacturing/ Test Team",
+    "+82-31-270-7653"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 16,
+  "caption": "",
+  "header_row": 0,
+  "rows": [
+   [
+    "Contractor",
+    "Person-in-Charge",
+    "Contact Number"
+   ],
+   [
+    "CAPSTEC",
+    "Kunoh Hong, Security Manager (Changwon HQ)",
+    "+82-55-278-8911"
+   ],
+   [
+    "Doosan Cuvex",
+    "Dongkon Lee (Changwon HQ)",
+    "+82-55-279-2117"
+   ],
+   [
+    "Doosan Cuvex",
+    "Dongsu Yoon (Bundang Doosan Tower)",
+    "+82-31-5179-3961"
+   ],
+   [
+    "Doosan Cuvex",
+    "Jonghyuck Yoon (Bundang Doosan Tower)",
+    "+82-31-5179-3971"
+   ],
+   [
+    "Doosan Cuvex",
+    "Jaedu Cho (Dongtan Nuclear I&C)",
+    "+82-31-270-7190"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 17,
+  "caption": "",
+  "header_row": 0,
+  "rows": [
+   [
+    "Classification",
+    "Classification",
+    "Required Documentation"
+   ],
+   [
+    "Individual",
+    "Oneself",
+    "Certificate of Personal Identification (Resident Registration Card, Driver’s License, Passport) Request Form for Viewing Personal Visual data3)"
+   ],
+   [
+    "Individual",
+    "Legitimate Representative",
+    "1 copy each of the personal identification of the person concerned and the legitimate representative, authorization letter, certificate of personal seal Request Form for Viewing Personal Visual data, etc.3)"
+   ],
+   [
+    "Public Institute (Court of Law, Investigative Agency)",
+    "Public Institute (Court of Law, Investigative Agency)",
+    "1 copy of public official’s ID (front & back side of ID card), warrant or court order, 1 copy of official cooperation request from investigative agency (signature/seal of agency head required)"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_148d46de3a2ccfba",
+ "org_id": "org:길의료재단길병원",
+ "source_id": null,
+ "requested_url": "https://gilhospital.com/web/www/-404",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:12:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://gilhospital.com/web/www/-404",
+ "http_status": 200,
+ "title": "가천대 길병원 개인정보처리방침 - 가천대 길병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://gilhospital.com/web/www/-404"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cf930ca23a70bf66d6b2b7f1116f781e6d3989cf247fa0fe89db4a6665c5b112",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "cf930ca23a70bf66d6b2b7f1116f781e6d3989cf247fa0fe89db4a6665c5b112",
+   "bytes": 64381,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1be00c4f317f05bc8ae5dbde0ae8e18c15292d8d2fd008935139baadd8b133e6",
+   "bytes": 38637,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0ca6b99e90c5a3ced8be1d486b2bd2fbed41fea64c1dbcfc3d986b45ef661989",
+   "bytes": 135435,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "468f08c4a4e75224312a762f7e9a8c51c94016bdc9d9d21fd44633de1ee5009b",
+   "bytes": 71983,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d648e71df21297bb2bd08b42721917d467d7dc1e90e03bd274c38ded945fe456",
+   "bytes": 34070,
+   "committed": false
+  }
+ }
+}

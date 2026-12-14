@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_506269821f5154b1",
+ "org_id": "org:파워로직스",
+ "source_id": "src_5f9b7d7f4c66fd64",
+ "requested_url": "https://powerlogics.co.kr/www?menuid=160",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://powerlogics.co.kr/www",
+ "http_status": 200,
+ "title": "파워로직스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://powerlogics.co.kr/www"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "276d389d2c573c82bb4c64bb8d2d851e020258422b1284fe190b1ae59ca50b0a",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "276d389d2c573c82bb4c64bb8d2d851e020258422b1284fe190b1ae59ca50b0a",
+   "bytes": 3302,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "95b4f1826c125ad610156777aa8155d7d249e7d2299888d8d5a0dc755cf99dd4",
+   "bytes": 28523,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "92f749dd273782dba78631ecdf19da219271db59b234ce3b4583b498b1bb5207",
+   "bytes": 9717,
+   "committed": false
+  }
+ }
+}

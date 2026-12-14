@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_69b5a69b1d649d7d",
+ "org_id": "org:에이치디현대건설기계",
+ "source_id": "src_d7f682485d55dac5",
+ "requested_url": "https://www.hyundai-ce.com:443/en/privacy/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyundai-ce.com/en/privacy/policy",
+ "http_status": 200,
+ "title": "HYUNDAI",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyundai-ce.com/en/privacy/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b66e0d38b4d1b6d2ad3650d638fb992756f46b08bfe053ef3b3dba218c11cef9",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b66e0d38b4d1b6d2ad3650d638fb992756f46b08bfe053ef3b3dba218c11cef9",
+   "bytes": 13988,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "dcf1b6550bfc5fdbc6d4bffc042f5321e64a61a12f57d628093fa84365da9461",
+   "bytes": 2903,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3b298804075748c1382a5abb08789333c67b6f532cbc7f044f1b88285309aa85",
+   "bytes": 64375,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0b0e2d94aa136ca16ddd65e0ef9f515e9e995e8cc6f1a0fbb164310edf930a62",
+   "bytes": 11798,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b628bebaca1a30f6",
+ "org_id": "org:디엘이앤씨",
+ "source_id": "src_5c1ad588eeecb0d7",
+ "requested_url": "https://www.dlenc.co.kr/etc/Person.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.dlenc.co.kr/etc/Person.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | DL이앤씨",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.dlenc.co.kr/etc/Person.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e0cec608c436673c526ec9ffdf3979fb81bcf946c7a75ddcb1d748a15ee81f95",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 23,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e0cec608c436673c526ec9ffdf3979fb81bcf946c7a75ddcb1d748a15ee81f95",
+   "bytes": 135329,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a12ce680b9f39ee6834a5d3f070f4ecf77100a1860862c3a2046bc9833e6ff3d",
+   "bytes": 12111,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "35a07c75223e0b89eeff779174514941d3b5d92756fd5f31489c94e44e8d2666",
+   "bytes": 224284,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c8b5f572dd33d02ac93c92a8f7e32e104dba97d31bf2b558dcafbb75ce494232",
+   "bytes": 18992,
+   "committed": false
+  }
+ }
+}

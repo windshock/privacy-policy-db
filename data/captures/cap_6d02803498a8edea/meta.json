@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_6d02803498a8edea",
+ "org_id": "org:한국지역난방공사",
+ "source_id": "src_2b58a1691ec2935f",
+ "requested_url": "https://www.kdhc.co.kr/kdhc/main/contents.do?menuNo=200064",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kdhc.co.kr/kdhc/main/contents.do?menuNo=200064",
+ "http_status": 200,
+ "title": "개인정보처리방침 v.5.1 < 개인정보처리방침 < 이용안내 < 한국지역난방공사",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kdhc.co.kr/kdhc/main/contents.do?menuNo=200064"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b57e711581870f48fd93f086f5b36af866d1caa5fa3ef91957dd8067ce79d44a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b57e711581870f48fd93f086f5b36af866d1caa5fa3ef91957dd8067ce79d44a",
+   "bytes": 70382,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e21d0bfd8e4840e16a82dad8194d643f0f08e9e1e153a93f875b17496bb60503",
+   "bytes": 34034,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c1ba4124a9d0484ca745d619a9b287af2b33521e163f69158c43f44aa624d9b0",
+   "bytes": 236917,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bd385aae5f971f448fca71d3134bc5015531cfd47306a41195c90d3e91d4f88f",
+   "bytes": 32844,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_222f37cd91f0bf19",
+ "org_id": "org:한솔테크닉스",
+ "source_id": null,
+ "requested_url": "https://hansoltechnics.com/notice/privacy.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:10:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hansoltechnics.com/notice/privacy.jsp",
+ "http_status": 200,
+ "title": "개인정보처리방침 : 한솔테크닉스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hansoltechnics.com/notice/privacy.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f3feefab0259153cb2ff10edc32768b434de46a383b72833d962bde59318880f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "f3feefab0259153cb2ff10edc32768b434de46a383b72833d962bde59318880f",
+   "bytes": 75663,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "56160f31997a1b716b37db06d5c149092cbbbd63fa395ad166cabab26cf2e5dc",
+   "bytes": 109347,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "f139a888591ae05c7699b3a82c33a1dd077e0213c2f54daf78c35fbabacd159e",
+   "bytes": 65410,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3c9721c82228cfbe234dd2eabc6b67f80832b6019332143d029693e830f4b363",
+   "bytes": 11960,
+   "committed": false
+  }
+ }
+}

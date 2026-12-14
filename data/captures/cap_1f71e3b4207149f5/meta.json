@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_1f71e3b4207149f5",
+ "org_id": "org:성신양회",
+ "source_id": "src_fd76412d32eb3b63",
+ "requested_url": "https://sungshincement.co.kr/kor/include/policy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:33:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sungshincement.co.kr/kor/include/policy.html",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sungshincement.co.kr/kor/include/policy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fdd6ec091e9e1269ae44776d36ab1d25d6d7774d1f37a379c40b20467be049e5",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fdd6ec091e9e1269ae44776d36ab1d25d6d7774d1f37a379c40b20467be049e5",
+   "bytes": 10035,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6afbe65a834fe6942ea93d8b6aea174358af852a6cf35ef3630faff8847dcd92",
+   "bytes": 649,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3276126f7bc4024e6abf42bd87dc650bf2c2eb16afcab193c3aee24aaa5209e8",
+   "bytes": 24606,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "628775672ad94970ceccd65c620c8c95ab9e39f7a12504efa0e2bb8668ebb18d",
+   "bytes": 6137,
+   "committed": false
+  }
+ }
+}

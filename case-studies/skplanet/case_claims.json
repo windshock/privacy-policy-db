@@ -1,0 +1,399 @@
+{
+ "subject": "SK플래닛",
+ "curated_at": "2026-12-14",
+ "curated_from": "SKP_external_service_inventory_2026-12-09.md",
+ "note": "보고서 표를 구조화한 것. kind=null은 SKP 관계가 확인되지 않은 추가 확인 후보다.",
+ "rows": [
+  {
+   "id": "S01",
+   "service": "행복커뮤니티 / 인공지능 돌봄",
+   "counterparties": [
+    "SK텔레콤",
+    "행복커넥트"
+   ],
+   "kind": "operation",
+   "relation": "서버 운영",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S01, §6",
+   "assets": [
+    {
+     "type": "web_url",
+     "value": "https://www.aicare.biz",
+     "developer": "행복커넥트",
+     "note": "§4: 서비스 안내·방침, 전용 앱 미확인"
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "service": "해피해빗 / 에코시스템",
+   "counterparties": [
+    "행복커넥트",
+    "SK텔레콤"
+   ],
+   "kind": "construction",
+   "relation": "2023~24 운영, 2025년 이후 개발·운영 실적",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S02",
+   "assets": [
+    {
+     "type": "other",
+     "value": "onestore:0000752260",
+     "developer": null,
+     "note": "§7: 원스토어 상품 ID, 백엔드 운영 미검증"
+    },
+    {
+     "type": "domain",
+     "value": "www.happyhabit.co.kr",
+     "developer": null,
+     "note": "§7: 원스토어 기재 주소"
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "service": "해피해빗 에코얼라이언스",
+   "counterparties": [
+    "솔레오"
+   ],
+   "kind": "construction",
+   "relation": "2023.01 운영 실적(S02 중복 가능)",
+   "priority": "P2",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S03",
+   "assets": []
+  },
+  {
+   "id": "S04",
+   "service": "실버프렌드 / 시니어 AI 메모리 케어",
+   "counterparties": [
+    "SK하이닉스"
+   ],
+   "kind": "construction",
+   "relation": "2025년 그림 생성 기술 협력",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S04",
+   "assets": []
+  },
+  {
+   "id": "S05",
+   "service": "스마트 병실 / 동탄성심병원",
+   "counterparties": [
+    "한림대학교의료원"
+   ],
+   "kind": "construction",
+   "relation": "클라우드 기반 EMR/PACS 연계 구축(2023.02 개소)",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S05",
+   "assets": []
+  },
+  {
+   "id": "S06",
+   "service": "대안신용평가 공동사업",
+   "counterparties": [
+    "크레파스솔루션"
+   ],
+   "kind": "partnership",
+   "relation": "2023.11 고객 데이터 활용 모델 공동개발 계약",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S06, §6",
+   "assets": []
+  },
+  {
+   "id": "S07",
+   "service": "행복두끼 기부",
+   "counterparties": [
+    "행복나래"
+   ],
+   "kind": "partnership",
+   "relation": "결제수단 OK캐쉬백·SK pay 연계",
+   "priority": "P2",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S07, §6",
+   "assets": [
+    {
+     "type": "web_url",
+     "value": "https://www.happyalliance.org/donation",
+     "developer": "행복나래",
+     "note": "§7: 결제수단 연계만 확인"
+    },
+    {
+     "type": "other",
+     "value": "OK캐쉬백 앱 내 기부·포인트 결제 기능",
+     "developer": "SK플래닛",
+     "note": "§7: 기존 SKP 앱 내 기능, 외부 신규 자산으로 집계하지 않음"
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "service": "행복얼라이언스 서포터즈",
+   "counterparties": [
+    "행복나래"
+   ],
+   "kind": "partnership",
+   "relation": "2017년 Syrup 멤버십 연계(과거)",
+   "priority": "P3",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S08",
+   "assets": [
+    {
+     "type": "other",
+     "value": "Syrup Wallet 앱 멤버십 카드(과거)",
+     "developer": "SK플래닛",
+     "note": "§4 S08: 2017년 연계"
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "service": "OK캐쉬백 기부금 처리 (밀알복지재단)",
+   "counterparties": [
+    "밀알복지재단"
+   ],
+   "kind": "outsourcing",
+   "relation": "기부금영수증 관련 개인정보 수집·전달",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S09, §6",
+   "assets": [
+    {
+     "type": "other",
+     "value": "OK캐쉬백 앱 내 기부·포인트 결제 기능",
+     "developer": "SK플래닛",
+     "note": "§7: 기존 SKP 앱 내 기능, 외부 신규 자산으로 집계하지 않음"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "service": "OK캐쉬백 기부금 처리 (플랜코리아·세이브더칠드런)",
+   "counterparties": [
+    "플랜코리아",
+    "세이브더칠드런"
+   ],
+   "kind": "outsourcing",
+   "relation": "기부금 관련 개인정보 수집·전달",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S10, §6",
+   "assets": [
+    {
+     "type": "other",
+     "value": "OK캐쉬백 앱 내 기부·포인트 결제 기능",
+     "developer": "SK플래닛",
+     "note": "§7: 기존 SKP 앱 내 기능, 외부 신규 자산으로 집계하지 않음"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "service": "행복충전 / 행복1톤",
+   "counterparties": [
+    "SK가스"
+   ],
+   "kind": "operation",
+   "relation": "앱 및 고객 DB 운영, 프로모션·이벤트 운영",
+   "priority": "P1",
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S11, §6",
+   "assets": [
+    {
+     "type": "domain",
+     "value": "www.happylpg.com",
+     "developer": "SK가스",
+     "note": "§4 S11"
+    },
+    {
+     "type": "android_package",
+     "value": "com.skgas.membership",
+     "developer": "SK가스",
+     "note": "§7"
+    },
+    {
+     "type": "ios_app_id",
+     "value": "6468985852",
+     "developer": "SK가스",
+     "note": "§7"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "service": "SK플래닛 공식 웹사이트",
+   "counterparties": [
+    "행복ICT"
+   ],
+   "kind": "construction",
+   "relation": "행복ICT의 콘텐츠 업데이트·유지보수(과거)",
+   "priority": "P3",
+   "direction": "skp_to_counterparty",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §4 S12",
+   "assets": [
+    {
+     "type": "domain",
+     "value": "www.skplanet.com",
+     "developer": "SK플래닛",
+     "note": "§4 S12: 행복ICT 유지보수 이력(과거)"
+    }
+   ]
+  },
+  {
+   "id": "C01",
+   "service": "착한셔틀",
+   "counterparties": [
+    "행복커넥트"
+   ],
+   "kind": null,
+   "relation": "SKP 관여 미확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C01",
+   "assets": [
+    {
+     "type": "android_package",
+     "value": "kr.co.happyconnect.goodshuttle",
+     "developer": "행복커넥트",
+     "note": "§7: SKP 관여 미확인"
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "service": "AI 안부든든",
+   "counterparties": [
+    "행복커넥트",
+    "SK텔레콤"
+   ],
+   "kind": null,
+   "relation": "SKP는 수탁사로 확인되지 않음",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C02",
+   "assets": []
+  },
+  {
+   "id": "C03",
+   "service": "AI 콜 케어 / AI 콜",
+   "counterparties": [
+    "SK텔레콤"
+   ],
+   "kind": null,
+   "relation": "SKT 방침 AI 콜 항목과 동일 사업인지 확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C03",
+   "assets": []
+  },
+  {
+   "id": "C04",
+   "service": "도란도란 / 기존 실버프렌드",
+   "counterparties": [
+    "SK하이닉스"
+   ],
+   "kind": null,
+   "relation": "이관·폐기 범위와 SKP 책임 확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C04",
+   "assets": []
+  },
+  {
+   "id": "C05",
+   "service": "스마트 병실 확대 / HICU",
+   "counterparties": [
+    "한림대학교의료원"
+   ],
+   "kind": null,
+   "relation": "산하 병원 적용·SKP 운영 범위 미확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C05",
+   "assets": []
+  },
+  {
+   "id": "C06",
+   "service": "SCM·사회적 가치 플랫폼",
+   "counterparties": [
+    "행복나래"
+   ],
+   "kind": null,
+   "relation": "SKP 연계·운영 관여 미확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C06",
+   "assets": [
+    {
+     "type": "domain",
+     "value": "www.speedmall.co.kr",
+     "developer": "행복나래",
+     "note": "§5 C06"
+    },
+    {
+     "type": "domain",
+     "value": "www.socialvalueconnect.com",
+     "developer": "행복나래",
+     "note": "§5 C06"
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "service": "T-together / GiveU / WithU",
+   "counterparties": [
+    "행복ICT"
+   ],
+   "kind": null,
+   "relation": "직접 관계 근거 미확보",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C07",
+   "assets": []
+  },
+  {
+   "id": "C08",
+   "service": "포용적 금융 플랫폼 / 청년5.5",
+   "counterparties": [
+    "행복나눔재단",
+    "크레파스솔루션"
+   ],
+   "kind": null,
+   "relation": "SKP 데이터 연계 여부 미확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C08",
+   "assets": []
+  },
+  {
+   "id": "C09",
+   "service": "행복그린넷·장애인표준사업장 IT 서비스",
+   "counterparties": [
+    "행복그린넷"
+   ],
+   "kind": null,
+   "relation": "공통 CI 관계만 확인",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C09",
+   "assets": []
+  },
+  {
+   "id": "C10",
+   "service": "기타 NGO 기부 연계(굿네이버스 등)",
+   "counterparties": [
+    "굿네이버스"
+   ],
+   "kind": null,
+   "relation": "최신 수탁·데이터 제공 관계 재확인 필요",
+   "priority": null,
+   "direction": "counterparty_to_skp",
+   "source_ref": "case-studies/skplanet/SKP_external_service_inventory_2026-12-09.md §5 C10",
+   "assets": []
+  }
+ ]
+}

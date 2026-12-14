@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_4d80264d43585574",
+ "org_id": "org:카카오페이",
+ "source_id": null,
+ "requested_url": "https://kakaopay.com/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:10:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kakaopay.com/terms/privacy",
+ "http_status": 200,
+ "title": "카카오페이 | 마음 놓고 금융하다",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kakaopay.com/terms/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c3d76ca609c217a6576f8e3c37596e7355137f32bab02e834c574d644e4f08b6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c3d76ca609c217a6576f8e3c37596e7355137f32bab02e834c574d644e4f08b6",
+   "bytes": 113568,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b60f87f9b59d97306794d73dcb1600dbfecc03dd8723f439825af6f03f03d357",
+   "bytes": 78873,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4e140a0479e9aecab18b86702d43736d3499436867810792a4f476603784d510",
+   "bytes": 409101,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "497687224c74b7b0141b8d549a70b47a20a3ccdf75284d728e29eb2f54faf8be",
+   "bytes": 52059,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b29e26547aa900becec5970321d9794e33ce00156d2c976e48539f45e6a027ef",
+   "bytes": 68900,
+   "committed": false
+  }
+ }
+}

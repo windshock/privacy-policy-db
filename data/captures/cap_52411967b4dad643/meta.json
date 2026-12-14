@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_52411967b4dad643",
+ "org_id": "org:한화솔루션",
+ "source_id": "src_f84c06e75d7ef766",
+ "requested_url": "https://www.hanwhasolutions.com/ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:43:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanwhasolutions.com/ko/privacy",
+ "http_status": 200,
+ "title": "한화솔루션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanwhasolutions.com/ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f5dfe25f5be5aed41ad2d0161c47151164128330a6812099ad7486d4dfb3f76e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f5dfe25f5be5aed41ad2d0161c47151164128330a6812099ad7486d4dfb3f76e",
+   "bytes": 14921,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ee09b5fcbd4c532af3b1a1399cc2c65fe93de69c8323c4f67cfd8a57e52ee6c2",
+   "bytes": 2150,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0284372840e9cc50571ec0dcacd0c1929ce459899dfbe79c1def281512348408",
+   "bytes": 41475,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e3005b3dbb0c95b3c1a86eff35f2b1117ade96a4d1255ec44dc41fac3cd5c428",
+   "bytes": 12362,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_9121d0a5ce1b5d08",
+ "org_id": "org:롯데에너지머티리얼즈",
+ "source_id": "src_078c7d5747d77fc7",
+ "requested_url": "https://lotteenergymaterials.com/utility/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lotteenergymaterials.com/utility/privacy.do",
+ "http_status": 403,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lotteenergymaterials.com/utility/privacy.do"
+  },
+  {
+   "index": 1,
+   "url": "https://lotteenergymaterials.com/_Incapsula_Resource?CWUDNSAI=23&xinfo=10-10398583-0%200NNN%20RT%281797208281717%2015%29%20q%280%20-1%20-1%203%29%20r%280%20-1%29%20B15%2811%2c25498519%2c0%29%20U24&incident_id=1592000820116503290-59211793636529290&edet=15&cinfo=0b000000&rpinfo=0&cip=210.211.88.240&mth=GET"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "90c6e794981a191c953b97549d05b75926129b79310b94c2167fb94c5607020c",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='Access Denied'",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "90c6e794981a191c953b97549d05b75926129b79310b94c2167fb94c5607020c",
+   "bytes": 685,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3459725a48aced0a28d9b3141efcfe8e1cbd93ff7d1d0892ad6e1a64972d6124",
+   "bytes": 10578,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3e082f1ae4b1f7d953b975b4c2964755a276c501ec1aa62ee62bbe466cfdbcde",
+   "bytes": 6658,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_758795a119f56ba7",
+ "org_id": "org:에스원",
+ "source_id": "src_8ea2c1a4e38fdd61",
+ "requested_url": "https://www.s1.co.kr/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:00+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.s1.co.kr/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 에스원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.s1.co.kr/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://chat-static.happytalkio.com/button?siteId=4000001818&siteName=%EC%97%90%EC%8A%A4%EC%9B%90&categoryId=132348&divisionId=132349&params=&partnerId=&shopId="
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "56f036e6c38ab1474bd11612a7aab224c85bcacb347ab7477aced1d7ace6a5db",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 14,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "56f036e6c38ab1474bd11612a7aab224c85bcacb347ab7477aced1d7ace6a5db",
+   "bytes": 40907,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2422654c9185e817cebc4fad1e4521ced728fc75e1081c1b69daddafc6601e8b",
+   "bytes": 21327,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cdbe0a52ec14f420b985aa798571555eaad7177754d52103958407fcd0c753de",
+   "bytes": 155664,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7494b936cd6ffe86f19a42e2beb814b80945ea6ccce5e0afab2127fbef3e814c",
+   "bytes": 33568,
+   "committed": false
+  }
+ }
+}

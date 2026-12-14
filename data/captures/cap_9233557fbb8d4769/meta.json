@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_9233557fbb8d4769",
+ "org_id": "org:에이치엘만도",
+ "source_id": "src_1c043006617eb2ba",
+ "requested_url": "https://hlmando.com/ko/privacy-policy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hlmando.com/ko/privacy-policy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | HL Mando",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hlmando.com/ko/privacy-policy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "713a78f5961b9b74855258403cfc05bc574accbcd2956f677b86680d0c9d1bfc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "713a78f5961b9b74855258403cfc05bc574accbcd2956f677b86680d0c9d1bfc",
+   "bytes": 49534,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "17678948d11c3a55c4b59a67634af1c12e1636a3d2a77ebc37ad535049c15676",
+   "bytes": 1109,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "22db8dbb77366cfc109811b3ae06e02509c7604cb8db017567a86f1e58403c98",
+   "bytes": 133822,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5d6189d89e2dc0ab955fc4332e423f73a8e7ae7acb8d03d5cd28b7635d93c1ab",
+   "bytes": 16413,
+   "committed": false
+  }
+ }
+}

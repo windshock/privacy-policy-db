@@ -1,0 +1,69 @@
+{
+ "capture_id": "cap_1118df805a02b6d1",
+ "org_id": "org:SK텔레콤",
+ "source_id": "src_06b3af0acc9f82a7",
+ "requested_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+ "url_basis": "manual",
+ "collected_at": "2026-12-13T22:46:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+ "http_status": 200,
+ "title": "SKT 프라이버시센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ad8f4e727a88c76f1c41b38ccafa4cfdd2cd92fc298a8c4a3bdaf8a3aebd702a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 53,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "ad8f4e727a88c76f1c41b38ccafa4cfdd2cd92fc298a8c4a3bdaf8a3aebd702a",
+   "bytes": 422728,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a7f20c12ade1aa1e44f1a895fa9b4c69099624757d974bbc4e35782d5896a756",
+   "bytes": 633096,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1037dfeb0684e06d2203e41abf679bc01455ff9c23a8c8f0834080cd2489c702",
+   "bytes": 1370625,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "2dc0e2546883dca55bdfac78d82f59291c3a87aa0c8912b7edd7ad46635ffbca",
+   "bytes": 65162,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c8baed278070bbcb12facbc553848666b96d69a5b0823430d8f6071f8f8f2487",
+   "bytes": 160734,
+   "committed": false
+  }
+ },
+ "tables_regenerated": [
+  {
+   "from": "raw/dom.html",
+   "dom_sha256": "1037dfeb0684e06d2203e41abf679bc01455ff9c23a8c8f0834080cd2489c702",
+   "at": "2026-12-14T00:17:21+00:00",
+   "collector_version": "ppdb-collect/0.1.0",
+   "reason": "rowspan cap 50 → HTML 상한(65534, 0=끝까지)"
+  }
+ ]
+}

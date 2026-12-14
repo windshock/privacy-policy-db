@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_c39d7b5e5026b136",
+ "org_id": "org:SK하이닉스",
+ "source_id": "src_804ad15a29144d23",
+ "requested_url": "https://www.skhynix.com/etc/UI-FR-FT08",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-13T22:54:59+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.skhynix.com/etc/UI-FR-FT08/",
+ "http_status": 200,
+ "title": "개인정보처리방침 < Footer < SK hynix",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.skhynix.com/etc/UI-FR-FT08/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e34889a9a3830a5cac65d6f7a019bab66f69d5867061c569c2d5a7ed67b09ab1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 3,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "e34889a9a3830a5cac65d6f7a019bab66f69d5867061c569c2d5a7ed67b09ab1",
+   "bytes": 16692,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f09972399afe70bd7474d546160de03c0d01d539ae3c1f482c749d2a326efd05",
+   "bytes": 1988,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "65b432aca10b72fbf8ac06bdb0d5d780ea87a0c9e47b4d55b6cc08a2063626b0",
+   "bytes": 47807,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "72bf50e4f4c900413394feea7361d0801fb91cf219defcc3efebd254cb1a0edf",
+   "bytes": 64299,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d24b919df944c4f2186bb0780e332696c15e7b0631d311c30413e4828a857dd8",
+   "bytes": 12764,
+   "committed": false
+  }
+ }
+}

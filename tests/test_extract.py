@@ -1,0 +1,231 @@
+import hashlib
+import json
+import unittest
+
+from helpers import Fixture
+
+from ppdb import check, collect, extract, query
+
+TABLES = [
+    {"frame": 0, "header_row": 0, "rows": [["수탁업체", "위탁업무"], ["가상물류", "배송"]]},
+    {"frame": 0, "header_row": 0, "rows": [["제공받는 자", "제공 목적", "제공 항목"], ["가상카드, 가상은행", "포인트 적립", "이름"]]},
+    {"frame": 0, "header_row": 0, "rows": [["위탁받는 자(수탁자)", "위탁업무", "재위탁", "재위탁 업무"],
+                                            ["가상플래닛", "앱 운영", "가상센터", "콜센터 운영"]]},
+    {"frame": 0, "header_row": 0, "rows": [["구분(서비스명)", "위탁 협력 회사", "위탁 업무 내용", "위탁 업무 내용"],
+                                            ["구분(서비스명)", "위탁 협력 회사", "재위탁 협력 회사", "재위탁 업무 내용"]]},
+    {"frame": 0, "header_row": -1, "rows": [["서비스A", "가상플래닛", "보험 보상 운영", "보험 보상 운영"],
+                                             ["서비스A", "가상플래닛", "가상재수탁", "보상센터 운영"]]},
+    {"frame": 0, "header_row": 0, "rows": [["기관명", "연락처"], ["가상기관", "02-000-0000"]]},
+]
+TEXT = """개인정보 처리방침
+처리 목적, 보유 기간, 파기, 정보주체, 보호책임자
+개인정보 처리의 위탁
+수탁업체\t위탁업무
+가상물류\t배송
+위탁받는 자(수탁자)\t위탁업무\t재위탁\t재위탁 업무
+가상플래닛\t앱 운영\t가상센터\t콜센터 운영
+서비스A\t가상플래닛\t보험 보상 운영\t보험 보상 운영
+가상플래닛\t가상재수탁\t보상센터 운영
+개인정보의 제3자 제공
+제공받는 자\t제공 목적\t제공 항목
+가상카드, 가상은행\t포인트 적립\t이름
+기관명\t연락처
+가상기관\t02-000-0000
+"""
+
+
+def write_bundle(root, capture_id="cap_test0000000001", org="org:가상상사", text=TEXT, tables=TABLES):
+    bundle = root / "data/captures" / capture_id
+    bundle.mkdir(parents=True)
+    text = text.encode("utf-8")
+    tables = json.dumps(tables, ensure_ascii=False).encode("utf-8")
+    (bundle / "text.txt").write_bytes(text)
+    (bundle / "tables.json").write_bytes(tables)
+    files = {n: {"sha256": hashlib.sha256(b).hexdigest(), "bytes": len(b), "committed": True}
+             for n, b in (("text.txt", text), ("tables.json", tables))}
+    meta = {"capture_id": capture_id, "org_id": org, "requested_url": "https://a.test/privacy", "url_basis": "manual",
+            "collected_at": "2026-12-14T00:00:00+00:00", "collector_version": "test", "status": "ok",
+            "text_sha256": files["text.txt"]["sha256"], "doc_quality": "policy", "quality_basis": "test", "files": files}
+    (bundle / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+
+
+class ExtractTest(unittest.TestCase):
+    def setUp(self):
+        self.fx = Fixture()
+        write_bundle(self.fx.root)
+        self.conn = self.fx.connect()
+        collect.load_bundles(self.conn, self.fx.root / "data/captures", self.fx.root)
+        self.counts = extract.run(self.conn, self.fx.root)
+
+    def tearDown(self):
+        self.conn.close()
+        self.fx.close()
+
+    def claims(self):
+        return {(r["kind"], r["to_name_raw"], r["task"] or r["purpose"], json.loads(r["origin_detail"]).get("parent"),
+                 json.loads(r["origin_detail"]).get("service"))
+                for r in self.conn.execute("SELECT * FROM claim WHERE origin = 'extractor'")}
+
+    def test_claims_by_table_shape(self):
+        self.assertEqual(self.claims(), {
+            ("outsourcing", "가상물류", "배송", None, None),
+            ("third_party_provision", "가상카드", "포인트 적립", None, None),
+            ("third_party_provision", "가상은행", "포인트 적립", None, None),
+            ("outsourcing", "가상플래닛", "앱 운영", None, None),
+            ("sub_outsourcing", "가상센터", "콜센터 운영", "가상플래닛", None),
+            ("outsourcing", "가상플래닛", "보험 보상 운영", None, "서비스A"),
+            ("sub_outsourcing", "가상재수탁", "보상센터 운영", "가상플래닛", "서비스A"),
+        })
+        self.assertEqual(self.counts["tables_no_header"], 1)  # 기관명·연락처 표는 관계 표가 아니다
+        self.assertEqual(self.counts["tables_inherited_header"], 1)
+        self.assertEqual(check.run_checks(self.conn, self.fx.root), [])
+
+    def test_evidence_prefers_row_with_task(self):
+        row = self.conn.execute("SELECT e.quote, e.locator_status FROM evidence e JOIN claim c USING (claim_id) "
+                                "WHERE c.to_name_raw = '가상재수탁'").fetchone()
+        self.assertEqual(tuple(row), ("가상플래닛\t가상재수탁\t보상센터 운영", "exact"))
+        row = self.conn.execute("SELECT e.quote FROM evidence e JOIN claim c USING (claim_id) "
+                                "WHERE c.to_name_raw = '가상플래닛' AND c.task = '보험 보상 운영'").fetchone()
+        self.assertEqual(row[0], "서비스A\t가상플래닛\t보험 보상 운영\t보험 보상 운영")
+
+    def test_deterministic_and_via_query(self):
+        before = sorted(r[0] for r in self.conn.execute("SELECT claim_id FROM claim WHERE origin = 'extractor'"))
+        extract.run(self.conn, self.fx.root)
+        self.assertEqual(sorted(r[0] for r in self.conn.execute("SELECT claim_id FROM claim WHERE origin = 'extractor'")),
+                         before)
+        result = query.relations(self.conn, "가상플래닛", "via")
+        self.assertEqual(sorted(r["to_name"] for r in result["rows"]), ["가상센터", "가상재수탁"])
+        incoming = query.relations(self.conn, "가상플래닛", "incoming")
+        self.assertEqual(len(incoming["rows"]), 2)
+
+
+class TextTablesTest(unittest.TestCase):
+    def test_tab_blocks_become_tables(self):
+        text = "제4조(개인정보의 처리 위탁)\n안내 문장\n수탁업체\t위탁업무 내용\t보유기간\n\n(주)가상A\t결제\t탈퇴 시\n\n(주)가상B\t포인트\t탈퇴 시\n제5조\n"
+        tables = extract.text_tables(text)
+        self.assertEqual(len(tables), 1)
+        self.assertEqual(tables[0]["rows"][1:], [["(주)가상A", "결제", "탈퇴 시"], ["(주)가상B", "포인트", "탈퇴 시"]])
+
+
+class VersionLinkTest(unittest.TestCase):
+    def test_links_options_and_label_dates(self):
+        from ppdb import versions
+        dom = ('<a href="/etc/privacy_230529.do">2023년 05월 29일 개인정보처리방침</a><a href="/about">회사소개</a>'
+               '<a href="/files/old.pdf">이전 방침(PDF)</a><a href="https://other.test/p">이전 방침</a>'
+               '<select><option value="91">2025-09-24 ~ 2025-10-27 적용</option><option value="x y">기타</option></select>')
+        found = versions.find_versions("https://a.test/etc/privacy.do", dom, ["https://a.test/etc/privacy.do?seqNo=5"])
+        self.assertEqual([(u, h) for u, _, h in found], [
+            ("https://a.test/etc/privacy_230529.do", "link"), ("https://a.test/files/old.pdf", "pdf"),
+            ("https://a.test/etc/privacy.do?seqNo=91", "option_param")])
+        m = versions.LABEL_DATE.search("이전 개인정보처리방침 (2026년 9월 8일~2026년 11월 2일)")
+        self.assertEqual(m.groups(), ("2026", "9", "8"))
+
+
+class NameFilterTest(unittest.TestCase):
+    def test_rejects_durations_cookies_and_trailing_etc(self):
+        self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])
+        self.assertEqual(extract.classify_table(["쿠키명", "제공받는 자", "목적"]), [])
+
+
+class EffectiveDateTest(unittest.TestCase):
+    def test_prefers_enforcement_over_announcement(self):
+        from ppdb.rawtext import effective_date
+        text = "개인정보 처리방침 공고 일자: 2026년 11월 25일\n개인정보 처리방침 시행 일자: 2026년 12월 01일\n"
+        self.assertEqual(effective_date(text)[0], "2026-12-01")
+        self.assertEqual(effective_date(text, "2026-11-30T00:00:00+00:00")[0], "2026-11-25")  # 수집일 이후 날짜는 쓰지 않는다
+        self.assertEqual(effective_date("날짜 없음"), (None, None))
+
+
+class VersionDiffTest(unittest.TestCase):
+    def test_family_and_changes(self):
+        from ppdb import changes
+        self.assertEqual(changes.family("https://www.a.test/etc/privacy_230529.do"), changes.family("https://a.test/etc/privacy.do"))
+        self.assertEqual(changes.family("https://a.test/view.do?seqNo=91"), changes.family("https://a.test/view.do"))
+        fx = Fixture()
+        try:
+            v1 = TEXT.replace("가상물류\t배송", "가상물류\t배송\n가상옛업체\t보관") + "개인정보처리방침 시행일자 : 2023년 05월 29일\n"
+            t1 = [dict(TABLES[0], rows=TABLES[0]["rows"] + [["가상옛업체", "보관"]])] + TABLES[1:]
+            v2 = TEXT.replace("가상물류\t배송", "가상물류\t배송 및 반품") + "개인정보처리방침 시행일자 : 2026년 12월 01일\n"
+            t2 = [dict(TABLES[0], rows=[["수탁업체", "위탁업무"], ["가상물류", "배송 및 반품"]])] + TABLES[1:]
+            write_bundle(fx.root, "cap_v1", text=v1, tables=t1)
+            write_bundle(fx.root, "cap_v2", text=v2, tables=t2)
+            for cid, url in (("cap_v1", "https://a.test/etc/privacy_230529.do"), ("cap_v2", "https://a.test/etc/privacy.do")):
+                meta_path = fx.root / "data/captures" / cid / "meta.json"
+                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                meta["requested_url"] = url
+                meta_path.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            changes.run(conn)
+            got = {(r["to_name"], r["change_type"]) for r in changes.report(conn, "org:가상상사")}
+            self.assertEqual(got, {("가상옛업체", "removed"), ("가상물류", "changed")})
+            eff = {r[0]: r[1] for r in conn.execute("SELECT capture_id, effective_at FROM capture")}
+            self.assertEqual(eff, {"cap_v1": "2023-05-29", "cap_v2": "2026-12-01"})
+            from ppdb import query
+            names = lambda **kw: sorted(r["to_name"] for r in query.relations(conn, "가상상사", "outgoing", **kw)["rows"]
+                                        if r["kind"] == "outsourcing")
+            self.assertIn("가상옛업체", names(effective_on="2024-01-01"))
+            self.assertNotIn("가상옛업체", names(effective_on="2026-12-10"))
+            self.assertNotIn("가상옛업체", names(as_of="2026-12-14"))  # 같은 계열의 최신 버전만 쓴다
+            conn.close()
+        finally:
+            fx.close()
+
+
+class AmbiguousHeaderTest(unittest.TestCase):
+    def test_section_decides_kind(self):
+        fx = Fixture()
+        try:
+            text = ("개인정보 처리방침\n5. 개인정보의 제3자 제공\n제공대상\n이용목적\n가상카드\t포인트\n"
+                    "6. 수집한 개인정보의 위탁\n제공대상\n이용목적\n가상물류\t배송\n")
+            tables = [{"frame": 0, "header_row": 0, "rows": [["제공대상", "개인정보 이용목적"], ["가상카드", "포인트"]]},
+                      {"frame": 0, "header_row": 0, "rows": [["제공대상", "개인정보 이용목적"], ["가상물류", "배송"]]}]
+            write_bundle(fx.root, text=text, tables=tables)
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            kinds = dict(conn.execute("SELECT to_name_raw, kind FROM claim WHERE origin = 'extractor'").fetchall())
+            self.assertEqual(kinds, {"가상카드": "third_party_provision", "가상물류": "outsourcing"})
+            conn.close()
+        finally:
+            fx.close()
+
+
+class CaseVerdictTest(unittest.TestCase):
+    def test_verdict_order_and_service_scope(self):
+        from ppdb import casestudy
+        fx = Fixture()
+        try:
+            write_bundle(fx.root)
+            write_bundle(fx.root, "cap_test0000000002", "org:가상무관",
+                         "개인정보 처리방침\n처리 목적, 보유 기간, 파기, 정보주체, 보호책임자, 위탁\n수탁업체\t위탁업무\n가상다른\t배송\n",
+                         [{"frame": 0, "header_row": 0, "rows": [["수탁업체", "위탁업무"], ["가상다른", "배송"]]}])
+            write_bundle(fx.root, "cap_test0000000003", "org:가상플래닛",
+                         "개인정보 처리방침\n처리 목적, 보유 기간, 파기, 정보주체, 보호책임자\n제3자 제공\n제공받는 자\t제공 목적\n가상역방향\t경품 배송\n",
+                         [{"frame": 0, "header_row": 0, "rows": [["제공받는 자", "제공 목적"], ["가상역방향", "경품 배송"]]}])
+            case_dir = fx.root / "case-studies/test"
+            case_dir.mkdir(parents=True)
+            rows = [("R1", "서비스A", ["가상상사"], "outsourcing"), ("R2", "다른서비스", ["가상상사"], "construction"),
+                    ("R3", "없는서비스", ["없는기관"], "outsourcing"), ("R4", "처리", ["가상무관"], "outsourcing"),
+                    ("R5", "후보", ["가상무관"], None), ("R6", "역방향만", ["가상역방향"], "partnership")]
+            (case_dir / "case_claims.json").write_text(json.dumps({"subject": "가상플래닛", "rows": [
+                {"id": i, "service": svc, "counterparties": cps, "kind": k, "relation": "-", "priority": None,
+                 "direction": "counterparty_to_skp", "source_ref": "test"} for i, svc, cps, k in rows]},
+                ensure_ascii=False), encoding="utf-8")
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            self.assertEqual(casestudy.load(conn, "test", fx.root), 5)
+            got = {r["id"]: r["verdict"] for r in casestudy.verdicts(conn, "test", fx.root)["rows"]}
+            self.assertEqual(got, {"R1": "db_confirmed", "R2": "business_only", "R3": "collection_gap",
+                                   "R4": "needs_internal_check", "R5": "business_only",
+                                   "R6": "collection_gap"})  # 상대 방침 없음, 반대 방향 주장만 있음
+            self.assertEqual(check.run_checks(conn, fx.root), [])
+            conn.close()
+        finally:
+            fx.close()
+
+
+if __name__ == "__main__":
+    unittest.main()

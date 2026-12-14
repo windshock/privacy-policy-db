@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b587beeca489bd14",
+ "org_id": "org:한국케이블티브이푸른방송",
+ "source_id": "src_a5847e422e4417af",
+ "requested_url": "https://www.gcs.co.kr/help/document/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.gcs.co.kr/help/document/privacy",
+ "http_status": 200,
+ "title": "푸른방송",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.gcs.co.kr/help/document/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ca1fcff613e7785ecce47c2775cbde1527185547fa2b0e27bd986bd05e5a552d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "ca1fcff613e7785ecce47c2775cbde1527185547fa2b0e27bd986bd05e5a552d",
+   "bytes": 32539,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5c92e559f10d1e585635ca3f7a46c7611fdbf402a89c21fdf07a1cfe61d62fcf",
+   "bytes": 13219,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c96ccbdbf1be0b5da814573237c90ce74a45df23c1ac279336d122373c324722",
+   "bytes": 88421,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "de5046d2414414cf614db983ec32d1657e5f71da1902fc8981c6df0a919a3de9",
+   "bytes": 20408,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_adb4065564d98dba",
+ "org_id": "org:한국전자금융",
+ "source_id": null,
+ "requested_url": "https://nicetcm.co.kr/pages/policy/policy.private20.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nicetcm.co.kr/pages/policy/policy.private20.jsp",
+ "http_status": 200,
+ "title": "개인정보처리방침 - NICE인프라주식회사",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nicetcm.co.kr/pages/policy/policy.private20.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d9b011b974c6676199781e0fb4a812a0ccadc615319b8c3a1274031640e475df",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "d9b011b974c6676199781e0fb4a812a0ccadc615319b8c3a1274031640e475df",
+   "bytes": 23570,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b7acdc0e555d0f3a671fd232c4a02c8e236398a940622c79dc846eca609d5675",
+   "bytes": 7400,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8f3c68dd4752047dca142f654a0e9e2b560b721d6aa70bf20fb9728f64f2cb4e",
+   "bytes": 628324,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "d957e74f8b64a50fa1c3e5770e32a541860047f6f0fbbdbaca68962b1d1230cd",
+   "bytes": 62266,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d8893abb8a12c465a2dfb107e5315005f6e182bb0330d23b46d6ccfa9dba03eb",
+   "bytes": 102936,
+   "committed": false
+  }
+ }
+}

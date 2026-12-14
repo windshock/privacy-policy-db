@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_1028edcb3bdd6ff2",
+ "org_id": "org:효성ITX",
+ "source_id": "src_3c49ab3b2953923f",
+ "requested_url": "https://hyosungitx.com/ko/utility/privacyInfo.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:44:42+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hyosungitx.com/ko/utility/privacyInfo.do",
+ "http_status": 200,
+ "title": "HYOSUNG ITX",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hyosungitx.com/ko/utility/privacyInfo.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3b12e0fe0af7b269a4b04504cc7c3d6ddafe282dd745c4201748ea013b2c52b0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3b12e0fe0af7b269a4b04504cc7c3d6ddafe282dd745c4201748ea013b2c52b0",
+   "bytes": 5064,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "74ee730f03cef67f3176f4301213704db4178676bde1e1dd5469636e82985d0d",
+   "bytes": 787,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0887bf6ace7d337540d3b7f720f4201258568da123df3a973ca76d87bc246249",
+   "bytes": 22787,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "35ad28199d978ddff71a8e232ac397e8624fc2224a69f5d651866f4fe2fd794d",
+   "bytes": 5728,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_8cc829cd88d3f50d",
+ "org_id": "org:일동제약",
+ "source_id": "src_e011fda52fecf1a4",
+ "requested_url": "https://ildong.com/kor/static/etc/ET_001.id",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:38:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ildong.com/kor/static/etc/ET_001.id",
+ "http_status": 200,
+ "title": "일동제약",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ildong.com/kor/static/etc/ET_001.id"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3cf934bc0ad2ceb1959d223e3301699cf5c7b60b387f67137dcc985b4742a18e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 58,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "3cf934bc0ad2ceb1959d223e3301699cf5c7b60b387f67137dcc985b4742a18e",
+   "bytes": 106707,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2b953617a3378ee0ffa701fa3af64576f54cf051efce56d5c6754277706dee98",
+   "bytes": 63141,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f18f32916561c473efbf5e91b807de43d035e621bb0966ea1fad70ca2955ea30",
+   "bytes": 567198,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4283407eddf93bf391cf3d8eb641904fb4f2ee72d397de36161b9e9fbd390e72",
+   "bytes": 48862,
+   "committed": false
+  }
+ }
+}

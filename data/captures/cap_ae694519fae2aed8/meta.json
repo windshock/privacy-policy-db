@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_ae694519fae2aed8",
+ "org_id": "org:(학)단국대학교",
+ "source_id": null,
+ "requested_url": "https://dankook.ac.kr/privacy1",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:12:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dankook.ac.kr/privacy1",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - 단국대학교",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dankook.ac.kr/privacy1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7b469280e0faa91e7ce3761f01030437a96546575431430d11ea3ae473d5213b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "7b469280e0faa91e7ce3761f01030437a96546575431430d11ea3ae473d5213b",
+   "bytes": 36973,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7c31d0e4eea91a8e9c45736c1f91ea6c85c55d601f3ece07cf69b22206d8c7b5",
+   "bytes": 18355,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c3da02e4ff9d81300d074e1b906e56fadb7c53cffdaf24f79b909930795da0e4",
+   "bytes": 434290,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "5c57886f8db2bddb0b74d2e7fd9998f30cc0942f5323d1cb65527572ed9eb707",
+   "bytes": 57716,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3bb5cbabf549fa858ab4501b8dfb39bb49d2517e59538df5c957db1642b8de3d",
+   "bytes": 73495,
+   "committed": false
+  }
+ }
+}

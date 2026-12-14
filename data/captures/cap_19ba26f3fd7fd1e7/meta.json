@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_19ba26f3fd7fd1e7",
+ "org_id": "org:금호석유화학",
+ "source_id": "src_6b1a4dde84d75ffe",
+ "requested_url": "https://kkpc.com/kor/util/privacyPolicy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:28:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kkpc.com/kor/util/privacyPolicy/",
+ "http_status": 200,
+ "title": "금호석유화학",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kkpc.com/kor/util/privacyPolicy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bec0fbd89517d5061e9e899fc78f9723d98690e2c17e70a122956b38490041bc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "bec0fbd89517d5061e9e899fc78f9723d98690e2c17e70a122956b38490041bc",
+   "bytes": 15858,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "78054c597b1d65180915e9e5fa4105458ed640b923a1549f50196de52e59b34f",
+   "bytes": 713,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ac3aae4aae3edb0da70bfe4f15043ce423507a658751f2fa223e8974088ba0b6",
+   "bytes": 61522,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c7466560d3558ef770dc458058b5b397c35872a1168675b96681b1470f000009",
+   "bytes": 14875,
+   "committed": false
+  }
+ }
+}

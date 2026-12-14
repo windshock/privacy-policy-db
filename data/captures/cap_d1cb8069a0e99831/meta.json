@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_d1cb8069a0e99831",
+ "org_id": "org:덕양산업",
+ "source_id": "src_32ae0857d45aa365",
+ "requested_url": "https://dydeokyang.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:01+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://dydeokyang.co.kr/privacy",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "ce108f8e65c85932a56b569125fdd0e53a9ec2ccb14a7eb1cc1a4a2936601315",
+   "bytes": 302,
+   "committed": false
+  }
+ }
+}

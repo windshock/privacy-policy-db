@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3e667e2e6e29bf5b",
+ "org_id": "org:디에이피",
+ "source_id": "src_3ab1d9605478b192",
+ "requested_url": "https://dap.co.kr/contents/company/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dap.co.kr/contents/company/privacy.html",
+ "http_status": 200,
+ "title": "주식회사 디에이피",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dap.co.kr/contents/company/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "612643f5ce569fdbba00248decc823914771598e66cb29f54c95b1e3f15b8fae",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "612643f5ce569fdbba00248decc823914771598e66cb29f54c95b1e3f15b8fae",
+   "bytes": 10136,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d0aa988983c8c78b0ba38b3f7155b02685ca8175f792c5fc4b6ddbeff0427a88",
+   "bytes": 24969,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a686565576965569d1dcb764aed0e25c0dec0080a81eda203659965eefda6b3b",
+   "bytes": 7454,
+   "committed": false
+  }
+ }
+}

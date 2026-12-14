@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_f57ae15973fb64d5",
+ "org_id": "org:NICE평가정보",
+ "source_id": "src_e78dbd6c97423065",
+ "requested_url": "http://niceinfo.co.kr/etc/privacy.nice",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:26:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://niceinfo.co.kr/etc/privacy.nice",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - 이용안내",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://niceinfo.co.kr/etc/privacy.nice"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b241912b64c4e6fd83302176fe04a9086d35c883d8a8d90e294b0c767a97dd0a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "b241912b64c4e6fd83302176fe04a9086d35c883d8a8d90e294b0c767a97dd0a",
+   "bytes": 48146,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3d911e048a93e94043f0174545689caed06501190e943517efa79afcc92628c3",
+   "bytes": 17692,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "279246b1d198d0a6c959dfa1f4d233528d551c377922b0d26beb3c5c32db50cc",
+   "bytes": 121667,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9f2b97f71fdeafc267b4d83e4f8d7dbf34c278dd82b5b9674ca9e73d7230722d",
+   "bytes": 20688,
+   "committed": false
+  }
+ }
+}

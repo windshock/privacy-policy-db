@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_6e9ac14e854bdfa7",
+ "org_id": "org:비에이치아이",
+ "source_id": null,
+ "requested_url": "https://www.bhi.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.bhi.co.kr/privacy",
+ "http_status": 403,
+ "title": "403 Forbidden",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.bhi.co.kr/privacy"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "64feda6d0c6571c02b5180b17b008eaaa15c50418369f194f38f7be2fe10429a",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "64feda6d0c6571c02b5180b17b008eaaa15c50418369f194f38f7be2fe10429a",
+   "bytes": 62,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "43d6eeeab0995f41b8ed7056eb05a9455e711c6d4bd37eb0e4982779f25a20c8",
+   "bytes": 252,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "a1fb9005434081842503bf00c0a731e548ec8c349c32217d5c8ecc1b7259442d",
+   "bytes": 10714,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b806e7c318aedf4a22db61a7c98da2016fca52b0f68726387cfb52cabb3365f8",
+   "bytes": 790,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5d3e3cf6c19cd337",
+ "org_id": "org:바이오니아",
+ "source_id": "src_7e42734ce68ced01",
+ "requested_url": "https://www.bioneer.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.bioneer.co.kr/privacy",
+ "http_status": 200,
+ "title": "privacy",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.bioneer.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "43b933132fef6afd5c7c687149a0b3090b0ea40578527f7edc9fb35f1044dc32",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "43b933132fef6afd5c7c687149a0b3090b0ea40578527f7edc9fb35f1044dc32",
+   "bytes": 25223,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7b3d46189bd43f36feaa7c43babdaad63a3d8b880d525b17fc9bc4e3df66ae6e",
+   "bytes": 5903,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ee5a72b52b5e4d6f435ee98cebf3efd6d93c97b6528e32bb3238977a7b28c6cd",
+   "bytes": 223157,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0bce45772d2fe3ac3cd346c9fae3a657a9b05a9aeecf4cdbdb83a504c4e7aa29",
+   "bytes": 51901,
+   "committed": false
+  }
+ }
+}

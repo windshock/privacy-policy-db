@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_2f39e7a86fb48cfe",
+ "org_id": "org:동국제약",
+ "source_id": "src_8aa8a6dc46e81554",
+ "requested_url": "https://www.dkpharm.co.kr/policy/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.dkpharm.co.kr/policy/privacy.php",
+ "http_status": 200,
+ "title": "동국제약㈜",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.dkpharm.co.kr/policy/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f22c26e628ba7416b467dae3184c0a6214add280fae2361347de92b5a0eaf45a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "f22c26e628ba7416b467dae3184c0a6214add280fae2361347de92b5a0eaf45a",
+   "bytes": 16125,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "764d2eeb595444d9ddb480feee6159ebd2df8e27cd896a9fc3a7e44bcbea0a9d",
+   "bytes": 4250,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "654ef326dce3e0d2649133fd38e0b86d0ee450e0c2ee596b5bb3cb5392e47ce6",
+   "bytes": 42233,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ed89aed0ccbf84cad48abad357fc2383ba825fbac68894fc3c70593866bd3157",
+   "bytes": 11817,
+   "committed": false
+  }
+ }
+}

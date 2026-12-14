@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_113512d83904dd58",
+ "org_id": "org:아마존웹서비시즈코리아유한책임회사",
+ "source_id": "src_c730599ee4ca1854",
+ "requested_url": "https://aws.amazon.com/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:34:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://aws.amazon.com/ko/privacy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://aws.amazon.com/ko/privacy/"
+  },
+  {
+   "index": 1,
+   "url": "https://aws.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Faws.amazon.com"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6f712220879473bd78b70af90e644f1a12b6a7fa98346dab0f60a5594128030d",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 65,
+ "files": {
+  "text.txt": {
+   "sha256": "6f712220879473bd78b70af90e644f1a12b6a7fa98346dab0f60a5594128030d",
+   "bytes": 11960,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "efe113786d5eb82a7712a101c6ba1a589ab014b8fc9a5ae018c4ac36fc040aaa",
+   "bytes": 370506,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ff944d1b56bd367f1c4582bb2796e8c226755ef198a9bbf982997f5b0ab6bf33",
+   "bytes": 110956,
+   "committed": false
+  }
+ }
+}

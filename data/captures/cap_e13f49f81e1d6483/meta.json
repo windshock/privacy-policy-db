@@ -1,0 +1,58 @@
+{
+ "capture_id": "cap_e13f49f81e1d6483",
+ "org_id": "org:SK플래닛",
+ "source_id": null,
+ "requested_url": "https://m.okcashbag.com/agreement/personalInfo.mocb",
+ "url_basis": "discovered",
+ "collected_at": "2020-02-06T12:34:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20200206123432id_/http://m.okcashbag.com:80/agreement/personalInfo.mocb",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T01:09:43+00:00",
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://web.archive.org/web/20200206123432id_/http://m.okcashbag.com:80/agreement/personalInfo.mocb",
+ "http_status": 200,
+ "title": "개인정보처리방침 | OK캐쉬백",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://web.archive.org/web/20200206123432id_/http://m.okcashbag.com:80/agreement/personalInfo.mocb"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5db637bddef68d82a9bd4196882a59c0ad2e645adb3cdbece8db4269ea803af1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5db637bddef68d82a9bd4196882a59c0ad2e645adb3cdbece8db4269ea803af1",
+   "bytes": 86353,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "57644548a70a108e71df21a6e6ec5d89be82a44db7146d732a557aa7ca96536a",
+   "bytes": 75635,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "364aca5d6184a3d002ee18bafb7d007ecb25b22df01b94e98f49b9f814088689",
+   "bytes": 162818,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "24476783618d3ffb40c8cb6628a06de7968d33ab204a368b293f3a9157e843c8",
+   "bytes": 37834,
+   "committed": false
+  }
+ }
+}

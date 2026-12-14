@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_62ea9ea13aa66a56",
+ "org_id": "org:영원무역",
+ "source_id": "src_7ba7c93c37d62b0a",
+ "requested_url": "https://www.youngone.co.kr/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:37:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.youngone.co.kr/etc/privacy",
+ "http_status": 200,
+ "title": "영원무역",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.youngone.co.kr/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "eb1d1efd5a17fd64c096206ad2c416df95d313837a0bd3142e4bbf49cc5f83e4",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "eb1d1efd5a17fd64c096206ad2c416df95d313837a0bd3142e4bbf49cc5f83e4",
+   "bytes": 14459,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8de818bb19d0f4dffda50e1b4579f019a1dde743697bafb4bb80b7e35eccc284",
+   "bytes": 104555,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c54a03e51a060f4c4b939043afbd3133a70ca91d93a2126c3c4eba85e823a57b",
+   "bytes": 11665,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_3a8a89adf95f70d6",
+ "org_id": "org:서연이화",
+ "source_id": null,
+ "requested_url": "https://seoyoneh.com/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://seoyoneh.com/etc/privacy",
+ "http_status": 200,
+ "title": "서연이화 - 개인정보취급방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://seoyoneh.com/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fddd605e484f1e923854b4379c296847503e8af835d0740b40849d6021fdad0f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fddd605e484f1e923854b4379c296847503e8af835d0740b40849d6021fdad0f",
+   "bytes": 18308,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "17442807aceb82e876703c108b13eccd0bdafd1f502f1a09170d92ae3be896d0",
+   "bytes": 819,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "45f5cd3cec050c574a6551cf468c7d379add84519a15f90e76408931cea337e1",
+   "bytes": 66397,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "303aa1e0a26ce0373aaffda5af5e63f460586e55991cbd3f919b4a0411e9446c",
+   "bytes": 57581,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1240d0206946ec8f2624635627fe7ec09fc168a06dee9135e3d645762f45ce6f",
+   "bytes": 14653,
+   "committed": false
+  }
+ }
+}

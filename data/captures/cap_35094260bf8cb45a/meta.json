@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_35094260bf8cb45a",
+ "org_id": "org:E1",
+ "source_id": "src_ffc6c2c763dc4a10",
+ "requested_url": "https://e1.co.kr/ko/terms",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:15:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://e1.co.kr/ko/terms/20261019",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | E1",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://e1.co.kr/ko/terms/20261019"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "33082a7656fb057c766325fcf34c12b2bd09ae7ab246b92fd030b3c4d63d2bfd",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "33082a7656fb057c766325fcf34c12b2bd09ae7ab246b92fd030b3c4d63d2bfd",
+   "bytes": 23525,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3799b408f2020136c5689c32fda0c8593b88405bde941f8f6cb0b39da3cde263",
+   "bytes": 1798,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2028c598677b4c9258512587f89a5d248801ecdf70d253c61ed98da2a5add8aa",
+   "bytes": 88564,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e74666298be72f581d9c94e018bcbeacd1756e8240dd6af35198f3219bf89a9a",
+   "bytes": 14873,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_e8a53140a4bef744",
+ "org_id": "org:유니트론텍",
+ "source_id": "src_fc5bf4a74e6039aa",
+ "requested_url": "https://unitrontech.com/pinfo/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:38:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://unitrontech.com/pinfo/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 – Unitrontech",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://unitrontech.com/pinfo/"
+  },
+  {
+   "index": 1,
+   "url": "https://static.addtoany.com/menu/sm.25.html#type=core&event=load"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f6bfa2f3b8ee2a91d4aa73f51a28901b6f7e02abb705407604cbe5fb9d2aa99e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,retention,subject_rights,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f6bfa2f3b8ee2a91d4aa73f51a28901b6f7e02abb705407604cbe5fb9d2aa99e",
+   "bytes": 4526,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "96937ed763e8e08bb7587dc37d54644168a72c681affc533afcac61cdba6f619",
+   "bytes": 63401,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f5f50f17d7b94f0412a58f2626bfd1391eca9ca1b7302c17abaf4fb5b3de8ea1",
+   "bytes": 14837,
+   "committed": false
+  }
+ }
+}

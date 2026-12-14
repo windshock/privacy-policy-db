@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_fe5c8cd922d30389",
+ "org_id": "org:포스코퓨처엠",
+ "source_id": "src_25dec52d5979dfd2",
+ "requested_url": "https://www.poscofuturem.com/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.poscofuturem.com/etc/privacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 포스코퓨처엠",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.poscofuturem.com/etc/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5bbf61a3a131d1d03bc69f238cd07466293d2c9f5883cb1c1f0d2ebbaf6383cb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "5bbf61a3a131d1d03bc69f238cd07466293d2c9f5883cb1c1f0d2ebbaf6383cb",
+   "bytes": 20823,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6adb97651e7783292f761378071c02541f8c476029f6709891513d44fc4919b1",
+   "bytes": 4291,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "737793a858a38414f164d8c600ede39defbb98fb6c0df0c7376067edb74b7665",
+   "bytes": 73946,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0ae8e6c1b3ab20ded801a4593c8b4232ce10ffa9870502d64c9f2d2e89196e65",
+   "bytes": 15498,
+   "committed": false
+  }
+ }
+}

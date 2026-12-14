@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5fa92e20b69be3af",
+ "org_id": "org:레드캡투어",
+ "source_id": "src_4814df9dd8c9530c",
+ "requested_url": "https://www.redcap.co.kr/policy/privacy_v3.7.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.redcap.co.kr/policy/privacy_v3.7.php",
+ "http_status": 200,
+ "title": "레드캡 기업/기관 전문 '출장여행, 렌터카, MICE'",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.redcap.co.kr/policy/privacy_v3.7.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4b19e4ac773d4066316fe96bc07c6215d482b5ca57052e5b779b999be4edc478",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4b19e4ac773d4066316fe96bc07c6215d482b5ca57052e5b779b999be4edc478",
+   "bytes": 36710,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "86b4c80385ff897492c0233ecf79806052c30e3002a2effa6c90111bd48ee05b",
+   "bytes": 15166,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3f19c35c12a434f12cfce01a75955193ba9e94f310d9a7992a7ab90efd0f326f",
+   "bytes": 76095,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e90e93cef1bba326c402aeab58c5e82e78d8f36d64656f8fd4d16805ee0e0020",
+   "bytes": 16466,
+   "committed": false
+  }
+ }
+}

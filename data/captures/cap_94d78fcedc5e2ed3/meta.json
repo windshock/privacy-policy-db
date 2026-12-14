@@ -1,0 +1,58 @@
+{
+ "capture_id": "cap_94d78fcedc5e2ed3",
+ "org_id": "org:SK플래닛",
+ "source_id": null,
+ "requested_url": "https://m.okcashbag.com/agreement/personalInfo.mocb",
+ "url_basis": "discovered",
+ "collected_at": "2019-01-01T10:06:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20190101100620id_/http://m.okcashbag.com:80/agreement/personalInfo.mocb",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T01:09:38+00:00",
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://web.archive.org/web/20190101100620id_/http://m.okcashbag.com:80/agreement/personalInfo.mocb",
+ "http_status": 200,
+ "title": "개인정보처리방침 | OK캐쉬백",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://web.archive.org/web/20190101100620id_/http://m.okcashbag.com:80/agreement/personalInfo.mocb"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7e65976fb1ea69ac6d5c9f61ad2a06f6ac6e3988b0620ecd24574c3484d7a7cf",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "7e65976fb1ea69ac6d5c9f61ad2a06f6ac6e3988b0620ecd24574c3484d7a7cf",
+   "bytes": 77555,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "51282a4668ecc0359aeece5c36a29e6a865b3293bbb022217d0f1e91b23efe08",
+   "bytes": 55689,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d393f6256af60008ad88d4110a088164ef9b9d5ae17b452c5c505158e176b3a1",
+   "bytes": 146816,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bf6522e389be33deeef173cd8f7e379078e22bf344f8e68ebae6920ee6be2871",
+   "bytes": 34256,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,3253 @@
+{
+ "origin_repo": "../intranetDomain",
+ "head_commit": "edcc911f0a90021ef4036a8f5c23976f3644ef97",
+ "path_prefix": "data/domain-resolution/policies",
+ "note": "added_at은 원본 레포 최초 커밋 시각이며 실제 수집일의 상한이다.",
+ "files": {
+  "data/domain-resolution/policies/(주) 나무가.txt": {
+   "blob": "1c1fc2df0de0f73d3655ee70f41e35e0088983be",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 나이스홀딩스.txt": {
+   "blob": "474bc0da87c402a0f70987b5ef51b0c6c80834a5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 더네이쳐홀딩스.txt": {
+   "blob": "10be200be937ce73b1869942316ffdf5fe745143",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 데이콤크로싱.txt": {
+   "blob": "a04d2c5eba4ed7852389f2ab9ba3285673d46c0a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 동양.txt": {
+   "blob": "9d6d4bf67ab308a6d91fd5087b877f283412bbfe",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 신세계푸드.txt": {
+   "blob": "6d7ce8e18c17968c8a03158ecad75595df432337",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 에스비에스.txt": {
+   "blob": "6899e134b36b0f269052ec580fc01bb5b9407dcf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 위닉스.txt": {
+   "blob": "97dae203dd0ba882549fbf33eeeb748ea190b4ec",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 유한양행_3.txt": {
+   "blob": "6781d9cf9a87d051a0b5c2ee016fbd505025383f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 이마트_1.txt": {
+   "blob": "1175e1196dc9af19b93bc378339fe56c9d3e2379",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 이마트_2.txt": {
+   "blob": "26936142611cee5514961a544f6fb354efb93e07",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 이마트_3.txt": {
+   "blob": "e30579d641d5e20154d7afd05b0b23e8512bc32c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 클리오.txt": {
+   "blob": "0c38cff4ed299d71761bbf69dbf6a9b0c1fb3da1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 파워로직스.txt": {
+   "blob": "15345c43fe5ddc41306b9d2553f5c8ed8f874134",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 평화이즈.txt": {
+   "blob": "56d98b5b04e79364dd8e8072357b6a28bc17ee2e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 포스코엠텍.txt": {
+   "blob": "6687ceefde74a88327ae7aa0391c021971a662c8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주) 포스코퓨처엠.txt": {
+   "blob": "d237c2e54806ce07746b8964304fc22d6e50bbfe",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)BGF.txt": {
+   "blob": "0fd742797853572236ab6f03a2e2fabf5e332c2e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)BGF네트웍스.txt": {
+   "blob": "957a38b4f2d6de144a874ccc42dbb0f587726398",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)CJ ENM 커머스 부문_1.txt": {
+   "blob": "a3b4ccd67d80a81bfff9756815a8262e0d549e14",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)CJ ENM 커머스 부문_2.txt": {
+   "blob": "ad5aadad6dc84a2d53c805e2c97d6a332cdf09a2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)CJ ENM 커머스 부문_3.txt": {
+   "blob": "9ac1ccbb0d6a7b3e978a482d02d177ff5531fb2d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)CJ ENM 커머스 부문_4.txt": {
+   "blob": "10d94ec4867d83bc6fba34d7978ba1dde5b07746",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)KCTV광주방송.txt": {
+   "blob": "c6f92a98aff91af86b9f9b753fa08408562f4338",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)KCTV제주방송.txt": {
+   "blob": "1975af7edf071a66f76250549f129deabe7d7780",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)LX인터내셔널.txt": {
+   "blob": "f4008f3620c89a39cba27e315ebd0d2b38331ca5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)SK매직.txt": {
+   "blob": "242446aa69e265e6c01231a0951b83fb3e5ae7c9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)가비아_1.txt": {
+   "blob": "31393d1b4354cccd155e880cb866c1b76ddc0632",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)가비아_2.txt": {
+   "blob": "cbd50400574627a5df256dbadb5a0889ac283d3d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)가비아_3.txt": {
+   "blob": "553152dcc4efdce56891eb2421f7dda901ed21cb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)가비아_4.txt": {
+   "blob": "9279663f0c9e744b9c058265ba759a0c7e6cd837",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)가비아_5.txt": {
+   "blob": "9195c13f87c2985a098c5dfe04ef17f516cdf96c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)가온인터내셔날.txt": {
+   "blob": "fabedceb229d94b928cb561df032286ddd4b5560",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)경동도시가스.txt": {
+   "blob": "c9fd9fe4a32b201494a465a74a0a99bb7bb08bfb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)골드플레이트.txt": {
+   "blob": "f69a8fbf58bc6b65b70c1edbf333b1af90c9bfe0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)교원프라퍼티.txt": {
+   "blob": "db79eea3837435e9c768b3b077ed9cee62b92015",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)나랑살래.txt": {
+   "blob": "7f560004221257d72324806f9efe1a38294b7a21",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)남선알미늄_1.txt": {
+   "blob": "e1fad82f41894f317c217c2b28123d22d7a4303b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)넥센_2.txt": {
+   "blob": "a12ac946fa721395f8e3c85aac88e08228b99860",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)넥센_4.txt": {
+   "blob": "a5cb905d726ef8245bb0d90dc1d9eea6ea674051",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)넥스코.txt": {
+   "blob": "2ff5e9c219041fc5634f4d5d7ad241a0f40e1963",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)노루페인트.txt": {
+   "blob": "ce293674ec676543731a7efc4b591f5888d9fbef",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)녹십자_1.txt": {
+   "blob": "e6e91349dea94cac7b63d4823a4d9e9180a7275e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)녹십자_2.txt": {
+   "blob": "7137710a6c6ccc5326403ed385422c08332be50c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)녹십자_4.txt": {
+   "blob": "5843a724beb9446621c3ba4ff24a518219dfd339",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)녹십자웰빙.txt": {
+   "blob": "ac622fac3e2f6c4f0ed3cfdef8129324a2636314",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)다우기술.txt": {
+   "blob": "a05b84870a8828987d7544dedca520213bcfd68d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)다츠.txt": {
+   "blob": "94812d3da091bef62017927d3b9810bc860c760a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대교_2.txt": {
+   "blob": "54fb0f82d9f8f54f9a9006768212403aa346a07b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대교_3.txt": {
+   "blob": "4f594f6435c625d9e50cb03b87385ae8a557c7d5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대림_1.txt": {
+   "blob": "5a7faaf2a3efbfc32cbb7d848918f83d83ba5f5c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대림_4.txt": {
+   "blob": "dbbaef0ff56c7842559b99e422b13a8283459829",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대림_6.txt": {
+   "blob": "9cff1bde99c0f7370f93b5ac084f72b799a48498",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대림_7.txt": {
+   "blob": "bc2e176d67b21c6fef39d14f43b0b9730b9dab19",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대림_8.txt": {
+   "blob": "b14c05c68f1205ff521000e19c79eed62d016f39",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대림프린텍.txt": {
+   "blob": "de8a6ca609021cacd0cbd15f7018149baec24df2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대우건설.txt": {
+   "blob": "5802e3be9867ce04cd0bbd309e25d18795d000df",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대웅제약.txt": {
+   "blob": "cb9a48fb2c8c68fd987b88e95469cf757f151e4d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대원.txt": {
+   "blob": "ab93df91fb1d22c40ba246a3d726c34ec9dd3abd",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대한항공_2.txt": {
+   "blob": "45e0cb71978584d9dbb7a919deaeac1bfcd43321",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)대홍기획.txt": {
+   "blob": "d40d3417edec3cfb98f82fd15f742bcc8b5afaf6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)더가온.txt": {
+   "blob": "f8260bc55745e5aaec583b421f19bf0101998678",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)더존비즈온.txt": {
+   "blob": "87bde30cc0fa910fff4750ea89d3c7ec68212c33",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)동서.txt": {
+   "blob": "1aa1d23ed86306dfe7769c0d7ed3508f46a7cdaa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)동성화인텍.txt": {
+   "blob": "3286bbaa50e759da922f0faac1411b6d4f91fd03",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)동우팜투테이블.txt": {
+   "blob": "8909235a7f8e3f344220e8fc812402a71fea6068",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)두인디지텍.txt": {
+   "blob": "d7075fb55bb5cbfe1566e33abad82bfc4372793f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)디아씨앤씨.txt": {
+   "blob": "1d6c0fec82e0de4dba492efbcf42b6dca83486a7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)디자인벤처스.txt": {
+   "blob": "f9794a8129e545be241d6253a72f8ef806d92661",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)디지월드.txt": {
+   "blob": "b4ba602c1c27f24becd528b873ea4532561a1fd4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)디팡.txt": {
+   "blob": "e4715907279f8eae592ac437b8ac3e80c1a174db",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)딜라이브강남케이블티브이.txt": {
+   "blob": "552531ae1f4233d99ac349a3153671afa4023204",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)딜라이브경기동부케이블티브이.txt": {
+   "blob": "552531ae1f4233d99ac349a3153671afa4023204",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)라미.txt": {
+   "blob": "7481872a1bf480e136279d9fca27e75a196af18d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)라바웨이브.txt": {
+   "blob": "e55c43ae9765b24603dbd1e80120bef8bd548ab7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)라움모빌.txt": {
+   "blob": "fda91caf3c56e2f2e1e7e450bd34516ee3435ed8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)라인아이티씨.txt": {
+   "blob": "eb1982fa2213ce6206e9b654055adcb7d588f5b5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)락커룸코퍼레이션.txt": {
+   "blob": "d5ceb21d4ecb693d8cafaf611f51ec9a6d3c272d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)레몬헬스케어.txt": {
+   "blob": "80da986817f015f906c5a2573b0f06dc99d073a3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)레브커머스.txt": {
+   "blob": "2693576d832b1752cc4c8e286209e0d0467b25e5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)로뎀상사.txt": {
+   "blob": "285febcb099a3b363533af594be09e1fbb174d99",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)로드메일코리아.txt": {
+   "blob": "6197f6d3e03f956f0057a7076b064ee7737c5b30",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)릴팡.txt": {
+   "blob": "9a9a26fe2b05bf35b0bdd676e032589fd114dad0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)마니커_1.txt": {
+   "blob": "ba07c888e0e321359d1a9951ee99cba8b6f35cd1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)마이다스인.txt": {
+   "blob": "4d7bf0dfa5d22b1f97c96cf80040e2ca18276754",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)마이프랜드.txt": {
+   "blob": "a14a8265d7a802a26864dbe51dc91a42a4376ec5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)멀티캠퍼스.txt": {
+   "blob": "468269960c35ec4ea9a7376419eb3c59e54b5fb9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)몽돌.txt": {
+   "blob": "4654a3bdd8ac97cc8f93ac478a701c88c5e9e32d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)미래바이텍.txt": {
+   "blob": "589c01a7137edc4d89247517489d6dbee9397482",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)미마인터내셔널.txt": {
+   "blob": "38ec696c592f6d1bf47641424d3993ec29e0fb98",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)바스케이션.txt": {
+   "blob": "6847034d4a4763b3a6a5fafce38d325354311908",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)바이래오.txt": {
+   "blob": "051914f728803f15ab210c0ce9448e2f42a21c4b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)바이오노트.txt": {
+   "blob": "1fa98fa7cde9f4702462ae3126baeee9e6f8fe16",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)박가분.txt": {
+   "blob": "73bfbcd735f56efaae987d2f7b4f889b9d621b3c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)반도카메라.txt": {
+   "blob": "477914eb478afea31309bcdc7e20e4a94ab42956",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)벽산.txt": {
+   "blob": "5a1534b4be6a2086fbddcc63ebc3ea702d6ce47b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)블루잇.txt": {
+   "blob": "dac063ad9a470f5ab2b001a95d81a09947d21c8e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)빙그레.txt": {
+   "blob": "3f0e4cc2d25cb0ab59508965bed90c061509240b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)사조오양_3.txt": {
+   "blob": "eef9140b5334573fd3e7ac6786d16420af2cc15d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)산하정보기술.txt": {
+   "blob": "5ea5388f6c8c7079367931ec92d7e05bb5fadd1a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)삼양사.txt": {
+   "blob": "5c1ad8f64e58fe9702271d103b23144a4eac6d40",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)삼양패키징.txt": {
+   "blob": "27993e7e7a36a1f69b2a417b1af265ede28da68b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)삼양홀딩스_1.txt": {
+   "blob": "53a561d165f54d4510b4eb417cf3621d75137113",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)삼양홀딩스_2.txt": {
+   "blob": "7118074dbad2c7c8e96aa1be5f16a8bb75b3077f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)서경방송.txt": {
+   "blob": "e5cd7f3df6a6b2e0f6fbc4be1020c3ad8a32bfe5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)서연이화.txt": {
+   "blob": "e22a984dc6f56e8acddd0d6376cd6e6004b96d74",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)서울신용평가정보.txt": {
+   "blob": "7f3e4a50fcd62b1d5e8f17f7f1e09ee24217c408",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)서흥.txt": {
+   "blob": "9b5f8fa077daef2d9688f68884a4217606a8577a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)선우실업.txt": {
+   "blob": "586e8fef6fa08767225a8f77d8e98ea5e2156f6b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)성명.txt": {
+   "blob": "00637cd473735c0a29aa33c7b0cc5ecf01d521c9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)세아베스틸지주_3.txt": {
+   "blob": "dd39e82f35c151546b12b295139105690bc97def",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)세아베스틸지주_4.txt": {
+   "blob": "f3b970fb280f0d321bd7c714c6682fadde3976bc",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)세아제강.txt": {
+   "blob": "ec17c4eff68b37c9fda4c4f55f31e3de532540cd",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)세아특수강.txt": {
+   "blob": "2c8ab311c1b7b7333d28cd5055d7ac62066df077",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)센텀인터넷.txt": {
+   "blob": "094f7e62e2a3bfa2849347f611486c3ae2351fac",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)셀메이트.txt": {
+   "blob": "02f5d113f9b14da1a1782a57d26afc1df4f5385d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)셀트리온제약_2.txt": {
+   "blob": "2c44750ba86733079066a436355d1ee11c123042",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)소노스퀘어.txt": {
+   "blob": "469cdd3bb3acaef8b4e6fd47227428525ac67e39",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)스마일서브_2.txt": {
+   "blob": "46a628ffbd3884454bac699a5e1c0f5f96189261",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)신도리코.txt": {
+   "blob": "b9adf133f7c5528f81e62cb9c1a33c42e0375476",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)신세계_2.txt": {
+   "blob": "bf39165232b9d84a2c6acdf2c2412715bc9dd2b3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)신세계_5.txt": {
+   "blob": "ef62c98f999abb7d3c7115c91584cdf2e53acf24",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)신세계아이앤씨.txt": {
+   "blob": "c1151dd9b3d54570e0c28e51b117864bc3cc5b8c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)신원_1.txt": {
+   "blob": "34cd2de8243d65173509343c99508361a6c97ca4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)쓰리웨.txt": {
+   "blob": "8854c10d5ee2a56ed33e2317afef63e717d749cf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)씨엠비.txt": {
+   "blob": "dc3a1f6b6e7b38ef083dfe81d44423acf68c2b02",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)씨제이제일제당.txt": {
+   "blob": "f596fba3c5208ef58ac9f3872e0077c582ddd47c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)아이마켓코리아_1.txt": {
+   "blob": "706ff8211a07d578ab4ffb421fa8f4b6ffd75d02",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)알루코.txt": {
+   "blob": "bf53e455d4e92efe5b9d9141c5958081042dab56",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에보니아.txt": {
+   "blob": "e6fd249356538a865b37880f20ca7a2bdf9b7fb3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스알.txt": {
+   "blob": "4ce95380389d56d1c5f57a33a8be7911b73d311f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스에스지닷컴.txt": {
+   "blob": "735c7bf9400874842c0435cd86b2b89ff9e22732",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스에프에이반도체_1.txt": {
+   "blob": "b0cc41f7ea7ad927ffd6317f8a1400c9cea65f1b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스원.txt": {
+   "blob": "56e460b004c334e9329a2aa5ed3b256988ad0cd8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스티아이_2.txt": {
+   "blob": "19546280a498b83796a61cdeeb6ea1303ec6439e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스티아이_3.txt": {
+   "blob": "af35b64ad468f30d82f3c6e68a8c64332cb6a617",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에스티아이_5.txt": {
+   "blob": "527d206178cfc02d968af0b9d85d256ad163892d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)에이비클_2.txt": {
+   "blob": "eb26acd3b1d4260850f00730823d5b3001c585d5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엑심베.txt": {
+   "blob": "11c7e5ea27ffd67e644a56f79f565101825e51ed",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엔투비.txt": {
+   "blob": "bc23606c7e96ee87abc20d6fe5e57746d8ba261a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘앤에프.txt": {
+   "blob": "cd5ccf1d077266cc1cc62e2c5b043ba0055604d4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘에스.txt": {
+   "blob": "d8fdb3c4574f17b324d5da8de0a84c0eb01a739b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘에스네트웍스_2.txt": {
+   "blob": "786579d5fd00e8e3132a0ee1fb95e3781b43065d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘지생활건강_2.txt": {
+   "blob": "6bc115d181d6c78f676c75e007b32bda8307c973",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘지생활건강_3.txt": {
+   "blob": "6bc115d181d6c78f676c75e007b32bda8307c973",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘지에너지솔루션.txt": {
+   "blob": "a0d7a6ef66290856602b04f2ff853e3fae9184e5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘지에너지솔루션_1.txt": {
+   "blob": "02118f07836ab8e50b5815f97e7b9c8519828fe2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)엘지에너지솔루션_2.txt": {
+   "blob": "38e05f36b6f19c95bc06607aff46ec2be6e86e42",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)연두세상.txt": {
+   "blob": "852110a2a483ea7a85db559c6ee17ba2c128609b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)와이지엔터테인먼트_2.txt": {
+   "blob": "55c4fd97ebd40a26ccd765906df3245109fd54f8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)우리은행.txt": {
+   "blob": "e0dcdd4cd709613eaa62fb5d2cfcd62c6dd67d95",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)웅진씽크빅.txt": {
+   "blob": "b7736db023e5e68a77f209ba75b392009cef65f0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)웅진씽크빅_2.txt": {
+   "blob": "f18aeebb2a7290f25902d20d5e0b5b6287951f5c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)웰크론한텍.txt": {
+   "blob": "771371f4716bd2739d09f986cc8775e5153b01b7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)위니아.txt": {
+   "blob": "71893d5465a97212d5c99106adc85d625d80750e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)위메프_2.txt": {
+   "blob": "b76a2ed3dfc76ee9c300b4159579d09393307b7c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)유니드.txt": {
+   "blob": "8fc01c15ee5b315f8d085acad77e02ac83b9e9c9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)유니트론텍.txt": {
+   "blob": "8e70ffa733334d94c4bf1e39464b429e1917d0da",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)이지네트웍스.txt": {
+   "blob": "16ab05f8f1daa25d545c47ceca565ad7b9afaf76",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)제네시스랩.txt": {
+   "blob": "5e08c0f3b53e145434b81b9b645547f8ca77d17c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)제일기획.txt": {
+   "blob": "60c1f703b4cf6a4c1e93e97a02e1f14b33a58a48",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)제주은행.txt": {
+   "blob": "0cc8715920c5d8ce5ea472d809c35a5b01c721d0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)지니뮤직.txt": {
+   "blob": "37befa2a59478c7767418d48f1b82689090d2d67",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)지에스리테일.txt": {
+   "blob": "06ef0c481a952a4158862afaae58bd35f052f094",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)지엠파트너.txt": {
+   "blob": "54a402ed34c5ee6042e82c52f4bea2815d3320aa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)카카오엔터프라이즈_1.txt": {
+   "blob": "6dcb701878e427990ca1fe880953f11917a7f938",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)카카오엔터프라이즈_2.txt": {
+   "blob": "6dcb701878e427990ca1fe880953f11917a7f938",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)카카오페이_1.txt": {
+   "blob": "c41e75f93e7b407721f5b7e4f41a0feca7f74f28",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)카카오페이_2.txt": {
+   "blob": "42b9d31664db57cc9c173065935d589655b3d211",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)카카오헬스케어.txt": {
+   "blob": "0ba1a7feae31f258c9d593ce974de4ace5b7542c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이씨씨_1.txt": {
+   "blob": "bc319fab0f041ce95cfdea56408267604df92ac5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이씨씨_2.txt": {
+   "blob": "1dfa9bde049d31cb60f30e28c44b6fbb0923839d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이씨씨_3.txt": {
+   "blob": "99bf73ad51409eb7a4ac10488819911a233bd5f8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이아이엔엑스.txt": {
+   "blob": "6cc2b4daf16616e70e81f091b4b5000fe473edc1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이지이니시스.txt": {
+   "blob": "531ef604b9b72ef4a93f09f27092c64dddaab844",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이티_1.txt": {
+   "blob": "a96336f2a68035051f284c1ed8fbe679fad7ccc3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이티_2.txt": {
+   "blob": "16419835d501972366c4f9a0d477dd5b69497c30",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이티_3.txt": {
+   "blob": "6b9138e75fbf1c67a32ff73d1d95d718e7213997",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이티씨에스.txt": {
+   "blob": "d88fdb5db21010636b1293580447fe97133b78e1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)케이티아이에스.txt": {
+   "blob": "2e27226300f11f8e7edbb2a06fd043b09106ccf2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)코리아세븐.txt": {
+   "blob": "2c92a702d5c5aee5661b66050e709bdc95868be1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)코스콤_1.txt": {
+   "blob": "8b6dd94aeb24c191a52f2d2a2cc68f2900b3e574",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)쿠프마케팅.txt": {
+   "blob": "343d2ae856c5874a3b31f5a6fdbed635813f0977",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)큐브리펀드.txt": {
+   "blob": "740e03cd9559d07a2d98a425e471364c9c7c0955",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)크라운제과.txt": {
+   "blob": "b2e0c11868b1af93d59b876c257dc5ec5ab874fa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)크래프톤.txt": {
+   "blob": "09c1260590cf7c422210af6627f07a4245f7efb0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)태영건설.txt": {
+   "blob": "d4f174e20f1013419887b7ac3a70149e7972699d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)테라웍스.txt": {
+   "blob": "28bb4fbb7d43d737a9e53abbdea042d5f20f9ac7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)티씨케이.txt": {
+   "blob": "dd8082b61d567331a7e7c8368f3c62d2d3273a09",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)파인아이앤씨.txt": {
+   "blob": "e85a60e8366eace2e415a1726372d96509a9c39e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)파트론.txt": {
+   "blob": "10bd927bcb68811c1fb96affdf1bf4ed48600423",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)팜스토리.txt": {
+   "blob": "a807c8144fef2b461403cd9b52c55ffe36ed8e68",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)포스토피아.txt": {
+   "blob": "6926f71edf6f886935ec3686c94762814810b2bd",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)플랜티넷.txt": {
+   "blob": "c8e62290f6e442302696f11a543a3065d37f8fe6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)하나금융티아이.txt": {
+   "blob": "2a2a173263b638f4ecd315bdeec2c2cbc1a48495",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)하이픈코퍼레이션.txt": {
+   "blob": "eab0e0e7dee83c5305ff97777e7575c5e411c025",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)한국특강.txt": {
+   "blob": "8ab564086acbffbfd19bf8607390fb4d8829656e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)한국후지필름.txt": {
+   "blob": "73e8d369d795a94c497e2edaf3e9dc99f34ab35d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)한독.txt": {
+   "blob": "e7fd26632d7cd6125833063b9beddc7825430525",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)한섬.txt": {
+   "blob": "6bef4c8ab34965db59505717b408068999882b50",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)한화.txt": {
+   "blob": "3ee071fdc1f1a7ca55c6134340377f27ddfd910b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)현대그린푸드.txt": {
+   "blob": "6ea8cf0bc4804dd5f54aa05f6e2a02beda6a96a8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)현대리바트.txt": {
+   "blob": "5f0b2c91fc0f6135cb89555f2ec4bcdf4d4ed8f9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)호텔신라_2.txt": {
+   "blob": "c13198ecce8a45390a49c530b4f2b74452bd2b1c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(주)효성.txt": {
+   "blob": "8a64a4e6969d26d614063f6784757d0023fa878c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(학) 일송학원한림대성심병원.txt": {
+   "blob": "b3e47103cad49268a61d61d9f367a29f86818727",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/(학)단국대학교.txt": {
+   "blob": "09bd84c761d768ef3ecbf36c14c809aed467ebbf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/CJ올리브네트웍스.txt": {
+   "blob": "0e92a8f8fe0246b8f4c07de2b4d230a6f9086fa5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/CJ제일제당㈜.txt": {
+   "blob": "0259130115863d797a6459a46a452f0fc516e376",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/HD현대미포(주).txt": {
+   "blob": "bab6a49225bce7f7c5e0a6ae1830b2b792f09eb9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/HD현대중공업 주식회사.txt": {
+   "blob": "483acae9c7146eb62d8337be30fbb11e7e3ce051",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/KCB.txt": {
+   "blob": "ab9cd420cc7b9b3139a67c478b5a1953bb950464",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/KSNET.txt": {
+   "blob": "b88a51150d09ddfd0cf630c5ac8c07893848563f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/SK네트웍스(주).txt": {
+   "blob": "87cddd6decadab020d99ffe0fcf95cabdfd71175",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/SK에너지 주식회사.txt": {
+   "blob": "0fb3a457deedea9a44076dbc680c2eca9da1dc6d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/STX엔진.txt": {
+   "blob": "7dbd7080c386b0b89e000621e2351296ef666493",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/fetcher.js": {
+   "blob": "95dbe41e9e910f6ec4537b0b4a42d0f89fa5eaee",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/fetcher.py": {
+   "blob": "80c02002b70ff2a3075438fd6f87ca12179fb2de",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/㈜ 셀트리온헬스케어.txt": {
+   "blob": "a196ce58c9a00661e15b8ba789a5de2a6629181a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/㈜E1.txt": {
+   "blob": "6b3fed5c852b80b458242fe0ff8b93fd2d6e1566",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/㈜LF.txt": {
+   "blob": "7a324ec0c63498e70e1de29beb9d77205c6c9226",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/㈜한국케이블텔레콤.txt": {
+   "blob": "3e713d45b7ab74b3a0923909c95d7677ab441f5b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/가온그룹(주).txt": {
+   "blob": "f4ac6c19aaf6d18086ad14031b517eb90a579b42",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/가온전선.txt": {
+   "blob": "86e0bd2517d76e7e05b1a4293311f80d819828c0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/경희대학교.txt": {
+   "blob": "30560206e158cb628f7e9223053c63c891f5772b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/계룡건설산업(주).txt": {
+   "blob": "2eddb90de4dcc23b73202ba3205b0969652c4e8a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/고려대부속안산병원.txt": {
+   "blob": "0873b0566a91908c6210f981630c6f50a13f6941",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/고려대학교구로병원.txt": {
+   "blob": "0873b0566a91908c6210f981630c6f50a13f6941",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/고려대학교의료원.txt": {
+   "blob": "0873b0566a91908c6210f981630c6f50a13f6941",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/고려아연㈜.txt": {
+   "blob": "86107aa34d461fe352d89289c50890b56cdd93d4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/광동제약 (주).txt": {
+   "blob": "9aef9675d92ca1aa72bd81afc07beadfd0c1e3a6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/교촌에프앤비(주).txt": {
+   "blob": "c1b510a24d9ebcf1c31ed3c67396482a02570262",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/국도화학주식회사.txt": {
+   "blob": "f2a7ef3bb231ec43694462f4060f74193f963be3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/금호건설.txt": {
+   "blob": "40fca44f9a6a6cbc2186701ce1b40f5e6b52de7a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/금호석유화학(주).txt": {
+   "blob": "72701574480a1b60113853ab4170cc56100e385d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/금호타이어주식회사.txt": {
+   "blob": "902c86116d421f5ae243e5cffa7a0ccb86cf94c0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/기아 주식회사_1.txt": {
+   "blob": "46ba225248aba2657d76deda6c7ca2528c02a078",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/기아 주식회사_2.txt": {
+   "blob": "429efd16b21d6cbbe84e75b313991a6b2c832f94",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/길의료재단 길병원.txt": {
+   "blob": "26ed99019d1b9ab1cffc8bda1df7873b0af95796",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/깨끗한나라 주식회사.txt": {
+   "blob": "21a440a421a95f2b3e309bce6f19e0b0063f0c37",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/남광토건 주식회사.txt": {
+   "blob": "cb62be990e942461ca3786bbd874b0012c66afc5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/남해화학.txt": {
+   "blob": "85369caa081d0cb241ebfa0a0c28919112192db6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/넛지헬스케어 주식회사.txt": {
+   "blob": "88bea8899c35a89c89d3adfbc85c33c8d84a47dc",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/네이버제트.txt": {
+   "blob": "6fbe9ab1d445e886a14e99502894da121c59d12f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/네이블.txt": {
+   "blob": "3fee53941ff6a6d26c1f96f9f5522bab3b107dce",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/넥스트소프트_1.txt": {
+   "blob": "9e773e50bd34a478f87ae0a2aaca498f6f7fe3be",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/넷마블 주식회사.txt": {
+   "blob": "971dfd6922b566e13054dd693f101bbfdade44af",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대구가톨릭대학교의료원.txt": {
+   "blob": "a9a2a0d8aecb1dc28a2c550ea10ab4abecbd0f41",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대덕전자 주식회사.txt": {
+   "blob": "b280ae28ef8daa6a7eb8ff72ceb2e6e84b934462",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대상 주식회사.txt": {
+   "blob": "3b6242a950f1eefc1c14dd54f170b21208154947",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대성에너지(주).txt": {
+   "blob": "b69ce29ea5c2364cbc88765bef993fa05f50924b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대신증권.txt": {
+   "blob": "c40a871adc0b14c03f41bd91fbeb86badf6fc516",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대원산업(주).txt": {
+   "blob": "f5ad73ed8b0e4bf7a860355a6d91575575dbafb6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대원제약(주).txt": {
+   "blob": "5759f68ca9ed3e6f25916ed09b994ea7fb613f66",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/대한전선(주).txt": {
+   "blob": "3cae2e699a5dd309c65f6adc84ee0e7d747caa3b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/더화이트커뮤니케이션.txt": {
+   "blob": "2cf0fcdae8c1a2f647f6a5758ecf9053670f37b3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/도이치모터스(주).txt": {
+   "blob": "7058565d106ea01e5852323a3335a5e8a558ccc2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동국산업(주).txt": {
+   "blob": "a4d4460f262d27a46769b48109aa4399686a101b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동국씨엠.txt": {
+   "blob": "a680670261b95882dd98d8f9d17b3ef0ec2df183",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동국제강(주).txt": {
+   "blob": "17bca3a7edef71935825ae22bd2e3d7faf1c7a8a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동방.txt": {
+   "blob": "35582ebbfaed2b144e0a3438967051cec9a4ba5c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동아대학교병원.txt": {
+   "blob": "5ba822e587233a3b07593e5d4889412da6bcff0a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동아에스티(주).txt": {
+   "blob": "efa605d0c61a6bb959bf7e41f7437489d5b3001b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동원산업(주)_1.txt": {
+   "blob": "db41048ee9f0aa57fcb49cd59d876cb7c7b5ed41",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동원산업(주)_2.txt": {
+   "blob": "f93165b15c447eea428854c8bcc99162371b43d1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동일고무벨트(주).txt": {
+   "blob": "fc2c0c4a0d55beb76ce991118e957e01c519ee8a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동일산업(주).txt": {
+   "blob": "3f5734fd0d5bf0ea906ee208f8a9bba0960c3b27",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/동화기업(주).txt": {
+   "blob": "6f703dce250a540e9ac2a8de553943db240e167c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/두산퓨얼셀 주식회사_1.txt": {
+   "blob": "40062b2983fd09c6ba1f1b5f8ca1831acd4490cb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/두올.txt": {
+   "blob": "12375b6a63457467f11f4954e2c61fa09717b47c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림라인(주).txt": {
+   "blob": "322c9552b5e5b55e2851abbf7987bdb808d487dc",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림라인(주)_1.txt": {
+   "blob": "5b7f7f2ccf4baa2b3b91c69709dd520b825589b4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림라인(주)_2.txt": {
+   "blob": "8ab042d2210b3584d3b50292b39e3aafcd79d39c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림마크원 주식회사.txt": {
+   "blob": "8e89b3c26db93996929952067c2800bb902e2484",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림마크원 주식회사_1.txt": {
+   "blob": "46ae9fbf6b8a146a10ecc389514285ea8f2212d6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림마크원 주식회사_2.txt": {
+   "blob": "74eedcbf35eddcbfeaa63cce339a04352bc15898",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/드림마크원 주식회사_3.txt": {
+   "blob": "64d68061c4a434a2a68f74f076c5a7b602e51043",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디아이동일(주)_6.txt": {
+   "blob": "ee2ae310af30712abdb1585e221e07da6e458b2e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디아이동일(주)_7.txt": {
+   "blob": "fd9fcc3e88fa71dc69cd7ac6fb80150ae08a82f9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디에스단석.txt": {
+   "blob": "d9e1587693dd973fe08d70a962837819194f0e80",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디엘이앤씨 주식회사_1.txt": {
+   "blob": "62d08b905ffc20b9738a1fcd01e5dd0532ee7039",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디엘이앤씨 주식회사_2.txt": {
+   "blob": "a827a2c171a500061b0b71a1de3ce3dabc53f1db",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디엘이앤씨 주식회사_4.txt": {
+   "blob": "1d5d23174e679f29c9cf2a30e5ab9e94d030ce56",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디엘이앤씨 주식회사_5.txt": {
+   "blob": "b14c05c68f1205ff521000e19c79eed62d016f39",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디엘이앤씨 주식회사_6.txt": {
+   "blob": "9e1407820d79369f0c3069fece5daabb50a93e57",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디지털플러스시스템_2.txt": {
+   "blob": "bc395c4b81eb1f02fed7990953399b833bf9a22f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디지털플러스시스템_3.txt": {
+   "blob": "047783bc0debfb522dab0e3bbcf12e0c4ddc08e2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디지털플러스시스템_4.txt": {
+   "blob": "2c9a593be1fb35b14a5333b11e5ebb0f1ed3995e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/디지털플러스시스템_6.txt": {
+   "blob": "f15db96fb8d51be251c710c93bcf87e5a7b7e9ea",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/라이징윙스.txt": {
+   "blob": "0ca671887df66039748072702a37c6303e72a375",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/레브잇_1.txt": {
+   "blob": "de0596f0cd2d30c02a659840b3589d743fdbbd59",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/레브잇_2.txt": {
+   "blob": "1d12dcd1cae4364d88c61d703a2919101277b6db",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데건설_1.txt": {
+   "blob": "b03c31840c3904f6ea71151ca20029ed00fd1594",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데건설_2.txt": {
+   "blob": "b03c31840c3904f6ea71151ca20029ed00fd1594",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데렌탈㈜_1.txt": {
+   "blob": "b0e6716314adc3f275b55534b03f8b56c5adbc30",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데렌탈㈜_2.txt": {
+   "blob": "35d1f752a59289955a944482fc791053082d77ee",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데렌탈㈜_3.txt": {
+   "blob": "7ed5be8956ff61769274af8c945bf47518201cad",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데렌탈㈜_4.txt": {
+   "blob": "ac23018a4152f3179d001f514a1fe275dae25e35",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데렌탈㈜_5.txt": {
+   "blob": "ac23018a4152f3179d001f514a1fe275dae25e35",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데쇼핑(주)_2.txt": {
+   "blob": "977c7234863a408e990c3a01631d11b0b628d50c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데쇼핑(주)_3.txt": {
+   "blob": "06144eb50c786facf7898d95c9d18ece744b6f28",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데쇼핑(주)_4.txt": {
+   "blob": "33834117e101592740d8c67e065b227066d19386",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데쇼핑(주)_7.txt": {
+   "blob": "32a7ee5e3b4ff89e156bc004f3e77be1f7ae46c7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데쇼핑(주)_8.txt": {
+   "blob": "5417f00848c8dae118289442019a84621f77568e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데이노베이트(주)_1.txt": {
+   "blob": "17a8efc6627587a6e8766088b1a17a4291b2fc1d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데이노베이트(주)_3.txt": {
+   "blob": "159fef0ac31703060c8b584654300406c7e6dabb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데이노베이트(주)_5.txt": {
+   "blob": "fcac0c90eb61d95ab4ef32690928f157c41193d7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데이노베이트(주)_6.txt": {
+   "blob": "9e598836af1c01d9f9ec4b1a576e263619e65e99",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데정밀화학(주).txt": {
+   "blob": "70170c9644c7ce994a0b7015dab37984f486315e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데정밀화학(주)_2.txt": {
+   "blob": "c65a0e6246d53e9953c5450108709649111ad4ad",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데정밀화학(주)_5.txt": {
+   "blob": "977c7234863a408e990c3a01631d11b0b628d50c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데정밀화학(주)_6.txt": {
+   "blob": "8910d3737192a18fddb708c42371b60260d243ea",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데지주㈜_4.txt": {
+   "blob": "c603fd146892ddb283b6491d269fbbc31fca3267",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데지주㈜_6.txt": {
+   "blob": "977c7234863a408e990c3a01631d11b0b628d50c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데지주㈜_7.txt": {
+   "blob": "17a8efc6627587a6e8766088b1a17a4291b2fc1d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데지주㈜_8.txt": {
+   "blob": "a8ebb46686c2e6ea5b91a1c85ee70b1d2ce5ca7c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데지주㈜_9.txt": {
+   "blob": "451b0dddd47fd1dc4926a7665a65152fce86ab98",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주).txt": {
+   "blob": "d769ce745005d427dd0302d63cf7da80bb157c05",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주)_1.txt": {
+   "blob": "39f9e1b6e6340f9c2ac8071186cf24dd1aa911b5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주)_2.txt": {
+   "blob": "f6c8f57e8e1118a3046eac7e4d6cc75db1d1d02e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주)_3.txt": {
+   "blob": "776ae47d7063aa5824ab9785b730e7cfb6363219",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주)_4.txt": {
+   "blob": "dd02d6fd2d074bff5fa586dce4f7a3e94c3a38ec",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주)_6.txt": {
+   "blob": "39f9e1b6e6340f9c2ac8071186cf24dd1aa911b5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데칠성음료(주)_7.txt": {
+   "blob": "33834117e101592740d8c67e065b227066d19386",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데캐피탈.txt": {
+   "blob": "1449df23b3430f9792c0537c7f56cb2ab75cf441",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데컬처웍스㈜_2.txt": {
+   "blob": "a9f939cd14b6f2b9ac255a16c59c75702f9a37c9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데컬처웍스㈜_3.txt": {
+   "blob": "f6371e86e8ad0c155db0b3fe7d28bb533769104c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데케미칼.txt": {
+   "blob": "03305ba3d767478c3f874b9ac829a52821b1a2a3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데택배.txt": {
+   "blob": "eda5d85fe474e70bd2ed05e8f1772d0a7f4e3d5e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데하이마트(주).txt": {
+   "blob": "6753d9156d748a1fdaff3e490e23ccc868d8194c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데하이마트(주)_3.txt": {
+   "blob": "43ffeec2ccff3e21ef3247d579328810a3e7302c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데하이마트(주)_4.txt": {
+   "blob": "06144eb50c786facf7898d95c9d18ece744b6f28",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데하이마트(주)_5.txt": {
+   "blob": "602993051e9d19ce1f65d28da9e7ec95377ecdbf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/롯데하이마트(주)_7.txt": {
+   "blob": "f81e7305685b0d0fcdb641a67207b473e697422b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/리드코프.txt": {
+   "blob": "0d492688fd078821d4b209fd84280e4d7df41840",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/리드코프_1.txt": {
+   "blob": "780e0555af707392440eb80ad49ee0a9e804f8ab",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/리드코프_6.txt": {
+   "blob": "a4fe23620bbb6a11c717e569425ac7556a914d7c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/리드코프_7.txt": {
+   "blob": "607f5be849a3148f79a1b1f70626ab56fba240f7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_1.txt": {
+   "blob": "45288d0da59066766d807188445a445da8d799da",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_2.txt": {
+   "blob": "703ad1dd8182a7a2df6da886cd61ee6d619c11e4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_3.txt": {
+   "blob": "16ca42a49e4d386636bf6805eab26c6d78f923f4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_4.txt": {
+   "blob": "7a9b714677ea9e3d11494df75295194cfe19cbdf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_5.txt": {
+   "blob": "f11641618e3eafd1c5c8805409580c9040e5b48f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_7.txt": {
+   "blob": "c9f58a31e609218401b7d72b0192a4cccf0a7418",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가스터디교육(주)_8.txt": {
+   "blob": "3a6c3ac1f5a4f49e1ec5269feaf43c1d63ee3c1c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드.txt": {
+   "blob": "f471f080c11803ddd9e0f189a1a9d707c60b941e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드_1.txt": {
+   "blob": "bc837a43793dec34985179d8864bf1ef379686ed",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드_2.txt": {
+   "blob": "73c7a9bc0ecbfe29c753f8e606e39b1a87743c06",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드_3.txt": {
+   "blob": "115c6f1837fa674be600aa9ca0e485c689a392c7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드_4.txt": {
+   "blob": "2c0b58960c3b30976d8a06d6c6e0b2c30e8b3180",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드_6.txt": {
+   "blob": "bc837a43793dec34985179d8864bf1ef379686ed",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메가존클라우드_7.txt": {
+   "blob": "4331b61776e4853d9d40f0c77253a27ced72a973",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메인정보시스템_1.txt": {
+   "blob": "047783bc0debfb522dab0e3bbcf12e0c4ddc08e2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메인정보시스템_3.txt": {
+   "blob": "52b950c3a8eade7bf9e54c121be85df6d9af51aa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메인정보시스템_4.txt": {
+   "blob": "bc395c4b81eb1f02fed7990953399b833bf9a22f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메인정보시스템_6.txt": {
+   "blob": "414cfb97aec30d81580171bf05ee5aa0229891f6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/메인정보시스템_8.txt": {
+   "blob": "eebe0d04d2986aa9bbc201eeffcbe4d8d4982410",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/무림P&P.txt": {
+   "blob": "0fbc50fb1bee65a379b3ac9b188786a60506cf1b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/무림페이퍼.txt": {
+   "blob": "c452abc9eafbc9c74c04780337b389cc0560eae3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미래나노텍 주식회사_4.txt": {
+   "blob": "5da59beab1b8123e74a9c43939ad04e5fc36ff0e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미래나노텍 주식회사_5.txt": {
+   "blob": "046589ad2022dc9b665d5be0b95504b3d70f1e85",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미원상사(주)_1.txt": {
+   "blob": "97fe6f942f0ff032d41ba763b3d0ba9b7243aa8e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미원상사(주)_3.txt": {
+   "blob": "97fe6f942f0ff032d41ba763b3d0ba9b7243aa8e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미원상사(주)_4.txt": {
+   "blob": "97fe6f942f0ff032d41ba763b3d0ba9b7243aa8e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미원스페셜티케미칼주식회사.txt": {
+   "blob": "dedacb8c0cacb29e5d5362604adb7eac6321c8b3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미원스페셜티케미칼주식회사_2.txt": {
+   "blob": "368651e1da8fd9f9f52b2762c9eca8eb1fb213a0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/미원스페셜티케미칼주식회사_3.txt": {
+   "blob": "368651e1da8fd9f9f52b2762c9eca8eb1fb213a0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/바이오니아.txt": {
+   "blob": "9620f16bd8697f0ebadd22c2077a9b71b3178c84",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/보령.txt": {
+   "blob": "7362fbbe51df4cc1d1738c94bf76278cbc4627af",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/보령_2.txt": {
+   "blob": "163cda8ff623b7c1abafd691e7c85c288323fb1e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/보령_4.txt": {
+   "blob": "540f69fcc96f1d48654909e3556c6c71d5ad3b0c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/보령_8.txt": {
+   "blob": "170886969beacc579d9105c0c2b962796cb9c7bf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/부산디지털대학교.txt": {
+   "blob": "a1e7f4f0ee58c3d285d76261848bcd0d86cf0e51",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/부산은행_2.txt": {
+   "blob": "ddf48cac828278af9f145312be53cad9ae629bba",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/부산은행_3.txt": {
+   "blob": "8fbfd3a7ccc383a489ec3b03684217631564ddbb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/부산은행_4.txt": {
+   "blob": "3c3cf0307e6dfa21fb8e067db488f0791fa73a74",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/부산은행_6.txt": {
+   "blob": "19df8a89eab95c3c88bbef151de06d323738d14f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/분당서울대학교병원_1.txt": {
+   "blob": "e2981cda103c95fa8e775b6208c2f7cc55e5fdb1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/분당서울대학교병원_2.txt": {
+   "blob": "2099fd5f27d39b1ed07658ccca9938fd45475c1a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/분당서울대학교병원_3.txt": {
+   "blob": "e2981cda103c95fa8e775b6208c2f7cc55e5fdb1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/분당서울대학교병원_4.txt": {
+   "blob": "986f2a701fd0d3953618f4c8db75d3511558fa30",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/비누랩스.txt": {
+   "blob": "f854d42cb209096bbbc3163da7fec6692c76cc8d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/비누랩스_2.txt": {
+   "blob": "4122cff7ba5d5392d6bf1fe2e11ca73fd6373ef9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/비에이치아이주식회사_5.txt": {
+   "blob": "23a7e4d7ee85826d11ceffd2aeab1b5e0d312837",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/비에이치아이주식회사_7.txt": {
+   "blob": "dec5b6a748fdb399ef51214a40acd60cbc89271b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/비지에프리테일.txt": {
+   "blob": "272f8899f1a20c031862f846e9e33129c7cf2a0c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/빗썸코리아_6.txt": {
+   "blob": "21dd1c7ea317ba33fcb1592c3919d6b28cc98125",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/빗썸코리아_7.txt": {
+   "blob": "bd01e884c06bdd1237e25535b7a281d30906c77d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/빗썸코리아_9.txt": {
+   "blob": "f7a646a34bb062213f8d005bff1327f18bc461b3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/사조동아원(주).txt": {
+   "blob": "d95610483ad74122ba3d62b95dee376bb3fb2292",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/사조산업(주).txt": {
+   "blob": "b1f470d7a78d2a43a332e677da02ad3f5480311a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼보모터스_2.txt": {
+   "blob": "047783bc0debfb522dab0e3bbcf12e0c4ddc08e2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼보산업(주)_2.txt": {
+   "blob": "aa3d945937c5b9faece1f478beeb7b216dce5263",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성물산 주식회사.txt": {
+   "blob": "eec61abf768162b4d4c4ff1781897afd81504167",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성바이오로직스 주식회사.txt": {
+   "blob": "797d4cb5767b133c98cf837313e6c25d3eae2580",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성바이오로직스 주식회사_5.txt": {
+   "blob": "42f37aa191f581ac0760eb1db7e566a49cfa50f6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성바이오로직스 주식회사_6.txt": {
+   "blob": "9ef97839cce1cc9d23292ea4fd6bce3e79c8d39a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성서울병원_1.txt": {
+   "blob": "dae3f8c5550494aa2a16ec657b8981c66c189fc4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성서울병원_2.txt": {
+   "blob": "dae3f8c5550494aa2a16ec657b8981c66c189fc4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성서울병원_3.txt": {
+   "blob": "dae3f8c5550494aa2a16ec657b8981c66c189fc4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성서울병원_4.txt": {
+   "blob": "dae3f8c5550494aa2a16ec657b8981c66c189fc4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성서울병원_5.txt": {
+   "blob": "dae3f8c5550494aa2a16ec657b8981c66c189fc4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성서울병원_7.txt": {
+   "blob": "2ee9fa44b17ec0cdbdd94014d9fc1e9eb21336e5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성에스디아이주식회사.txt": {
+   "blob": "22358363da0378e5ea32a8faf362b2ecfd23c6cd",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성에스디에스(주)_2.txt": {
+   "blob": "b02973fbf0f07cd87107a02c2658b13c667c23f6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성에스디에스(주)_3.txt": {
+   "blob": "2806849b882a998163e6f2c83c2b98e22909ceac",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성에스디에스(주)_6.txt": {
+   "blob": "e13a674c8af0f4ccf803f818f44e325612ff23da",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성웰스토리.txt": {
+   "blob": "e8aeeaeaf45447b74e621b59aad649c20220257a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성전기(주).txt": {
+   "blob": "98a64a234f1724890ed4234517f8b259747cdaa1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼성중공업(주).txt": {
+   "blob": "42f37aa191f581ac0760eb1db7e566a49cfa50f6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼양식품(주)_4.txt": {
+   "blob": "53a561d165f54d4510b4eb417cf3621d75137113",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼현철강(주)_2.txt": {
+   "blob": "08663d60d4c1b20479d0ee1e6a8006c35f8196eb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼현철강(주)_3.txt": {
+   "blob": "52b950c3a8eade7bf9e54c121be85df6d9af51aa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼현철강(주)_4.txt": {
+   "blob": "82f26f1c11d2f9a819cb6168913d83befae897c8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼현철강(주)_5.txt": {
+   "blob": "3748b1fb73f2e79afb56d3b434f3076cd1b80edf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼현철강(주)_7.txt": {
+   "blob": "4e798606541f4ddd6779c8e2d3bf1add06113d54",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼현철강(주)_8.txt": {
+   "blob": "78b5a4103f624635bb63d75236f590de30021553",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼호개발(주).txt": {
+   "blob": "d852b2197d9081691069f035c8e6d175069b364f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/삼화페인트공업(주).txt": {
+   "blob": "6db1ba43da6d730a58a8fcb79a07f22425cbedc0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상신브레이크(주).txt": {
+   "blob": "93c65cafcf427c7cbb0699cc0a7654e5af30f755",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상호저축은행중앙회_1.txt": {
+   "blob": "b684c2a39cf7941118977a8315d7f35663718ad3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상호저축은행중앙회_2.txt": {
+   "blob": "b684c2a39cf7941118977a8315d7f35663718ad3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상호저축은행중앙회_5.txt": {
+   "blob": "662d5225b6c53f6493bfdc74004e0e473f6268a1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상호저축은행중앙회_6.txt": {
+   "blob": "07c20d7def0d0a5d7b6c2ed5f226192f24e442a0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상호저축은행중앙회_7.txt": {
+   "blob": "c04e209b821bf52dc2f328aff63f26667ba08f1b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/상호저축은행중앙회_8.txt": {
+   "blob": "9d3b72d263fa163b8c1f1f8885f3d3e3d528c99c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/샘표식품 주식회사.txt": {
+   "blob": "e856e5af2382a80ef53e2884e120db066fd09693",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/서울국제전화(주)_3.txt": {
+   "blob": "0a646e4ba94e7d106019d62e2df8a9bd95862005",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/서울도시가스 (주)_3.txt": {
+   "blob": "d0a962319ab0b872302549c9822308c3923f6565",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/서울반도체 주식회사.txt": {
+   "blob": "1ed066a1a25f8a0c2e790444c201412eea238e16",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/서울반도체 주식회사_2.txt": {
+   "blob": "3a7b90f025ecfa09104b299a1ad7515b148807d0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/서울이동통신(주)_4.txt": {
+   "blob": "1aee089430919568280945540619e10ce49d7815",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/세방주식회사.txt": {
+   "blob": "4f38005eab2fd0a04e392f7c4eb1afee7cc433ed",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/세아베스틸.txt": {
+   "blob": "8194a6cbe87260f5e15863b3fa320f93350480f4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/숙명여자대학교.txt": {
+   "blob": "16aa0f1534035ea46e0164347eb23a7643ea01a6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/순천향대학교부속부천병원.txt": {
+   "blob": "63c8bb4ab1e4f9ea7bb37619c3813e10625e8220",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/순천향대학교부속천안병원.txt": {
+   "blob": "8008ec3c2ca7db702b83524750e416ba739709b6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/숭실대학교.txt": {
+   "blob": "64f0e0ac5e8d6280f436b065824d88d2aa076386",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/슈어엠.txt": {
+   "blob": "5108f787ee3d794a05ae27f7682063d5146b6bf9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/신성통상(주).txt": {
+   "blob": "788a06020ee3c362e0eda2fbd9e538b1b83786a0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/신세계건설(주).txt": {
+   "blob": "90c091764be891c918e3541423d4dd808d4d5a48",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/신한은행.txt": {
+   "blob": "a98f162a736635a8c8b4b7c3e951ef19db8a6de9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/씨아이에스.txt": {
+   "blob": "81a9a2f7bcf529cfa9970a04c455abc6da232418",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/씨제이올리브네트웍스 주식회사.txt": {
+   "blob": "df4aee33c018e8e3fd6371f20d2a8813b8de26c2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/씨제이프레시웨이주식회사.txt": {
+   "blob": "384115c615299584ece17938e9671ab51bab0050",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/씨큐하이.txt": {
+   "blob": "6f9f2a1245f9ba8d284a5da617173aad62be81ee",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/씨티알모빌리티.txt": {
+   "blob": "730aab9cc0230e95ae108fd0938eb288d7ce7dd3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/아세아시멘트(주).txt": {
+   "blob": "d40d8e33d5b22bd188c0243684583ca820133a6a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/아이에스동서 (주).txt": {
+   "blob": "c1e7093d857a1940d7695b80f64e7bf754811146",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/아주대학교의료원.txt": {
+   "blob": "67169ea186bee01afe572b367d18debf3fbeb5d1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/아토리서치(주).txt": {
+   "blob": "a573f254f0fdd943ec8043e3e514c0bfd14c1c7a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/알리바바 코리아 유한회사_1.txt": {
+   "blob": "13a69f13062f7fd53dfc56fc80ac877e331f9cba",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/애경케미칼 주식회사.txt": {
+   "blob": "ad10c3c7af1d7771c580f63a20e96c1d024a9862",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스디바이오센서 주식회사.txt": {
+   "blob": "2d89fa44db60a210324f43b43bed791ecc2b42b1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스에프에이.txt": {
+   "blob": "ab1ac20b934e2c4dc90dd02436096c8f09f92adf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스와이주식회사.txt": {
+   "blob": "79f230ff6b1e7a88433f09f59857af1192c456d7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스제이지세종.txt": {
+   "blob": "e3fb30b3a0017dc03d9257f3b4585482d3b26a83",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스지씨이앤씨 주식회사.txt": {
+   "blob": "31df9c88eff9d99aa3097c0ddd647d9f7709d94a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이디앤디.txt": {
+   "blob": "f2129ba454b92c5b65611bd80154e50135333285",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이바이오사이언스(주).txt": {
+   "blob": "927b6eb28bde58e96cf13c6b6e58fb7ad56902ed",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이바이오팜(주).txt": {
+   "blob": "d9fba3b3559c595e27e366101c9744aefddbf3f1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이스퀘어 주식회사.txt": {
+   "blob": "cdd115bb4bcef1254caf4dcab42e354b3cce3bf8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이커뮤니케이션즈(주).txt": {
+   "blob": "8744f223b335402c120bc46259e1ce82a507a339",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이케미칼(주).txt": {
+   "blob": "501e2bc498ed58932f49d48aadb0cb313204b598",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이텔링크주식회사_2.txt": {
+   "blob": "f3f4e828163f51e152e0a876cb35457f347adb83",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이플래닛(주).txt": {
+   "blob": "b38bff95587c20154c42941b73d9eb95c69c5c88",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이플래닛_OK캐쉬백.txt": {
+   "blob": "de900823c2bd91cbd4afcaa94e063ab584d9dcb9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이플래닛_비즈콘.txt": {
+   "blob": "9ee9044dfe923b93eccba2578782b6746195f778",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이플래닛_오락.txt": {
+   "blob": "9ee96e2195f56c9df87e46e60570518de9497604",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이하이닉스 주식회사.txt": {
+   "blob": "03fd275d3531c98dc6eb9360a007e8022fc8858f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스케이하이닉스 주식회사_1.txt": {
+   "blob": "b51e7280a81456232d44d1c531d732e372ae9ae9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스텍(주).txt": {
+   "blob": "a00f835f43e2eca27d5ab94ac0aff5f3ed6d449c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스티팜 주식회사.txt": {
+   "blob": "8937baca53d8c9a8661b99ba119a71f501aa05ea",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에스피씨삼립.txt": {
+   "blob": "0eb9eeeec4fc58a937fc8afa12fef69be272ad81",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에쓰-오일(S-OIL) (주).txt": {
+   "blob": "ab5a3aa16a47256173be28c2aeaaf74d76074e42",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에쓰-오일(S-OIL) (주)_1.txt": {
+   "blob": "ab5a3aa16a47256173be28c2aeaaf74d76074e42",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이제이아이씨티 주식회사_1.txt": {
+   "blob": "62687a5e70fb48befb7890a4b56b5abc6d053b6d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이제이아이씨티 주식회사_2.txt": {
+   "blob": "01be546ead509fa86fccb9b220670835b514fda8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디씨랩스(주).txt": {
+   "blob": "9b73290bf386bcbfd28bb539203d8f8299c3a94a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대.txt": {
+   "blob": "e2787eca329ab98614b2787e060fe27cbcb66462",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대_1.txt": {
+   "blob": "8803ac2aaa8885f25942f8b0bcee5f44bf79b43d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대_2.txt": {
+   "blob": "60ac0851924acf4f48d0f59a15c74fcbaf4aaf75",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대_4.txt": {
+   "blob": "5af3abc503be828bfafe6711a6b1adce5be91979",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대에너지솔루션(주).txt": {
+   "blob": "23f186b8fe359e0d393df6c3d445e2b72579b0f2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대인프라코어(주).txt": {
+   "blob": "3f918b157d3fb91809ae53ea606802b8844f0d19",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대일렉트릭 주식회사.txt": {
+   "blob": "ccc63482e86ae0cffda1c7e1e09ce0922c55f47b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치디현대일렉트릭 주식회사_2.txt": {
+   "blob": "27890cecea260edff764dceb18fb47938bc60897",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치엘디앤아이한라.txt": {
+   "blob": "0541182316997fdd2df3fe5038476829eb98ec1b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치엘홀딩스주식회사.txt": {
+   "blob": "bd2670ab832b6d5992d629b6366a880350b0ef34",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이치케이이노엔(주).txt": {
+   "blob": "5b6b8b0894c7c242ff93700f14b5cf1abc1c011c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이피시스템(주).txt": {
+   "blob": "2e459cff10c022365c6f1ac4501e16807500168f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에이피위성주식회사.txt": {
+   "blob": "fcb10d8d00951fd4729f66cdecf0cb65149b74c2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에코프로머티리얼즈.txt": {
+   "blob": "0713742d7220ebdae554717984dfb059313aaff3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/에프원시큐리티.txt": {
+   "blob": "cf315f539317979e753356df54063001565159bf",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엔에이치엔_3.txt": {
+   "blob": "670776283e0f7d41ba41fc4c4ff6bf1c004f271e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엔에이치엔케이씨피 주식회사.txt": {
+   "blob": "d9c863b1ce5acf50367578c5b080f461894a8d03",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엔에이치엔클라우드 주식회사.txt": {
+   "blob": "752a1e8df154d83a5e7aa9b2cce1a8b7d540d6b5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엘아이지넥스원 (주).txt": {
+   "blob": "33f2be785e9f0e60d53f799272dc1f2ae3526a8d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엘에스일렉트릭(주).txt": {
+   "blob": "9195a615bfe6678ef8aa902bbf0b0b2f81465833",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엘오티베큠.txt": {
+   "blob": "ccb8ddfbada7d38981934fcde83a98bf163f2094",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엘지디스플레이 주식회사.txt": {
+   "blob": "24b77ffc975a17f1a69b72930a40e7ac21a002da",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엘지이노텍(주).txt": {
+   "blob": "8fafab298ccc986c255ed6396d6b9f4f99840308",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엘지전자(주).txt": {
+   "blob": "52fe35e4fa55f5cc03b3d077b8ba1e7ec07adbbe",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/엠케이전자㈜.txt": {
+   "blob": "b8faa3f156a3fad3fa44b4979425368cabcbb90a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/연세대학교 의과대학 강남세브란스병원.txt": {
+   "blob": "9f651110ff7ec9a8f2b169a3fda68d47c48dd54d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/연세대학교 의과대학 강남세브란스병원_2.txt": {
+   "blob": "fb8aa99b34378bd1e6c933ecc5f56b8fa2cdfda8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/연세대학교 의료원.txt": {
+   "blob": "8be57f0b7fd1928b2e19f1def27fc3f8fcbab322",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/영진약품주식회사.txt": {
+   "blob": "13765fdcc423a7ea2f4f9e0cd41e2093ea686f7b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/영풍.txt": {
+   "blob": "bad703e1fa3885959c19e4be96627ba3aa435a07",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/예스이십사 주식회사.txt": {
+   "blob": "cf0c7bd9236157edbb1f4a55166382a02af9683c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/오스템임플란트 주식회사.txt": {
+   "blob": "b131212ac3fe803b90d4f7f6e88f106682e57776",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/오씨아이.txt": {
+   "blob": "1d3f827d7a48deaf8bae18c6bb6f286bcb0e278e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/오씨아이홀딩스 주식회사.txt": {
+   "blob": "e8f1f24f5f37e383cf111418be25932f935dd944",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/온라인팜 주식회사.txt": {
+   "blob": "64b040e307d18e1319c6da4be3ac3fe5a9033f67",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/울산대학교병원.txt": {
+   "blob": "8cac185910493deed9c065b1491c93b97553c299",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/원광대학교병원.txt": {
+   "blob": "68ddfe1d160d110cfca0ef08c52a8b2734bd6367",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/원주세브란스기독병원.txt": {
+   "blob": "c2ed9796a56a0abaf8d12c64de4d6cac3e97cbe4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/웰컴저축은행.txt": {
+   "blob": "91b52c50de04dac8618a9576b41d77b9f21ecb74",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/웹투어.txt": {
+   "blob": "d72b7d4fcb7c6348a3497e3a0b584461a83b43b1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/유니크.txt": {
+   "blob": "5ce6a8bda3834b27f9a9778679dc2028fed708a6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/유성기업.txt": {
+   "blob": "e2f368062888f6117150b69a41b08cc36dcedd88",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/유진기업 (주).txt": {
+   "blob": "665b93d162ac7c8f9a44ee5281e624b9dd2e81c5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/이노그리드.txt": {
+   "blob": "d270aa4800fb6ad419a485bd148f2db0b06404cb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/이화의대부속서울병원.txt": {
+   "blob": "cd959fa422f6b03165a954f9ce9940d634fcdd9e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/인제대학교 부산백병원.txt": {
+   "blob": "149002bc5b8e4739c327e41d0015c802fb3c1bce",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/인천항만공사.txt": {
+   "blob": "494e3f0f28222cfd7e7c522b7da02a99c7b0ab74",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/인카금융서비스(주).txt": {
+   "blob": "25e74ea71b3896b554958c0e1fc79f246d466dfc",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/인터파크큐브릿지.txt": {
+   "blob": "a28ce9e85d0c1f7c4e1bc9b670dc3293db8aa45e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/인하대학교의과대학부속병원.txt": {
+   "blob": "530b44f57ca8a998c24d351590e9d65bede15212",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/일동제약.txt": {
+   "blob": "1618b28bb616aad4352e0100493ef969e4d2b0d3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/일동제약_2.txt": {
+   "blob": "38904b271435f553c7aadb39d19cc7159236b4ee",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/일성건설(주).txt": {
+   "blob": "44562502480eef2583dd15d8be6e3abc467a7191",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/자이에스앤디(주).txt": {
+   "blob": "c52739feaaf7d8fa2b59484aa95b3b129902daaa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/자화전자.txt": {
+   "blob": "05829936382f77090cabd3a795737c5d43d4a721",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/전북대학교병원.txt": {
+   "blob": "e4c2b5cca3d7727252d6cd4cb55b309ffc7aa524",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/제이더블유중외제약 주식회사.txt": {
+   "blob": "3e7b08150413e9e2e52a3028b8f20645ce9c6e24",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/제일약품주식회사.txt": {
+   "blob": "d979c5e78c02cb9d70607b1c813d4efb0121fefd",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/조선내화(주).txt": {
+   "blob": "ef1d6c1dad2669e54609455bc5c8a916462402d0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/조일알미늄(주).txt": {
+   "blob": "270c8a1a5b6a1f5bb6e2217c523962f25c5fe17b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주성엔지니어링(주).txt": {
+   "blob": "fb38d4205a9c91ac2d49808d31b27ec260866a8b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 STX.txt": {
+   "blob": "f908709f8629d9008b55615abdc0ea667ac0b69a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 당근마켓.txt": {
+   "blob": "dab96e17e0ca33fc91293f659b48c7a177eedd5a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 동성케미컬.txt": {
+   "blob": "3286bbaa50e759da922f0faac1411b6d4f91fd03",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 딜라이브_1.txt": {
+   "blob": "552531ae1f4233d99ac349a3153671afa4023204",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 메쉬코리아_1.txt": {
+   "blob": "f7b8ee708bd034f2aa1d12dfaa54a947cbf78af3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 무신사_2.txt": {
+   "blob": "5ade3c06d27952c3bb2a0e01f6c8e624984bf645",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 무신사_3.txt": {
+   "blob": "66c55ed21f5d9ab476cb2c0c6522073f3de31d80",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 선진_1.txt": {
+   "blob": "b402cbbb0978e12ad4976ce114bfb01a48401079",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 쏘카.txt": {
+   "blob": "0adc0cc7f98cfa10a69baaa26a0ae931eadeb9e7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 씨씨에스충북방송.txt": {
+   "blob": "452171b3595b30b3229cf8debfba7cfdc2299cfb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 아이티이지.txt": {
+   "blob": "20688a5b778a9ff663f5a27a4b37c31f8a4ff117",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 아이티이지_1.txt": {
+   "blob": "3aee3cb96a553fbf49e5d9704d1eecf2a2e3ffbd",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 아이티이지_2.txt": {
+   "blob": "1881282256159b4fe20cdecfacf05b1fe1364795",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 야놀자_2.txt": {
+   "blob": "a4f5b557547d875829e57ded825acc8049b09339",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 에스씨케이컴퍼니.txt": {
+   "blob": "e65dbef7bec149df5d0f144bfa6da41cebde07b6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 에이치씨엔.txt": {
+   "blob": "c0af744168fa945fc9e85f19fd8db5be920dbb9b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 에코프로비엠.txt": {
+   "blob": "b42eb44f6c463cb59ce8d0cc380b2766d90047b9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 엔씨소프트.txt": {
+   "blob": "cff210aa32b5e5249b4457af85df3f31c57f631f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 엘엑스세미콘.txt": {
+   "blob": "ad5678dd581ac79d4afc249b56099adb3451e386",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 엘엑스세미콘_2.txt": {
+   "blob": "448eafb9ea5b7b5a29e1a5e82a28462bb8561511",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 엘지_1.txt": {
+   "blob": "dcd0e89abb7f375b9b01d582866b9d7dfe8c70b6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 엘지_4.txt": {
+   "blob": "5865aecda2b5efc93cd97ab0049689e3791a5745",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 엘지헬로비전.txt": {
+   "blob": "788cc81b0802dd03909dbf379bb340f89d3cc8c1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 와이어블.txt": {
+   "blob": "49e6d7f05e8d570bef2c0fd4c5c5c18367eab33a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 원익머트리얼즈.txt": {
+   "blob": "db5abd517c72cb93be1aa63eb4d0dde2ddf4d101",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 원익홀딩스.txt": {
+   "blob": "bc2566934adbaef567938a6252c1537ce1dfa199",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 위버스컴퍼니.txt": {
+   "blob": "40104b953b27ed1bd7961a8e8501d53db3a07d3f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 이노션.txt": {
+   "blob": "4efb631681cbf70fa44723752351bb05ea276ea0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 이엔에프테크놀로지.txt": {
+   "blob": "b174abb2998bef1861f567ee2e0616f14049a733",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 지누스.txt": {
+   "blob": "2785e3d5636c351461f0c66793a3a6a0b493daa7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 카카오모빌리티.txt": {
+   "blob": "89df9d5dbd0c09ad3df632407b0dcbbd9f935e20",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 케이씨씨글라스.txt": {
+   "blob": "1436d76d8d275a15158d6bde2a62b315fcddfef7",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 케이티앤지.txt": {
+   "blob": "01145a8e06ee72e7f40026c83803d7c512aef62d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 티빙.txt": {
+   "blob": "e3b9572be8397a870a89e06b6270cb2f54f0f236",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 티와이엠(TYM CORPORATION).txt": {
+   "blob": "55410206af767129cd330c4da3657d98f03d28c6",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 티케이케미칼.txt": {
+   "blob": "981208dea378aaeccd67361f2510caec60dfb621",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 파라메타.txt": {
+   "blob": "5c6baeb2c1390669a5d7576d388c4f0685d5e574",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 포스코_3.txt": {
+   "blob": "0659bac0fb34657f51f4551e6f18ebdb1b4405fe",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 포스코_5.txt": {
+   "blob": "55f71d0bf5e4ded5d060a79412fb675655896546",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 포스코_6.txt": {
+   "blob": "4b25133dc93b241c07ad55dacceb55e0129322b9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 포스코_7.txt": {
+   "blob": "834ace25f673fdbcb6b2e1370fea97b5ffeb5cfa",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 폴라리스오피스.txt": {
+   "blob": "a3401fb959526c7e875580e87a576db4fde9ac53",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 하림.txt": {
+   "blob": "dd2b9872f3c8a21cb358a854f0d2fb673dc8e9e3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 하이브_1.txt": {
+   "blob": "6d4bee0fac05489ab8293549ea701294cc80e45d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 하이브_2.txt": {
+   "blob": "22f79f900bc6fe0935399180c0b10d4f0a0ab2ee",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 현대백화점.txt": {
+   "blob": "68bbd451384c0eb582e4884b954e0947fdfb63c1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/주식회사 현대홈쇼핑_2.txt": {
+   "blob": "84e4961dc371ba296166aa6aa1fdf6da1b969534",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/중앙대학교병원.txt": {
+   "blob": "d9b05abc9b6daa78d70196b3924795ee78aa0957",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/지엠비코리아 주식회사.txt": {
+   "blob": "862f71ed7f1507f014197339af45818daf018d68",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/채널톡.txt": {
+   "blob": "034322a58c15ab1ab2f788e2d8eab30dfc38efc1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/충북대학교병원_2.txt": {
+   "blob": "64f35760bd093cf510b30a2d06771edec8badf9a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/케이비아이동국실업 (주).txt": {
+   "blob": "c5c68ea598fab333474ca2d4acc8dd4fb999d647",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/케이에스아이_3.txt": {
+   "blob": "300a9a622c31cc442253913d203b63a39039c414",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/케이지모빌리티주식회사_1.txt": {
+   "blob": "216f20c4267ad37e66e03aebe27bab0addd099d3",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/케이지스틸 주식회사.txt": {
+   "blob": "26feb6d58b806989ee4598d25e329de731962feb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/케이카 주식회사.txt": {
+   "blob": "526033291c788270572d0487344ace648606f1b8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/케이티클라우드.txt": {
+   "blob": "52c4b44c800544a1dae1eabdf15867918ec0daeb",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코나아이.txt": {
+   "blob": "0740d7976e2b5107c6f156725dc6bea9b2214d35",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코오롱글로벌.txt": {
+   "blob": "56c500cf36ef23272e6824cc225e8885ccd4112c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코오롱모빌리티그룹.txt": {
+   "blob": "97c6a651f9e477905af8e261f66b2989b9b10e9e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코오롱베니트㈜.txt": {
+   "blob": "7869a1c32203f5ef6ca0667df6f6bdaa5640f20a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코오롱인더스트리(주)_1.txt": {
+   "blob": "bb3d7f7390af300c3c4494c0876cc2318f8e740d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코오롱인더스트리(주)_2.txt": {
+   "blob": "b8e9005d7bad54f22362a562270c67939bf7b5b2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/코오롱플라스틱(주).txt": {
+   "blob": "bb3d7f7390af300c3c4494c0876cc2318f8e740d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/콜마비앤에이치(주).txt": {
+   "blob": "3a5b5776ab21736f66c069c0c4ec3bd8d7a3d80f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/쿠쿠홈시스 주식회사.txt": {
+   "blob": "eb9d1b2bd2207ba3ae3aa6d09ccbd57b3de0dfe0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/쿠팡 주식회사.txt": {
+   "blob": "ff3ddc80f374958f9db7c1c92ac2e407d791ceae",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/큐셀네트웍스.txt": {
+   "blob": "5931de13a04ce39013b86597ca4263cbd6a39619",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/크몽.txt": {
+   "blob": "908d86b5e2c2a5c2c0ad7c9fa6bff4f8a41a3d1a",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/태양금속공업(주).txt": {
+   "blob": "a0a293770319d4d378d93e49381d958020545294",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/테크빌교육(주).txt": {
+   "blob": "77592ea75defa483ce4522c145053e49c6a5712b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/토스증권 주식회사.txt": {
+   "blob": "80d5de791dcb71629ef577736928aabacb353aa5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/토스페이먼츠 주식회사.txt": {
+   "blob": "0e8effecd58559de65d9c3f79b572b3d73247f85",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/토파스여행정보.txt": {
+   "blob": "9ea622aa9e599e71555ff7ed08cf9881f8f7e147",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/티피(주).txt": {
+   "blob": "f59a6ef907231204eae78ee6a3be132cfd65983d",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/팬오션 주식회사.txt": {
+   "blob": "7490cc045555afb4b941d7558ea1253983f2da1c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/페이레터.txt": {
+   "blob": "7784175ba5b294d5e067ae58773706a76a17c3ac",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/평화산업(주)_1.txt": {
+   "blob": "9362cc7f97f50a94abb3da9bd6f261dc88e02196",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/피아이첨단소재(주).txt": {
+   "blob": "f4b6bb0164a8d7451649da1291250d08fba7b4b4",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/피에스케이 주식회사.txt": {
+   "blob": "f991d6824bb4e8203ca9b295fa83d35ed3af4cab",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/피에이치에이 주식회사.txt": {
+   "blob": "6b376db40fab5ba363cec82aa066457261974d43",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/하나머티리얼즈(주).txt": {
+   "blob": "ff408bb8075e70e12e398e08c13704eeab0df0b2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/하이트진로(주).txt": {
+   "blob": "257c6c1d63f5f420e613e1f9c9e7d61c82ee0d55",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/학교법인가톨릭학원 가톨릭대학교 인천성모병원.txt": {
+   "blob": "3f1147b6f1fb219adc9d939366999c58b9d1c835",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국석유공업(주).txt": {
+   "blob": "b006b6c33306aab5dfb212489129dbed6a6d1fed",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국수목원정원관리원.txt": {
+   "blob": "b2ecf7a1ce46eccfd6260f3ead8162b1c6a867ca",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국신용데이터.txt": {
+   "blob": "66133b6fc99f7652ad5a54542826a43d9bd5051c",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국알콜산업(주).txt": {
+   "blob": "e678e9ed89225ec76f36daa7f1eef99a51fc629b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국전자금융.txt": {
+   "blob": "3b8a82bb3648fa71d458d1f2387ff65deaa31301",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국철강주식회사.txt": {
+   "blob": "d9270d5f373d816d755b31d781a2c6ba35ce09ee",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국콜마.txt": {
+   "blob": "de2fa7c19672d533e4cb1bf101f0bc96f3ea72b5",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국타이어앤테크놀로지(주).txt": {
+   "blob": "da0e8da605e618eec326455ee77ebb5c1099da86",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한국호스트웨이 주식회사.txt": {
+   "blob": "1f53dbcb5db9d90a67733409af9148ca4d6f516b",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한세실업주식회사.txt": {
+   "blob": "a9af0b0b1e3a1ba2b2f936e42287fb39b02664b2",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한솔케미칼.txt": {
+   "blob": "7f2c5fc55340c3d6abe7f238f98e2831ec2367a8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한양이엔지㈜.txt": {
+   "blob": "418adecf61325fcc9630f7d011b4da6ef047e188",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한화갤러리아(주).txt": {
+   "blob": "30a74877cb3b76045e4daf806c36fc6b68c2c364",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한화솔루션(주).txt": {
+   "blob": "860478d5c969af6a1c93662f03976677ec02910f",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/한화오션(주).txt": {
+   "blob": "ad8327e719b8d6b2f63b2050d443b668cac6aa68",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/해성디에스 주식회사.txt": {
+   "blob": "e1b326d5eb66c287e020771dbaabcea6dbb6080e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/현대건설㈜.txt": {
+   "blob": "2ddbd9213f877c797c2fe5bc6f19d80964423112",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/현대무벡스.txt": {
+   "blob": "64fac7a6a8514dd828520c5982841a72b58ad93e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/현대제철주식회사.txt": {
+   "blob": "fbd10a6cd8e1cdf6e9fcd1bcd97343b825e9aa89",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/현대카드.txt": {
+   "blob": "8ef8c4f4f0a3474b78d290907452544a1c96abd0",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/현대코퍼레이션 주식회사.txt": {
+   "blob": "d1c3aee0468cc7504faba6495323783b50d275f9",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/호스트웨이아이디씨(주).txt": {
+   "blob": "c9fc533319b83c710b4af8fc277932f628322f79",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/홈앤쇼핑.txt": {
+   "blob": "42f7c5b099b07b41c75cf66a59a0e37313dc380e",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/효성중공업(주).txt": {
+   "blob": "27140993d0ad9689452e71dd196154395a2017c8",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  },
+  "data/domain-resolution/policies/효성첨단소재(주).txt": {
+   "blob": "d6622ae477b06760be5c34486a9328f337fb56a1",
+   "added_commit": "df5e5330427d575c3d40155adf875bb8bdcdbdd7",
+   "added_at": "2026-06-30T13:14:22+09:00"
+  }
+ }
+}

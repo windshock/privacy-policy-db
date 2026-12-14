@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b49e0ce92a7c93d6",
+ "org_id": "org:토스뱅크",
+ "source_id": "src_19bfa5edf29b69a9",
+ "requested_url": "https://tossbank.com/customer/information/privacy/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://tossbank.com/customer/information/privacy/privacy-policy",
+ "http_status": 200,
+ "title": "토스뱅크 | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://tossbank.com/customer/information/privacy/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "595a7152bc1b95303b690aa94786f259afcacb6f46e4e2adc36759250eff5e8a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 25,
+ "warc_responses": 18,
+ "files": {
+  "text.txt": {
+   "sha256": "595a7152bc1b95303b690aa94786f259afcacb6f46e4e2adc36759250eff5e8a",
+   "bytes": 67265,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d6c5805f35c34c294d810e37a498f54f42bfb21f0be1c4d7ddf28c519599394e",
+   "bytes": 30168,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1a6b4d597d17fad5b303d9bf31e34b083b7867c91dd56afeab175f23ad444abf",
+   "bytes": 1294886,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "779b6adf533fb0a990b1610e6dc61168728e4ba6a4b26649debe822f72bee3c1",
+   "bytes": 480212,
+   "committed": false
+  }
+ }
+}

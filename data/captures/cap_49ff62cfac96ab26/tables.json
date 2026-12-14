@@ -1,0 +1,259 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Data Category",
+    "Data Description"
+   ],
+   [
+    "Basic Account and Profile Information",
+    "Such as name; username; birthday; gender; address; phone number; email address, and profile image."
+   ],
+   [
+    "Payment Information",
+    "Such as credit card or similar payment information that you intend to purchase with; billing and delivery address."
+   ],
+   [
+    "Order and Logistics Information",
+    "Such as details of the goods purchased and how many；order ID; logistics information and some other information for delivery, returns, refund, sales tax determinations, and payment operations; We also collect information that is required for extended warranty purposes and your transaction and purchase history on or through the Platform."
+   ],
+   [
+    "Complaint Information",
+    "Such as information connected with the Platform or goods and/or services purchased via the Platform as such information relates to a complaint, for example, the photographs you upload for the products reviews or complaints."
+   ],
+   [
+    "Identity Information",
+    "Such as a form of ID like a passport or other identity verification for customs clearance purposes or after-sales services."
+   ],
+   [
+    "Correspondence Information",
+    "Such as your correspondence with us via various channels（such as email, phone number, online chat service, social media, mail, instant chat and our customer service department）."
+   ],
+   [
+    "General Personal Information",
+    "When you optionally provide such information, we may collect general personal data that cannot identify you, such as body shape, personal height, chest/waist/hip circumference, and weight. For example, this information may be used by us to recommend clothing sizes or styles, personalization, or to provide fit prediction services for you."
+   ],
+   [
+    "Social Media Profile Information (if applicable)",
+    "Where you are a certified blogger or influencer for us, information such as your contact information (email, phone number) and SNS account/blog information (SNS account name; posts/comments related to this platform)."
+   ],
+   [
+    "Credentials as AliExpress Business Buyer (if applicable)",
+    "Business information, such as your country/region of business registration; email address; company information (Certificate of Incorporation or equivalent document; contact name, responsible employee, department; contact information;target sales market)"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Data Category",
+    "Data Description"
+   ],
+   [
+    "Seller Account Information",
+    "Such as email address"
+   ],
+   [
+    "Seller Business Information",
+    "Such as your company registration number, , company name, registered address, opeartion address, telephone, email, registration authority, tax number (VAT), taxpayer identification numbers (TIN), registration date, registration certificate, articles of corporation, Legal Representative/Director/UBO’s Information or other related information (where applicable)."
+   ],
+   [
+    "Seller Payment Information",
+    "Such as your bank account details or other payment information the Seller uses to receive payment."
+   ],
+   [
+    "Product Information",
+    "Such as details of the goods and products the Seller intends to sell via the Platform."
+   ],
+   [
+    "Seller Contact Information",
+    "Such as name; address; phone number; fax and email address."
+   ],
+   [
+    "Social Media Information (if applicable)",
+    "Where you are a certified blogger or influencer for us, information such as your Contact information (email, phone number) and SNS account/blog information (SNS account name; posts/comments related to this Platform)."
+   ],
+   [
+    "Questionnaire Information",
+    "Such as any response to questionnaires for market research/analytics which you choose to partake in which can include marital status, nationality, gender, date of birth, annual income and spending preferences. In some circumstances this could include or constitute information which is considered more sensitive. If you prefer not to provide such information, the use of our services and products will not be affected."
+   ],
+   [
+    "Correspondence Information",
+    "Such as your correspondence relating to a customer service department, chat service, phone number or email."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 2,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Data Category",
+    "Data Description"
+   ],
+   [
+    "Platform Activity Information",
+    "Such as details on the types and specifications of the goods sold and purchased, pricing and delivery information, any dispute records, communications between Buyers and Sellers and any information disclosed in any discussion forum."
+   ],
+   [
+    "Platform Usage Information",
+    "Such as information relating to how you use and engage with the Platform including IP addresses, date and time of access to the Platform, device type, unique device identification numbers, browser type, broad geographic location (e.g., country or city-level location), browsing patterns and details of how you have interacted with our Platform and the goods and services available on it. In addition, we gather information about the Platform and visitors to the Platform including browser software, operating system, software and hardware attributes, pages viewed, number of sessions and unique visitors."
+   ],
+   [
+    "Derived Information/ Profile Information",
+    "We may derive or infer some general personal data that cannot identify you drawn from and related to your shopping patterns and behaviors we have collected about you, such as individual preferences and characteristics，including your style preference, category preference, color preference if you voluntarily choose to provide it for personalization purposes."
+   ],
+   [
+    "Social Media Content",
+    "Where you are a certified blogger or influencer for us, your social media account handles and posts/comments made in relation to the Platform."
+   ],
+   [
+    "Platform Contacts",
+    "Such as people or accounts with whom you share content or interact and contact information if you choose to upload or import it from a device (such as an address book)."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 3,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Data Category",
+    "Data Description"
+   ],
+   [
+    "Social Media Profile Information",
+    "This may differ depending on which social media platform you are using and your privacy settings within the social media account but generally this will include basic public profile information such as your social media username, nickname or account name; your social media profile picture; country and company name (if applicable)."
+   ],
+   [
+    "Compliance Information",
+    "Such as information required for the purpose of carrying out suitable money laundering, fraud and \"know your customer\" checks, including your name; email address; company details; and contact information."
+   ],
+   [
+    "Logistics Information",
+    "Such as updated delivery and address information, proof of delivery（POD）, contact information of carriers or their staffs from our carriers or other third parties, which we use to correct our records and deliver your next purchase or communication more easily."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 4,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Purpose",
+    "Type of Personal Information",
+    "Lawful Basis for Processing Including Basis of Legitimate Interests"
+   ],
+   [
+    "Verifying Buyers’ account registrations, including but not limited to: 1/setting up or administering Buyer accounts; and 2/assessing and monitoring Buyer account security.",
+    "Basic account and profile information; Social Media Profile Information； Platform Usage Information",
+    "• Legal obligation. • Performance of a contract with you. • Otherwise, As necessary for our legitimate interests to protect and operate our Platform, including to detect or prevent illegal activities and/or to manage the security of our IT infrastructure, and the safety of all users of the Platform."
+   ],
+   [
+    "Verifying Sellers' account registration and eligibility, including but not limited to: 1/Setting up and Administering Seller accounts; 2/Assessing and monitoring account security and transaction risks; 3/conducting fraud, security, “Know Your Customer” and anti-money laundering checks;",
+    "Seller Account Information； Seller Business Information: Seller Payment Information； Seller Contact Information；",
+    "• Legal obligation. • Performance of a contract with you. • As necessary for our legitimate interests to protect and operate our Platform, including to detect or prevent illegal activities and/or to manage the security of our IT infrastructure, and the safety of all users of the Platform."
+   ],
+   [
+    "Transaction fulfillment-Payment，including but not limited to: 1/Providing payment ability for users to fulfill and complete the transactions; 2/Conducting KYC/KYB for the transcation and payment to detecting the fraud transaction or some other risk control",
+    "Payment information; Order and logistics information;",
+    "• Legal obligation； • Performance of a contract with users； • Otherwise, as necessary for our legitimate interests to operate our Platform and to communicate with or between users where the communications are not necessary to perform or enter into a contract with users； • As necessary for our legitimate interests to protect and operate our Platform, including to detect or prevent illegal activities and/or to manage the security of our IT infrastructure, and the safety of all users of the Platform."
+   ],
+   [
+    "Transaction fulfillment - Logistics and delivery，including but not limited to: 1/Providing the logistics service, including the delivery, to support Buyer and/or Seller clearance declarations / applications； 2/Detecting the fraud transaction, logistics or some other risk control; 3/Verifying users' identity and purchases in connection with product warranty or other after-sales claims；",
+    "Order and Logistics information",
+    "• Legal obligation； • Performance of a contract with users； • Otherwise, as necessary for our legitimate interests to operate our Platform and to communicate with or between users where the communications are not necessary to perform or enter into a contract with users； As necessary for our legitimate interests to protect and operate our Platform, including to detect or prevent illegal activities and/or to manage the security of our IT infrastructure, and the safety of all users of the Platform."
+   ],
+   [
+    "Verifying your eligibility as a Platform blogger or influencer.",
+    "Social Media Profile Information",
+    "• Performance of a contract with you."
+   ],
+   [
+    "AliExpress Business Project (if applicable), to verifying Buyers' eligibility as AliExpress Business Buyer for the buyers who want to be a dropshipper or a small seller on our Platform",
+    "Business information",
+    "• Performance of a contract with users."
+   ],
+   [
+    "Providing customer service support, including but not limited to: 1/system development 2/hotline services. 3/staffing 4/network-wide public opinion monitoring and response services 5/verifying users' identity and purchases in connection with product warranty or other after-sales claims.",
+    "Complaint Information Correspondence Information Basic account and profile information Seller Account Information； Seller Business Information: Seller Payment Information； Seller Contact Information； Payment information; Order and logistics information;",
+    "• Performance of a contract with you. • Otherwise, as necessary for our legitimate interests to protect our business interests when conducting or defending a claim or to communicate with you where our communications are not necessary to perform or enter into a contract with you. • To the extent identity verification is required by law, in compliance with a legal obligation."
+   ],
+   [
+    "Providing/supporting general Platform services, facilitating communication between Buyers and Sellers, processing transactions and payments, assessing advance withdrawal requests from Sellers and providing logistics and delivery services, supporting Sellers with logistics and delivery.",
+    "Purchase Information Correspondence Information Complaint Information",
+    "• Performance of a contract with you. • Otherwise, as necessary for our legitimate interests to operate our Platform and to communicate with you where our communications are not necessary to perform or enter into a contract with you."
+   ],
+   [
+    "General Platform usage, including but not limited to: 1/To enable basic functionality on our Platform； 2/To provide the recommendation and personalization, including to send and serve tailored marketing and advertising that we believe will be of interest to buyers",
+    "Platform Usage Information; Derived Information; General Personal Information(optional);",
+    "• Consent (where required under applicable law)； • Otherwise, as necessary for our legitimate interests to operate our Platform and communicate with users； • Performance of a contract with users."
+   ],
+   [
+    "Supporting Buyer and/or Seller clearance declarations / applications where made via the Platform.",
+    "Buyer Contact Information Buyer Payment Information Purchase Information Seller Business Information Seller Payment Information Product Information Seller Contact Information",
+    "• Performance of a contract with you. • Legal obligation. • Otherwise, as necessary for our legitimate interests to operate our Platform and communicate with you where our communications are not necessary to perform or enter into a contract with you."
+   ],
+   [
+    "Providing relevant membership/events’ benefits (if applicable), including but not limited to AliExpress VIP offers and Coupon, birthday rewards, anniversary awards, exclusive member prices, depends on which membership or events buyers apply for",
+    "Basic account and profile information； Payment information； Order and Logistics information； General Personal Information",
+    "• Consent (where required under applicable law) • Otherwise, as necessary for our legitimate interests to operate our Platform and communicate with you. • Performance of a contract with you."
+   ],
+   [
+    "Sending and serving tailored marketing and advertising that we believe will be of interest to users off site to attract users",
+    "Derived Information",
+    "• Consent (where required under applicable law). • Otherwise, our legitimate interests to develop marketing activities and to promote our products and services to you"
+   ],
+   [
+    "Conducting research and analytics to ensure the security of our Platform, to ensure the security of our Platform, to improve the content and layout of the Platform, and to improve our Platform, product offerings and services.",
+    "Questionnaire Information Payment information Order information and Logistics information General Personal Information",
+    "• Consent (where required under applicable law). • Otherwise our legitimate interests to operate and provide our Platform and improve our Platform."
+   ],
+   [
+    "Help you find people you may know who are also using AliExpress",
+    "Basic account and profile information",
+    "• Our legitimate interests to operate our Platform, or with your consent"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 5,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Jurisdictions",
+    "Representative",
+    "Address",
+    "Contact Details"
+   ],
+   [
+    "Korea",
+    "Name: AliExpress Korea Co., Ltd. Representatives: Huey Wat Sin Cindy, Zhihang Rui",
+    "29F, Parnas Tower, 521 Teheran-ro, Gangnam-gu, Seoul",
+    "Phone Number: +82-1533-6279 Email: korea_govreach@aliexpress.com"
+   ],
+   [
+    "Türkiye",
+    "Name: KST DANIŞMANLIK HİZMETLERİ LİMİTED ŞİRKETİ",
+    "REŞİTPAŞA MAHALLESİ ESKİ BÜYÜKDERE CADDE NO: 26/147, SARIYER, İSTANBUL",
+    "E-mail: info@ksthukuk.com"
+   ]
+  ]
+ }
+]

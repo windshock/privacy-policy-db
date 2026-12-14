@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_2a30d544b55a6735",
+ "org_id": "org:세이브더칠드런",
+ "source_id": "src_ad4ecf4a5b0a63c0",
+ "requested_url": "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=764&CATEGORY_NO=2&INDEX=5&FLAG=use",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T01:02:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=764&CATEGORY_NO=2&INDEX=5&FLAG=use",
+ "http_status": 200,
+ "title": "세이브더칠드런",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=764&CATEGORY_NO=2&INDEX=5&FLAG=use"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://adlc-exchange.toast.com/log"
+  },
+  {
+   "index": 3,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.sc.or.kr&origin=onetag&ceid=d7854d19-3ffd-4aeb-995f-26e6040232db#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22sc.or.kr%22,%22topUrl%22:%22www.sc.or.kr%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22fe4d4eda-e574-4084-9a0b-3fe2ed51cd04%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8893a7c3fdf0d93ad80e45eff788fa934bcb71a875e4649397fc38f96bc7eadb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "8893a7c3fdf0d93ad80e45eff788fa934bcb71a875e4649397fc38f96bc7eadb",
+   "bytes": 29215,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ff78db8d69d9fd61b57504c27b3d70b9426cbbd6c811be7676ceec1803f1f32b",
+   "bytes": 15227,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "be89d388aece86f1fad3abb8a6b346b256a410015eb9ac250e10f3864bd1b729",
+   "bytes": 197729,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f067da4763a4a0b0c3416decfcad558c0bc2e7e6ca9bda38bab300ee62055a7d",
+   "bytes": 51607,
+   "committed": false
+  }
+ }
+}

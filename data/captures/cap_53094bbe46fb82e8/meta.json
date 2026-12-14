@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_53094bbe46fb82e8",
+ "org_id": "org:LG CNS",
+ "source_id": "src_2bd627354e423086",
+ "requested_url": "https://www.lgcns.com/kr/footer/policies/privacy-policy-changes.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:25:51+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.lgcns.com/kr/footer/policies/privacy-policy-changes?item=2026-04-15",
+ "http_status": 200,
+ "title": "개인정보처리방침 변경안내 | LG CNS | Korea",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lgcns.com/kr/footer/policies/privacy-policy-changes?item=2026-04-15"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "aae6050599784252c48e0a65d8e3b120ce9c97efcd279f68e3d96363ed8b301e",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,retention,title",
+ "tables": 1,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "aae6050599784252c48e0a65d8e3b120ce9c97efcd279f68e3d96363ed8b301e",
+   "bytes": 16528,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "301f5df7c97c9fb54ac9b25526a61d5b9df2ede221a729e734e078396149438b",
+   "bytes": 1030,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "21245633723fbd457caef2c8c21cab450ee65ee4f3cca14d79c84a3005f35626",
+   "bytes": 177150,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "83888db1569c15a48fc2c7058d43ef300eb9dc84a291f92470f6051cd8569c9e",
+   "bytes": 55360,
+   "committed": false
+  }
+ }
+}

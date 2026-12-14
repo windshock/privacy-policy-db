@@ -1,0 +1,69 @@
+{
+ "capture_id": "cap_ee97eeb5d6755f44",
+ "org_id": "org:씨씨에스충북방송",
+ "source_id": null,
+ "requested_url": "https://ccstv.co.kr/sMember/pTermsPrivate.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:12:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ccstv.co.kr/sMember/pTermsPrivate.php",
+ "http_status": 200,
+ "title": "CCS 충북방송 : 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ccstv.co.kr/sMember/pTermsPrivate.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f9acaed5b8b9ec18d98a96ec6b8313cb56ce957ddff99d10d645b3318dd9760f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f9acaed5b8b9ec18d98a96ec6b8313cb56ce957ddff99d10d645b3318dd9760f",
+   "bytes": 20565,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ce69713907f9a748ede30d915e61a2fc9e33b9fe5cd8ffbb55c130e1dfe478d2",
+   "bytes": 9377,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a1ba23068522222ca0ef09bf522ac6d597104ef105ad59de0f06e88f63f63ebd",
+   "bytes": 114847,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "943d1583f6fbc5db331aad2c1339450d5d54db5c41d4ae7f02682aa91b8bb4d0",
+   "bytes": 82413,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8b84f6e924528fd1718469fa17a4b6f02459b9f209df5b4ed31fd95afaa3520b",
+   "bytes": 46332,
+   "committed": false
+  }
+ },
+ "tables_regenerated": [
+  {
+   "from": "raw/dom.html",
+   "dom_sha256": "a1ba23068522222ca0ef09bf522ac6d597104ef105ad59de0f06e88f63f63ebd",
+   "at": "2026-12-14T00:46:09+00:00",
+   "collector_version": "ppdb-collect/0.1.0",
+   "reason": "rowspan 상한 50 버그 수정(HTML 상한 65534·0=표 끝까지)"
+  }
+ ]
+}

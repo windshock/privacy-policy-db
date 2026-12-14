@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_ef72b1e893ea5527",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_ee94c0d4a8a9bcd7",
+ "requested_url": "https://okcashbag.com/event/template/ocbContents.do?mobile=&tplId=ba4e31a16a5f941a40b834a957bf3c75",
+ "url_basis": "manual",
+ "collected_at": "2026-12-14T00:21:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://okcashbag.com/event/template/ocbContents.do?mobile=&tplId=ba4e31a16a5f941a40b834a957bf3c75",
+ "http_status": 200,
+ "title": "개인정보처리방침 137차",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://okcashbag.com/event/template/ocbContents.do?mobile=&tplId=ba4e31a16a5f941a40b834a957bf3c75"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b31e4b41702eac3648459afc55ed03c332c64686424bfb273f09a09d73113278",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b31e4b41702eac3648459afc55ed03c332c64686424bfb273f09a09d73113278",
+   "bytes": 83081,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "723f8028205d8622d952faf724ee1e02b7eae0fbd19e4127337403d4b98382b9",
+   "bytes": 81800,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "40234b1e9b71a05fbd497bb4d889b7dd53f9d17326fb4cc492ba72b035118202",
+   "bytes": 107898,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "eb47110e52724a90aac69989ad8feea2bbc5ef984e924fd9fc96f614c6416ea3",
+   "bytes": 67025,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2abc56e84c6b84e530a3c085d361b970d7d1619903efe545c8b9857f46ea1115",
+   "bytes": 26346,
+   "committed": false
+  }
+ }
+}

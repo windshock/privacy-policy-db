@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_6e9a23345f2d9805",
+ "org_id": "org:엠플러스",
+ "source_id": "src_b82f0c8240b3fa84",
+ "requested_url": "https://mplusi.co.kr/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:37:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://mplusi.co.kr/etc/privacy",
+ "http_status": 200,
+ "title": "엠플러스 - 개인정보취급방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://mplusi.co.kr/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "86ff77bf492095ad17883d95988db7ed53bd7733d3d4979bd7d6983dc86e702c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "86ff77bf492095ad17883d95988db7ed53bd7733d3d4979bd7d6983dc86e702c",
+   "bytes": 16277,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "622f61c0c947eb20363ff53f56cb3f2492127612c9cf65928b99f6a6a270fd04",
+   "bytes": 267,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "67167e5497c8cd6192fc6bfd8fe87dfedb99e9b92345da32e421b924f8700bd9",
+   "bytes": 38260,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "83ff2bc67510cbc1b4bce1642cf66e5cbb91bcb7b755b5c97ead7749436e0883",
+   "bytes": 11635,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_224aa5dfda9d160e",
+ "org_id": "org:디비하이텍",
+ "source_id": "src_317071dc4c559211",
+ "requested_url": "https://dbhitek.com/kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dbhitek.com/kr/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | DB HiTek",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dbhitek.com/kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0b00d83249cc6a76b9da27b6cccb43d997e69d407a040857c0f1efd7cb4ffb31",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "0b00d83249cc6a76b9da27b6cccb43d997e69d407a040857c0f1efd7cb4ffb31",
+   "bytes": 13115,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ec3e5e3d83d90a9be7105b911ab22d6026f1c0af410a85e3de7049cafa871e7a",
+   "bytes": 1924,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8888679aa47e47c015f81e51228ca8bc819dd6656b0d7d90874ad6a3efa92f7e",
+   "bytes": 67793,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6f733dbd88c108aac904cc3ca215cdad10b13821568b6579c08bdb30aa3ed6dd",
+   "bytes": 14997,
+   "committed": false
+  }
+ }
+}

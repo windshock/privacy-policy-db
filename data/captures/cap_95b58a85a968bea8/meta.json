@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_95b58a85a968bea8",
+ "org_id": "org:다우기술",
+ "source_id": "src_54b2eaf985a470a6",
+ "requested_url": "https://daou.co.kr/ko/guide/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://daou.co.kr/ko/guide/privacy",
+ "http_status": 200,
+ "title": "다우기술",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://daou.co.kr/ko/guide/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c4ceb9b6d7cd4c24fcc158d63b9bcea59975671d37a3ccae9a2ec1dda9779bd1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c4ceb9b6d7cd4c24fcc158d63b9bcea59975671d37a3ccae9a2ec1dda9779bd1",
+   "bytes": 12743,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "eeefecab2a07d8e74f88c7e3995b99e804c18feb959d5e8af8548ab66360dcdf",
+   "bytes": 1090,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f1a3d785281e86508bb45cca457e6c41425ca41683cf4050fcca1a952cf24d50",
+   "bytes": 26587,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e6d5bc66f61de1c1e78493ec87b46930026491d4acee44c22667e7242a3d85dd",
+   "bytes": 10128,
+   "committed": false
+  }
+ }
+}

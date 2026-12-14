@@ -1,0 +1,58 @@
+{
+ "capture_id": "cap_89e1e1064a9074fe",
+ "org_id": "org:SK플래닛",
+ "source_id": null,
+ "requested_url": "https://m.okcashbag.com/agreement/personalInfo.mocb",
+ "url_basis": "discovered",
+ "collected_at": "2025-11-14T11:43:51+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20251114114351id_/https://m.okcashbag.com/agreement/personalInfo.mocb",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T01:10:28+00:00",
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://web.archive.org/web/20251114114351id_/https://m.okcashbag.com/agreement/personalInfo.mocb",
+ "http_status": 200,
+ "title": "개인정보처리방침 | OK캐쉬백",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://web.archive.org/web/20251114114351id_/https://m.okcashbag.com/agreement/personalInfo.mocb"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "62c4d534499ef400cd36aae1c50dd0424d9c70e4e0c294147499ab7899bba917",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 17,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "62c4d534499ef400cd36aae1c50dd0424d9c70e4e0c294147499ab7899bba917",
+   "bytes": 122823,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d9170df90c6d501d48e85274a80fbe1806a75c4344ba2d11b2113b6acccc7ce2",
+   "bytes": 112404,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3415fc0a9ed8c213fa6e5161c783b4242cebb6619ae3d16e090753079f67468d",
+   "bytes": 254704,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ba750b5732e799b2b53d2b62c034279286dd6836506e776fc658d09c083eb44b",
+   "bytes": 51439,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_ef1c884bd57f99e9",
+ "org_id": "org:엘지화학",
+ "source_id": "src_7e7f25226ba3aa31",
+ "requested_url": "https://www.lgchem.com:443/privacy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:37:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lgchem.com/privacy/privacy",
+ "http_status": 200,
+ "title": "LG 화학",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lgchem.com/privacy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b52cc2cf56a81019099c0f6b33709b3bffd449fbc67259deba5ccf71b232e4c9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b52cc2cf56a81019099c0f6b33709b3bffd449fbc67259deba5ccf71b232e4c9",
+   "bytes": 27455,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e5c518b11c8b1bf0ecc94b6b1a860640cd8e42720b1b0012fb9b1a254df076e6",
+   "bytes": 3059,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "be8ebde2f28d7c0f716678c061cca82100fe91150894daeb981276069451ee6b",
+   "bytes": 212028,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dde2fd2e09e5bb3ef8573eed2d3da62d9b8ceb3fc7ef16c571e1bd4930f287f0",
+   "bytes": 33382,
+   "committed": false
+  }
+ }
+}

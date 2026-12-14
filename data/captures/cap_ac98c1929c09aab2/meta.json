@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_ac98c1929c09aab2",
+ "org_id": "org:현대제철",
+ "source_id": "src_5bebbb3bfa3742ed",
+ "requested_url": "https://hyundai-steel.com/kr/legal/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:44:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hyundai-steel.com/kr/legal/privacy-policy",
+ "http_status": 200,
+ "title": "현대제철 홈페이지",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hyundai-steel.com/kr/legal/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "35793c9d6aabd8823c99de67963d9919dd47f9d5dbf756df61579a65c634a9cd",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "35793c9d6aabd8823c99de67963d9919dd47f9d5dbf756df61579a65c634a9cd",
+   "bytes": 16193,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a39b7a29be9a4186facf03fa47729095cca9e7c6b26f910a2f91dfbf6e13cbb5",
+   "bytes": 3192,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6afd22b547c109c92166ca55a060967289af306367dc90252c71d2b1278ad328",
+   "bytes": 47057,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "da29a2c00c9ed0d578f89a189af535b60d53bd37f1521718d2822c297faa9e28",
+   "bytes": 18695,
+   "committed": false
+  }
+ }
+}

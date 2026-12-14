@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_257bdbb71878914d",
+ "org_id": "org:코오롱모빌리티그룹",
+ "source_id": "src_721446bb8b9640b6",
+ "requested_url": "https://kolonmobilitygroup.com/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:40:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kolonmobilitygroup.com/policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 코오롱모빌리티그룹",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kolonmobilitygroup.com/policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f48b6e84a51153b1e4c4d0eaee0e62b299b767bb557d938c0b244dac5e1ea565",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "f48b6e84a51153b1e4c4d0eaee0e62b299b767bb557d938c0b244dac5e1ea565",
+   "bytes": 39867,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "62c715937da13f5845f562a8a83612b7f8181a911dfa4eb5c4cda1fc9d740a68",
+   "bytes": 25149,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "30111f4cf22a18e9456e6927b24b15bb2de87c97c9688d20accde3b6f04113be",
+   "bytes": 1547465,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0ad4ccc8fbf4b59141ae607ce47ebd9030513337aa84d179bb8f933c2e22c7b3",
+   "bytes": 143837,
+   "committed": false
+  }
+ }
+}

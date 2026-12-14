@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_8f581f0012fbeb61",
+ "org_id": "org:삼성바이오로직스",
+ "source_id": null,
+ "requested_url": "https://samsungbiologics.com/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:10:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samsungbiologics.com/privacy-policy",
+ "http_status": 200,
+ "title": "Privacy Policy | Samsung Biologics Newsroom",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samsungbiologics.com/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "154880a9939be8426e2ba0ef8dffefd25f7990aa7a8b6d4c3f61e44df28c0772",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 2,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "154880a9939be8426e2ba0ef8dffefd25f7990aa7a8b6d4c3f61e44df28c0772",
+   "bytes": 26629,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d80c688904997a6280a86280899871da875b68b463ce43d143a29662d5b90a6f",
+   "bytes": 2083,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "177fd34f51362eef14a59e120a8428950790b5ad1c7b5112e2bc147210bb86b0",
+   "bytes": 126341,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "93a79ad5d0a9c6a43be4c3494538c0e4eb8a906867bbf820298bf2f1d0bfcff7",
+   "bytes": 63600,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "32ab65b0dc3e366126c8154146534420d7b96f9db9bce080681c493ab91685f8",
+   "bytes": 30902,
+   "committed": false
+  }
+ }
+}

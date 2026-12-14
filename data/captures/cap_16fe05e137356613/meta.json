@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_16fe05e137356613",
+ "org_id": "org:디아이동일",
+ "source_id": "src_c3ab5f3ba7788c11",
+ "requested_url": "http://dong-il.com/kr/sub/announcement/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://dong-il.com/kr/sub/announcement/privacy.php",
+ "http_status": 200,
+ "title": "Dl동일(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://dong-il.com/kr/sub/announcement/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d3945eabdd469b59cb99d0f3b27e02e316287169877622bc12c4cad58ff5932e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d3945eabdd469b59cb99d0f3b27e02e316287169877622bc12c4cad58ff5932e",
+   "bytes": 7863,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0daa1a091a2f890357355b3bee26d66321dde15dd4cdd2495947249ee340d506",
+   "bytes": 23575,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f4143ebfb134b07cee84b30cf2e35d3ef6d23720c0d33bcdd32753b46b4f9287",
+   "bytes": 5683,
+   "committed": false
+  }
+ }
+}

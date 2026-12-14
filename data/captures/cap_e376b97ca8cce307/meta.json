@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_e376b97ca8cce307",
+ "org_id": "org:포스코",
+ "source_id": "src_ed1210e273b02aba",
+ "requested_url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/common/s91h0000081p.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/common/s91h0000081p.jsp",
+ "http_status": 200,
+ "title": "개인정보처리방침 3.9v - POSCO | 포스코",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.posco.co.kr/homepage/docs/kor7/jsp/common/s91h0000081p.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "164f231657cb1b6ce96eec0ce5d362933aee743c0349c3098b0b44c45af0330d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "164f231657cb1b6ce96eec0ce5d362933aee743c0349c3098b0b44c45af0330d",
+   "bytes": 20236,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8095b545459deec82455ce97559eca4edf63c9e4fa6b856ce130a1d8ae317f7c",
+   "bytes": 3400,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e3547936796d200e3b18655142ba4f28f6d23d8cc81bc5c19e74a717f30da07f",
+   "bytes": 94638,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "691a6c9a86cdbfdf38bc2b429348181f881c8ffb4ce88551905eae79051a34e3",
+   "bytes": 22675,
+   "committed": false
+  }
+ }
+}

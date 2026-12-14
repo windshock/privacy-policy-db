@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_86a48c0a6e0a50a3",
+ "org_id": "org:인탑스",
+ "source_id": "src_65c4c9382ab5ede0",
+ "requested_url": "https://intops.co.kr/dh/terms",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:38:46+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://intops.co.kr/dh/terms",
+ "http_status": 200,
+ "title": "개인정보처리방침 - INTOPS : GROWING TOGETHER",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://intops.co.kr/dh/terms"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d4d20efc53b3d6171cdf0458cabb17490b3215007accafa3146ca5bfdc0944ca",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d4d20efc53b3d6171cdf0458cabb17490b3215007accafa3146ca5bfdc0944ca",
+   "bytes": 9043,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7fbeb8c3c32dfb8d1e5bbe41f4452921baa7613be08b09ba6181147e3c624910",
+   "bytes": 730,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "633327292a35a9c6a424602ca4f825b8ddb509e6a77d877854f1af13bef78299",
+   "bytes": 40456,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4c8afbe57b2628672e9584ef1245863eea91277a76e379496c1699ac095cafd4",
+   "bytes": 11174,
+   "committed": false
+  }
+ }
+}

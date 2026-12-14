@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_0f088e2480938b16",
+ "org_id": "org:코오롱인더스트리",
+ "source_id": "src_126334ccde00b54f",
+ "requested_url": "https://www.kolonindustries.com/kr/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:40:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kolonindustries.com/kr/privacy-policy",
+ "http_status": 200,
+ "title": "코오롱인더스트리",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kolonindustries.com/kr/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8e7cd62865371a7fd257d115e9b3e05634c12a1844e579c43cc7ed46b4a43e8b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8e7cd62865371a7fd257d115e9b3e05634c12a1844e579c43cc7ed46b4a43e8b",
+   "bytes": 20121,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aa76d8800e16253c60641ce483ccb0f1137d678114d3846d0c981406a139a2f5",
+   "bytes": 4355,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bfceb74fb2e6dc47f812bf1afbc7b54b95d4353b0f32c86891321286e53f0c85",
+   "bytes": 105698,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6ac78d0a34b3ddf3553bb9c3c6ed14fffa50965c4966f8ec6eb5dd971ab37fdb",
+   "bytes": 18017,
+   "committed": false
+  }
+ }
+}

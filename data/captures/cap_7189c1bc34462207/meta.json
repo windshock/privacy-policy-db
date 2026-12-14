@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_7189c1bc34462207",
+ "org_id": "org:삼성에스디아이",
+ "source_id": "src_27170ed9e8e10125",
+ "requested_url": "https://samsungsdi.co.kr/privacy-policy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:32:08+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samsungsdi.co.kr/privacy-policy.html",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 삼성SDI 공식사이트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samsungsdi.co.kr/privacy-policy.html"
+  },
+  {
+   "index": 1,
+   "url": "https://ir.gsifn.io/samsungsdi/ir3_keyinfo.html?koreng=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "95d44eac205c63c3cf8f9920250590008bca5a0b3aa8200f5c08c9a4096c4283",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 91,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "95d44eac205c63c3cf8f9920250590008bca5a0b3aa8200f5c08c9a4096c4283",
+   "bytes": 236532,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9d4afae2567860b49cd48478d2a56bccc2b0a54550eecbb9887eba2f21a76e37",
+   "bytes": 63191,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eb756beaa1a2d2e41df166dd0ff6ad33bbe0057b6d683fe45921b7530dff046e",
+   "bytes": 447117,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8b7feb4acec39e37e61f7a0945509cb2d7af100a513bccf2f6628cc7172c061e",
+   "bytes": 60191,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_8f3f695db6dc0e33",
+ "org_id": "org:토스페이먼츠",
+ "source_id": null,
+ "requested_url": "https://pages.tosspayments.com/terms/homepage/privacy/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://pages.tosspayments.com/terms/homepage/privacy/policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 토스페이먼츠",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://pages.tosspayments.com/terms/homepage/privacy/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9c5c7e744a68d3cdbab3977af980524c2180823bae55006233b89df57bb8b332",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "9c5c7e744a68d3cdbab3977af980524c2180823bae55006233b89df57bb8b332",
+   "bytes": 27874,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "36a2d55cecc48d6a74082777ad6519b733b15b201d4a5775002d782fa14dfa57",
+   "bytes": 11781,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f05131750a7eaf0f83d6519a45ec804f88a2095bd27da9d79c52f422ce5201b8",
+   "bytes": 495225,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "64c6f34d26d10a159a1a4ea361b99eab609b8edb91e9b20f4e7a069689186206",
+   "bytes": 80085,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "423a78482770470e01f084cb6c4299862e3c343fb6d1bd39a56eb1a85e7e951b",
+   "bytes": 367845,
+   "committed": false
+  }
+ }
+}

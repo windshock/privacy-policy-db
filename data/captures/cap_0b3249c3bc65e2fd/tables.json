@@ -1,0 +1,198 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Name, email address, phone number"
+   ],
+   [
+    "Purpose of collection and use",
+    "Operation of <Contact> inquiries through YG FAMILY site (Casting Inquiry / Artist-related Inquiry / Concert Sponsorship Inquiry / Copyright Infringement Inquiry)"
+   ],
+   [
+    "Period of retention and use",
+    "Until the purpose of collecting and using such personal information has been achieved, or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Name, company, phone number, purpose of visit, time of entry and exit"
+   ],
+   [
+    "Purpose of collection and use",
+    "Visitor identity verification and access management"
+   ],
+   [
+    "Period of retention and use",
+    "Until one(1) year from the date of the visit, or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 2,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Weverse membership number, name"
+   ],
+   [
+    "Purpose of collection and use",
+    "Giveaway events for Weverse membership"
+   ],
+   [
+    "Period of retention and use",
+    "Within seven(7) days from the date of provision from Weverse Company Inc., or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 3,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Weverse membership number, name, date of birth, phone number, email address, country code, internal identification key(W ID)"
+   ],
+   [
+    "Purpose of collection and use",
+    "Fan events for Weverse membership"
+   ],
+   [
+    "Period of retention and use",
+    "If not selected as participant: Until the announcement of participants, or until consent is withdrawn If selected as participant: Until the end of the event, or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 4,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Weverse membership nickname, name, phone number, email address, address"
+   ],
+   [
+    "Purpose of collection and use",
+    "Album promotion events for Weverse membership (participant selection and delivery of prizes)"
+   ],
+   [
+    "Period of retention and use",
+    "Within seven(7) days from prize delivery, or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 5,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Weverse account ID, Weverse membership nickname, name, phone number, post link, country code"
+   ],
+   [
+    "Purpose of collection and use",
+    "Album promotion events for Weverse community members (participant selection and delivery of prizes)"
+   ],
+   [
+    "Period of retention and use",
+    "Within seven(7) days from prize delivery, or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 6,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Weverse membership number, name"
+   ],
+   [
+    "Purpose of collection and use",
+    "Weverse membership card production"
+   ],
+   [
+    "Period of retention and use",
+    "Within ninety(90) days from the date of provision from Weverse Company Inc., or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 7,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Name, phone number, birth date"
+   ],
+   [
+    "Purpose of collection and use",
+    "Identity verification when distributing tickets through brand events"
+   ],
+   [
+    "Period of retention and use",
+    "Until end of such event, or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 8,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Categories",
+    "Email address, License plate number"
+   ],
+   [
+    "Purpose of collection and use",
+    "Visitor identity verification and access management"
+   ],
+   [
+    "Period of retention and use",
+    "Until one(1) year from the date of the visit or until consent is withdrawn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 9,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "Service Provider",
+    "Scope of Services"
+   ],
+   [
+    "S-One",
+    "Building access control system services"
+   ]
+  ]
+ }
+]

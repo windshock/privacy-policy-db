@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_143d991fe9c1bdb3",
+ "org_id": "org:LF",
+ "source_id": "src_00084894ec965281",
+ "requested_url": "https://www.lfcorp.com:4440/ko/etc/easyPrivacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:15:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lfcorp.com:4440/ko/etc/easyPrivacy.do",
+ "http_status": 200,
+ "title": "읽기 쉬운 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lfcorp.com:4440/ko/etc/easyPrivacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "164fb087ae8e7946a37a11517b6e1fe932a06feeef98c8964f36a5312efe61cd",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=outsourcing,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "164fb087ae8e7946a37a11517b6e1fe932a06feeef98c8964f36a5312efe61cd",
+   "bytes": 3893,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9d5e1a54ba9d4cca4ab1630849ef888b83bc89f9d370de7bd3df451fd624f0f8",
+   "bytes": 14526,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bdfbe7f7c833722ba7a93d99935822336c8561f11a63e798ace95357350f2ab9",
+   "bytes": 3936,
+   "committed": false
+  }
+ }
+}

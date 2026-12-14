@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_4973973068953a8c",
+ "org_id": "org:에이피위성",
+ "source_id": "src_1ffadd03bd7b8c90",
+ "requested_url": "https://apsi.co.kr/sub/sub08_01.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://apsi.co.kr/sub/sub08_01.php",
+ "http_status": 200,
+ "title": "개인정보처리방침 | AP위성(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://apsi.co.kr/sub/sub08_01.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9c4f5637669107c078b8f58ffb6e76a0d271a266efd874f164bc3cdf45956465",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9c4f5637669107c078b8f58ffb6e76a0d271a266efd874f164bc3cdf45956465",
+   "bytes": 4985,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2dfd3cd435c7c69151a78d8ce4f769a31b929f62921c0dbd0c771705b2946770",
+   "bytes": 23653,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4675852984ec59b84d317c84b10c3083adbbad88c10e67aea0ae5b8645092caa",
+   "bytes": 5221,
+   "committed": false
+  }
+ }
+}

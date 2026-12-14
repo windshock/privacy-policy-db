@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_06cc954ba57c6164",
+ "org_id": "org:한림대학교의료원",
+ "source_id": "src_849d829c601e26e6",
+ "requested_url": "https://www.hallym.or.kr/ptp901_2.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T01:02:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hallym.or.kr/ptp901_2.jsp",
+ "http_status": 200,
+ "title": "한림대학교의료원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hallym.or.kr/ptp901_2.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5891d2bc006b54b22f3e89d2d5808a54bf5300cd8ec7275921b52d41e97d2047",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "5891d2bc006b54b22f3e89d2d5808a54bf5300cd8ec7275921b52d41e97d2047",
+   "bytes": 353794,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8a0e759d1463e60fb5345ff79a5ffebd3727921093ed8d1082839f4726466e93",
+   "bytes": 6080,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "abd57753c276fbd506b47c32193cd93103b0559e83011bf6972e39bddffbaa4e",
+   "bytes": 546578,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "329ce6dd29c74e997502dc6f5e2d097583af15ab507db17340add72654e0bd49",
+   "bytes": 142079,
+   "committed": false
+  }
+ }
+}

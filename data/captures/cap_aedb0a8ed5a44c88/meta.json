@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_aedb0a8ed5a44c88",
+ "org_id": "org:케이아이엔엑스",
+ "source_id": "src_d8c18c3e637ae2f2",
+ "requested_url": "https://www.kinx.net/agreements/agreements-3/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kinx.net/agreements/agreements-3/policy01/",
+ "http_status": 200,
+ "title": "KINX - 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kinx.net/agreements/agreements-3/policy01/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "37e14ef8734f5c021777a2cd3c69eb89d66e125c108c327f41c8c2bc107f957c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 8,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "37e14ef8734f5c021777a2cd3c69eb89d66e125c108c327f41c8c2bc107f957c",
+   "bytes": 24971,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "99d3a9e3b50700925f5b040bf493f7448503e2a2f944461ab263f38f9bc0769d",
+   "bytes": 8566,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8951713ab8ee4d325de40e726d673ff2fdfe0fc5fc591eddd6e48406a0d93086",
+   "bytes": 156865,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0acb168ce3e9d19ae4079240e378615bdb01a57d6b1fe3b391c3c2ad49c6ecc6",
+   "bytes": 37992,
+   "committed": false
+  }
+ }
+}

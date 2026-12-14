@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b48a7584c60fe6c9",
+ "org_id": "org:백패커",
+ "source_id": "src_32285dc36c57f896",
+ "requested_url": "https://www.idus.com/v2/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.idus.com/v2/terms/privacy",
+ "http_status": 403,
+ "title": "ERROR: The request could not be satisfied",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.idus.com/v2/terms/privacy"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "d99b85d3bf6f877f6dee6d5d21b834f5f346c3aa291d0c6b5746fe69dc2dfbbd",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='Request blocked'",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d99b85d3bf6f877f6dee6d5d21b834f5f346c3aa291d0c6b5746fe69dc2dfbbd",
+   "bytes": 516,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7cde5d516336fc2421b54a376839c554886450faa894609b0357e98990851b06",
+   "bytes": 985,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "00e0c754f4b4f18a808c11e5178320642316d7191c87aff0ca73dc17bafbaea1",
+   "bytes": 1273,
+   "committed": false
+  }
+ }
+}

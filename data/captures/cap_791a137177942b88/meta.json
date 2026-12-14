@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_791a137177942b88",
+ "org_id": "org:MetaPlatforms,Inc.",
+ "source_id": "src_1fcadd7dd70a1b7f",
+ "requested_url": "https://www.meta.com/kr/legal/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:26:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.meta.com/kr/legal/privacy-policy/",
+ "http_status": 200,
+ "title": "추가 Meta 플랫폼 테크놀로지 개인정보처리방침 | Meta (ko-KR)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.meta.com/kr/legal/privacy-policy/"
+  },
+  {
+   "index": 1,
+   "url": "https://www.meta.com/tealium/?env=prod"
+  },
+  {
+   "index": 2,
+   "url": "https://metadotcom.fbthirdpartypixel.com/tealium/?env=prod&project=metadotcom&__cci=FQAREiIVABn1eeQCiAMUSkxQYGhscoABhAGMAfYClgOcAaQBxAHSAdoB3AHsAuYB8gH%2BAYYCkgKUApoCngIEggMGCvgCDA4QEhYYHB4gIiYoKiwwMjY4OjyyAkJE6gJmbnB2vgJ8mgOOAZABlAPCApIBlgGYAZoBhAPmAqIByAK6AqgBrAGuAbABsgG0Ac4CugG%2BAdYCwAHCAcoCxgHIAcoBzAHMAtAB1AHYAegChgPUAvIC8ALkAfwC6AH4AfoB4AL8AYoCxgKMAo4CkALYApwDmAKiAhgLV3d3TWV0YUhvc3QYB21kY193d3cYHU1EQ1hXd3dUZWFsaXVtRnJhbWVDb250cm9sbGVyAA%3D%3D.AaulcuOaxEyQ6yaPe7INTa6qfXx61hRjhfsygCLxo4cZ1dpL"
+  },
+  {
+   "index": 3,
+   "url": "https://metadotcom.fbthirdpartypixel.com/tealium/?env=rbm-prod&project=metadotcom&__cci=FQAREiIVABn1eeQCiAMUSkxQYGhscoABhAGMAfYClgOcAaQBxAHSAdoB3AHsAuYB8gH%2BAYYCkgKUApoCngIEggMGCvgCDA4QEhYYHB4gIiYoKiwwMjY4OjyyAkJE6gJmbnB2vgJ8mgOOAZABlAPCApIBlgGYAZoBhAPmAqIByAK6AqgBrAGuAbABsgG0Ac4CugG%2BAdYCwAHCAcoCxgHIAcoBzAHMAtAB1AHYAegChgPUAvIC8ALkAfwC6AH4AfoB4AL8AYoCxgKMAo4CkALYApwDmAKiAhgLV3d3TWV0YUhvc3QYB21kY193d3cYHU1EQ1hXd3dUZWFsaXVtRnJhbWVDb250cm9sbGVyAA%3D%3D.AaulcuOaxEyQ6yaPe7INTa6qfXx61hRjhfsygCLxo4cZ1dpL"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1a08702d7dd9d5effa96c374d5c276ab9674c116191ee97a14262fd34a1699ed",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 28,
+ "files": {
+  "text.txt": {
+   "sha256": "1a08702d7dd9d5effa96c374d5c276ab9674c116191ee97a14262fd34a1699ed",
+   "bytes": 56875,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8b1220b711bbfad258aac1450e5ecad3adf0475a791124bdf8e165a3f6d0f9fd",
+   "bytes": 1493064,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2c546a2694618ab86066561f0f6f96111d4e477bfb0bd43fd057f04144432c4b",
+   "bytes": 305946,
+   "committed": false
+  }
+ }
+}

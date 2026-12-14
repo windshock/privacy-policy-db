@@ -1,0 +1,75 @@
+{
+ "capture_id": "cap_da4bd56226326107",
+ "org_id": "org:씨제이이엔엠",
+ "source_id": "src_13578bd7472c0231",
+ "requested_url": "https://cjenm.com/ko/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:34:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://cjenm.com/ko/privacy-policy/2-1/",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://cjenm.com/ko/privacy-policy/2-1/"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&url=https%3A%2F%2Fcjenm.com%2Fko%2Fprivacy-policy%2F2-1%2F"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "60923cb56fad9c97826f390485f1f21ac00441ee807bc4aede2a35c406568959",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 19,
+ "files": {
+  "text.txt": {
+   "sha256": "60923cb56fad9c97826f390485f1f21ac00441ee807bc4aede2a35c406568959",
+   "bytes": 19626,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "edeff560c01c47be3202df8f21b0768111ba856699ed2a3cb0f7c24b9e5015bd",
+   "bytes": 3590,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "65cc8a3937281c0b489d281535f7206011c63458e3f08fe808d95d13790cf30a",
+   "bytes": 614637,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2bef6952d3282b9ab47d3e2fab71386fac1d23c835b1e1f5e9736c5f78b8599b",
+   "bytes": 115491,
+   "committed": false
+  }
+ }
+}

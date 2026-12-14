@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_19756853fe2ba466",
+ "org_id": "org:인하대학교의과대학부속병원",
+ "source_id": "src_578e1efcf2518614",
+ "requested_url": "https://inha.com/page/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:38:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://inha.com/page/policy/privacy",
+ "http_status": 200,
+ "title": "인하대병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://inha.com/page/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a597ea9d0bd17d999ec46292d7b8e67df3e8dfaebe393b807c5b6d5f38bd1c6e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 16,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a597ea9d0bd17d999ec46292d7b8e67df3e8dfaebe393b807c5b6d5f38bd1c6e",
+   "bytes": 70503,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a4650e21a364191369758e6aae3a18fe786c49054ad9b0e8f06905b37c3f4754",
+   "bytes": 47860,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "57a14fb668dd6cfcf8fd4e7fb2baa21919d2cac046351796c65bd62cac8f9565",
+   "bytes": 195013,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3232ae73f794861f4f6f484baf325233386177c93ede7c3874e7ddf3c665833a",
+   "bytes": 30501,
+   "committed": false
+  }
+ }
+}

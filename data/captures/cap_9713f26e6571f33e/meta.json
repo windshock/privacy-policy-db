@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_9713f26e6571f33e",
+ "org_id": "org:조선대학교병원",
+ "source_id": "src_3d1ae3aeb8d63d5e",
+ "requested_url": "https://www3.chosun.ac.kr/chosun/656/subview.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www3.chosun.ac.kr/chosun/656/subview.do",
+ "http_status": 200,
+ "title": "개인 정보 처리 방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www3.chosun.ac.kr/chosun/656/subview.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1d93e723effa2768a204878360b048347b870538c62833e8b85b8670dbbcc802",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "1d93e723effa2768a204878360b048347b870538c62833e8b85b8670dbbcc802",
+   "bytes": 87005,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "687e7bd60d581e808dfcdfe3a9e0d7c7eac329605255d8d29fdb63ddf4d30e7e",
+   "bytes": 68457,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8b99617364e9e4bb4833bfc4d9931f9aca28907ca5b86de984a65641f359e8b3",
+   "bytes": 309397,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "34dd1a0bd667b60b04b4db7728de2d80d18102826475b3996ec69ac56f5182c6",
+   "bytes": 46368,
+   "committed": false
+  }
+ }
+}

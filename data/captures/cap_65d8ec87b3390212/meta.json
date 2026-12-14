@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_65d8ec87b3390212",
+ "org_id": "org:계룡건설산업",
+ "source_id": "src_402507333ccf7abe",
+ "requested_url": "https://www.krcon.co.kr/hp/krcon/kor/pr/pr_info_guide.dev",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:27:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.krcon.co.kr/hp/krcon/kor/pr/pr_info_guide.dev",
+ "http_status": 200,
+ "title": "계룡건설산업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.krcon.co.kr/hp/krcon/kor/pr/pr_info_guide.dev"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cf2598ccf9d0b6deaa8884ffe42a9200bee62418a518dde230c92296670f3cdb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "cf2598ccf9d0b6deaa8884ffe42a9200bee62418a518dde230c92296670f3cdb",
+   "bytes": 22902,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "94e3c9545708fdfdaa46b59adc24b19d34911ffcc79bbdd5cc52b061a46b1b26",
+   "bytes": 3595,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8e50b3fb7a5b778de2b745f9cea12cccb7f8f5aee065795d18b5a3b7134a0436",
+   "bytes": 72516,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ff8f27002f3a2bd8c68825db6d527e717616130f76047ae486dca93d5dc9f208",
+   "bytes": 17859,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_71baf32ef4b267b1",
+ "org_id": "org:진흥기업",
+ "source_id": "src_ba134bbcf5f46821",
+ "requested_url": "https://www.chinhung.co.kr/privacy/info-graphic",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.chinhung.co.kr/privacy/info-graphic",
+ "http_status": 200,
+ "title": "진흥기업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.chinhung.co.kr/privacy/info-graphic"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d57bcd492d7f26098ba5e65faae5d7270a36d79c79c65f720c3ffad04cdfd424",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d57bcd492d7f26098ba5e65faae5d7270a36d79c79c65f720c3ffad04cdfd424",
+   "bytes": 3880,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "410647cf44fd707038fe0eed63c79021960b298d7a4688817abc0ba13a58e50f",
+   "bytes": 732,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ce06a0b3ba8350e1ac80b6e8603d67f24093db5dc8ee0997d0a76a9070f7c114",
+   "bytes": 21462,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1912c80c51ec0139f6daa51b2b91e8fa3a9b158d9c8889c20b424a45fc62ce93",
+   "bytes": 5503,
+   "committed": false
+  }
+ }
+}

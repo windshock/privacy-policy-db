@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_9575f3adf025bb18",
+ "org_id": "org:무림페이퍼",
+ "source_id": "src_527284aa8e861933",
+ "requested_url": "https://moorim.co.kr/member/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:46+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://moorim.co.kr/member/privacy.php",
+ "http_status": 200,
+ "title": "생활에 가치를 더하는, 무림",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://moorim.co.kr/member/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3f1d13813a4cba106998f7fa3b8c4260ac3e532449242bc86c7a4ec41f68d356",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "3f1d13813a4cba106998f7fa3b8c4260ac3e532449242bc86c7a4ec41f68d356",
+   "bytes": 10760,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "217cdfd0b0cf1c39dfdce7b05775b0b8aaaf3d53c9c9e279d1ebcc78b5a31b9f",
+   "bytes": 27283,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d8ec6ab67056be51cb011a041b10a03dcdf91d8c5748037dbd5952d17406502c",
+   "bytes": 9123,
+   "committed": false
+  }
+ }
+}
