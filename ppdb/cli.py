@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, changes, check, collect, db, discover, extract, legacy, pilot, query, reviews, stats
+from . import audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -217,6 +217,16 @@ def cmd_stats(args):
     print(path.read_text(encoding="utf-8"))
 
 
+def cmd_export_legacy(args):
+    records, meta = exporter.export_legacy(db.connect(args.db), args.as_of)
+    out = ROOT / "docs/flow-map/db_export_policies.json"
+    out.write_text(json.dumps(records, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    out.with_suffix(".meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(meta, ensure_ascii=False), f"-> {out}")
+    print("그래프 재생성: PPDB_POLICIES_JSON=docs/flow-map/db_export_policies.json PPDB_OUT_SUFFIX=_db "
+          "node scripts/analyze_depth_weighted_risk.js && (같은 환경변수로) node scripts/build_sector_map_html.js")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -268,6 +278,9 @@ def main(argv=None):
     st = sub.add_parser("stats", help="DB 현황 보고서")
     st.add_argument("--date", default=date.today().isoformat())
     st.set_defaults(func=cmd_stats)
+    ex = sub.add_parser("export-legacy", help="DB를 레거시 그래프 생성기 입력 형식으로 내보낸다")
+    ex.add_argument("--as-of", default=date.today().isoformat())
+    ex.set_defaults(func=cmd_export_legacy)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

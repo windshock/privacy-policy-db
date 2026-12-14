@@ -24,14 +24,14 @@
      "latest_collected_at": "2026-12-13T22:46:42+00:00",
      "examples": [
       {
-       "claim_id": "clm_5d3c6fa6fc7c4b94",
+       "claim_id": "clm_c1ce10cfad79d451",
        "kind": "outsourcing",
        "task_or_purpose": "서비스에 필요한 서버 운용",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_7608d4ff5b604b60",
+       "claim_id": "clm_cf3056d92b7e8024",
        "kind": "outsourcing",
        "task_or_purpose": "서비스에 필요한 서버 운용",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=91",
@@ -95,21 +95,21 @@
      "latest_collected_at": "2026-12-13T22:46:42+00:00",
      "examples": [
       {
-       "claim_id": "clm_7d6ca405c55f4af3",
+       "claim_id": "clm_3bc5a74fc6c36bc5",
        "kind": "outsourcing",
        "task_or_purpose": "개인정보 이용, 처리 위탁 및 정보∙광고 수신 동의 고객에 대한 SK텔레콤과 제휴사의 상품∙서비스 광고/홍보/프로모션/이벤트 제공 활동",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_2cb0d8df3624cf12",
+       "claim_id": "clm_aa6fceb582e6a302",
        "kind": "outsourcing",
        "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_591a3de22ba21ebd",
+       "claim_id": "clm_850a9c2ae4d6cdfc",
        "kind": "outsourcing",
        "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
@@ -307,21 +307,21 @@
      "latest_collected_at": "2026-12-13T22:46:49+00:00",
      "examples": [
       {
-       "claim_id": "clm_22abba2b10ac2283",
+       "claim_id": "clm_c85769eca541ddad",
        "kind": "outsourcing",
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
        "source_url": "https://www.miral.org/etc/privacy_250331.do",
        "collected_at": "2026-12-13T22:46:49+00:00"
       },
       {
-       "claim_id": "clm_ba6074c73da85f56",
+       "claim_id": "clm_1f5cd7a83f45a93b",
        "kind": "outsourcing",
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
        "source_url": "https://www.miral.org/etc/privacy_230529.do",
        "collected_at": "2026-12-13T22:46:46+00:00"
       },
       {
-       "claim_id": "clm_61f0673cfa4d696f",
+       "claim_id": "clm_cdd4647338f100d5",
        "kind": "outsourcing",
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금의 세제혜택을 위하여 국세청 전자기부금영수증 등록 및 기부금영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
        "source_url": "https://www.miral.org/etc/privacy.do",
@@ -357,7 +357,7 @@
      "latest_collected_at": "2026-12-13T22:46:56+00:00",
      "examples": [
       {
-       "claim_id": "clm_efd7c8109dbf70db",
+       "claim_id": "clm_83e417c9f5d1e4dc",
        "kind": "outsourcing",
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
        "source_url": "https://www.plankorea.or.kr/additional/privacy-policy/",
@@ -379,7 +379,7 @@
      "latest_collected_at": "2026-12-13T22:46:51+00:00",
      "examples": [
       {
-       "claim_id": "clm_9e1ee1bbfef0dcd5",
+       "claim_id": "clm_b29b961fe1217617",
        "kind": "outsourcing",
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
        "source_url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1",
@@ -415,21 +415,21 @@
      "latest_collected_at": "2026-12-13T22:46:39+00:00",
      "examples": [
       {
-       "claim_id": "clm_1f8f6e0f2edcd5e0",
+       "claim_id": "clm_e478fa21e16aa924",
        "kind": "third_party_provision",
        "task_or_purpose": "· OK 캐쉬백 서비스 가입 및 서비스 제공 · OK 캐쉬백 제휴 가맹점과의 각종 포인트 정산 · OK 캐쉬백 서비스 제공 관련 고지사항 전달, 본인의사 확인, 서비스 관련 상담, 불만 처리 등 원활한 의사소통 경로",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
        "collected_at": "2026-12-13T22:46:39+00:00"
       },
       {
-       "claim_id": "clm_50eb168cde4e1c7f",
+       "claim_id": "clm_2368b94b9a5e2a7b",
        "kind": "outsourcing",
        "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
        "collected_at": "2026-12-13T22:46:39+00:00"
       },
       {
-       "claim_id": "clm_3b24f462cd2f2b9e",
+       "claim_id": "clm_cd0db7b6fcaef86e",
        "kind": "outsourcing",
        "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
@@ -537,21 +537,21 @@
      "latest_collected_at": "2026-12-13T22:46:42+00:00",
      "examples": [
       {
-       "claim_id": "clm_7d6ca405c55f4af3",
+       "claim_id": "clm_3bc5a74fc6c36bc5",
        "kind": "outsourcing",
        "task_or_purpose": "개인정보 이용, 처리 위탁 및 정보∙광고 수신 동의 고객에 대한 SK텔레콤과 제휴사의 상품∙서비스 광고/홍보/프로모션/이벤트 제공 활동",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_2cb0d8df3624cf12",
+       "claim_id": "clm_aa6fceb582e6a302",
        "kind": "outsourcing",
        "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_591a3de22ba21ebd",
+       "claim_id": "clm_850a9c2ae4d6cdfc",
        "kind": "outsourcing",
        "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
@@ -585,21 +585,21 @@
      "latest_collected_at": "2026-12-13T22:46:42+00:00",
      "examples": [
       {
-       "claim_id": "clm_7d6ca405c55f4af3",
+       "claim_id": "clm_3bc5a74fc6c36bc5",
        "kind": "outsourcing",
        "task_or_purpose": "개인정보 이용, 처리 위탁 및 정보∙광고 수신 동의 고객에 대한 SK텔레콤과 제휴사의 상품∙서비스 광고/홍보/프로모션/이벤트 제공 활동",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_2cb0d8df3624cf12",
+       "claim_id": "clm_aa6fceb582e6a302",
        "kind": "outsourcing",
        "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
        "collected_at": "2026-12-13T22:46:40+00:00"
       },
       {
-       "claim_id": "clm_591a3de22ba21ebd",
+       "claim_id": "clm_850a9c2ae4d6cdfc",
        "kind": "outsourcing",
        "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",

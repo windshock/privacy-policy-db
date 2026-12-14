@@ -12,7 +12,7 @@ from .legacy import _section_score, ensure_org, name_variants
 from .names import canonical_name
 from .util import ROOT, dumps, stable_id
 
-VERSION = "table-v2"
+VERSION = "table-v3"
 RUN_ID = f"extract:{VERSION}"
 
 SUB_COL = re.compile(r"재\s*위탁(?!\s*(업무|내용|하는))|재\s*수탁")
@@ -28,7 +28,9 @@ SPLIT = re.compile(r"\s*(?:,|/|、|ㆍ|·|;|\s-\s)\s*")
 NOT_NAME = re.compile(r"^(해당\s*없음|없음|-|–|—|미정|기타|등)$|[.。]$|\d{4}\s*[.년]|"
                       r"^\d+\s*(년|개월|달|주|일|시간)|까지$|추적|쿠키|cookie|"
                       r"@|\d{2,4}-\d{3,4}-\d{4}|https?://|"
-                      r"(담당|부서|부서명|팀|책임자|담당자|상담원|성명|구분|연락처|전자우편|이메일|응대|청구 접수)$", re.I)
+                      r"(담당|부서|부서명|팀|책임자|담당자|상담원|성명|구분|연락처|전자우편|이메일|응대|청구 접수)$|"
+                      r"\s(운영|관리|개발|유지보수|발송|대행|처리|지원|업무|제공|수행|분석|구축)$", re.I)
+NAME_TASK_PAIR = re.compile(r"([^:\n]{2,80}?)\s*:\s*")
 # 브라우저 설정 안내(예: '설정 > 쿠키')가 업무 칸에 있는 행은 관계가 아니다.
 GUIDE_ROW = re.compile(r"\S\s*>\s*\S.*>|설정\s*>|브라우저")
 NON_RELATION_TABLE = re.compile(r"쿠키|cookie|보유\s*기간만|파기\s*방법", re.I)
@@ -84,6 +86,10 @@ def pick(header, regex, exclude, prefer=None):
 
 def split_names(cell: str):
     out = []
+    if NAME_TASK_PAIR.search(cell) and not re.search(r"https?:", cell):
+        # "회사A: 업무 - 회사B, 회사C: 업무" 형태면 콜론 왼쪽만 이름으로 본다.
+        segments = re.split(r"\s+-\s+|^-\s*|\n|•|·", cell)
+        cell = ", ".join(seg.split(":", 1)[0] for seg in segments if ":" in seg)
     for part in SPLIT.split(cell):
         part = re.sub(r"\s*등\s*\)?$", "", part.strip(" -•∙*·\t")).strip()
         if part.endswith(")") and part.count("(") < part.count(")"):

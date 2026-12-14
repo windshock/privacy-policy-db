@@ -1,0 +1,10 @@
+{
+ "generated_at": "2026-12-14T00:57:12+00:00",
+ "tool": "ppdb 0.1.0 export-legacy",
+ "as_of": "2026-12-14",
+ "records": 786,
+ "new_capture_claims": 18363,
+ "legacy_claims": 1941,
+ "sub_chain_edges": 1524,
+ "rule": "조직별: 새 수집 캡처가 있으면 출처별 최신 캡처(as_of 기준)의 추출 주장, 없으면 레거시 주장. 품질 미달 원문과 rejected 주장 제외. 재위탁은 상위 수탁자 → 재수탁자 레코드로 분리."
+}

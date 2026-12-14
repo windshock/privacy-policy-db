@@ -2,9 +2,12 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const parsedPath = path.join(root, 'docs/flow-map/parsed_all_policies_v3.json');
-const outJsonPath = path.join(root, 'docs/flow-map/depth_weighted_risk.json');
-const outMdPath = path.join(root, 'docs/flow-map/depth_weighted_risk_report.md');
+// PPDB_POLICIES_JSON으로 입력을, PPDB_OUT_SUFFIX로 출력 파일 접미사를 바꿀 수 있다(ppdb export-legacy 결과용).
+const parsedPath = process.env.PPDB_POLICIES_JSON || path.join(root, 'docs/flow-map/parsed_all_policies_v3.json');
+const outSuffix = process.env.PPDB_OUT_SUFFIX || '';
+const withSuffix = (file) => file.replace(/(\.[a-z]+)$/, `${outSuffix}$1`);
+const outJsonPath = withSuffix(path.join(root, 'docs/flow-map/depth_weighted_risk.json'));
+const outMdPath = withSuffix(path.join(root, 'docs/flow-map/depth_weighted_risk_report.md'));
 
 const parsed = JSON.parse(fs.readFileSync(parsedPath, 'utf8'));
 
