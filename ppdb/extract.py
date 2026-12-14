@@ -12,11 +12,11 @@ from .legacy import _section_score, ensure_org, name_variants
 from .names import canonical_name
 from .util import ROOT, dumps, stable_id
 
-VERSION = "table-v1"
+VERSION = "table-v2"
 RUN_ID = f"extract:{VERSION}"
 
 SUB_COL = re.compile(r"재\s*위탁(?!\s*(업무|내용|하는))|재\s*수탁")
-NAME_COL = re.compile(r"위탁\s*받는\s*자|수탁|위탁\s*협력\s*회사|위탁\s*업체|업체\s*명|회사\s*명|"
+NAME_COL = re.compile(r"위탁\s*받는\s*자|수탁(?!\s*(업무|내용|목적|사무))|위탁\s*협력\s*회사|위탁\s*업체|업체\s*명|회사\s*명|"
                       r"제공\s*받는\s*자(?!의)|제공\s*대상|제공\s*기관|이전\s*받는\s*자(?!의)")
 TASK_COL = re.compile(r"업무|목적|내용")
 ITEMS_COL = re.compile(r"항목|종류|제공되는\s*개인정보")
@@ -26,7 +26,11 @@ PROVISION_HINT = re.compile(r"제공|이전")
 AMBIGUOUS_NAME = re.compile(r"제공\s*대상|업체\s*명|회사\s*명|^업체$")
 SPLIT = re.compile(r"\s*(?:,|/|、|ㆍ|·|;|\s-\s)\s*")
 NOT_NAME = re.compile(r"^(해당\s*없음|없음|-|–|—|미정|기타|등)$|[.。]$|\d{4}\s*[.년]|"
-                      r"^\d+\s*(년|개월|달|주|일|시간)|까지$|추적|쿠키|cookie", re.I)
+                      r"^\d+\s*(년|개월|달|주|일|시간)|까지$|추적|쿠키|cookie|"
+                      r"@|\d{2,4}-\d{3,4}-\d{4}|https?://|"
+                      r"(담당|부서|부서명|팀|책임자|담당자|상담원|성명|구분|연락처|전자우편|이메일|응대|청구 접수)$", re.I)
+# 브라우저 설정 안내(예: '설정 > 쿠키')가 업무 칸에 있는 행은 관계가 아니다.
+GUIDE_ROW = re.compile(r"\S\s*>\s*\S.*>|설정\s*>|브라우저")
 NON_RELATION_TABLE = re.compile(r"쿠키|cookie|보유\s*기간만|파기\s*방법", re.I)
 
 
@@ -82,6 +86,8 @@ def split_names(cell: str):
     out = []
     for part in SPLIT.split(cell):
         part = re.sub(r"\s*등\s*\)?$", "", part.strip(" -•∙*·\t")).strip()
+        if part.endswith(")") and part.count("(") < part.count(")"):
+            part = part[:-1].strip()  # 짝이 없는 닫는 괄호(목록이 잘린 흔적)
         if 2 <= len(part) <= 60 and not NOT_NAME.search(part):
             out.append(part)
     return out
@@ -193,6 +199,9 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter, ver
             if row == header:
                 continue
             cell = lambda i: row[i].strip() if i is not None and i < len(row) else ""
+            if GUIDE_ROW.search(" ".join(row)):
+                counts["rows_skipped_guide"] += 1
+                continue
             for kind, name_cell, task_value, parent in row_claims(specs, sub_spec, row):
                 for p_index, name in enumerate(split_names(name_cell)):
                     to_org = ensure_org(conn, name, version)

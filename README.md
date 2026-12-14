@@ -23,6 +23,7 @@ python3 -m ppdb pilot select|collect|report   # 시범 수집
 python3 -m ppdb diff 밀알복지재단               # 같은 방침의 버전 간 변경 후보(시행일 순)
 python3 -m ppdb retable --reason '<사유>'      # 표 추출 JS를 고친 뒤 raw/dom.html에서 tables.json 재생성
 python3 -m ppdb stats                         # DB 현황 보고서 reports/db-status-YYYYMMDD.md
+# 정밀도 측정 기록: data/eval/, reports/precision-*.md (판정자 AI, 참고 수치)
 python3 -m unittest discover tests            # 테스트(합성 픽스처)
 ```
 

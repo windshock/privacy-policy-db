@@ -11,8 +11,8 @@
   "new_policy_ratio": "49/51",
   "legacy_policy_ratio": "46/50",
   "orgs_with_relation_table": "35/51",
-  "new_claims": 2579,
-  "new_claims_with_task": 2423,
+  "new_claims": 2524,
+  "new_claims_with_task": 2373,
   "legacy_claims": 382,
   "legacy_claims_with_task": 18
  },
@@ -102,8 +102,8 @@
    "failure_reason": null,
    "doc_quality": "policy",
    "relation_tables": 8,
-   "claims": 926,
-   "claims_with_task": 926,
+   "claims": 894,
+   "claims_with_task": 894,
    "legacy_doc_quality": [
     "not_policy",
     "not_policy"
@@ -172,9 +172,9 @@
    "status": "ok",
    "failure_reason": null,
    "doc_quality": "policy",
-   "relation_tables": 10,
-   "claims": 71,
-   "claims_with_task": 71,
+   "relation_tables": 9,
+   "claims": 65,
+   "claims_with_task": 65,
    "legacy_doc_quality": [
     "policy",
     "policy"
@@ -279,7 +279,7 @@
    "doc_quality": "policy",
    "relation_tables": 1,
    "claims": 5,
-   "claims_with_task": 0,
+   "claims_with_task": 5,
    "legacy_doc_quality": [],
    "legacy_claims": 0,
    "legacy_claims_with_task": 0
@@ -456,8 +456,8 @@
    "failure_reason": null,
    "doc_quality": "policy",
    "relation_tables": 2,
-   "claims": 6,
-   "claims_with_task": 6,
+   "claims": 3,
+   "claims_with_task": 3,
    "legacy_doc_quality": [
     "policy"
    ],
@@ -640,8 +640,8 @@
    "failure_reason": null,
    "doc_quality": "policy",
    "relation_tables": 5,
-   "claims": 47,
-   "claims_with_task": 43,
+   "claims": 40,
+   "claims_with_task": 36,
    "legacy_doc_quality": [
     "policy"
    ],
@@ -786,8 +786,8 @@
    "failure_reason": null,
    "doc_quality": "policy",
    "relation_tables": 3,
-   "claims": 31,
-   "claims_with_task": 31,
+   "claims": 29,
+   "claims_with_task": 29,
    "legacy_doc_quality": [
     "policy",
     "policy",
@@ -988,8 +988,8 @@
    "failure_reason": null,
    "doc_quality": "policy",
    "relation_tables": 3,
-   "claims": 91,
-   "claims_with_task": 17,
+   "claims": 86,
+   "claims_with_task": 12,
    "legacy_doc_quality": [
     "policy"
    ],
