@@ -54,7 +54,8 @@ def build():
     G = json.loads((ROOT / "data/assets-private/guess.json").read_text(encoding="utf-8"))
     bp = ROOT / "data/assets-private/bands.json"
     global SUBJECT_BANDS
-    SUBJECT_BANDS = json.loads(bp.read_text(encoding="utf-8"))["bands"] if bp.exists() else {}
+    BJ = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else {"bands": {}, "hosts": {}}
+    SUBJECT_BANDS = BJ["bands"]
     H = A["hosts"]
 
     principals = {}          # org -> {kinds, n}
@@ -151,6 +152,20 @@ def build():
         hosts.setdefault(h, {"ips": v["dns"]["ips"], "owners": v.get("owners", []), "styles": set()})
         hosts[h]["styles"].add("ct_org")
         edges.append((ct_key, f"host:{h}", "ct_org", ""))
+    # SK플래닛 대역의 근거 호스트(자사 브랜드 포함)를 대역마다 최대 3개 넣는다. 근거 종류별로 선 모양을 다르게 한다
+    seed_key = "svc:seed"
+    seed_style = {"cert": "ct_org", "registrant": "registrant", "ip_owner": "ipowner"}
+    added = False
+    for band, sb in SUBJECT_BANDS.items():
+        for h, kinds in list(sb["seed_hosts"].items())[:3]:
+            if not added:
+                services[seed_key] = {"label": "SK플래닛 근거 호스트 (인증서·도메인 등록인·IP 등록 정보)", "org": "",
+                                      "kinds": {"seed"}, "hostkey": ""}
+                edges.append(("hub", seed_key, "policy", ""))
+                added = True
+            hv = BJ["hosts"].get(h, {})
+            hosts.setdefault(h, {"ips": hv.get("ips", []), "owners": hv.get("owners", []), "styles": set()})
+            edges.append((seed_key, f"host:{h}", seed_style[kinds[0]], ""))
     # 호스트 → /24
     bands = {}
     for h, hv in hosts.items():
@@ -164,7 +179,7 @@ def build():
         text = json.dumps(o, ensure_ascii=False)
         b = bands.setdefault(band, {"owner": holder, "net": o.get("netname") or "", "kind": owner_kind(text), "hosts": set()})
         b["hosts"].add(h)
-        edges.append((f"host:{h}", f"band:{band}", "dns", ""))
+        edges.append((f"host:{h}", f"band:{band}", "dns_subj" if band in SUBJECT_BANDS else "dns", ""))
     # 그림의 호스트와 이어지지 않아도 SK플래닛이 쓰는 대역(ppdb assets-bands)은 모두 서버층에 넣는다
     for band, sb in SUBJECT_BANDS.items():
         holder = re.sub(r"^AS\d+\s+", "", sb.get("owner") or "?").split(" - ")[-1][:28]
@@ -203,7 +218,7 @@ def render(principals, services, hosts, bands, edges, cols):
     X = {0: 40, 1: 420, 2: 640, 3: 1120, 4: 1600}
     Wd = {0: 300, 1: 150, 2: 380, 3: 360, 4: 330}
     RH = 26
-    top = 250
+    top = 280
     n_rows = max(len(c) for c in cols.values())
     H_px = top + n_rows * RH + 200
     coords = {}
@@ -219,6 +234,7 @@ def render(principals, services, hosts, bands, edges, cols):
         "entrust": ("#2a78d6", "", 2.2), "provide": ("#eb6834", "", 2.2), "both": ("#6250d6", "", 2.2),
         "policy": ("#8a8880", "", 1.4), "case": ("#8a8880", "4 4", 1.4), "play": ("#2a78d6", "", 1.6),
         "ct_org": ("#eb6834", "7 5", 1.6), "guess": ("#c98500", "2 4", 2.0), "dns": ("#c8c6bf", "", 1.2),
+        "dns_subj": ("#2a78d6", "", 2.4), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
     }
     for a, b, st, _ in edges:
         if a not in coords or b not in coords:
@@ -249,7 +265,7 @@ def render(principals, services, hosts, bands, edges, cols):
             divs.append(f'<div class="nd org" style="left:{x}px;top:{y}px;width:{Wd[0]}px"><b>{e(org)}</b><span>{e(ks)}</span></div>')
         elif n.startswith("svc:"):
             sv = services[n]
-            cls = "nd svc ct" if n == "svc:ct" else ("nd svc case" if n.startswith("svc:case") else "nd svc")
+            cls = "nd svc ct" if n == "svc:ct" else ("nd svc seed" if n == "svc:seed" else ("nd svc case" if n.startswith("svc:case") else "nd svc"))
             org = f'<span>{e(sv["org"])}</span>' if sv["org"] and not sv["label"].startswith("(") else ""
             divs.append(f'<div class="{cls}" style="left:{x}px;top:{y}px;width:{Wd[2]}px">{e(sv["label"])}{org}</div>')
         elif n.startswith("host:"):
@@ -279,7 +295,9 @@ def render(principals, services, hosts, bands, edges, cols):
 <div class="legend">
  <div><b>원청 → SK플래닛</b><i style="border-color:#2a78d6"></i>위탁 <i style="border-color:#eb6834"></i>제3자 제공 <i style="border-color:#6250d6"></i>둘 다</div>
  <div><b>서비스 → 호스트 근거</b><i style="border-color:#2a78d6"></i>앱스토어(개발사 일치) <i style="border-color:#8a8880"></i>방침 원문·사례 문서 URL
-   <i class="d" style="border-color:#c98500"></i>사업 단어 이름 추측 <i class="d2" style="border-color:#eb6834"></i>SK플래닛 명의 인증서</div>
+   <i class="d" style="border-color:#c98500"></i>사업 단어 이름 추측 <i class="d2" style="border-color:#eb6834"></i>SK플래닛 명의 인증서
+   <i class="d2" style="border-color:#2a78d6"></i>도메인 등록인 SK플래닛 <i class="d2" style="border-color:#6250d6"></i>IP 등록 정보 SK플래닛</div>
+ <div><b>호스트 → 대역</b><i style="border-color:#2a78d6;border-top-width:3px"></i>SK플래닛 대역으로 감 <i style="border-color:#c8c6bf"></i>그 밖의 대역</div>
  <div><b>IP 대역 소유</b><s style="background:#2a78d6"></s>SK플래닛(인증서·도메인 등록인·IP 등록 정보 근거) <s style="background:#1baf7a"></s>SKT·SKB·SK㈜ <s style="background:#9a988f"></s>클라우드·CDN <s style="background:#6250d6"></s>기타
    · <u>주황 테두리</u> = 서로 다른 서비스가 같은 대역을 씀
    · 호스트 <u>파랑 테두리</u> = 그 대역 안</div>
@@ -304,7 +322,7 @@ svg{{position:absolute;left:0;top:0}}
 white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:8px;align-items:center}}
 .nd span{{color:#7a7873;font-size:12px;margin-left:auto}}
 .org b{{font-weight:800}}
-.svc{{border-left:4px solid #8a8880}}.svc.ct{{border-left-color:#eb6834;font-weight:800;color:#b84a1e}}.svc.case{{border-left-color:#c98500}}
+.svc{{border-left:4px solid #8a8880}}.svc.seed{{border-left-color:#2a78d6;font-weight:800;color:#1d5fae}}.svc.ct{{border-left-color:#eb6834;font-weight:800;color:#b84a1e}}.svc.case{{border-left-color:#c98500}}
 .host{{font-family:"SF Mono",Menlo,monospace;font-size:12.5px}}
 .host.found{{background:#fdf0e9;border-color:#eb6834;font-weight:800}}
 .band{{font-family:"SF Mono",Menlo,monospace;font-size:12.5px;border-left:5px solid}}
@@ -322,7 +340,7 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:8px;a
 {legend}
 <svg width="{W_px}" height="{H_px}">{''.join(svg)}</svg>
 {''.join(divs)}
-<div class="foot">서비스당 호스트는 근거가 강한 순으로 최대 {MAX_HOSTS_PER_SERVICE}개. 인증서 열은 SK플래닛 자사 브랜드 도메인을 빼고, 해석되며 2024년 이후 갱신된 것만 넣었다.
+<div class="foot">서비스당 호스트는 근거가 강한 순으로 최대 {MAX_HOSTS_PER_SERVICE}개. 인증서 열은 SK플래닛 자사 브랜드 도메인을 빼고, 해석되며 2024년 이후 갱신된 것만 넣었다. SK플래닛 대역(ppdb assets-bands)은 대역마다 근거 호스트를 최대 3개 넣었다.
 대역 소유는 공개 등록 정보일 뿐 운영 주체가 아니다. 생성: python3 scripts/overview/make_layers.py</div>
 </div></body></html>""", W_px, H_px
 
