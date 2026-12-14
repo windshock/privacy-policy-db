@@ -145,7 +145,8 @@ def cmd_collect(args):
             targets = targets[:args.limit]
     print(f"collecting {len(targets)} URL(s)", flush=True)
     with collect.Collector(screenshot=not args.no_screenshot) as collector:
-        for org_id, url, source_id, basis in targets:
+        for n, (org_id, url, source_id, basis) in enumerate(targets, 1):
+            print(f"-> [{n}/{len(targets)}] {url}", flush=True)
             meta = collector.capture(org_id, url, source_id, basis)
             print(f"{meta['status']:6} {meta.get('doc_quality', '-'):12} tables={meta.get('tables', 0):<3} "
                   f"{org_id} {url} {meta.get('failure_reason') or ''}", flush=True)

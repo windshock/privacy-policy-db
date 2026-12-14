@@ -169,6 +169,7 @@ class Collector:
                                             user_agent=self.user_agent)
         meta["user_agent"] = self.user_agent
         page = context.new_page()
+        page.set_default_timeout(20000)  # content()·evaluate() 등이 무한정 기다리지 않게 한다
         responses = []
         page.on("response", lambda r: responses.append((r, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))))
         try:
@@ -232,6 +233,8 @@ class Collector:
             if rtype not in BODY_TYPES and "pdf" not in ctype:
                 continue
             try:
+                if resp.request.timing.get("responseEnd", -1) < 0:
+                    continue  # 끝나지 않은 응답(롱폴링·스트리밍)은 본문을 기다리지 않는다
                 body = resp.body()[:MAX_BODY]
             except Exception:
                 continue  # 리디렉트 응답 등 본문 없음
