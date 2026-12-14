@@ -1,0 +1,76 @@
+{
+ "capture_id": "cap_0019a8497acfc889",
+ "org_id": "org:카카오헬스케어",
+ "source_id": "src_241fe712becff09b",
+ "requested_url": "https://kakaohealthcare.com/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:18:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://kakaohealthcare.com/",
+ "http_status": 200,
+ "title": "카카오헬스케어",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kakaohealthcare.com/"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://player.vimeo.com/video/1208659686?title=0&muted=1&autoplay=1&autopause=0&controls=0&loop=1&background=1&app_id=122963"
+  },
+  {
+   "index": 3,
+   "url": "https://player.vimeo.com/video/1189279736?title=0&muted=1&autoplay=1&autopause=0&controls=0&loop=1&background=1&app_id=122963"
+  },
+  {
+   "index": 4,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/haqhz/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto"
+  },
+  {
+   "index": 5,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/gsywn/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e23ae2491c7393e2922de4afb98cf0e3fa8c9333c9477f76c7c45fd0d67946ab",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 17,
+ "files": {
+  "text.txt": {
+   "sha256": "e23ae2491c7393e2922de4afb98cf0e3fa8c9333c9477f76c7c45fd0d67946ab",
+   "bytes": 8736,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cad667edc4bb6b4cd230585a4e313482ccbb4e343bd536ce9d278ab548b8ef49",
+   "bytes": 2600550,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "929cfd25f8d608f9fe93294df068d323167a06318e530740312b3149b36fbdd2",
+   "bytes": 3867379,
+   "committed": false
+  }
+ }
+}

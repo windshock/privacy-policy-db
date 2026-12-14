@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_724021e96ea0e06c",
+ "org_id": "org:네이버웹툰",
+ "source_id": "src_8202ae469eddc2b0",
+ "requested_url": "https://webtoonscorp.com/ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:56:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://webtoonscorp.com/ko/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 : WEBTOON",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://webtoonscorp.com/ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a520bdb3eda925b0c22eec87b4c90ee71351ed4dc2e7eeecf0be89622368d772",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a520bdb3eda925b0c22eec87b4c90ee71351ed4dc2e7eeecf0be89622368d772",
+   "bytes": 12424,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "cf1fc5a57a4bd0793765fe1181b13699c7d6a05e719acc407a8e7416a8c4578e",
+   "bytes": 2295,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6cae2647f109b77320791fac82d03ecae4dfc2f92bffc694366dbfabe04585af",
+   "bytes": 171632,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "60c0ca4541807fbc638da44ec926e3ef0dd5e3fdc7f32fcf8f60896e11e8ff9a",
+   "bytes": 30983,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dbd42dc652392aa9"
+}

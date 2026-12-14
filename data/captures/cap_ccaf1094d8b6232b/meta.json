@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ccaf1094d8b6232b",
+ "org_id": "org:일신방직",
+ "source_id": "src_3d60f61c2d118cba",
+ "requested_url": "http://ilshin.co.kr/front/kor/common/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://ilshin.co.kr/front/kor/common/privacy.do",
+ "http_status": 200,
+ "title": "일신방직",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://ilshin.co.kr/front/kor/common/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4034b7a47e0af49bc74a88661d51cef48b485684a9d49e2e5ca7043738ce7631",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4034b7a47e0af49bc74a88661d51cef48b485684a9d49e2e5ca7043738ce7631",
+   "bytes": 8010,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8560cd3105333d77d79dad04803242800e2b95c22e7d6959e83da21f193ed46a",
+   "bytes": 28660,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ccd4acb323f4a655e89aac84acd44556e170d82b996315c4ff20e25cb8144f0a",
+   "bytes": 7923,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c856c217974ff0dd"
+}

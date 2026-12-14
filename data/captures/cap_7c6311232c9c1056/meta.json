@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_7c6311232c9c1056",
+ "org_id": "org:LF",
+ "source_id": "src_00084894ec965281",
+ "requested_url": "https://www.lfcorp.com:4440/ko/etc/easyPrivacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:50:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "8c018e090835c34322ebd6c5a72ebf0d5d0f5a9add077684f87c1b660be5e51e",
+   "bytes": 302,
+   "committed": false
+  }
+ }
+}

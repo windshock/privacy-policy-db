@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8a2330eb8b8e3e15",
+ "org_id": "org:동화약품",
+ "source_id": "src_8a18e039a6d8c921",
+ "requested_url": "https://dong-wha.co.kr/esg/information/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:51+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dong-wha.co.kr/esg/information/privacy.asp",
+ "http_status": 200,
+ "title": "동화약품 - 정보보호 - 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dong-wha.co.kr/esg/information/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6ba5e156dbae126bf7e84a21fe0c063045c1bf207d371d7276a4fb60869c8a86",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "6ba5e156dbae126bf7e84a21fe0c063045c1bf207d371d7276a4fb60869c8a86",
+   "bytes": 10037,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "488938215c58f72e047378dd074194289cfacb5f609f9ec7e5cfc958b69f8c92",
+   "bytes": 338,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "515978c96fa74d3b68d73c18b663f8c294b792ace470e4aebdf9e253c1b99855",
+   "bytes": 30440,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "96135aff70c8aa879d760ceec6fe1f3d3c06850da3fd07f021f7ebc915a02796",
+   "bytes": 9467,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_51f1d0b88e171d04"
+}

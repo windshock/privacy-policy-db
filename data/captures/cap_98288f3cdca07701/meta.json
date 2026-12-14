@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_98288f3cdca07701",
+ "org_id": "org:삼익THK",
+ "source_id": "src_dde3188cc161936e",
+ "requested_url": "https://samickthk.co.kr/kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:05:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samickthk.co.kr/kr/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침ㅣ삼익THK",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samickthk.co.kr/kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a76b622d9ff4b5e407118ef4306c5492e98e8697c51c604e096a96713aecfe9a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "a76b622d9ff4b5e407118ef4306c5492e98e8697c51c604e096a96713aecfe9a",
+   "bytes": 8600,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f19d39fa6b93159a75f7905a1722567f7d2668f9bd705434f5608cbaed9f0c6c",
+   "bytes": 48709,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d4f87e016bf25dfb52efd2747324782002b3446350817f9c2425675ca1c3d453",
+   "bytes": 10630,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_8197e04cc0883a35"
+}

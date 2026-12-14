@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_6fc26a2dd640338e",
+ "org_id": "org:국도화학",
+ "source_id": "src_1f4403c2a34e501d",
+ "requested_url": "https://www.kukdo.com/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:55:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kukdo.com/etc/privacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 국도화학",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kukdo.com/etc/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8703e1d9caecd12b48bd0211d66ea7d23e86cf3b866071ef252f1223cbaa6412",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8703e1d9caecd12b48bd0211d66ea7d23e86cf3b866071ef252f1223cbaa6412",
+   "bytes": 9966,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9cd552b63238ee456710964a38bbde787d50708454c25dc877a3e583a1b8e327",
+   "bytes": 20587,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3270ce234e8b6e602b64a29f38116331947797603f714d919f0f9319746e15e5",
+   "bytes": 7225,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_cd0d82646d701834"
+}

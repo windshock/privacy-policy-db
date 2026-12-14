@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_e0aafcf0accbe9cc",
+ "org_id": "org:XCorp.",
+ "source_id": "src_51b61f0e07e79655",
+ "requested_url": "https://x.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:54:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://x.com/ko/privacy",
+ "http_status": 200,
+ "title": "X 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://x.com/ko/privacy"
+  },
+  {
+   "index": 1,
+   "url": "https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html?origin=https%3A%2F%2Fx.com"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4a3121669da90d1fa11616b84d2d5fed37a0d745e7da3b0fc5a08f75c6900972",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "4a3121669da90d1fa11616b84d2d5fed37a0d745e7da3b0fc5a08f75c6900972",
+   "bytes": 43852,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a27837a53cf9d419c441eba418d0af10d0d5c5afed9d78e4239af8418b745897",
+   "bytes": 492658,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b4a3c42d2124f01f96b4e45774dc27831b29a05043fc3daf4c312f630f9633f4",
+   "bytes": 159111,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f3d830e020c9aa82"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d049a5507fa28a48",
+ "org_id": "org:현대엘리베이터",
+ "source_id": "src_56d88e34eb040bd8",
+ "requested_url": "http://www.hyundaielevator.com/ko/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:28:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://www.hyundaielevator.com/ko/etc/privacy",
+ "http_status": 200,
+ "title": "현대엘리베이터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://www.hyundaielevator.com/ko/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f8ef1895d901ed9eb3a0ec31664279657c15d03c4b74587f73ec4864b7fe9008",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "f8ef1895d901ed9eb3a0ec31664279657c15d03c4b74587f73ec4864b7fe9008",
+   "bytes": 22835,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "279c90a7a9a796c15da48957abd714a260c067ed5eab208b7a0c5a8e35e90172",
+   "bytes": 7319,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9e42efbd984296328b72a77d02f99a5f13ba70e3d8b658d6bd4cd0df78781185",
+   "bytes": 60782,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a18491ad248c3c1a4ae2bf2352262f24cd7d69bd68c0b96f417de7b673838ee9",
+   "bytes": 6991,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_de1734dbd0d59037"
+}

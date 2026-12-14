@@ -1,0 +1,79 @@
+{
+ "capture_id": "cap_b4e5dce643cee32b",
+ "org_id": "org:신세계",
+ "source_id": "src_6c78e57e9bf2a860",
+ "requested_url": "https://www.shinsegae.com/policy/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:07:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.shinsegae.com/policy/privacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 신세계백화점",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.shinsegae.com/policy/privacy.do"
+  },
+  {
+   "index": 1,
+   "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6Ld3AwwsAAAAAEA6IVKmnpz9ApfkzPpaHEC82app&co=aHR0cHM6Ly93d3cuc2hpbnNlZ2FlLmNvbTo0NDM.&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=eb0c5cv3k2wi"
+  },
+  {
+   "index": 2,
+   "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LdsbKkqAAAAAPBi2oTvCWuPxgga_bL4-eA0wYLp&co=aHR0cHM6Ly93d3cuc2hpbnNlZ2FlLmNvbTo0NDM.&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=normal&sa=LOGIN&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=micy6dyeniq7"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "https://www.google.com/recaptcha/enterprise/bframe?hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdsbKkqAAAAAPBi2oTvCWuPxgga_bL4-eA0wYLp&bft=0dAFcWeA4lky26MM60KYVo-OFpOI3p1McUBDpC3THGqk84itg7nsIaadu0csHri2LkQH7tG-tF4q-NslPorgwiHKf2R0X2eNo5qw"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cb3440332b46e72315151863cc45e44df57b2698a38570ef8a6d4bc284dd94d8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 15,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "cb3440332b46e72315151863cc45e44df57b2698a38570ef8a6d4bc284dd94d8",
+   "bytes": 54637,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b424f4f1c68a1639bbd82606e6f554fbaf8046a55cce0f353c4718613227d865",
+   "bytes": 32894,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3aa21669aaa22e4014352835854033cca57426b3ef16f2d3a0a50b848c73859f",
+   "bytes": 456880,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "962bb7d012dec2a0de73cd815dccf5df14f3a0c407ea221641fe117812aa8b25",
+   "bytes": 152181,
+   "committed": false
+  }
+ }
+}

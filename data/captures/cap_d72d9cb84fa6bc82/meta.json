@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_d72d9cb84fa6bc82",
+ "org_id": "org:아이에스동서",
+ "source_id": "src_c7ec46e7264b88cf",
+ "requested_url": "https://isdongseo.co.kr/html/74",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:09:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://isdongseo.co.kr/html/74",
+ "http_status": 200,
+ "title": "아이에스동서",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://isdongseo.co.kr/html/74"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8fc52e115c58bc50ca9fed8b50495ab01d8b4fe2e883f1e7ea165304c7deaf54",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8fc52e115c58bc50ca9fed8b50495ab01d8b4fe2e883f1e7ea165304c7deaf54",
+   "bytes": 16464,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "efbc7d6650cf6274aee49c034956d1bdf4f4334ee5d00c6c0846a18b7f166f76",
+   "bytes": 55660,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2d52dccf57623c8e686fb7f57feded7d71a6829c051124b69bd245d77364501b",
+   "bytes": 10946,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d8bbd0d20cbe0cc4"
+}

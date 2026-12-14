@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d285b28ff2160e85",
+ "org_id": "org:롯데에너지머티리얼즈",
+ "source_id": "src_95355698596d2ee7",
+ "requested_url": "https://lotteenergymaterials.com/utility/notice_detail.do?&seq=8",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:01:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lotteenergymaterials.com/utility/notice_detail.do?&seq=8",
+ "http_status": 200,
+ "title": "롯데에너지머티리얼즈",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lotteenergymaterials.com/utility/notice_detail.do?&seq=8"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6fac3f65d47239607d519d4f8b8533784f948e2604c0cf1e3c08ff7988c700dc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "6fac3f65d47239607d519d4f8b8533784f948e2604c0cf1e3c08ff7988c700dc",
+   "bytes": 12841,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "32b056680540b344d500c5deecce409bbc9025b7a49e80a817a15be23c44dd3b",
+   "bytes": 7521,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ad035814f4bfd2444b4988ec79d8c6eace242892d8d8ec5ad0aa45f317b87290",
+   "bytes": 48125,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "becf855cde33fdb2ea06372a811c87eefe03ca047f996070a1af446e143bfe37",
+   "bytes": 11220,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_97d27f9a6297ca44"
+}

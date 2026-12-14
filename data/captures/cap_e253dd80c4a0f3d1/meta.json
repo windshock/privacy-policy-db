@@ -1,0 +1,81 @@
+{
+ "capture_id": "cap_e253dd80c4a0f3d1",
+ "org_id": "org:삼성전자",
+ "source_id": "src_770abd416988b51f",
+ "requested_url": "https://www.samsung.com/sec/info/privacy/10",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:05:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.samsung.com/sec/info/privacy/10/",
+ "http_status": 200,
+ "title": "삼성케어서비스 개인정보 처리방침 | Samsung 대한민국",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.samsung.com/sec/info/privacy/10/"
+  },
+  {
+   "index": 1,
+   "url": ""
+  },
+  {
+   "index": 2,
+   "url": "https://samsungsec.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.samsung.com"
+  },
+  {
+   "index": 3,
+   "url": "https://image.cauly.co.kr/script/caulytracker4.html"
+  },
+  {
+   "index": 4,
+   "url": "https://image.cauly.co.kr/websdk/common/lasted/template/get_scode.html"
+  },
+  {
+   "index": 5,
+   "url": "https://samsungkr.api.useinsider.com/worker-new.html"
+  },
+  {
+   "index": 6,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.samsung.com&origin=onetag&ceid=d8c67dc3-08cb-44dd-a577-c869b54f9d6b#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22samsung.com%22,%22topUrl%22:%22www.samsung.com%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22ea2bfe38-ffb4-47fb-a910-b4093a5a43d1%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6b4ab6d984bcccdb7f3da7fd79e197a0cbc09f3f1ec4d34bf7fb0bea1753ff1e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 49,
+ "files": {
+  "text.txt": {
+   "sha256": "6b4ab6d984bcccdb7f3da7fd79e197a0cbc09f3f1ec4d34bf7fb0bea1753ff1e",
+   "bytes": 30789,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4cf1e017ca97dabda7b9ac643c37a3d2e0d8aa556251cea477c4ec8fb3ad372b",
+   "bytes": 8123,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cc4bd140a6404e074116ed1a1fd90c4e656c73c3192b627fe022fa189b559558",
+   "bytes": 560543,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b7952ba7f7b21a53b04ac002c2234581bceef5ca169ad825b88030f5f72cd9b4",
+   "bytes": 536711,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_8f4c0b5f099a44a9"
+}

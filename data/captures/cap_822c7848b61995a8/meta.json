@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_822c7848b61995a8",
+ "org_id": "org:씨디네트웍스",
+ "source_id": "src_e06713425e588049",
+ "requested_url": "https://www.cdnetworks.com/ko/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:08:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cdnetworks.com/ko/privacy-policy/",
+ "http_status": 406,
+ "title": "개인정보 보호정책 - 씨디네트웍스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cdnetworks.com/ko/privacy-policy/"
+  },
+  {
+   "index": 1,
+   "url": "https://www.googletagmanager.com/ns.html?id=GTM-PJQZTSP"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 406",
+ "text_sha256": "f6448f73966f548b8ad87c314a6f905705d9f9a6c5efc05e5722cb8759267b3f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "f6448f73966f548b8ad87c314a6f905705d9f9a6c5efc05e5722cb8759267b3f",
+   "bytes": 180129,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b7bd4723c4a949e454cf5cab2f5f8777b619cbbac95a545a1476ac02ae76e7b6",
+   "bytes": 5943,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8ca79cb65d20e4224c28752ee571c4e083b7890b7480e5508881c82e97c46dbd",
+   "bytes": 680041,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ae40115b62bceef86dfa097d70e5162a4d5300f5ee29ed51bc7ed2de50486028",
+   "bytes": 78672,
+   "committed": false
+  }
+ }
+}

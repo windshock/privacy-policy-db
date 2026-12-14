@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_45b30227def50506",
+ "org_id": "org:위니아",
+ "source_id": "src_8b515d318c7cb28c",
+ "requested_url": "https://www.winia.com/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:15:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.winia.com/etc/privacy",
+ "http_status": 200,
+ "title": "위니아",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.winia.com/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "547c333d9dd23f80b1fa0c7c5af3edac2baebd64a380a879ea3325436952be80",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,third_party,title",
+ "tables": 1,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "547c333d9dd23f80b1fa0c7c5af3edac2baebd64a380a879ea3325436952be80",
+   "bytes": 27931,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "024685bf2781467dfb0fb14f12a04c9010edb25a21df02c89fcafe47d1f4680b",
+   "bytes": 2453,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d4ef621f7d98b4cb731fef3d5916b588617beba0a3a79cb2e8dbcb4bd708dea1",
+   "bytes": 62756,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a2a2bfab1c869c53e40302c552651c3496b87820d1278fcba463d237e1bee923",
+   "bytes": 17261,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ffa1a684c88caf2b"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3faedb68e019a6d4",
+ "org_id": "org:두올",
+ "source_id": "src_6d9b43c2f2f83e59",
+ "requested_url": "https://idual.co.kr/theme/basic/pop_privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:00:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://idual.co.kr/theme/basic/pop_privacy.php",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://idual.co.kr/theme/basic/pop_privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "94914d2744a48eb42eb180f411f829aba45c156069810cbe61b50a8a186e1e69",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "94914d2744a48eb42eb180f411f829aba45c156069810cbe61b50a8a186e1e69",
+   "bytes": 6445,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "838c10b9bdc2db09308d86779893a4ae9a4b5159ddf8ea4306b67867971ef834",
+   "bytes": 34230,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "434f57a5be510202b9a9cfe4acf296778ccb0e365497af47b6f2b23dc4b35140",
+   "bytes": 10893,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6c244152ceaddacb"
+}

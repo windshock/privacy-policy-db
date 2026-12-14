@@ -1,0 +1,111 @@
+{
+ "capture_id": "cap_e85bb38e5605ff2c",
+ "org_id": "org:롯데렌탈",
+ "source_id": "src_124aa738d591161d",
+ "requested_url": "https://www.lotterentacar.net/hp/kor/terms/personalInfo.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:01:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lotterentacar.net/hp/kor/terms/personalInfo.do",
+ "http_status": 200,
+ "title": "롯데렌터카",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lotterentacar.net/hp/kor/terms/personalInfo.do"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://astg.widerplanet.com/delivery/storage"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  },
+  {
+   "index": 8,
+   "url": "about:blank"
+  },
+  {
+   "index": 9,
+   "url": "about:blank"
+  },
+  {
+   "index": 10,
+   "url": "about:blank"
+  },
+  {
+   "index": 11,
+   "url": "about:blank"
+  },
+  {
+   "index": 12,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-a9839d42d898d283087cba49b9bdd745-s1797217281.413701%7Cetc%7Cwebview-1x0mh6z&qsc=vxde9g"
+  },
+  {
+   "index": 13,
+   "url": "https://lotterental.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.lotterentacar.net"
+  },
+  {
+   "index": 14,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.lotterentacar.net&origin=onetag&ceid=c7560c19-536b-440d-a984-fb6dc7aa5bcb#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22lotterentacar.net%22,%22topUrl%22:%22www.lotterentacar.net%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%2267278b5a-424a-4639-af44-0329464c619e%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a280519c7f60a88997b908f346c0525e018e67ae168612f11de7f7c1b73b3c1c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 14,
+ "files": {
+  "text.txt": {
+   "sha256": "a280519c7f60a88997b908f346c0525e018e67ae168612f11de7f7c1b73b3c1c",
+   "bytes": 79199,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "040f6effd6b4c5c9db9ecfd5b9cce385b9ff3c359c7c4db33fdf722b41aacb75",
+   "bytes": 48549,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "203a4e79bb85f5f39ac83f311ddb6805048824f7ee6f88fc4900fabdf759a116",
+   "bytes": 1650998,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5022a7a6c1e920a577038f673541e19bdd9f3269ab28ae8d18138bf92e0e9b32",
+   "bytes": 78513,
+   "committed": false
+  }
+ }
+}

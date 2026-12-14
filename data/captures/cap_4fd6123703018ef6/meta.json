@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_4fd6123703018ef6",
+ "org_id": "org:엘아이지넥스원",
+ "source_id": "src_90cbcfad994bc56a",
+ "requested_url": "https://www.ligdefenseaerospace.com/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:12:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ligdefenseaerospace.com/etc/privacy.do",
+ "http_status": 400,
+ "title": "400 Bad Request",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ligdefenseaerospace.com/etc/privacy.do"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 400",
+ "text_sha256": "e1d30d8483fc400b2b923b5f2f15fa62fb8f489b08a72730697f076a8f3c16a2",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e1d30d8483fc400b2b923b5f2f15fa62fb8f489b08a72730697f076a8f3c16a2",
+   "bytes": 327,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f63461970acd9cfae7786037b519dabf16d2783d5db26ad93529d05974efe858",
+   "bytes": 1487,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f36c18c42dc68fffd589ba31f43ea44decabccaf26a5f3f08ee23e18b905d258",
+   "bytes": 1350,
+   "committed": false
+  }
+ }
+}

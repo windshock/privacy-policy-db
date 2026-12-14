@@ -1,0 +1,110 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Category",
+    "Examples",
+    "Collected"
+   ],
+   [
+    "A. Identifiers.",
+    "A real name, postal address, unique personal identifier, online identifier, Internet protocol address, email address, account name, Social Security number, driver’s license number, passport number, or other similar identifiers.",
+    "YES"
+   ],
+   [
+    "B. Personal information categories listed in the California Customer Records statute (Cal. Civ. Code § 1798.80(e)).",
+    "A name, signature, Social Security number, physical characteristics or description, address, telephone number, passport number, driver’s license or state Identification card number, insurance policy number, education, employment, employment history, bank account number, credit card number, debit card number, or any other financial information, medical information, or health insurance information. Some personal information included in this category may overlap with other categories",
+    "YES"
+   ],
+   [
+    "C. Protected classification characteristics under California or federal law.",
+    "Age (40 years or older), race, color, ancestry, national origin, citizenship, religion or creed, marital status, medical condition, physical or mental disability, sex (including gender, gender identity, gender expression, pregnancy or childbirth and related medical condition), sexual orientation, veteran or military status, genetic information (including familial genetic information).",
+    "YES"
+   ],
+   [
+    "D. Commercial information",
+    "Records or personal property, products or services purchased, obtained, or considered, or other purchasing or consuming histories or tendencies.",
+    "YES"
+   ],
+   [
+    "E. Biometric information.",
+    "Genetic, physiological, behavioral, and biological characteristics, or activity patterns used to extract a template or other identifier or identifying information. such as, fingerprints, faceprints, and voiceprints, iris or retina scans, keystroke, gait, or other physical patters, and sleep, health, or exercise data.",
+    "NO"
+   ],
+   [
+    "F. Internet or other similar network activity.",
+    "Browsing history, search history, information in a consumer’s interaction with a website, application, or advertisement.",
+    "YES"
+   ],
+   [
+    "G. Geolocation data.",
+    "Physical location or movements",
+    "YES"
+   ],
+   [
+    "H. Sensory data",
+    "Audio, electronic, visual, thermal, olfactory, or similar information.",
+    "NO"
+   ],
+   [
+    "I. Professional or employment-related information.",
+    "Current or post job history or performance evaluations.",
+    "YES"
+   ],
+   [
+    "J. Non-public education information (per the family Education Rights and Privacy Act (20 U.S.C Section 1232g, 34 C.F.R Part99)).",
+    "Education records directly related to a student maintained by an education institution or party acting on its behalf, such as graded, transcripts, class lists, student schedules, student identification code, student financial information, or student disciplinary records.",
+    "YES"
+   ],
+   [
+    "K. Inferences drawn from other personal information.",
+    "Profile reflecting a person’s preferences, characteristics, psychological trends, predispositions, behavior, attitudes, intelligence, abilities, and aptitudes.",
+    "YES"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Privacy Right",
+    "Description"
+   ],
+   [
+    "Notice",
+    "The right to be notified of what categories of Personal Information will be collected at or before the point of collection and the purposes for which they will be used and shared. (See Section 11.A)."
+   ],
+   [
+    "Access",
+    "The right to request the categories of Personal Information that we collected in the previous twelve (12) months, the categories of sources from which the Personal Information was collected, the specific pieces of Personal Information we have collected about you, and the business purposes for which such Personal Information is collected and shared. You may also have the right to request the categories of Personal Information which were disclosed for business purposes, and the categories of third parties in the twelve (12) months preceding your request for your Personal Information."
+   ],
+   [
+    "Data Portability",
+    "The right to receive the Personal Information you have previously provided to us."
+   ],
+   [
+    "Erasure",
+    "The right to have your Personal Information deleted. However, please be aware that we may not fulfill your request for deletion if we (or our service provider(s)) are required or permitted to retain your Personal Information for one or more of the following categories of purposes: (1) to complete a transaction for which the Personal Information was collected, provide a good or service requested by you, or complete a contract between us and you; (2) to ensure our website integrity, security, and functionality; (3) to comply with applicable law or a legal obligation, or exercise rights (including free speech) under the law; or (4) to otherwise use your Personal Information internally, in a lawful manner that is compatible with the context in which you provided it. We may also notify you that erasure is not possible if we cannot verify possessing your information. We also may retain a confidential record of deletion for purposes of compliance with law."
+   ],
+   [
+    "To Opt Out",
+    "The right to opt out of the sale of your Personal Information. Please email us at info@accessbio.net to opt out."
+   ],
+   [
+    "To Correct",
+    "The right to ask us to correct any personal information you believe is inaccurate considering the nature and purposes of the information. We may deny a request if we determine that the information in question is more likely than not based on: (1) the nature of the information; (2) how we obtained the information, and (3) documentation relating to the accuracy of the information. Alternatively, we may delete information we refuse to change if deletion does not negatively impact you."
+   ],
+   [
+    "To Limit Use of Personal Information",
+    "You can request we limit use and disclosure of sensitive personal information to certain purposes related to the offering of goods or services as listed in the CPRA. Please email us at info@accessbio.net to request such limitations."
+   ]
+  ]
+ }
+]

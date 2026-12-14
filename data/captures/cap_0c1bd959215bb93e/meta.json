@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_0c1bd959215bb93e",
+ "org_id": "org:이랜드리테일",
+ "source_id": "src_dbe06e82db53ea8e",
+ "requested_url": "https://oneclick.elandretail.com/terms/privacyTerms",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:15:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://oneclick.elandretail.com/terms/privacyTerms",
+ "http_status": 200,
+ "title": "E-land OneClick",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://oneclick.elandretail.com/terms/privacyTerms"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cdc217e996c59237f3a7206b6671395ce3f65adc99dc16134bc6b748885d1b6b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "cdc217e996c59237f3a7206b6671395ce3f65adc99dc16134bc6b748885d1b6b",
+   "bytes": 29546,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "bcedfce48ba8d221974aee5d042bfa54dac3589eb128218cf4a9c0814abf91dc",
+   "bytes": 9334,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "86198cd4ff8e2dc4c5939169aa683fcaaaddf02ef9a95ce07f01686287b04f45",
+   "bytes": 72485,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "90ed30979f0c5fadfa81b92a2e209fe707a23ee9a18211a4585e2328809d0553",
+   "bytes": 14521,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1ad8ad7c1aa69c75"
+}

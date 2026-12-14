@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_39a9a587226e7c85",
+ "org_id": "org:나무가",
+ "source_id": "src_618d48752fbf78d5",
+ "requested_url": "https://namuga.com/kor/etc/policy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:56:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://namuga.com/kor/etc/policy.php",
+ "http_status": 200,
+ "title": "개인정보처리방침 | Namuga",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://namuga.com/kor/etc/policy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "32062b475088b6c726151258e1bb970d55663406d12240273add0de6d7a5b7db",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "32062b475088b6c726151258e1bb970d55663406d12240273add0de6d7a5b7db",
+   "bytes": 9562,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c2d298ebda4c4a7fb3408edaa28051e30367ea851330476395121092e1d52604",
+   "bytes": 1237,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8cb67bd6594ce435dfe8dfd8563c39b94ec6a9021c018aff999a78a4b7ec47ee",
+   "bytes": 25812,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "60836cbfd19a70bbea36aec5ebc8921899f11c12591602dad1b4da91fcc3af79",
+   "bytes": 7569,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_7426d2e9bdf9c7c8"
+}

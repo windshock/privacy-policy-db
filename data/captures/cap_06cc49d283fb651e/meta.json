@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_06cc49d283fb651e",
+ "org_id": "org:티와이엠(TYMCORPORATION)",
+ "source_id": "src_ffbb7e59f40e96c6",
+ "requested_url": "https://tym.world/ko/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://tym.world/ko/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | TYM",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://tym.world/ko/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6d51b3ef65e7a1e00b6058b3d496e43623fe72e84ce6c4111b4cfeb8fcfeb6c8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "6d51b3ef65e7a1e00b6058b3d496e43623fe72e84ce6c4111b4cfeb8fcfeb6c8",
+   "bytes": 39320,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "97c18ea8cd6f8233fd80986c2e688da33fe8add1b7c0c97bbab4f9efd385d344",
+   "bytes": 15540,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4a7647868d90df97b9c8955dd03c2ca66ca3b0b1f247a779896c79130c5bca37",
+   "bytes": 202490,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ffaa7c688cfae4e4ccd8b086cfa2a87a1d3078bd5c336f8c6da472665988b5b9",
+   "bytes": 21499,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c1089f530a837016"
+}

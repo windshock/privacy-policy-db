@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_63a984ca0a8e6f24",
+ "org_id": "org:평화산업",
+ "source_id": "src_9600f361e1021844",
+ "requested_url": "https://ph.co.kr/kr/sub/policy/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:23:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ph.co.kr/kr/sub/policy/privacy.asp",
+ "http_status": 200,
+ "title": "평화홀딩스(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ph.co.kr/kr/sub/policy/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d186bf25b60647d734bbcae5c48aba5da1beed935b5ed7b20239bffc8f3e738b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 21,
+ "files": {
+  "text.txt": {
+   "sha256": "d186bf25b60647d734bbcae5c48aba5da1beed935b5ed7b20239bffc8f3e738b",
+   "bytes": 27308,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7106394be3bf63d03b54d3253b14564d68612cc176530d85a2a2ef91f40c4381",
+   "bytes": 820215,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dfffe34bb6cabeae67a24110c8f8e0675a6bb4ad261ff72a2b10c8dbfed7e19e",
+   "bytes": 133644,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_70491f4c4051c4c3"
+}

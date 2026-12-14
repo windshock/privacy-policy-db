@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8747d3e9a37ee22b",
+ "org_id": "org:엔디에스",
+ "source_id": "src_db0daae7564cf9c2",
+ "requested_url": "https://nongshimnds.com/terms/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:12:01+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nongshimnds.com/ko/terms/policy",
+ "http_status": 200,
+ "title": "NDS - Nongshim Data System",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nongshimnds.com/ko/terms/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8a073aa0e70829d65a154fab419a014d48185f091ecb83abd5d813cad4d5d78d",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "8a073aa0e70829d65a154fab419a014d48185f091ecb83abd5d813cad4d5d78d",
+   "bytes": 1692,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8af2738e90475d68da2f0cf788e29c3341c487dc3156f724e0a1a1c95c3abefd",
+   "bytes": 62481,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "93ab7483cf34cf878bac211fe0e0391027bcc18a5e0ea8a88904723cb304a7e8",
+   "bytes": 14666,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_01c334bd9c43220f"
+}

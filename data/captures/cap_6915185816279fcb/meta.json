@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_6915185816279fcb",
+ "org_id": "org:덴티움",
+ "source_id": "src_4b826492d6329a78",
+ "requested_url": "https://dentium.co.kr/dsn/dentium06_01.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:58:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dentium.co.kr/dsn/dentium06_01.php",
+ "http_status": 200,
+ "title": "::: 덴티움 For Dentists By Dentists :::",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dentium.co.kr/dsn/dentium06_01.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "411f9e63978bd3a77094dc42d4c3be7b571ab05bd8510eaa0c614a96045109f0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "411f9e63978bd3a77094dc42d4c3be7b571ab05bd8510eaa0c614a96045109f0",
+   "bytes": 24073,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2330dab0db730c8bf4d59b40c57f46a7d6cd17d51d4a0ce4a27fb3b4b75b7305",
+   "bytes": 1839,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0da0130fc36aaba8fae966b3361588d214e8517dd8ff165a1a5b65315e51baa6",
+   "bytes": 60155,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "45b5b3c30c4cf5e564d323ba2e225f49f133f88fef79d6e4e5460d174eccd7fa",
+   "bytes": 15724,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c6e37f3f828f5edd"
+}

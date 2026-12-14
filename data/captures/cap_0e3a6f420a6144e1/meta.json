@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_0e3a6f420a6144e1",
+ "org_id": "org:포스코인터내셔널",
+ "source_id": "src_e1e36d33ff21f8a9",
+ "requested_url": "https://www.poscointl.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:23:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.poscointl.com/privacy",
+ "http_status": 200,
+ "title": "포스코인터내셔널",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.poscointl.com/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "376d818c8de89e6449c20c2c75bf080337f33935e782ce3f0d05a8d58553f84b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "376d818c8de89e6449c20c2c75bf080337f33935e782ce3f0d05a8d58553f84b",
+   "bytes": 17086,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "81ff6f026a1e0cc6ce1e128200c3a40a6632ef9671bfcf7a6626ebe2b4e8bf29",
+   "bytes": 77457,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "12bbd8411c69358a80e71e26e5e4be296faf3bbbddfc577e22201949366a9577",
+   "bytes": 7839,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b8423dec69566364"
+}

@@ -1,0 +1,68 @@
+{
+ "capture_id": "cap_b14b5ebf880689f5",
+ "org_id": "org:크리테오코리아",
+ "source_id": "src_42ca063c09f193e9",
+ "requested_url": "https://www.criteo.com/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:21:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.criteo.com/privacy/",
+ "http_status": 200,
+ "title": "Privacy Policy | Criteo",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.criteo.com/privacy/"
+  },
+  {
+   "index": 1,
+   "url": "https://widgets.tree-nation.com/widgets/v3/offset-website?code=62eb6f414d0fd&version=v3&lang=en&theme=light"
+  },
+  {
+   "index": 2,
+   "url": "https://web.cmp.usercentrics.eu/cdcs/v/1.1.0/index.html"
+  },
+  {
+   "index": 3,
+   "url": "https://15299229.fls.doubleclick.net/activityi;dc_pre=CJHxrdD40ZgDFZbflAkde7IhLA;src=15299229;type=crite0;cat=uk_tm002;rcb=12;ord=8103872762070;npa=0;auiddc=1625015067.1797218494;gdid=dOThhZD;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;user_data_mode=a;_tu=KFA;gtm=45fe6c91v9209549821z877234826za20gzb77234826zd77234826xeaxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=2;tag_exp=115616985~115938465~115938469~120213116~120385422~123322203~124706729~124706737;epver=2;gap.dlst=0.09;gap.dlsc=16;em=tv.1;emd=tvd.1;dc_random=1797218495_MG9D8SvnT46AbOpWs7QeVTyCgW7LxD0RNw;_dc_test=1;~oref=https%3A%2F%2Fwww.criteo.com%2Fprivacy%2F?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "620b2dbf7275f553c59837e57bfb39ad3d95fc6d7cc4414acda17a475281bd66",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 7,
+ "warc_responses": 22,
+ "files": {
+  "text.txt": {
+   "sha256": "620b2dbf7275f553c59837e57bfb39ad3d95fc6d7cc4414acda17a475281bd66",
+   "bytes": 32054,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3220a21e78ea589ef998bc98636e44d7c676832072f83f44dc9667924b934096",
+   "bytes": 13790,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "277ca8a6cea1f320293591fb1d5160c27bd5a8ee6ccddaca0b26af5c0dc7e84a",
+   "bytes": 382990,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5f58e305b15a6eca15ba2dc7e42fff47b5ea236d7e7fae119c7f254b442d62b8",
+   "bytes": 90304,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_702ab4595eaff8cc"
+}

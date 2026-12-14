@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_c64e4ed5f3bc04b2",
+ "org_id": "org:평화이즈",
+ "source_id": "src_665b5a676b3661f5",
+ "requested_url": "https://phis.co.kr/policy/privacyPolicy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:23:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://phis.co.kr/policy/privacyPolicy.do",
+ "http_status": 200,
+ "title": "평화이즈",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://phis.co.kr/policy/privacyPolicy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c2a243f7582a616c1c6ca967e45cf58f52693431567e9603234b83ccf914c113",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c2a243f7582a616c1c6ca967e45cf58f52693431567e9603234b83ccf914c113",
+   "bytes": 1390,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "033208f78a012028a4256cffe1aacefac385f5fa824e58d9073a25ef73c94c65",
+   "bytes": 13713,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1d55ef6ea83ff6c9bb6d777ce3b66ff7ccfd6875249afb26287e5131bfb27e50",
+   "bytes": 4536,
+   "committed": false
+  }
+ }
+}

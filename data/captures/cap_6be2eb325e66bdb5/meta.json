@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_6be2eb325e66bdb5",
+ "org_id": "org:국민은행",
+ "source_id": "src_8b1def32800e25f4",
+ "requested_url": "https://obank.kbstar.com/quics?page=C108662&QSL=F",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:55:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://obank.kbstar.com/quics?page=C108662&QSL=F#loading",
+ "http_status": 200,
+ "title": "개인정보 처리방침 ( 보안센터 | 개인(신용)정보 보호정책 | KB 개인(신용)정보보호 안내 | 개인정보 처리방침 )",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://obank.kbstar.com/quics?page=C108662&QSL=F#loading"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7c4f255f8b0afde3d4b117242edfe497de01bc42e805222c7dc7107c99fc4866",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,subject_rights,title",
+ "tables": 1,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "7c4f255f8b0afde3d4b117242edfe497de01bc42e805222c7dc7107c99fc4866",
+   "bytes": 8259,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "bd1af1763ffa9edf6638c606236030eba2b75484b4aafc36dec16c0cc01409d1",
+   "bytes": 743,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6bc6871b38381ccfcfa64e5fcb6680a1432f5e6f3afa30f46df5ab00886a9416",
+   "bytes": 85767,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fe6a8b980f878b1cb9a10f77b6a075272246d1186054bbc8addad9e29a92858c",
+   "bytes": 26549,
+   "committed": false
+  }
+ }
+}

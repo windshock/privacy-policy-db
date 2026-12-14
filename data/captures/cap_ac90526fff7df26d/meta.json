@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ac90526fff7df26d",
+ "org_id": "org:셀메이트",
+ "source_id": "src_1a864b2a6c846e0e",
+ "requested_url": "https://sellmate.io/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sellmate.io/policy",
+ "http_status": 200,
+ "title": "셀메이트 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sellmate.io/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5f54913b726098cbd14df8697db48b9c34bf484f9f95612fa873e5b3fb719e2d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "5f54913b726098cbd14df8697db48b9c34bf484f9f95612fa873e5b3fb719e2d",
+   "bytes": 35631,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6bf470834b9c90c4be65a5053a2c1058250debf0ee21f9371590a569e7f0bad0",
+   "bytes": 8813,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "32cc92877e04fa469fe4a08eb4689c03ca9840151f2e19e9a4e1c8bf55f117c5",
+   "bytes": 79638,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c77ebb64851d86c5c8c40e4e00da82ae175dc2668ad36c88b818c5694d35606e",
+   "bytes": 17538,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_34d738ecc8cae160"
+}

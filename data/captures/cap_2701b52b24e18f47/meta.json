@@ -1,0 +1,30 @@
+{
+ "capture_id": "cap_2701b52b24e18f47",
+ "org_id": "org:BC카드",
+ "source_id": "src_9d85fd1f4cb12ae2",
+ "requested_url": "https://www.bccard.com/app/card/ContentsLinkActn.do?pgm_id=ind0492",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:49:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.bccard.com/app/card/ContentsLinkActn.do?pgm_id=ind0492",
+ "http_status": 200,
+ "status": "failed",
+ "failure_reason": "TypeError: 'NoneType' object is not a mapping",
+ "warc_responses": 5,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "02a00cbdeb57d98c99702cda5a9e2e79e29ea8728b5a603645597cf4c386449a",
+   "bytes": 41705,
+   "committed": false
+  }
+ }
+}

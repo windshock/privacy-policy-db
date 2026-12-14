@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_2c50c98d6d83b6d4",
+ "org_id": "org:인터파크큐브릿지",
+ "source_id": "src_48e7dcaeadbb2c55",
+ "requested_url": "https://www.imarket.co.kr/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:16:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.imarket.co.kr/",
+ "http_status": 200,
+ "title": "아이마켓 - 기업 전용 쇼핑몰 | 사무용품에서 산업재까지 한번에",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.imarket.co.kr/"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.imarket.co.kr&origin=onetag&ceid=7e8af0bf-66d4-481c-bbe5-aba1fc3722b8#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22imarket.co.kr%22,%22topUrl%22:%22www.imarket.co.kr%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%2238087394-9040-4673-874a-439c7ec74560%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f1c897de8c1b98fce3a323f2bf5c03b2f9cf1f258ef98f571d53660a47c30961",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "f1c897de8c1b98fce3a323f2bf5c03b2f9cf1f258ef98f571d53660a47c30961",
+   "bytes": 192772,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d317ae8b0406ecff2921e54b8a942d85d52fba86c1d6547fe1eabbb8bc0e8a16",
+   "bytes": 1590802,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "56cda80b1f7b17eeca8926f59c803308bacdb611943481db0250d9900e88fd72",
+   "bytes": 81584,
+   "committed": false
+  }
+ }
+}

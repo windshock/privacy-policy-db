@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5ec249bc4f922b1c",
+ "org_id": "org:상신브레이크",
+ "source_id": "src_9055e87fe68ab171",
+ "requested_url": "https://www.sangsin.com/kor/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sangsin.com/kor/etc/privacy",
+ "http_status": 200,
+ "title": "SANGSIN :::::::: 상신브레이크",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sangsin.com/kor/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "aeedcc6864446788342f8652f414dd52a9ad9291c7074d4f9941d1c80d945de7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "aeedcc6864446788342f8652f414dd52a9ad9291c7074d4f9941d1c80d945de7",
+   "bytes": 12307,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6aff22146cca782a56a18f4e11de88e2a4ffe336ac3ab8fc66632563625809a8",
+   "bytes": 37700,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2262fa0aa8aae705ad11ddef2d05d2efee742b80ef3eb1269319086eef9f0007",
+   "bytes": 11124,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3e82a96911215b02"
+}

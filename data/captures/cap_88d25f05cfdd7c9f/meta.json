@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_88d25f05cfdd7c9f",
+ "org_id": "org:에이치엘디앤아이한라",
+ "source_id": "src_492d47ba708cec7d",
+ "requested_url": "https://www.hldni.com/html/etc/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:11:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hldni.com/html/etc/privacy.asp",
+ "http_status": 200,
+ "title": "HL 디앤아이한라",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hldni.com/html/etc/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1c62335f261591ebdd65f7996b960b1c06f6e74587eb96e3e4bd4d88bd166eb3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "1c62335f261591ebdd65f7996b960b1c06f6e74587eb96e3e4bd4d88bd166eb3",
+   "bytes": 18781,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cab5a91697ae77a42914fea869f648d3c2bf4e8f33d1196203a3908c18efd6fd",
+   "bytes": 44660,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7eb1be09297ccc4b6c536714568ab7af74d3e5b75594b040d4a02770fed0cbfe",
+   "bytes": 13723,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c046b3883f256f47"
+}

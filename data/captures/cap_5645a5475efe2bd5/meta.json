@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5645a5475efe2bd5",
+ "org_id": "org:파라메타",
+ "source_id": "src_eae8f819f29871fa",
+ "requested_url": "https://www.parametacorp.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:41+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.parametacorp.com/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | PARAMETA",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.parametacorp.com/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a0fd168efec2f66b6c8650b279009b4cb63fb9b47e6017320275758e57c3c918",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "a0fd168efec2f66b6c8650b279009b4cb63fb9b47e6017320275758e57c3c918",
+   "bytes": 13581,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4d3032ca6ebc9134b9f8fa4a75fb4ba1da995ff64889e68ea7013072057252a1",
+   "bytes": 3771,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4738d09153931808c399d35ed1f3a6a6fc4ebfe68bc0c9ecbbb4163681e233fe",
+   "bytes": 41222,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "68cf7be17d462dcceb189381e73352dd18f8c814ce0c0adefb3a4aa8f3c03c63",
+   "bytes": 13606,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1253de14f1525b10"
+}

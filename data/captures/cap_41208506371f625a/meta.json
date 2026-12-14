@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_41208506371f625a",
+ "org_id": "org:오뚜기",
+ "source_id": "src_47a23319de4fca46",
+ "requested_url": "https://www.otoki.com/site/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:13:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.otoki.com/site/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 < 오뚜기",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.otoki.com/site/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://otokics.my.site.com/ESWAIServiceAgent1762475439175/assets/htdocs/sitecontext.min.html?parent_domain=https%3A%2F%2Fwww.otoki.com"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7ec1fe26e784fa65e9d2a95e3ac6d4346fa19ac6e658aa2d0556940765e7e217",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 5,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "7ec1fe26e784fa65e9d2a95e3ac6d4346fa19ac6e658aa2d0556940765e7e217",
+   "bytes": 31788,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "964107278901cb6035a7170f032cabb660fa7433d0afe733f09b9413b69708a8",
+   "bytes": 16031,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "05e519153444fead128089f2aa56d5dcd72dd5cb5499d562028961d5c53c2ac2",
+   "bytes": 102436,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9ffb9a84e98052b27cebd74ec1a91649907b6b68c0404b0668b0d9c9840956de",
+   "bytes": 29010,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_092d17b9ee964afb"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8cc46c89f0550b99",
+ "org_id": "org:효성화학",
+ "source_id": "src_8dc2ab1b56fcb2ab",
+ "requested_url": "https://www.hyosungchemical.com/kr/etc/privacy-info",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:30:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyosungchemical.com/kr/etc/privacy-info",
+ "http_status": 200,
+ "title": "효성화학",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyosungchemical.com/kr/etc/privacy-info"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b2a512b8a3b4b9870cc9e1e4d3c1df0dbc1ba6f7a902ea8f62f3a8e78dd1cd63",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b2a512b8a3b4b9870cc9e1e4d3c1df0dbc1ba6f7a902ea8f62f3a8e78dd1cd63",
+   "bytes": 6824,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "26d80ff4fcd670ba7f5f41ee9ad722d107e94c567f0434092b03ae81544227d0",
+   "bytes": 1480,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c9ad108012a8c02733b0a7348b2515c0e8c32d28da33741db55e0fb220e99090",
+   "bytes": 61961,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "29098b1885121ac29687be70292bf6db5e881424769eb324056aa9798a9fbd6d",
+   "bytes": 16383,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c3548c944744d2a7"
+}

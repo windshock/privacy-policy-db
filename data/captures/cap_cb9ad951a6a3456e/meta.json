@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_cb9ad951a6a3456e",
+ "org_id": "org:와이지엔터테인먼트",
+ "source_id": "src_2db551ae16b551d4",
+ "requested_url": "https://ygfamily.com/en/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:14:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ygfamily.com/en/privacy",
+ "http_status": 200,
+ "title": "YG Entertainment",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ygfamily.com/en/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3c7b8ea817c3080f8e2d9d77678decffe173230ba6301aa54e4bc6d603d26e61",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 10,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "3c7b8ea817c3080f8e2d9d77678decffe173230ba6301aa54e4bc6d603d26e61",
+   "bytes": 15470,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e247dbdf4a7db8ec66ff25825559a58433f7d733c3b8dc4096f1ed4e4e55f037",
+   "bytes": 4309,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f0d49974d29981dff6f9108d1c6e586a89351cc70edb6cb45c818072dfa32601",
+   "bytes": 45795,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6f61bbf7a742dfeb8ddc46f0855c446ab86921ad1b7f5091555b429e234e7ed3",
+   "bytes": 115933,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_0b3249c3bc65e2fd"
+}

@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_7bd18af9a5421364",
+ "org_id": "org:엑세스바이오",
+ "source_id": "src_5f8ae2cec3b32d6f",
+ "requested_url": "https://accessbio.net/privay-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:11:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://accessbio.net/privay-policy",
+ "http_status": 200,
+ "title": "Privacy Policy – Access Bio",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://accessbio.net/privay-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lc5lp8qAAAAADzXiHXVOYtohJZN4Qt2I7ifRs9L&co=aHR0cHM6Ly9hY2Nlc3NiaW8ubmV0OjQ0Mw..&hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=7ldo71uzudrt"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ce8ba8c271e1497b9fd936776c5f74df39abe9e571783e9d34ae4284a98533d4",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 2,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "ce8ba8c271e1497b9fd936776c5f74df39abe9e571783e9d34ae4284a98533d4",
+   "bytes": 35622,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "503d7cd560e2d7d5295dd5b2a1bb2a0bf95000db9f04ac5336ae6c35aa7069bc",
+   "bytes": 6471,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "738ec4ecde14c97060a93709cd1f6edf74efd2121bf576b3777844b5ca7fa050",
+   "bytes": 163335,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "218d4c4dfeaafefad5bebf992657c6c2f98d5c7579947630eb5c20f6f75dc162",
+   "bytes": 60362,
+   "committed": false
+  }
+ }
+}

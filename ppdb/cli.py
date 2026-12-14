@@ -308,6 +308,10 @@ def cmd_ego_capture(args):
     print(f"{collect.load_bundles(conn, collect.CAPTURES, ROOT)} bundle(s) in DB; raw/는 NAS로 올린 뒤 지운다")
 
 
+def cmd_dedupe(args):
+    print(f"{collect.dedupe_bundles(collect.CAPTURES)} bundle(s) deduplicated (text/tables identical to an earlier capture)")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -382,6 +386,7 @@ def main(argv=None):
     eg.add_argument("--skip-org", action="append", help="제외할 조직(정규화 이름)")
     eg.add_argument("--limit", type=int)
     eg.set_defaults(func=cmd_ego_capture)
+    sub.add_parser("dedupe-bundles", help="같은 URL·같은 내용의 재수집 번들에서 text/tables를 지우고 원본을 가리킨다").set_defaults(func=cmd_dedupe)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_410fd81b1a4e89a2",
+ "org_id": "org:그린케미칼",
+ "source_id": "src_f099bed1bf2b82d7",
+ "requested_url": "https://korgc.com/kor/sitemap/privacy_policy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:55:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://korgc.com/kor/sitemap/privacy_policy.html",
+ "http_status": 200,
+ "title": "그린케미칼(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://korgc.com/kor/sitemap/privacy_policy.html"
+  },
+  {
+   "index": 1,
+   "url": "https://korgc.com/AceMTcounter/iframe_AceMTcounter.php?REPLACE_REFERER="
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f7c586207b5ccd7cacd45b41a2ebad317b02a610c50fadc079be6c6dbcdae783",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f7c586207b5ccd7cacd45b41a2ebad317b02a610c50fadc079be6c6dbcdae783",
+   "bytes": 1453,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "77b87be7de94169debf1f409170ebb9ce6e2c2a5d1a354b8d6712ed5b85522e2",
+   "bytes": 32802,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "389a0175b51a31f8cd38b0c74562d29ebc771c189dc82ad89f3ee44f335f1306",
+   "bytes": 9832,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6bf64dfa0d1621fc"
+}

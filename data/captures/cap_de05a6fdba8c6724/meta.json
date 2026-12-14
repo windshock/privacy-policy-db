@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_de05a6fdba8c6724",
+ "org_id": "org:카카오",
+ "source_id": "src_8de56a2a6bc277bb",
+ "requested_url": "https://www.kakaocorp.com/page/javascript;",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:18:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kakaocorp.com/page/javascript;",
+ "http_status": 404,
+ "title": "찾으시는 페이지가 없습니다. | 카카오",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kakaocorp.com/page/javascript;"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 404",
+ "text_sha256": "b7f4d4dcb04d7fa0484dbb54148ff65bd59a9294b82ba31b05af0d3ff7c6f62d",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "b7f4d4dcb04d7fa0484dbb54148ff65bd59a9294b82ba31b05af0d3ff7c6f62d",
+   "bytes": 3829,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e2a6fb4e01e610d45765413940810f65950373a450e2f0ed41934a8b4da8003b",
+   "bytes": 79278,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "332beb783b66c97aac0daaa10badabcc1d140c9e7c354f90b96369109432496b",
+   "bytes": 10182,
+   "committed": false
+  }
+ }
+}

@@ -31,6 +31,7 @@ for c in "${CMDS[@]}"; do
   eval "python3 -m ppdb --db $DB $c"
   python3 -m ppdb --db "$DB" build >/dev/null
 done
+python3 -m ppdb dedupe-bundles   # 맥과 같은 규칙으로 중복 내용을 원본에 연결해 meta.json을 맞춘다
 python3 -m ppdb --db "$DB" build
 mkdir -p /data/db /data/runs
 cp "$DB" /data/db/policy.sqlite

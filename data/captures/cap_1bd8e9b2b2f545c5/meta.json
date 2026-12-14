@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_1bd8e9b2b2f545c5",
+ "org_id": "org:원광대학교병원",
+ "source_id": "src_19a1d2baa976c669",
+ "requested_url": "https://www.wkuh.org/main/contents.do?a_num=70889323",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:14:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.wkuh.org/main/contents.do?a_num=70889323",
+ "http_status": 200,
+ "title": "개인정보처리방침 > 회원정책 | 원광대학교병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.wkuh.org/main/contents.do?a_num=70889323"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0e64ba35ffc95354ac59b79ca61056c0584e280ebe9d5ac5f9026db807d7a993",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 16,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0e64ba35ffc95354ac59b79ca61056c0584e280ebe9d5ac5f9026db807d7a993",
+   "bytes": 86712,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "57178d1fa94547bb025c22bd05928df00a8111904fb707aafc288d382c2d27e1",
+   "bytes": 68654,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "197639b88706278b698332d8ccb5b88ee1a88446584017079c5c3d7625ea38ed",
+   "bytes": 206266,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "cf7dfddd6e93798f349c688519c15e68b58f5fcfcd5b271b878e27ed6b864365",
+   "bytes": 40642,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_7316b607bde3944c"
+}

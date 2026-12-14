@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_5926fab1122a9c17",
+ "org_id": "org:한미헬스케어",
+ "source_id": "src_125ef32d74bcb27e",
+ "requested_url": "https://hanmiscience.co.kr/science/handler/Company-Founding",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:25:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hanmiscience.co.kr/science/handler/Company-Founding",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 한미사이언스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hanmiscience.co.kr/science/handler/Company-Founding"
+  },
+  {
+   "index": 1,
+   "url": "https://ir.gsifn.io/hanmiscience/ir2_main.html?koreng=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e84649c975e7848f4f54a370f3ee096f42623f92ebc58d84cd81d130166cc80d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "e84649c975e7848f4f54a370f3ee096f42623f92ebc58d84cd81d130166cc80d",
+   "bytes": 12072,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "adcc828434d679f2029b713090d7f13122b6750cc6c5055de1cb36da773cbdc0",
+   "bytes": 549,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "56fb5e15b595081cbc74bbe983ef7740fa8a2396ecc0b301ad2b20477419bad2",
+   "bytes": 30917,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e52abd58fc27c80a9a8a7cef5c6ecf126f846005cc218bb7ada0e2eefa16d268",
+   "bytes": 10431,
+   "committed": false
+  }
+ }
+}

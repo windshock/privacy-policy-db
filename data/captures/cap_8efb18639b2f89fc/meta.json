@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8efb18639b2f89fc",
+ "org_id": "org:솔루스첨단소재",
+ "source_id": "src_071ff70ab1445fff",
+ "requested_url": "https://www.solusadvancedmaterials.com/kr/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.solusadvancedmaterials.com/kr/privacy/",
+ "http_status": 200,
+ "title": "개인정보처리방침 : 솔루스 첨단소재",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.solusadvancedmaterials.com/kr/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9c18fb1800fceea7e66caedb3d8991c46de4ea095ffc5e370e51fd858ae9c7af",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9c18fb1800fceea7e66caedb3d8991c46de4ea095ffc5e370e51fd858ae9c7af",
+   "bytes": 40410,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "02d5a16e4bc814e4b01b91204927df56a7f0d87c3c4329399e8bd690c0a9c7d6",
+   "bytes": 4101,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "48a1bebd3856023b8709633e6b7702f4d41fd6c395634cc65eaf861f5f80c06c",
+   "bytes": 87419,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0a4201f3f57d750427f860590b64e830d5aa8069ef7754be4ac974e8efc30020",
+   "bytes": 13245,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a0ef8deafdc3905e"
+}

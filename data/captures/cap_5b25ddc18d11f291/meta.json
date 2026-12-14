@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_5b25ddc18d11f291",
+ "org_id": "org:휴온스",
+ "source_id": "src_7c9565e484c1effc",
+ "requested_url": "https://huons.com/kor/home.php?go=terms",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:30:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://huons.com/kor/home.php?go=terms",
+ "http_status": 200,
+ "title": "휴온스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://huons.com/kor/home.php?go=terms"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8c85aa61eff8f60223699c4349dd11c3ffbe2ab76ad9a02b2cf6870977d5acaa",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8c85aa61eff8f60223699c4349dd11c3ffbe2ab76ad9a02b2cf6870977d5acaa",
+   "bytes": 26685,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7fa4c4cb3c0b2814b63808cb3acb280adb579a6e06d3c1d0701055a3fb1258cb",
+   "bytes": 11841,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f9e991edef421df198dd22083e53776582a92fac402c31742ddabed4f28a7b70",
+   "bytes": 88790,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "47f538d3729cc149d88d71164e2ac5b12af9f0c85e809747e5adf6a9fcd733e3",
+   "bytes": 15099,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6bf2694f763299c2"
+}

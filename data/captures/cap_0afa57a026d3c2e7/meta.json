@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_0afa57a026d3c2e7",
+ "org_id": "org:리노공업",
+ "source_id": "src_867c1f411ff8a6ac",
+ "requested_url": "https://leeno.com/general-pages/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:02:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://leeno.com/general-pages/privacy-policy/",
+ "http_status": 200,
+ "title": "Privacy Policy - LEENO | Total Interface Solutions",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://leeno.com/general-pages/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "704d4529750880748657f72e675c99df0dc08f787c4021ea8464a3b6d7b25011",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "704d4529750880748657f72e675c99df0dc08f787c4021ea8464a3b6d7b25011",
+   "bytes": 3072,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6aa73ee8520eefaafe19bd1e1e33c2d58a9ee32598e6856bf655b15199f7faff",
+   "bytes": 48099,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2d53e2e0ab9ea94cb58594a0bce9e9512aa33c88d6c103d3f8266a0caab40946",
+   "bytes": 11501,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dda0bdfaec3de250"
+}

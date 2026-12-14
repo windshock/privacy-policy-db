@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_a04722282d2d618c",
+ "org_id": "org:삼성SDS",
+ "source_id": "src_1fc2b8cd9ef71677",
+ "requested_url": "http://www.samsungsds.com/kr/etc/privacy_policy/foot_privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:04:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.samsungsds.com/kr/etc/privacy_policy/1295502_4559.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 삼성SDS",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.samsungsds.com/kr/etc/privacy_policy/1295502_4559.html"
+  },
+  {
+   "index": 1,
+   "url": "https://15267633.fls.doubleclick.net/activityi;dc_pre=CNy8ydz00ZgDFVrrlAkduEUUfw;src=15267633;type=prosp0;cat=dv3600;rcb=16;ord=1727606465744;npa=0;auiddc=2067191372.1797217447;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=IFA;gtm=45fe6ca0h2v9208636959za20gzb9208907696zd9208907696xecxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938469~119318177~120213116~120385422~123322201~124706729~124706737;epver=2;ref=http%3A%2F%2Fwww.samsungsds.com%2F;dc_random=1797217447_eFbeQ9bt37DZRZT9IdXby41nsxVS1xH75w;_dc_test=1;~oref=https%3A%2F%2Fwww.samsungsds.com%2Fkr%2Fetc%2Fprivacy_policy%2F1295502_4559.html?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f6872c8364eaabdf95b7763d0945b535a8cd682da2d32c5099109c19686cfd5c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 15,
+ "files": {
+  "text.txt": {
+   "sha256": "f6872c8364eaabdf95b7763d0945b535a8cd682da2d32c5099109c19686cfd5c",
+   "bytes": 34457,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "62d70a820fd1b7d47aaa9fe1f37bf9758aa672b6c3b3c5c43572e6b4d868028e",
+   "bytes": 5837,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b63299695b5cd394c2949911828fbee8a3b30d083e51b6eed14a64ad8d2bf863",
+   "bytes": 234347,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1a3f9beb36224ef8c66bae997f737e16cca2ab850ac26ba03897cf4a21b7079e",
+   "bytes": 40760,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b59df36073bc3aaf"
+}

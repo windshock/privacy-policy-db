@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_eb1c6d81dda37830",
+ "org_id": "org:원익머트리얼즈",
+ "source_id": "src_83fa59473e21fee2",
+ "requested_url": "https://wimco.co.kr/kr/document/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:14:42+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://wimco.co.kr/kr/document/privacy",
+ "http_status": 200,
+ "title": "개인정보 취급방침 - WONIK MATERIALS",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://wimco.co.kr/kr/document/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d064386bc5efb35e2353cde948786f9ea2dc8abfbcf1ac18ea8c81161cdd06d4",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d064386bc5efb35e2353cde948786f9ea2dc8abfbcf1ac18ea8c81161cdd06d4",
+   "bytes": 15172,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0b46c039de4c040ed6712038047b30197d6e09469ebe53f82b07a9354733734c",
+   "bytes": 4589,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eb1189f1b8add43858117a297674fba98b55deb5cbed8b730654d77089bac0a4",
+   "bytes": 61673,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "58da942ba3b13fb15a9d140cc95564b03c6414522a632629322d51c2b40cf4c6",
+   "bytes": 11921,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a22d46078bb3cdab"
+}

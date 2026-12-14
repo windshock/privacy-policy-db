@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_13d6f8e6944f2ee4",
+ "org_id": "org:미원상사",
+ "source_id": "src_8ad699b746338156",
+ "requested_url": "https://mwc.co.kr/kor/Service/sub1.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:03:00+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://mwc.co.kr/kor/Service/sub1.php",
+ "http_status": 200,
+ "title": "Miwon Commercial Co., Ltd.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://mwc.co.kr/kor/Service/sub1.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "545ac40df561623590e80c86f97814762713446bfa85243baf4c65c9fc4f838a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "545ac40df561623590e80c86f97814762713446bfa85243baf4c65c9fc4f838a",
+   "bytes": 11577,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e5774948a2b7f12ec2667b67c115a37ac1e9713fc75c99a112a1ffc848552ce2",
+   "bytes": 1702,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cd40121f0d9eb8da71710a17ca6741abd2728ae0d06d1502cfebd9ab47cee1d8",
+   "bytes": 73208,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "59635ba75a48a5c3542ab7c2be31ba5a770717ce229d625a03a4390ff0b8c3d6",
+   "bytes": 17560,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_7b2bb3ba17b86140"
+}

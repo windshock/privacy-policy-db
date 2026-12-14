@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_57c0802becbd8009",
+ "org_id": "org:세방전지",
+ "source_id": "src_b400247ee3a15e3c",
+ "requested_url": "https://gbattery.com/main/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://gbattery.com/main/privacy",
+ "http_status": 200,
+ "title": "세방전지 | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://gbattery.com/main/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "05f25395a87e4bd8586d9975b3f2d28492baa5a6a789cf85b99b937ecb254814",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "05f25395a87e4bd8586d9975b3f2d28492baa5a6a789cf85b99b937ecb254814",
+   "bytes": 11849,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "676c9012fea3445d3d65417e3e28e8be0c0ee1db9c85bc36167e4411825e99dd",
+   "bytes": 44545,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9ff96362d4ef7d960d99058ecbb757fa78793a88c97a160a55450bb66c058c85",
+   "bytes": 11448,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b017dddf4c2ae805"
+}

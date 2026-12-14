@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_cb610a3a7debc7ce",
+ "org_id": "org:동양이엔피",
+ "source_id": "src_65da611342eabb19",
+ "requested_url": "http://www.dyenp.com/?page_id=214",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://www.dyenp.com/%ea%b0%9c%ec%9d%b8%ec%a0%95%eb%b3%b4%ec%b7%a8%ea%b8%89%eb%b0%a9%ec%b9%a8/",
+ "http_status": 200,
+ "title": "개인정보취급방침동양이엔피(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://www.dyenp.com/%ea%b0%9c%ec%9d%b8%ec%a0%95%eb%b3%b4%ec%b7%a8%ea%b8%89%eb%b0%a9%ec%b9%a8/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "031424dbb9e766fc0da63c8d2125104a025b6bee72dd4b3c0fc324dbacd0cf14",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "031424dbb9e766fc0da63c8d2125104a025b6bee72dd4b3c0fc324dbacd0cf14",
+   "bytes": 9860,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8029c2bc0cefd5cf228d895afbb6fd4cc09547bcd3cc595ccbc98532144dec15",
+   "bytes": 41932,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4bb9760ee2e9cfc09d98647e8675c35b1fb0442a81c9afc0eb3e8db294bd8631",
+   "bytes": 14247,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f792bb250dc8f66a"
+}

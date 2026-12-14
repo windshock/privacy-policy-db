@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d79e5b29a45a6200",
+ "org_id": "org:NHN KCP",
+ "source_id": "src_5b68c626f6e2b1b3",
+ "requested_url": "https://kcp.co.kr/renewPolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:52:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kcp.co.kr/renewPolicy",
+ "http_status": 403,
+ "title": "403 Forbidden",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kcp.co.kr/renewPolicy"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "9e0d13ff6fbfa153ab18bd577363b233ff53f052f977ef8a021fc9b4b595e5c2",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='403 Forbidden'",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9e0d13ff6fbfa153ab18bd577363b233ff53f052f977ef8a021fc9b4b595e5c2",
+   "bytes": 21,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "46a2069d938c0e45c968f652e8e7fda58e790caeef2ba4c4dc914b4f0914b255",
+   "bytes": 198,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2afc11b75d2ab3d44be84f5ca55c15d75a7778e46737b7f4f244b98cd83e1992",
+   "bytes": 780,
+   "committed": false
+  }
+ }
+}

@@ -130,6 +130,30 @@ class InlineClaimsTest(unittest.TestCase):
                                ("outsourcing", "가상텍, 장점석 주임", None)])
 
 
+class DedupeTest(unittest.TestCase):
+    def test_identical_recapture_points_to_original(self):
+        fx = Fixture()
+        try:
+            write_bundle(fx.root, "cap_a")
+            write_bundle(fx.root, "cap_b")
+            mb = fx.root / "data/captures/cap_b/meta.json"
+            meta = json.loads(mb.read_text(encoding="utf-8"))
+            meta["collected_at"] = "2026-12-21T00:00:00+00:00"
+            mb.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+            self.assertEqual(collect.dedupe_bundles(fx.root / "data/captures"), 1)
+            self.assertFalse((fx.root / "data/captures/cap_b/text.txt").exists())
+            self.assertEqual(json.loads(mb.read_text(encoding="utf-8"))["dedup_of"], "cap_a")
+            conn = fx.connect()
+            collect.load_bundles(conn, fx.root / "data/captures", fx.root)
+            extract.run(conn, fx.root)
+            n = dict(conn.execute("SELECT capture_id, COUNT(*) FROM claim GROUP BY capture_id").fetchall())
+            self.assertEqual(n["cap_a"], n["cap_b"])  # 같은 내용에서 같은 주장
+            self.assertEqual(check.run_checks(conn, fx.root), [])
+            conn.close()
+        finally:
+            fx.close()
+
+
 class NameFilterTest(unittest.TestCase):
     def test_rejects_durations_cookies_and_trailing_etc(self):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])

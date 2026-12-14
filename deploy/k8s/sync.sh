@@ -20,4 +20,5 @@ if [ -n "$LIST" ]; then
   kubectl -n ppdb-collect exec "$POD" -- sh -c "cd $REMOTE && tar -czf - --ignore-failed-read $FILES 2>/dev/null" | tar -xzf -
 fi
 kubectl -n ppdb-collect exec "$POD" -- sh -c "cd $REMOTE && tar -czf - data/discovery" | tar -xzf -
+python3 -m ppdb dedupe-bundles   # 내용이 같은 재수집 번들은 text/tables 대신 원본을 가리킨다(저장소 크기 억제)
 echo "synced; run: python3 -m ppdb build"

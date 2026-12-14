@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_65913dfa2f507b47",
+ "org_id": "org:현대자동차",
+ "source_id": "src_3dad71b3514a7e29",
+ "requested_url": "https://privacy.hyundai.com/overview/full-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:28:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.hyundai.com/kr/ko/overview/full-policy",
+ "http_status": 200,
+ "title": "현대 프라이버시 센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.hyundai.com/kr/ko/overview/full-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "faec4eb19186e24970a6df403f1a117c96ddc40215bbd546da95d79766f9a4f3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 27,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "faec4eb19186e24970a6df403f1a117c96ddc40215bbd546da95d79766f9a4f3",
+   "bytes": 565675,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5f64079807d19d05a7f212d70c7991b6909971131a8d743fd9390e0aef57ef9a",
+   "bytes": 616973,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7687809fd8c35cee9d97de367fb29a7a8b05849b9f500cf8cd87a9eb22a17ffd",
+   "bytes": 1150713,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ec9d11dc8c66f378a1a78dec3392c8ce4d28397f0dcdb050459132c7a953bd6b",
+   "bytes": 136375,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_959cb78b4dabda60"
+}

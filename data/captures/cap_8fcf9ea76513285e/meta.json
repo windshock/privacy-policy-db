@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8fcf9ea76513285e",
+ "org_id": "org:한독",
+ "source_id": "src_a99b57d56fe94594",
+ "requested_url": "https://handok.co.kr/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:25:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://handok.co.kr/etc/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 한독",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://handok.co.kr/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1328e5d39c436a2daf4baf6c7423572bbe4d0632089b69067498772029710d80",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 14,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "1328e5d39c436a2daf4baf6c7423572bbe4d0632089b69067498772029710d80",
+   "bytes": 38762,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "40bb417eb081cba4bdab623ab1059716fd00c93a06c37e06b684746aed047869",
+   "bytes": 22513,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "178606f0bad492e0e3625077e51b2dd81811932b34bc8d8d2bb94c78be6709a2",
+   "bytes": 109882,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b83415d2a7825a6235b1b30c6cf8933185d0dd5f08ff01d4a2e4a31ba652c422",
+   "bytes": 18637,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_7a8262f76f3335a5"
+}

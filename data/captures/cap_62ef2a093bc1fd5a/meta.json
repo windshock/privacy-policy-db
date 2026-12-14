@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_62ef2a093bc1fd5a",
+ "org_id": "org:삼성물산",
+ "source_id": "src_f64910655fa8a517",
+ "requested_url": "https://samsungcnt.com/privacy-policy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:04:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samsungcnt.com/privacy-policy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 삼성물산",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samsungcnt.com/privacy-policy.do"
+  },
+  {
+   "index": 1,
+   "url": "https://asia.tools.euroland.com/tools/ticker/scrolling/?companycode=kr-028260&v=static2022v2&lang=ko-kr"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cb20b880fb0b2055a2e4d010ae319ecf6241a1ffa9dec0684d07232e1461a087",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "cb20b880fb0b2055a2e4d010ae319ecf6241a1ffa9dec0684d07232e1461a087",
+   "bytes": 18900,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a3d1c5e116383f17ed314a983bb7576926642b4e349c12f12cfe03dc54edc4ba",
+   "bytes": 1033,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9187086d66e85fa24f942c0f0553507e40b854551bbfbdfa5c1b28904a10fa17",
+   "bytes": 739996,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "440594b28cd5b4e88cb30175a7b805544f118aa57204980b2bfbb0b178a21c19",
+   "bytes": 80867,
+   "committed": false
+  }
+ }
+}

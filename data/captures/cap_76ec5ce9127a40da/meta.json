@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_76ec5ce9127a40da",
+ "org_id": "org:마이크로소프트",
+ "source_id": "src_e71af6f424eebfbc",
+ "requested_url": "https://www.microsoft.com/ko-kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:02:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.microsoft.com/ko-kr/privacy",
+ "http_status": 200,
+ "title": "개인 정보",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.microsoft.com/ko-kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6e8eb3d248fd405a9d89dcf3468489344a0696a50306b96ce9c1078b276b87a6",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "6e8eb3d248fd405a9d89dcf3468489344a0696a50306b96ce9c1078b276b87a6",
+   "bytes": 10250,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0fd371a4292a45d186e4d7c675458fbad8f9d58872cce67f8d6c32b692f643f1",
+   "bytes": 183459,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a08e236e5b0272fd285dc6353a169b61f4f51da4d28e0046b35af7ac2796c2ff",
+   "bytes": 23166,
+   "committed": false
+  }
+ }
+}

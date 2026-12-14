@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5ffbe231dfb68414",
+ "org_id": "org:제이와이피엔터테인먼트",
+ "source_id": "src_75c85db9b11a7e5f",
+ "requested_url": "https://privacy.jype.com/jype_en",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.jype.com/jype_en",
+ "http_status": 200,
+ "title": "Privacy Policy - JYP Entertainment",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.jype.com/jype_en"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5df56d43f8bd2354cd928692b362b194cf885254fb5bf584a88092ce95bbe18e",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 111,
+ "files": {
+  "text.txt": {
+   "sha256": "5df56d43f8bd2354cd928692b362b194cf885254fb5bf584a88092ce95bbe18e",
+   "bytes": 13724,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2f3d186a232583cebf049e52dd23520a20bb6bc5cb27a7b1859728c3b92a4ec3",
+   "bytes": 277105,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dfd20975915c9bf11e98fd2b1b053fd9d497ecc5ea6bc3ffa3ff587f76d9982c",
+   "bytes": 174251,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_2fe9a7cdb42797db"
+}

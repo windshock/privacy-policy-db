@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_671d55943048c728",
+ "org_id": "org:두산에너빌리티",
+ "source_id": "src_d13629285b004e29",
+ "requested_url": "https://www.doosanenerbility.com/en/contactus/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.doosanenerbility.com/en/contactus/privacy",
+ "http_status": 200,
+ "title": "Privacy Policy : Doosan Enerbility",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.doosanenerbility.com/en/contactus/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "25f80b071cc56dfea9551242d1aaec95ea1055d146ff30c5e7314385aca2e884",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 18,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "25f80b071cc56dfea9551242d1aaec95ea1055d146ff30c5e7314385aca2e884",
+   "bytes": 71358,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ce1de159e6a886c0ef01a2ba1ad122dc7dca9864368f66c97629e98520a1c10d",
+   "bytes": 17165,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ca92d566f53a56879327c12ec00e51c6c873b7032f4863dfa5aff10857a40bcb",
+   "bytes": 191324,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8c817682e82643995e3e8145f78e1035630f07817145ff9e9fe09f94f072373d",
+   "bytes": 37765,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_0860c0d3b883a1a3"
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_da50c3404574335d",
+ "org_id": "org:인천항만공사",
+ "source_id": "src_ef4765dcdf9920f6",
+ "requested_url": "https://www.icpa.or.kr/main.do?menuKey=3967",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:16:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.icpa.or.kr/article/list.do?menuKey=3968&boardKey=354",
+ "http_status": 200,
+ "title": "인천항만공사 > 정보공개 > 개인정보처리방침 > 개인정보의 제3자 제공 현황",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.icpa.or.kr/article/list.do?menuKey=3968&boardKey=354"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "72a8aaf558a7f0676c26fb96d21b84f2d96ae574309c766f54d9798daca4120f",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "72a8aaf558a7f0676c26fb96d21b84f2d96ae574309c766f54d9798daca4120f",
+   "bytes": 8014,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6b4e9d25520f314a1c02d31f25587e7272d8dd24f17d7b40ba8e8340752f018b",
+   "bytes": 820,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eb864e4b957d5da94f65dec609ee2694fc54c026d3c76afda69a45580f0e8ace",
+   "bytes": 85524,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9d45d7de5f5908144cd95dbe9cc21465c100f1bf4907c24d1aaa7a3bddff94d0",
+   "bytes": 18747,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d6d56a2f24df5c43"
+}

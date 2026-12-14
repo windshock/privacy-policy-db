@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_c832c2e2a2fc6b8c",
+ "org_id": "org:디지털엣지코리아",
+ "source_id": "src_71c7b6b6f9d77d60",
+ "requested_url": "https://digitaledge.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:00:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://digitaledge.co.kr/privacy",
+ "http_status": 200,
+ "title": "Digital Edge - 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://digitaledge.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "be27d005e54b34af3e26a6b5f9522df2f5bad93cb3afb5b48db66178793b31bf",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "be27d005e54b34af3e26a6b5f9522df2f5bad93cb3afb5b48db66178793b31bf",
+   "bytes": 851,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d7dbddca6981e58e8f921dfe74290ec881e5fbd51712dbe00f81a75a7128abd9",
+   "bytes": 13416,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a1f3ac16996f59d858382d6671f2382d427290bc0f1aceb22a98d0e8c5c1a16e",
+   "bytes": 4863,
+   "committed": false
+  }
+ }
+}

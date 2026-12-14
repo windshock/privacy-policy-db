@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_e55065430f1dc0a0",
+ "org_id": "org:넥슨코리아",
+ "source_id": "src_8b1ccaa7e44b412d",
+ "requested_url": "https://member.nexon.com/policy/privacy.aspx",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:57:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://member.nexon.com/policy/privacy.aspx",
+ "http_status": 200,
+ "title": "개인정보처리방침 < 넥슨",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://member.nexon.com/policy/privacy.aspx"
+  },
+  {
+   "index": 1,
+   "url": "https://member.nexon.com/policy/policywrapper.aspx?policytype=35&date=20261008&policypage=true"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e6980bd161eaa630feb436982b036bf95cc0f870d93f4e1fd99aeaf59740ed63",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "e6980bd161eaa630feb436982b036bf95cc0f870d93f4e1fd99aeaf59740ed63",
+   "bytes": 29273,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4e7075b5fc2d29e9cf1c7dbf2a281ff32853de3e8c455b9213207375b033314c",
+   "bytes": 116671,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "81a2151e8f4c4c063d3916bdf0f63f9dc23ab1920571898ad74925b4492e2ba6",
+   "bytes": 17555,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a368653fb6cbcf95"
+}

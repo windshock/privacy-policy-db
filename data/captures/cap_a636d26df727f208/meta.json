@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_a636d26df727f208",
+ "org_id": "org:케이씨텍",
+ "source_id": "src_65cf4b289300d495",
+ "requested_url": "https://kctech.co.kr/page/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:19:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kctech.co.kr/page/privacy.php",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 케이씨텍 KCTech",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kctech.co.kr/page/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9d0b6dfe2687b42516a61e20d35d8a9d9d1c500d0cd6d4aa27d0de2c17d99793",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 89,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9d0b6dfe2687b42516a61e20d35d8a9d9d1c500d0cd6d4aa27d0de2c17d99793",
+   "bytes": 101090,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6b6a9dd4b2b44e99d260f746c5c3cb09508f57f7f6b87bae3bf57fe1593abc0f",
+   "bytes": 49189,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bce0b8b089800fb0c722dfdd2723dfe5d089462fadd1a7c61750030048271ea4",
+   "bytes": 178889,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2a0be8ad9ca057878c3e1068090f0b77de16967908181c0ead96874bd180ca1a",
+   "bytes": 16956,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4bf80a5a01b7c367"
+}

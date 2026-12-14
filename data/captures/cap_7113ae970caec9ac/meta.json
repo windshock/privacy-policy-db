@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_7113ae970caec9ac",
+ "org_id": "org:휴비스",
+ "source_id": "src_50e977e301fe31d5",
+ "requested_url": "https://www.huvis.com/kor/etc/Privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:30:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.huvis.com/kor/etc/Privacy.asp",
+ "http_status": 200,
+ "title": "HUVIS",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.huvis.com/kor/etc/Privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8fa63ff18f9a3baf7a4cfd686c277997a83d956df5665265c8c4e5c77dbb7c13",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8fa63ff18f9a3baf7a4cfd686c277997a83d956df5665265c8c4e5c77dbb7c13",
+   "bytes": 16823,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c3af7c067ca1a44eba24ef5294b5bad15f6f97cddacba95fc208ddb5011cedaa",
+   "bytes": 1717,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3b048066e6af55a86a9de5e90f5efcfa1b802624070d19764474ccdd925e41cc",
+   "bytes": 47531,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e2a5f3997f975a8e6c271bb2d9cf0b1a750640185d0bc3bc9276c979c23c7ca1",
+   "bytes": 12993,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9e91ee90bd8960eb"
+}

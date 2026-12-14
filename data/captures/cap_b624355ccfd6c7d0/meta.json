@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b624355ccfd6c7d0",
+ "org_id": "org:대성산업",
+ "source_id": "src_237d7de7c9fa24fb",
+ "requested_url": "https://www.daesung.co.kr/Privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:57:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.daesung.co.kr/Privacy",
+ "http_status": 200,
+ "title": "대성 > 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.daesung.co.kr/Privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b1d9969dc114988416819b2e38775023439ca7dd7a0b12c4d36d272ad07eab4c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "b1d9969dc114988416819b2e38775023439ca7dd7a0b12c4d36d272ad07eab4c",
+   "bytes": 11447,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c6600b0388c0596fdf9c6166f73d8759efed3833c5584cf38d75ece6cd338281",
+   "bytes": 24929,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "19541f4c1fe3d641545e3b3921ccd3ed981402a8cfc8e8b2cdb8cbdaf6706cb0",
+   "bytes": 10740,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_47bf382cb7336fac"
+}

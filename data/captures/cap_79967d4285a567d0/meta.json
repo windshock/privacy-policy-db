@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_79967d4285a567d0",
+ "org_id": "org:숲",
+ "source_id": "src_ee519e7bc864b4b6",
+ "requested_url": "https://www.sooplive.com/policy/policy2.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:07:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sooplive.com/policy/policy2.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 - SOOP",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sooplive.com/policy/policy2.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e666d206ded0d752fe3f4db91a5dc0b5f2613f495a892961ebc34cdd2c03c666",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "e666d206ded0d752fe3f4db91a5dc0b5f2613f495a892961ebc34cdd2c03c666",
+   "bytes": 49476,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ad4ba89d99cc09d19d5a494a7e8eb765ca4765d80ee01c58302784caddcf9c50",
+   "bytes": 13989,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7194e427a9c171d92c7118e835a928265dd3e706e2e20d46d312fa086f7ace75",
+   "bytes": 285143,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "68523921b6dc8b547d61071d11f162a38cabd035c994cceabb2658c6ff0aa726",
+   "bytes": 20160,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_137fa7ff5328477a"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_fa825a2d36381307",
+ "org_id": "org:컬쳐랜드",
+ "source_id": "src_7106edf4d9aee8b4",
+ "requested_url": "https://www.cultureland.co.kr/etc/policyPrivacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:19:12+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cultureland.co.kr/etc/policyPrivacy.do",
+ "http_status": 200,
+ "title": "컬쳐랜드",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cultureland.co.kr/etc/policyPrivacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c5217afca872626ebfea00128b6599989a25de35719d19606d796aea777720fb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "c5217afca872626ebfea00128b6599989a25de35719d19606d796aea777720fb",
+   "bytes": 48608,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6a5885b2682ee4cdbb7083cd31407e76c7f7175cd6c6e5ea6c359b3255de7d58",
+   "bytes": 30824,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "75756d6bd2b4c51fdd5fdb23d79fd42c01368e427ad080905150d05ea187a385",
+   "bytes": 178918,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6f3208e173a9c27bb237b946956d0dfea0a6cae4438103b9f1b221e0d66687da",
+   "bytes": 42374,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_22a5e153fb135e5e"
+}

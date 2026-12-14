@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_2a71e0c1cc65f071",
+ "org_id": "org:롯데웰푸드",
+ "source_id": "src_250d07be86ac9808",
+ "requested_url": "http://lottewellfood.com/prcenter/noticeboard/10252",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:01:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://lottewellfood.com/prcenter/noticeboard/10252",
+ "http_status": 200,
+ "title": "공지사항 < 홍보센터 < 롯데웰푸드",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://lottewellfood.com/prcenter/noticeboard/10252"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4960281b5ae069c881ecdbe785c29e4d2253753dba3f94634d4013ee8ec9fa6d",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4960281b5ae069c881ecdbe785c29e4d2253753dba3f94634d4013ee8ec9fa6d",
+   "bytes": 3733,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "06d21c886f7fb67c65bc6bc0e3641b22141af266bb4388e12c4ef99a64fa18cc",
+   "bytes": 46238,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e350f89682e890b475e553138b32a35ce810b01613154ebc606f5e0e9a7ce6bf",
+   "bytes": 7938,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a80a23d3a4225f9c"
+}

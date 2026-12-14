@@ -1,0 +1,83 @@
+{
+ "capture_id": "cap_a7bfe01b6181fce1",
+ "org_id": "org:넷마블",
+ "source_id": "src_147e1d51dc2fd345",
+ "requested_url": "http://helpdesk.netmarble.net/HelpPrivacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:57:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://helpdesk.netmarble.net/HelpPrivacy.asp",
+ "http_status": 200,
+ "title": "넷마블 - 고객센터, 빠르고 친절한 넷마블 고객센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://helpdesk.netmarble.net/HelpPrivacy.asp"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://nls.netmarble.net/pv.asp?nls_site=-1&nls_cate=helpdesk&nls_url=https://helpdesk.netmarble.net/HelpPrivacy.asp&nls_ref=&nls_screen=1280_900"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9ad7eafb2981f23c1657390948217bbd7c571048a2210cc5a0e5e32bffbc87c2",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 16,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "9ad7eafb2981f23c1657390948217bbd7c571048a2210cc5a0e5e32bffbc87c2",
+   "bytes": 40943,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "db55b3894927dcae79e0095a7518a94101a366a47248eade7c4a6752810b86f4",
+   "bytes": 13950,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "315309dad76d878cd8ca43af797072f6cac3ebbf6608cc8757abe74306c67d53",
+   "bytes": 158492,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b3e12eb424cfd189777638e8e6f45e0c9115f11e428ba4d3a8f26168fbbd2ac3",
+   "bytes": 25971,
+   "committed": false
+  }
+ }
+}

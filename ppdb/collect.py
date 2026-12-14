@@ -339,7 +339,7 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
         for meta_path in sorted(captures_dir.glob("*/meta.json")):
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             bundle = meta_path.parent
-            text_path = bundle / "text.txt"
+            text_path = bundle_file(captures_dir, meta, "text.txt")
             sha, effective, effective_basis = None, None, "not_extracted"
             if meta.get("status") == "ok" and text_path.exists():
                 data = text_path.read_bytes()
@@ -371,7 +371,7 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
             for name, info in meta.get("files", {}).items():
                 if name in kinds:
                     conn.execute("INSERT OR IGNORE INTO capture_artifact (capture_id, kind, sha256, path) VALUES (?, ?, ?, ?)",
-                                 (meta["capture_id"], kinds[name], info["sha256"], rel(bundle / name, root)))
+                                 (meta["capture_id"], kinds[name], info["sha256"], rel(bundle_file(captures_dir, meta, name), root)))
             n += 1
     return n
 
@@ -462,3 +462,38 @@ def bundle_from_snapshot(out_dir: Path, org_id: str, url: str, data: dict, metho
     meta["files"] = files
     (bundle / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return meta
+
+
+def dedupe_bundles(captures_dir: Path = CAPTURES):
+    """같은 URL의 이전 번들과 text·tables가 바이트 단위로 같으면 새 번들에서 그 두 파일을 지우고 dedup_of를 남긴다.
+    캡처 사건(수집 시각)은 meta.json으로 남고, 내용은 원본 번들을 가리킨다. 지운 번들 수를 돌려준다."""
+    metas = []
+    for meta_path in captures_dir.glob("*/meta.json"):
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        if meta.get("status") == "ok":
+            metas.append((meta.get("collected_at", ""), meta_path, meta))
+    first = {}
+    removed = 0
+    for _, meta_path, meta in sorted(metas, key=lambda x: x[0]):
+        files = meta.get("files", {})
+        key = (meta.get("requested_url"), files.get("text.txt", {}).get("sha256"), files.get("tables.json", {}).get("sha256"))
+        if None in key[1:] or meta.get("dedup_of"):
+            continue
+        if key not in first:
+            first[key] = meta["capture_id"]
+            continue
+        bundle = meta_path.parent
+        for name in ("text.txt", "tables.json"):
+            (bundle / name).unlink(missing_ok=True)
+        meta["dedup_of"] = first[key]
+        meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        removed += 1
+    return removed
+
+
+def bundle_file(captures_dir: Path, meta: dict, name: str) -> Path:
+    """dedup_of를 따라가 실제 파일 경로를 돌려준다."""
+    path = captures_dir / meta["capture_id"] / name
+    if path.exists() or not meta.get("dedup_of"):
+        return path
+    return captures_dir / meta["dedup_of"] / name

@@ -1,0 +1,72 @@
+{
+ "capture_id": "cap_7a2b190cd2eeb55a",
+ "org_id": "org:제이씨엔울산중앙방송",
+ "source_id": "src_56da122a42bdd2f7",
+ "requested_url": "https://jcntv.co.kr/notice.html?query=view&page=1&table=BBs01&botype=LIS_B05_01&bid=12543",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://jcntv.co.kr/notice.html?query=view&page=1&table=BBs01&botype=LIS_B05_01&bid=12543",
+ "http_status": 200,
+ "title": "고객센터:JCN공지사항",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://jcntv.co.kr/notice.html?query=view&page=1&table=BBs01&botype=LIS_B05_01&bid=12543"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "https://jcntv.co.kr/bbsbb/lib.calendar_bbs.php"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1a7f645d7206a668096afb8adf1d33bfd3f41f221856b59168347c555e7fd08f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 11,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "1a7f645d7206a668096afb8adf1d33bfd3f41f221856b59168347c555e7fd08f",
+   "bytes": 4924,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "31af8536df726ad859ebc3aa6259d3fafe7772207f20abf69da1fe2044e64a15",
+   "bytes": 5297,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6d47c8762f04a67a9a77ceca868c5bdd4aed96f094f4809def1b46f8c8cc99ab",
+   "bytes": 62108,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9c648898bcb1332794f74705e38a5de1e5effa7074954a0cd3ee5d5fce9ccbef",
+   "bytes": 16795,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_167e72761c29cd6a"
+}

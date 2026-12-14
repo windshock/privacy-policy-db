@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_063ce8b5682152c1",
+ "org_id": "org:라이나금융서비스",
+ "source_id": "src_f6ec7fcb7bcee1da",
+ "requested_url": "https://www.lina.co.kr/customer/notice/detail?bulbId=ANNOUNCE&affchSrno=30608&ordPage=0",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:00:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lina.co.kr/customer/notice/detail?bulbId=ANNOUNCE&affchSrno=30608&ordPage=0",
+ "http_status": 200,
+ "title": "공지사항상세내용 - 고객센터 - 라이나생명",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lina.co.kr/customer/notice/detail?bulbId=ANNOUNCE&affchSrno=30608&ordPage=0"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "74228398c9919a0429a48458697da8ea540e148a822ebfa08c9ed4c37262e6cf",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 14,
+ "files": {
+  "text.txt": {
+   "sha256": "74228398c9919a0429a48458697da8ea540e148a822ebfa08c9ed4c37262e6cf",
+   "bytes": 3543,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fa1c1ed42cbc9f1bfbb2adca5d5b6d366e58da95ad6b0e64bf0e6348d70f4565",
+   "bytes": 91901,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0e3e003424b6587dd7ae6b2a8e5cdbec28b33f1090936b95bbcd30d923eb5799",
+   "bytes": 36349,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_991661738a37a916"
+}

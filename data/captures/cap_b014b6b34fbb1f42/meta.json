@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b014b6b34fbb1f42",
+ "org_id": "org:에스케이스퀘어",
+ "source_id": "src_a9c2aedf063c9a51",
+ "requested_url": "https://www.sksquare.com/kor/footer/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:10:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sksquare.com/kor/footer/privacy.do",
+ "http_status": 200,
+ "title": "SK스퀘어",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sksquare.com/kor/footer/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "09682e9b4638ba869ab1794a3ac53bfa8f6becfe5ec57ee98c0e3c6901afd5f3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 22,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "09682e9b4638ba869ab1794a3ac53bfa8f6becfe5ec57ee98c0e3c6901afd5f3",
+   "bytes": 57965,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "69b09b59479784e7c8b11849a6b74f80ac1e3e30928a69050f8fc0ee01af2f26",
+   "bytes": 10178,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8b874097a0f7013f4f83c3e4c194829e097bb4ce73cd980191fe18b4cb8cf028",
+   "bytes": 169145,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2b4dcbdb1966bce8a667fc2661e1d61ca03c835dc8baa13f56088b8621e6b2df",
+   "bytes": 23982,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_93a12fd1614da2c5"
+}

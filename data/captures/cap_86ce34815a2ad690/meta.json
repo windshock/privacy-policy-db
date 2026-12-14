@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_86ce34815a2ad690",
+ "org_id": "org:케이씨씨글라스",
+ "source_id": "src_f2a6b9d8aecbfbde",
+ "requested_url": "https://kccglass.co.kr/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:19:42+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kccglass.co.kr/etc/privacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 - KCC글라스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kccglass.co.kr/etc/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9e9d9ef9e78e9f3022b5f448f7f4368bcaac1568254039557d1fa26ec64c6a77",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "9e9d9ef9e78e9f3022b5f448f7f4368bcaac1568254039557d1fa26ec64c6a77",
+   "bytes": 36543,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9a02d6a86fb6469a2b51707bb3d284d9138c098d62db7320a3e587323eece09e",
+   "bytes": 7832,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6e3070035701507b01d06ce4290083d231f87a02459fa8c3f4d41e4f138e33dc",
+   "bytes": 100413,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f64f5afc561f7b386cccdfdcf8ef71cbd089a82d221ffaa114e7adb0673d6d90",
+   "bytes": 24300,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1a0ec2e8f93cceef"
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_f553b4e2a51cede0",
+ "org_id": "org:토스페이먼츠",
+ "source_id": "src_cf84bfcb8cae3449",
+ "requested_url": "https://toss.im/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://toss.im/privacy-policy?id=55109",
+ "http_status": 200,
+ "title": "토스 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://toss.im/privacy-policy?id=55109"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a8efc7d60b04bf3c19bbf9b9d099dfe68bd373a02041244bf369b5e5e8bc3371",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "a8efc7d60b04bf3c19bbf9b9d099dfe68bd373a02041244bf369b5e5e8bc3371",
+   "bytes": 33238,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "456b1051acc95b2290a047ed69e372cb0850048556b1f52559f865e2df535065",
+   "bytes": 1340,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bca7acb683c94cbe834a7e385655c8157718fd88547f190e6b85d49cc3926ab5",
+   "bytes": 116491,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c4ce1129eca53d681e9c6f8ad369e4e3c2501bebe5959bb7a83507f7191f0c06",
+   "bytes": 398084,
+   "committed": false
+  }
+ }
+}

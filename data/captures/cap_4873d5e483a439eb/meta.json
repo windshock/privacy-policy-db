@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_4873d5e483a439eb",
+ "org_id": "org:동아지질",
+ "source_id": "src_6ae2b516db867a9f",
+ "requested_url": "https://dage.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dage.co.kr/privacy",
+ "http_status": 200,
+ "title": "동아지질",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dage.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c445a1a06d03338e2c5fea1640377b7af2e51c3f22de21d61834c028e0c3547b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c445a1a06d03338e2c5fea1640377b7af2e51c3f22de21d61834c028e0c3547b",
+   "bytes": 7030,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9bf66eef8808ae6766d73015cb21b657dbcf491af687700ea9a4b168ebc28642",
+   "bytes": 346,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "420bd22bd7e48e0c2370452321130bc99a0165c82bfbabe26d0f2f1a77e4e73e",
+   "bytes": 19715,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bb1fd72318639d82706f351ba512fb8e0c2178e0c29a959de95874b994aafd1d",
+   "bytes": 6849,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ba87183129af33df"
+}

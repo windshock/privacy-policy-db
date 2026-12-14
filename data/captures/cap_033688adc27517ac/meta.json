@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_033688adc27517ac",
+ "org_id": "org:세아제강",
+ "source_id": "src_c27276290c591016",
+ "requested_url": "https://www.seahsteel.co.kr/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.seahsteel.co.kr/privacy.asp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 세아제강",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.seahsteel.co.kr/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1477cadd8710b839240c304d26d71000e7f6f11e6e710bfd8c78b43c2839d9b3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "1477cadd8710b839240c304d26d71000e7f6f11e6e710bfd8c78b43c2839d9b3",
+   "bytes": 13403,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "257103c4e7acc74fef18e1e2df3ae57736fd237450e0e0b4d9ec828b421b5fce",
+   "bytes": 750,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e376846697eb2adc5eaba65e606d84d8be205af564c88912c65357a1c731812d",
+   "bytes": 38134,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1cecdedcd3a041cf09acd2eff7a9f5fab010bc6001ec69a52dcdbce1f4a8960f",
+   "bytes": 10073,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_2a68d9f83653df9f"
+}

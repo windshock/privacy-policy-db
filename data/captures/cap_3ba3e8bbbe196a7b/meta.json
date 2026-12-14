@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3ba3e8bbbe196a7b",
+ "org_id": "org:헥토이노베이션",
+ "source_id": "src_141f3c645749a651",
+ "requested_url": "https://hectoinnovation.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:28:00+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hectoinnovation.co.kr/privacy",
+ "http_status": 200,
+ "title": "Hecto Innovation",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hectoinnovation.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9ed8122981cabeb42b9827f7b4270451f6f5fabbbf682ad45a9944fae50499b4",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=title; error='페이지를 찾을 수 없'",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9ed8122981cabeb42b9827f7b4270451f6f5fabbbf682ad45a9944fae50499b4",
+   "bytes": 1331,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7e51f8736956d6717dad6e0534d24d7dff85e81f67b740b97019bea40f26ea5f",
+   "bytes": 19344,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7c7fa15b4826944d3cd4cf381736e55572ed9721d4c5c9c6918e559d0a645168",
+   "bytes": 5195,
+   "committed": false
+  }
+ }
+}
