@@ -53,6 +53,9 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": [
+    "web_url:https://www.aicare.biz"
    ]
   },
   {
@@ -114,6 +117,10 @@
       }
      ]
     }
+   ],
+   "assets": [
+    "domain:www.happyhabit.co.kr",
+    "other:onestore:0000752260"
    ]
   },
   {
@@ -139,7 +146,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "S04",
@@ -164,7 +172,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "S05",
@@ -189,7 +198,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "S06",
@@ -214,7 +224,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "S07",
@@ -239,6 +250,10 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": [
+    "other:OK캐쉬백 앱 내 기부·포인트 결제 기능",
+    "web_url:https://www.happyalliance.org/donation"
    ]
   },
   {
@@ -264,6 +279,9 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": [
+    "other:Syrup Wallet 앱 멤버십 카드(과거)"
    ]
   },
   {
@@ -311,6 +329,9 @@
       }
      ]
     }
+   ],
+   "assets": [
+    "other:OK캐쉬백 앱 내 기부·포인트 결제 기능"
    ]
   },
   {
@@ -366,6 +387,9 @@
       }
      ]
     }
+   ],
+   "assets": [
+    "other:OK캐쉬백 앱 내 기부·포인트 결제 기능"
    ]
   },
   {
@@ -413,6 +437,11 @@
       }
      ]
     }
+   ],
+   "assets": [
+    "android_package:com.skgas.membership",
+    "domain:www.happylpg.com",
+    "ios_app_id:6468985852"
    ]
   },
   {
@@ -438,6 +467,9 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": [
+    "domain:www.skplanet.com"
    ]
   },
   {
@@ -463,6 +495,9 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": [
+    "android_package:kr.co.happyconnect.goodshuttle"
    ]
   },
   {
@@ -524,7 +559,8 @@
       }
      ]
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C03",
@@ -571,7 +607,8 @@
       }
      ]
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C04",
@@ -596,7 +633,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C05",
@@ -621,7 +659,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C06",
@@ -646,6 +685,10 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": [
+    "domain:www.socialvalueconnect.com",
+    "domain:www.speedmall.co.kr"
    ]
   },
   {
@@ -671,7 +714,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C08",
@@ -710,7 +754,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C09",
@@ -735,7 +780,8 @@
      "latest_collected_at": null,
      "examples": []
     }
-   ]
+   ],
+   "assets": []
   },
   {
    "id": "C10",
@@ -760,6 +806,19 @@
      "latest_collected_at": null,
      "examples": []
     }
+   ],
+   "assets": []
+  }
+ ],
+ "shared_assets": [
+  {
+   "asset": "OK캐쉬백 앱 내 기부·포인트 결제 기능",
+   "type": "other",
+   "developer": "SK플래닛",
+   "rows": [
+    "S07",
+    "S09",
+    "S10"
    ]
   }
  ]

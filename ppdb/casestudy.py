@@ -33,6 +33,11 @@ def load(conn, name: str, root: Path = ROOT):
             service_id = f"svc:{name}:{row['id']}"
             conn.execute("INSERT OR IGNORE INTO service (service_id, name, operator_org_id, note) VALUES (?, ?, ?, ?)",
                          (service_id, row["service"], None, f"{row['relation']} ({row['source_ref']})"))
+            for a in row.get("assets", []):
+                asset_id = stable_id("ast", a["type"], a["value"])
+                conn.execute("INSERT OR IGNORE INTO asset (asset_id, type, value, developer) VALUES (?, ?, ?, ?)",
+                             (asset_id, a["type"], a["value"], a.get("developer")))
+                conn.execute("INSERT OR IGNORE INTO service_asset (service_id, asset_id) VALUES (?, ?)", (service_id, asset_id))
             if not row["kind"]:
                 continue  # SKP 관계가 확인되지 않은 후보는 주장으로 만들지 않는다
             for cp in row["counterparties"]:
@@ -114,7 +119,19 @@ def verdicts(conn, name: str, root: Path = ROOT):
         out.append({"id": row["id"], "service": row["service"], "kind": row["kind"], "relation": row["relation"],
                     "priority": row["priority"], "source_ref": row["source_ref"],
                     "verdict": best["verdict"] if best else "collection_gap", "counterparties": per_cp})
-    return {"subject": case["subject"], "rows": out}
+    shared = []
+    for a in conn.execute("SELECT a.asset_id, a.type, a.value, a.developer, group_concat(s.service_id, ' ') AS services "
+                          "FROM asset a JOIN service_asset sa ON sa.asset_id = a.asset_id JOIN service s ON s.service_id = sa.service_id "
+                          "WHERE s.service_id LIKE ? GROUP BY a.asset_id HAVING COUNT(*) > 1", (f"svc:{name}:%",)):
+        shared.append({"asset": a["value"], "type": a["type"], "developer": a["developer"],
+                       "rows": [sid.split(":")[-1] for sid in a["services"].split()]})
+    by_row = {}
+    for r in conn.execute("SELECT s.service_id, a.type, a.value FROM service_asset sa JOIN asset a ON a.asset_id = sa.asset_id "
+                          "JOIN service s ON s.service_id = sa.service_id WHERE s.service_id LIKE ?", (f"svc:{name}:%",)):
+        by_row.setdefault(r["service_id"].split(":")[-1], []).append(f"{r['type']}:{r['value']}")
+    for row in out:
+        row["assets"] = sorted(by_row.get(row["id"], []))
+    return {"subject": case["subject"], "rows": out, "shared_assets": shared}
 
 
 def render(result, date: str) -> str:
@@ -140,6 +157,11 @@ def render(result, date: str) -> str:
                 s += f", 반대 방향 주장 {p['reverse_claims']}"
             parts.append(s + ")")
         lines.append(f"| {r['id']} | {esc(r['service'])} | {r['kind'] or '후보'} | **{r['verdict']}** | {esc('; '.join(parts))} |")
+    lines += ["", "## 서비스와 자산", "",
+              "같은 자산을 여러 사례 행이 가리키면 별개 시스템이 아니라 같은 시스템의 다른 사업일 수 있다. 자산은 보고서에 적힌 공개 식별자만 넣었다.", ""]
+    for a in result.get("shared_assets", []):
+        lines.append(f"- 공유 자산 `{a['type']}:{a['asset']}`(개발·운영 {a['developer'] or '미상'}): {', '.join(a['rows'])}")
+    lines += [f"- {r['id']}: {', '.join(r['assets'])}" for r in result["rows"] if r.get("assets")]
     lines += ["", "## 근거 예시", ""]
     for r in result["rows"]:
         for p in r["counterparties"]:

@@ -31,6 +31,22 @@
 | C09 | 행복그린넷·장애인표준사업장 IT 서비스 | 후보 | **collection_gap** | 행복그린넷: collection_gap (원문 0, 이름 언급 0, 주장 0) |
 | C10 | 기타 NGO 기부 연계(굿네이버스 등) | 후보 | **business_only** | 굿네이버스: business_only (원문 1, 이름 언급 0, 주장 0) |
 
+## 서비스와 자산
+
+같은 자산을 여러 사례 행이 가리키면 별개 시스템이 아니라 같은 시스템의 다른 사업일 수 있다. 자산은 보고서에 적힌 공개 식별자만 넣었다.
+
+- 공유 자산 `other:OK캐쉬백 앱 내 기부·포인트 결제 기능`(개발·운영 SK플래닛): S07, S09, S10
+- S01: web_url:https://www.aicare.biz
+- S02: domain:www.happyhabit.co.kr, other:onestore:0000752260
+- S07: other:OK캐쉬백 앱 내 기부·포인트 결제 기능, web_url:https://www.happyalliance.org/donation
+- S08: other:Syrup Wallet 앱 멤버십 카드(과거)
+- S09: other:OK캐쉬백 앱 내 기부·포인트 결제 기능
+- S10: other:OK캐쉬백 앱 내 기부·포인트 결제 기능
+- S11: android_package:com.skgas.membership, domain:www.happylpg.com, ios_app_id:6468985852
+- S12: domain:www.skplanet.com
+- C01: android_package:kr.co.happyconnect.goodshuttle
+- C06: domain:www.socialvalueconnect.com, domain:www.speedmall.co.kr
+
 ## 근거 예시
 
 - S01 SK텔레콤: outsourcing — 서비스에 필요한 서버 운용 (https://privacy.sktelecom.com/view.do?ctg=policy&name=policy, 수집 2026-12-13T22:46:40+00:00, `clm_5d3c6fa6fc7c4b94`)
