@@ -14,6 +14,67 @@ from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from .changes import family
 from .util import stable_id
 
+# 본문이 위탁·제3자 제공 목록을 첨부(PDF)나 별도 페이지로 넘기는 링크. 예: SKT '[개인정보 처리 위탁]' PDF(2024-01 이전),
+# 세이브더칠드런 '개인정보 처리 위탁현황 자세히보기'(2023-05 이후).
+ATTACH_TOPIC = re.compile(r"위탁|수탁|제3자|제공받는|Consignment|third.?part", re.I)
+ATTACH_LINK = re.compile(r"현황|목록|자세히|보기|첨부|다운|\[|Attachment", re.I)
+
+
+def find_attachments(page_url: str, dom: str):
+    """[(url, label)] — 위탁·제공 목록으로 가는 PDF 또는 '현황 보기' 링크."""
+    parser = _Links()
+    try:
+        parser.feed(dom)
+    except Exception:
+        pass
+    out, seen = [], {page_url}
+    for href, text in parser.links:
+        if not href or href.startswith(("javascript:", "#", "mailto:", "tel:")):
+            continue
+        url = urljoin(page_url, href)
+        if urlsplit(url).scheme not in ("http", "https") or url in seen:
+            continue
+        is_pdf = urlsplit(url).path.lower().endswith(".pdf")
+        if ATTACH_TOPIC.search(text + " " + href) and (is_pdf or ATTACH_LINK.search(text)) and not VERSION_TEXT.search(text):
+            seen.add(url)
+            out.append((url, text[:80]))
+    return out
+
+
+def run_attachments(conn, root: Path, orgs, out_path: Path):
+    """수집한 방침 버전마다 첨부 링크를 찾아 version_links.jsonl에 how=attachment로 남긴다(부모 캡처 포함)."""
+    caps = conn.execute("SELECT capture_id, org_id, source_url, final_url, bundle_path FROM capture "
+                        "WHERE method IN ('playwright', 'wayback') AND status = 'ok' AND org_id IN (%s)"
+                        % ",".join("?" * len(orgs)), orgs).fetchall()
+    rows, now = [], datetime.now(timezone.utc).isoformat(timespec="seconds")
+    for c in caps:
+        dom_path = root / c["bundle_path"] / "raw/dom.html"
+        if not dom_path.exists():
+            continue
+        base = c["final_url"] or c["source_url"]
+        if "web.archive.org/web/" in base:
+            continue  # 보관본의 첨부는 원래 URL이 아니라 보관 주소라 계열이 섞인다
+        for url, label in find_attachments(base, dom_path.read_text(encoding="utf-8", errors="replace")):
+            rows.append({"org_id": c["org_id"], "url": url, "label": label, "how": "attachment",
+                         "from_capture": c["capture_id"], "status": "candidate", "checked_at": now})
+    with out_path.open("a", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    return rows
+
+
+def attachment_parents(path: Path):
+    """{첨부 URL: {부모 capture_id, ...}}"""
+    out = {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                if r.get("how") == "attachment":
+                    out.setdefault(r["url"], set()).add(r["from_capture"])
+    return out
+
+
 VERSION_TEXT = re.compile(r"(19|20)\d{2}\s*[.\-년/]\s*\d{1,2}|이전|과거|개정|변경\s*전|\d+\s*차|\bver", re.I)
 
 
@@ -117,8 +178,11 @@ def load(conn, path: Path):
             note = f"{r['how']}: '{r['label']}' (from {r['from_capture']}, checked {r['checked_at']})"
             if r["how"] == "skipped_pdf":
                 note += "; PDF는 아직 수집하지 않음"
+            via = "attachment" if r["how"] == "attachment" else "version_link"
+            if via == "attachment":
+                note = f"attachment: '{r['label']}' (from {r['from_capture']}, checked {r['checked_at']})"
             conn.execute("INSERT OR IGNORE INTO policy_source (source_id, org_id, url, discovered_via, domain_match, status, note) "
-                         "VALUES (?, ?, ?, 'version_link', 1, ?, ?)", (stable_id("src", org, url), org, url, r["status"], note))
+                         "VALUES (?, ?, ?, ?, 1, ?, ?)", (stable_id("src", org, url), org, url, via, r["status"], note))
     return len(latest)
 
 

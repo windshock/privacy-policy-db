@@ -24,6 +24,7 @@ python3 -m ppdb pilot select|collect|report   # 시범 수집
 python3 -m ppdb diff 밀알복지재단               # 같은 방침의 버전 간 변경 후보(시행일 순)
 python3 -m ppdb versions --company 세이브더칠드런  # 수집한 방침 페이지의 '이전 방침' 링크를 찾는다 → collect --via version_link
 python3 -m ppdb wayback --company SK플래닛      # Wayback Machine 보관본(연 1회)으로 과거 버전 캡처
+python3 -m ppdb attachments --company SK텔레콤   # 본문이 넘긴 위탁·제공 목록 첨부(PDF·현황 페이지) 링크 → collect --via attachment
 python3 -m ppdb retable --reason '<사유>'      # 표 추출 JS를 고친 뒤 raw/dom.html에서 tables.json 재생성
 python3 -m ppdb stats                         # DB 현황 보고서 reports/db-status-YYYYMMDD.md
 python3 -m ppdb appstore --company <회사>      # Google Play 앱 상세의 방침 링크로 방침 URL 찾기(개발자 이름 일치 시)
@@ -46,10 +47,11 @@ python3 -m unittest discover tests            # 테스트(합성 픽스처)
 - 레거시 입력 `docs/flow-map/parsed_all_policies_v3.json`: 레코드 687개(원문 있음 632, 수동 입력 `ground_truth*` 55), 위탁 후보 3,038건, 제3자 제공 후보 820건. 예전 README의 1,054개는 노이즈 퍼지 전 초기 수집 단계의 수이며, 레코드 단위 대응은 복원할 수 없다.
 - DB: 주장 3,838건(위탁 2,882, 재위탁 141, 제3자 제공 815). 자동 근거 위치 결과는 `exact` 2,321, `ambiguous` 1,160, `not_found` 63, 원문 없음 294이다. SK플래닛 유입 주장 10건은 시범 검토를 거쳐 모두 `verified`다.
 - 방침 URL 탐색: 924개 조직 중 444곳에서 URL 후보를 확보했다(정적 HTML 기준, `reports/discovery-20261210.md`).
-- 새 수집(2026-12-14): 캡처 1,292개(성공 1,182개, 원문 보유 조직 524곳, 주간 재수집 1회 포함). 추출 주장 약 6.4만 건의 대부분에 업무·목적이 채워져 있다(레거시는 4%). 현황: `reports/db-status-20261214.md`.
+- 새 수집(2026-12-14): 캡처 1,648개(성공 1,536개, 원문 보유 조직 534곳, 주간 재수집·과거 버전·첨부 포함). 추출 주장 약 11.3만 건의 대부분에 업무·목적이 채워져 있다(레거시는 4%). 현황: `reports/db-status-20261214.md`.
 - 수집은 DFIRtx 클러스터에서 돈다(`deploy/k8s/README.md`, 주간 CronJob). 원본 증거(WARC·DOM·PDF)는 NAS에 있고 저장소에는 메타·텍스트·표만 있다.
 - 추출 정확도(AI 판정, 참고): 정밀도 90.0%(`reports/precision-table-v1-20261214.md`), 재현율 90.7%(`reports/recall-20261214.md`). 사람 확인 목록: `reports/verification-checklist-20261214.md`.
 - SK플래닛을 방침에 적은 조직 18곳(역방향 시드·도메인 검색·앱스토어 조회 결과).
+- SK플래닛 처리 관계 사례의 버전별 기재 이력과 내부 확인 항목: `reports/skplanet-case-timeline-20261214.md`(`ppdb case-timeline`).
 - SK플래닛 사례 22행 판정: `db_confirmed` 4, `business_only` 16, `collection_gap` 2(`reports/skplanet-case-verdicts-20261214.md`).
 - 자세한 수치와 목록: `reports/baseline-20261210.md`.
 

@@ -13,7 +13,7 @@ cd repo
 
 # NAS가 수집 기록의 작성자다. 아직 맥으로 동기화·커밋되지 않은 수정본을 checkout 전에 보관했다가 되살린다.
 rm -rf /tmp/keep && mkdir -p /tmp/keep/x
-git ls-files -m data/captures data/discovery > /tmp/keep/list || true
+git ls-files -m data/captures data/discovery | while IFS= read -r f; do [ -e "$f" ] && printf "%s\n" "$f"; done > /tmp/keep/list || true
 if [ -s /tmp/keep/list ]; then tar -cf /tmp/keep/m.tar -T /tmp/keep/list; fi
 git fetch -q origin "$REF"
 git checkout -q -f -B "$REF" "origin/$REF"   # 새 번들(추적 안 됨)과 raw/는 그대로 남는다

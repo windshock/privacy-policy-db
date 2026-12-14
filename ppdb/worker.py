@@ -9,24 +9,35 @@ SIGALRM으로도 끊기지 않으므로(동기 API가 자체 이벤트 루프에
 """
 import json
 import os
+import shutil
 import signal
 import subprocess
 import sys
+import tempfile
 
 
 def run_isolated(args, timeout):
-    """(성공 여부, JSON 결과 또는 오류 문자열)"""
-    proc = subprocess.Popen([sys.executable, "-m", "ppdb.worker", *args], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                            start_new_session=True, cwd=os.getcwd())
+    """(성공 여부, JSON 결과 또는 오류 문자열)
+
+    작업자마다 전용 TMPDIR을 주고 끝나면 폴더째 지운다. 프로세스 그룹을 강제 종료하면 Chromium이 /tmp의 임시
+    프로필을 지우지 못해, 긴 수집에서 파드 임시 저장소가 차서 축출된 적이 있다(2026-12-14, 7분에 약 20GB).
+    """
+    tmp = tempfile.mkdtemp(prefix="ppdb-worker-")
     try:
-        out, err = proc.communicate(timeout=timeout)
-    except subprocess.TimeoutExpired:
+        proc = subprocess.Popen([sys.executable, "-m", "ppdb.worker", *args], stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, start_new_session=True, cwd=os.getcwd(),
+                                env={**os.environ, "TMPDIR": tmp})
         try:
-            os.killpg(proc.pid, signal.SIGKILL)
-        except ProcessLookupError:
-            pass
-        proc.communicate()
-        return False, f"HardTimeout: {timeout}s 제한 초과(작업 프로세스 종료)"
+            out, err = proc.communicate(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            proc.communicate()
+            return False, f"HardTimeout: {timeout}s 제한 초과(작업 프로세스 종료)"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
     # str.splitlines()는 U+2028 등에서도 줄을 나누므로 '\n'으로만 나눈다(출력은 ASCII로 이스케이프된다).
     lines = [l for l in out.decode("utf-8", "replace").split("\n") if l.strip()]
     if proc.returncode != 0 or not lines:

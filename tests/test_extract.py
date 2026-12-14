@@ -106,6 +106,13 @@ class TextTablesTest(unittest.TestCase):
         self.assertEqual(len(tables), 1)
         self.assertEqual(tables[0]["rows"][1:], [["(주)가상A", "결제", "탈퇴 시"], ["(주)가상B", "포인트", "탈퇴 시"]])
 
+    def test_pdf_layout_continuation_and_wrapped_rows(self):
+        text = ("구분 (서비스명)\t위탁 협력회사\t위탁 업무 내용\n가상돌봄\t가상망㈜\t서버운용\n가상플래닛\t서버운용\n"
+                "가상보안\t유지보수 및 웹\n사이트 운영\n제6조 제3자 제공\n")
+        rows = extract.text_tables(text)[0]["rows"][1:]
+        self.assertEqual(rows, [["가상돌봄", "가상망㈜", "서버운용"], ["가상돌봄", "가상플래닛", "서버운용"],
+                                ["가상돌봄", "가상보안", "유지보수 및 웹 사이트 운영"]])
+
 
 class VersionLinkTest(unittest.TestCase):
     def test_links_options_and_label_dates(self):
@@ -158,6 +165,33 @@ class NameFilterTest(unittest.TestCase):
     def test_rejects_durations_cookies_and_trailing_etc(self):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])
         self.assertEqual(extract.classify_table(["쿠키명", "제공받는 자", "목적"]), [])
+
+    def test_attachment_links(self):
+        from ppdb import versions
+        dom = ('<a href="/download/20240129/Attachment_4.Consignment.pdf">[개인정보 처리 위탁]</a>'
+               '<a href="/help/page08.do">개인정보 처리 위탁현황 자세히보기</a>'
+               '<a href="/privacy?v=3">이전 개인정보 처리방침 (2023.01.01)</a>'
+               '<a href="/notice">공지사항</a><a href="mailto:a@b.test">위탁 문의</a>')
+        got = versions.find_attachments("https://example.test/privacy", dom)
+        self.assertEqual([u for u, _ in got], ["https://example.test/download/20240129/Attachment_4.Consignment.pdf",
+                                               "https://example.test/help/page08.do"])
+
+    def test_bulk_list_and_merged_cells_stay_small(self):
+        import sqlite3
+        from collections import Counter
+        from ppdb import db
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        db.migrate(conn)
+        conn.execute("PRAGMA foreign_keys=OFF")
+        dealers = ", ".join(f"가상대리점{i:04d}" for i in range(500))
+        rows = [["수탁업체", "위탁업무"], ["가상물류", "배송"], ["가상콜", "가상콜"], [dealers, dealers]]
+        counts = Counter()
+        extract.extract_capture(conn, {"capture_id": "cap_x", "org_id": "org:가상상사", "bundle_path": "x"},
+                                "수탁업체 위탁업무 가상물류 배송 가상콜", [{"frame": 0, "header_row": 0, "rows": rows}], counts)
+        got = {r["to_name_raw"]: r["task"] for r in conn.execute("SELECT to_name_raw, task FROM claim")}
+        self.assertEqual(got, {"가상물류": "배송", "가상콜": None})
+        self.assertEqual(counts["rows_skipped_bulk_list"], 1)
 
 
 class EffectiveDateTest(unittest.TestCase):
@@ -254,6 +288,17 @@ class CaseVerdictTest(unittest.TestCase):
             self.assertEqual(got, {"R1": "db_confirmed", "R2": "business_only", "R3": "collection_gap",
                                    "R4": "needs_internal_check", "R5": "business_only",
                                    "R6": "collection_gap"})  # 상대 방침 없음, 반대 방향 주장만 있음
+            tl = casestudy.timeline(conn, "test", fx.root)
+            by = {r["id"]: r["counterparties"][0] for r in tl["rows"]}
+            self.assertEqual(set(by), {"R1", "R3", "R4"})  # 처리 관계 행만
+            self.assertTrue(by["R1"]["versions"][0]["matched"] and by["R1"]["in_latest_version"])
+            self.assertEqual((by["R3"]["versions"], by["R4"]["first_seen"]), ([], None))
+            check_rows = casestudy.internal_checks(casestudy.verdicts(conn, "test", fx.root)["rows"], tl["rows"])
+            checks = {c["id"]: c["items"] for c in check_rows}
+            self.assertTrue(any("계약" in i for i in checks["R1"]))
+            self.assertTrue(any("없는기관" in i for i in checks["R3"]))
+            self.assertTrue(any("보류" in i for i in checks["R4"]))
+            self.assertIn("# 가상플래닛", casestudy.render_timeline(tl, check_rows, "2026-01-01"))
             self.assertEqual(check.run_checks(conn, fx.root), [])
             conn.close()
         finally:

@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_e8c186c65c2bc34f",
+ "org_id": "org:세이브더칠드런",
+ "source_id": "src_5f6d1b417a2f2cff",
+ "requested_url": "https://www.sc.or.kr/help/page08.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T05:19:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sc.or.kr/help/page08.do",
+ "http_status": 200,
+ "title": "세이브더칠드런",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sc.or.kr/help/page08.do"
+  },
+  {
+   "index": 1,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.sc.or.kr&origin=onetag&ceid=c71ff070-c010-44c9-9e2e-8e8369c1f488#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22sc.or.kr%22,%22topUrl%22:%22www.sc.or.kr%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22237ff0ff-a3c3-4c5e-b92e-6fbd22d107bc%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "758c90e0e8e8db6a35a42c3896a08391aa815eb5349d08970f5fb54647698296",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=outsourcing,title",
+ "tables": 1,
+ "warc_responses": 15,
+ "files": {
+  "text.txt": {
+   "sha256": "758c90e0e8e8db6a35a42c3896a08391aa815eb5349d08970f5fb54647698296",
+   "bytes": 9799,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "bdc12f5f9d2233e4572a39d16c2f0fcf77424d7275b20a24236ae34b1c5581d8",
+   "bytes": 5522,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ac6248917ddc2839caea922942a4bde617fff1172331f8278e4c3253158fdb07",
+   "bytes": 127780,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "765352d8431740160ebe8b1fa92ed0252086d505ea9ccdf70bf66df55ea7f760",
+   "bytes": 42342,
+   "committed": false
+  }
+ }
+}

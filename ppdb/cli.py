@@ -172,6 +172,17 @@ def cmd_case_report(args):
     print(dict(Counter(r["verdict"] for r in result["rows"])), f"-> {stem}.{{md,json}}")
 
 
+def cmd_case_timeline(args):
+    conn = db.connect(args.db)
+    tl = casestudy.timeline(conn, args.case, ROOT)
+    checks = casestudy.internal_checks(casestudy.verdicts(conn, args.case, ROOT)["rows"], tl["rows"])
+    stem = ROOT / "reports" / f"{args.case}-case-timeline-{args.date.replace('-', '')}"
+    stem.with_suffix(".json").write_text(json.dumps({**tl, "internal_checks": checks}, ensure_ascii=False, indent=1) + "\n",
+                                         encoding="utf-8")
+    stem.with_suffix(".md").write_text(casestudy.render_timeline(tl, checks, args.date), encoding="utf-8")
+    print(len(tl["rows"]), "processing rows,", sum(len(c["items"]) for c in checks), "internal check items", f"-> {stem}.{{md,json}}")
+
+
 def cmd_pilot(args):
     conn = db.connect(args.db)
     path = ROOT / "data/discovery" / f"pilot-{args.name}.json"
@@ -233,6 +244,15 @@ def cmd_export_legacy(args):
     print(json.dumps(meta, ensure_ascii=False), f"-> {out}")
     print("그래프 재생성: PPDB_POLICIES_JSON=docs/flow-map/db_export_policies.json PPDB_OUT_SUFFIX=_db "
           "node scripts/analyze_depth_weighted_risk.js && (같은 환경변수로) node scripts/build_sector_map_html.js")
+
+
+def cmd_attachments(args):
+    from .names import canonical_name
+    conn = db.connect(args.db)
+    orgs = [f"org:{canonical_name(c)}" for c in args.company]
+    rows = versions.run_attachments(conn, ROOT, orgs, VERSION_LINKS)
+    versions.load(conn, VERSION_LINKS)
+    print(len(rows), "attachment links,", len({r["url"] for r in rows}), "distinct URLs", f"-> {VERSION_LINKS}")
 
 
 def cmd_versions(args):
@@ -341,7 +361,8 @@ def main(argv=None):
     d.set_defaults(func=cmd_discover)
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
-    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link", "app_store"])
+    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link", "app_store",
+                                                     "attachment"])
     co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
     co.add_argument("--limit", type=int)
     co.add_argument("--status", action="append", choices=["active", "candidate"])
@@ -353,6 +374,10 @@ def main(argv=None):
     cr.add_argument("case", nargs="?", default="skplanet")
     cr.add_argument("--date", default=date.today().isoformat())
     cr.set_defaults(func=cmd_case_report)
+    ct = sub.add_parser("case-timeline", help="처리 관계 사례의 버전별 기재 이력과 내부 확인 항목")
+    ct.add_argument("case", nargs="?", default="skplanet")
+    ct.add_argument("--date", default=date.today().isoformat())
+    ct.set_defaults(func=cmd_case_timeline)
     pi = sub.add_parser("pilot", help="시범 수집: select(대상 선정) → collect → report")
     pi.add_argument("action", choices=["select", "collect", "report"])
     pi.add_argument("--name", default=date.today().strftime("%Y%m%d"))
@@ -375,6 +400,9 @@ def main(argv=None):
     ve.add_argument("--company", action="append", required=True)
     ve.add_argument("--max", type=int, default=12, help="방침 페이지당 최대 버전 수(최근 순)")
     ve.set_defaults(func=cmd_versions)
+    at = sub.add_parser("attachments", help="수집한 방침 본문이 넘긴 위탁·제공 목록 첨부(PDF·현황 페이지) 링크를 찾는다")
+    at.add_argument("--company", action="append", required=True)
+    at.set_defaults(func=cmd_attachments)
     wb = sub.add_parser("wayback", help="Wayback Machine 보관본으로 과거 버전을 캡처한다")
     wb.add_argument("--company", action="append", required=True)
     wb.add_argument("--per", choices=["year", "month"], default="year")

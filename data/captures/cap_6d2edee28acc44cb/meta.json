@@ -1,0 +1,46 @@
+{
+ "capture_id": "cap_6d2edee28acc44cb",
+ "org_id": "org:SK텔레콤",
+ "source_id": "src_0b8881538f8df6b6",
+ "requested_url": "https://privacy.sktelecom.com/resources/download/20230517/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T05:18:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.sktelecom.com/resources/download/20230517/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+ "http_status": 200,
+ "title": null,
+ "frames": [],
+ "kind": "pdf",
+ "status": "ok",
+ "text_sha256": "ac19bf7ffe6058938a8a1353555c9706068bfd7d04d5306af5ff939523561cf9",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing; trustee_list_excerpt lines=277",
+ "tables": 0,
+ "pdf_converter": "pdftotext version 24.02.0",
+ "files": {
+  "raw/document.pdf": {
+   "sha256": "c10507a104c72fc877c4618027c4bd9c3bfe8cdeb1b4188a44210a552d4a12ba",
+   "bytes": 3037603,
+   "committed": false
+  },
+  "text.txt": {
+   "sha256": "ac19bf7ffe6058938a8a1353555c9706068bfd7d04d5306af5ff939523561cf9",
+   "bytes": 372232,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  }
+ }
+}

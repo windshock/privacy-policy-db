@@ -68,7 +68,7 @@
   - `task_status`: 업무(위탁) 또는 목적(제3자 제공)의 기재 상태. `present`, `placeholder`(파서 자리표시자), `missing`, `not_applicable`.
   - `origin`: `legacy_parser_v3`, `legacy_manual_entry`, `extractor`, `manual_research`. `origin_detail`은 레거시 `recovered_by` 같은 세부 경로다.
   - `claim_id`는 `(레거시 레코드, 섹션, 항목 순번, 원래 이름)`의 해시라 재적재해도 같다.
-  - 추출기 주장(`origin=extractor`, `extractor_version=table-v2`(또는 표가 없을 때 `text-v1`))의 `origin_detail`은 JSON이다: `table`, `frame`, `row`, `header`(열 이름), `service`(서비스 열 값), `parent`(재위탁의 상위 수탁자), `header_from_table`(머리글을 앞 표에서 이어받은 경우).
+  - 추출기 주장(`origin=extractor`, `extractor_version=table-v3`(또는 표가 없을 때 `text-v2`, 라벨 줄은 `inline-v1`))의 `origin_detail`은 JSON이다: `table`, `frame`, `row`, `header`(열 이름), `service`(서비스 열 값), `parent`(재위탁의 상위 수탁자), `header_from_table`(머리글을 앞 표에서 이어받은 경우), `service_carried`(PDF 텍스트 표에서 서비스 칸이 비어 윗행 서비스명을 물려받은 경우).
   - 수동 조사 주장(`origin=manual_research`)은 `source_ref`에 보고서 절을, `origin_detail`에 사례 행 ID·서비스·우선순위를 둔다. 근거 등급은 `secondary`다.
 - `evidence`: 근거 위치. `char_start`/`char_end`는 UTF-8로 읽은 원문의 유니코드 코드포인트 오프셋이다(줄 번호는 `\n` 기준).
   - `locator_status`: `exact`(한 곳), `ambiguous`(여러 곳, 주장 유형과 같은 절의 위치를 고름), `not_found`, `no_raw`.

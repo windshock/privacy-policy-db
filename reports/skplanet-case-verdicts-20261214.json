@@ -14,16 +14,16 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "db_confirmed",
-     "policy_docs": 15,
-     "docs_naming_subject": 15,
-     "claims": 914,
+     "policy_docs": 259,
+     "docs_naming_subject": 163,
+     "claims": 3273,
      "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
-     "service_matched_claims": 16,
-     "latest_collected_at": "2026-12-14T02:53:51+00:00",
+     "service_matched_claims": 88,
+     "latest_collected_at": "2026-12-14T05:19:02+00:00",
      "examples": [
       {
        "claim_id": "clm_4dc69d5196905610",
@@ -33,18 +33,18 @@
        "collected_at": "2026-12-14T01:01:40+00:00"
       },
       {
-       "claim_id": "clm_c1ce10cfad79d451",
+       "claim_id": "clm_c3b163186da9f603",
        "kind": "outsourcing",
-       "task_or_purpose": "서비스에 필요한 서버 운용",
-       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
-       "collected_at": "2026-12-13T22:46:40+00:00"
+       "task_or_purpose": "서비스에 필요한 서버운용",
+       "source_url": "https://privacy.sktelecom.com/resources/download/20210218/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+       "collected_at": "2026-12-14T05:16:22+00:00"
       },
       {
-       "claim_id": "clm_0fc1fa9d49fe2031",
+       "claim_id": "clm_e75ec1d7993afeaa",
        "kind": "outsourcing",
        "task_or_purpose": "서비스에 필요한 서버 운용",
-       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=100",
-       "collected_at": "2026-12-14T01:01:24+00:00"
+       "source_url": "https://privacy.sktelecom.com/resources/download/20230726/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+       "collected_at": "2026-12-14T05:18:32+00:00"
       }
      ]
     },
@@ -52,7 +52,7 @@
      "counterparty": "행복커넥트",
      "org_id": "org:행복커넥트",
      "verdict": "needs_internal_check",
-     "policy_docs": 1,
+     "policy_docs": 3,
      "docs_naming_subject": 0,
      "claims": 0,
      "reverse_claims": 0,
@@ -82,7 +82,7 @@
      "counterparty": "행복커넥트",
      "org_id": "org:행복커넥트",
      "verdict": "business_only",
-     "policy_docs": 1,
+     "policy_docs": 3,
      "docs_naming_subject": 0,
      "claims": 0,
      "reverse_claims": 0,
@@ -98,17 +98,24 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "business_only",
-     "policy_docs": 15,
-     "docs_naming_subject": 15,
-     "claims": 914,
+     "policy_docs": 259,
+     "docs_naming_subject": 163,
+     "claims": 3273,
      "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T02:53:51+00:00",
+     "latest_collected_at": "2026-12-14T05:19:02+00:00",
      "examples": [
+      {
+       "claim_id": "clm_5dc726af7a870e22",
+       "kind": "outsourcing",
+       "task_or_purpose": "가입자 모집 및 관리",
+       "source_url": "https://privacy.sktelecom.com/resources/download/20231025/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+       "collected_at": "2026-12-14T05:18:45+00:00"
+      },
       {
        "claim_id": "clm_56aa4285cc64f5bc",
        "kind": "outsourcing",
@@ -120,13 +127,6 @@
        "claim_id": "clm_23a3834a3199f17d",
        "kind": "outsourcing",
        "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
-       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107",
-       "collected_at": "2026-12-14T01:01:40+00:00"
-      },
-      {
-       "claim_id": "clm_297c06bc49d74775",
-       "kind": "outsourcing",
-       "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107",
        "collected_at": "2026-12-14T01:01:40+00:00"
       }
@@ -409,14 +409,14 @@
      "verdict": "db_confirmed",
      "policy_docs": 13,
      "docs_naming_subject": 2,
-     "claims": 3,
+     "claims": 6,
      "reverse_claims": 0,
      "service_scoped": false,
-     "in_current_version": false,
+     "in_current_version": true,
      "last_seen_effective": "2023-03-20",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T03:06:34+00:00",
+     "latest_collected_at": "2026-12-14T05:19:05+00:00",
      "examples": [
       {
        "claim_id": "clm_4da48327ac7875e8",
@@ -459,37 +459,37 @@
      "counterparty": "SK가스",
      "org_id": "org:SK가스",
      "verdict": "db_confirmed",
-     "policy_docs": 1,
-     "docs_naming_subject": 1,
-     "claims": 18,
+     "policy_docs": 5,
+     "docs_naming_subject": 5,
+     "claims": 34,
      "reverse_claims": 49,
      "service_scoped": false,
      "in_current_version": true,
-     "last_seen_effective": null,
+     "last_seen_effective": "2023-07-19",
      "verified": 0,
      "service_matched_claims": 0,
      "latest_collected_at": "2026-12-14T02:53:19+00:00",
      "examples": [
       {
-       "claim_id": "clm_a210fc285cc4c2dd",
+       "claim_id": "clm_990d9df4659a5a5b",
+       "kind": "outsourcing",
+       "task_or_purpose": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
+       "source_url": "https://www.happylpg.com/etc/privacy.aspx",
+       "collected_at": "2023-09-24T00:17:09+00:00"
+      },
+      {
+       "claim_id": "clm_836c049d83bdc1a8",
        "kind": "third_party_provision",
-       "task_or_purpose": "· OK 캐쉬백 서비스 가입 및 서비스 제공 · OK 캐쉬백 제휴 가맹점과의 각종 포인트 정산 · OK 캐쉬백 서비스 제공 관련 고지사항 전달, 본인의사 확인, 서비스 관련 상담, 불만 처리 등 원활한 의사소통 경로",
+       "task_or_purpose": "맞춤형 고객 혜택(맞춤형 정보, 쿠폰 등 제공)",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
-       "collected_at": "2026-12-14T02:53:19+00:00"
+       "collected_at": "2021-01-17T02:08:37+00:00"
       },
       {
-       "claim_id": "clm_fd6899d2637ea208",
+       "claim_id": "clm_a42d2389571dfc63",
        "kind": "outsourcing",
-       "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
+       "task_or_purpose": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
-       "collected_at": "2026-12-14T02:53:19+00:00"
-      },
-      {
-       "claim_id": "clm_8f6c7cc9ea584e8a",
-       "kind": "outsourcing",
-       "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
-       "source_url": "https://www.happylpg.com/etc/privacy.aspx",
-       "collected_at": "2026-12-14T02:53:19+00:00"
+       "collected_at": "2021-01-17T02:08:37+00:00"
       }
      ]
     }
@@ -543,7 +543,7 @@
      "counterparty": "행복커넥트",
      "org_id": "org:행복커넥트",
      "verdict": "business_only",
-     "policy_docs": 1,
+     "policy_docs": 3,
      "docs_naming_subject": 0,
      "claims": 0,
      "reverse_claims": 0,
@@ -573,7 +573,7 @@
      "counterparty": "행복커넥트",
      "org_id": "org:행복커넥트",
      "verdict": "business_only",
-     "policy_docs": 1,
+     "policy_docs": 3,
      "docs_naming_subject": 0,
      "claims": 0,
      "reverse_claims": 0,
@@ -589,17 +589,24 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "business_only",
-     "policy_docs": 15,
-     "docs_naming_subject": 15,
-     "claims": 914,
+     "policy_docs": 259,
+     "docs_naming_subject": 163,
+     "claims": 3273,
      "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T02:53:51+00:00",
+     "latest_collected_at": "2026-12-14T05:19:02+00:00",
      "examples": [
+      {
+       "claim_id": "clm_5dc726af7a870e22",
+       "kind": "outsourcing",
+       "task_or_purpose": "가입자 모집 및 관리",
+       "source_url": "https://privacy.sktelecom.com/resources/download/20231025/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+       "collected_at": "2026-12-14T05:18:45+00:00"
+      },
       {
        "claim_id": "clm_56aa4285cc64f5bc",
        "kind": "outsourcing",
@@ -611,13 +618,6 @@
        "claim_id": "clm_23a3834a3199f17d",
        "kind": "outsourcing",
        "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
-       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107",
-       "collected_at": "2026-12-14T01:01:40+00:00"
-      },
-      {
-       "claim_id": "clm_297c06bc49d74775",
-       "kind": "outsourcing",
-       "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107",
        "collected_at": "2026-12-14T01:01:40+00:00"
       }
@@ -639,17 +639,24 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "business_only",
-     "policy_docs": 15,
-     "docs_naming_subject": 15,
-     "claims": 914,
+     "policy_docs": 259,
+     "docs_naming_subject": 163,
+     "claims": 3273,
      "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T02:53:51+00:00",
+     "latest_collected_at": "2026-12-14T05:19:02+00:00",
      "examples": [
+      {
+       "claim_id": "clm_5dc726af7a870e22",
+       "kind": "outsourcing",
+       "task_or_purpose": "가입자 모집 및 관리",
+       "source_url": "https://privacy.sktelecom.com/resources/download/20231025/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+       "collected_at": "2026-12-14T05:18:45+00:00"
+      },
       {
        "claim_id": "clm_56aa4285cc64f5bc",
        "kind": "outsourcing",
@@ -661,13 +668,6 @@
        "claim_id": "clm_23a3834a3199f17d",
        "kind": "outsourcing",
        "task_or_purpose": "이동전화 서비스 또는 IoT 부가서비스 관련 고객 의견 응대 처리 및 통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영",
-       "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107",
-       "collected_at": "2026-12-14T01:01:40+00:00"
-      },
-      {
-       "claim_id": "clm_297c06bc49d74775",
-       "kind": "outsourcing",
-       "task_or_purpose": "문자매니저 서비스 운영, 인프라 유지 보수",
        "source_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107",
        "collected_at": "2026-12-14T01:01:40+00:00"
       }

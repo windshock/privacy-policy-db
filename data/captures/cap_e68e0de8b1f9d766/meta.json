@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_e68e0de8b1f9d766",
+ "org_id": "org:SK텔레콤",
+ "source_id": "src_4523b8def99bf9bf",
+ "requested_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=84",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:28:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=84",
+ "http_status": 200,
+ "title": "SKT 프라이버시센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=84"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c953573a2abaad44c1983ff981126d5bcc51c43903b8f8b22685e7d438f92002",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 51,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c953573a2abaad44c1983ff981126d5bcc51c43903b8f8b22685e7d438f92002",
+   "bytes": 349667,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "db8ca9f161fc2707489d80850301e455da96ba80b8f13931f42e78a43f40df34",
+   "bytes": 484035,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bccc7236785a6a28d1717256c8a2b740f31dc136cffce5e2672163c9eb55a97c",
+   "bytes": 1130057,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "17914fd747e54d90a82b6d7e8ad258ee620b66cc77faab975eb0d47a105f1945",
+   "bytes": 140533,
+   "committed": false
+  }
+ }
+}
