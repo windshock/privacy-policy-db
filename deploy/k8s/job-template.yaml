@@ -1,0 +1,25 @@
+# 사용: sed "s/__NAME__/<이름>/; s|__CMD__|<ppdb 하위 명령>|; s/__REF__/<브랜치>/" job-template.yaml | kubectl apply -f -
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: ppdb-__NAME__
+  namespace: ppdb-collect
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 604800
+  template:
+    spec:
+      restartPolicy: Never
+      nodeSelector: {kubernetes.io/hostname: dfirtx-worker-dev06}
+      containers:
+      - name: ppdb
+        image: mcr.microsoft.com/playwright/python:v1.58.0-noble
+        command: ["bash", "-c", "curl -fsSL https://raw.githubusercontent.com/windshock/privacy-policy-db/__REF__/deploy/k8s/run.sh | bash"]
+        env:
+        - {name: PPDB_REF, value: "__REF__"}
+        - {name: PPDB_CMD, value: "__CMD__"}
+        resources: {requests: {cpu: "1", memory: 2Gi}, limits: {memory: 4Gi}}
+        volumeMounts: [{name: data, mountPath: /data}, {name: shm, mountPath: /dev/shm}]
+      volumes:
+      - {name: data, persistentVolumeClaim: {claimName: ppdb-data}}
+      - {name: shm, emptyDir: {medium: Memory, sizeLimit: 1Gi}}

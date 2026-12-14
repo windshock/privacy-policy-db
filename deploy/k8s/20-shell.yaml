@@ -1,0 +1,20 @@
+# 맥과 NAS 사이 파일 동기화용 작은 파드(번들 가져오기, 상태 확인).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ppdb-shell
+  namespace: ppdb-collect
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: ppdb-shell}}
+  template:
+    metadata: {labels: {app: ppdb-shell}}
+    spec:
+      nodeSelector: {kubernetes.io/hostname: dfirtx-worker-dev06}
+      containers:
+      - name: shell
+        image: python:3.12-slim
+        command: ["sleep", "infinity"]
+        volumeMounts: [{name: data, mountPath: /data}]
+        resources: {requests: {cpu: 10m, memory: 32Mi}, limits: {memory: 256Mi}}
+      volumes: [{name: data, persistentVolumeClaim: {claimName: ppdb-data}}]

@@ -1,0 +1,22 @@
+# NAS export 아래 ppdb/ 폴더(2026-12-14 생성). nfs-zoekt·nfs-mlx는 다른 프로젝트 전용이라 정적 PV를 쓴다.
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: ppdb-data-pv
+spec:
+  capacity: {storage: 200Gi}
+  accessModes: [ReadWriteMany]
+  persistentVolumeReclaimPolicy: Retain
+  mountOptions: [nolock]
+  nfs: {server: 172.21.116.249, path: /DFIRtx_masterEtcd_dev01_n01_270828/ppdb}
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ppdb-data
+  namespace: ppdb-collect
+spec:
+  accessModes: [ReadWriteMany]
+  storageClassName: ""
+  volumeName: ppdb-data-pv
+  resources: {requests: {storage: 200Gi}}
