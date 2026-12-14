@@ -263,7 +263,9 @@ class Collector:
             frames = []
             for i, frame in enumerate(page.frames):
                 try:
-                    data = frame.evaluate(EXTRACT_JS)
+                    data = frame.evaluate(EXTRACT_JS) or {}  # 이동 중인 frame은 None을 돌려줄 수 있다
+                    if "text" not in data:
+                        raise ValueError("frame 내용 없음")
                 except Exception as exc:  # 분리된 frame 등
                     frames.append({"index": i, "url": frame.url, "error": str(exc)[:200]})
                     continue
@@ -337,7 +339,7 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
         for meta_path in sorted(captures_dir.glob("*/meta.json")):
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             bundle = meta_path.parent
-            text_path = bundle / "text.txt"
+            text_path = bundle_file(captures_dir, meta, "text.txt")
             sha, effective, effective_basis = None, None, "not_extracted"
             if meta.get("status") == "ok" and text_path.exists():
                 data = text_path.read_bytes()
@@ -365,11 +367,11 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
                  meta["collected_at"], meta.get("collected_at_basis", "collector clock (UTC)"), effective, effective_basis,
                  rel(bundle, root)))
             kinds = {"text.txt": "text", "tables.json": "tables_json", "raw/dom.html": "dom_html", "raw/document.pdf": "pdf",
-                     "raw/screenshot.jpg": "screenshot", "raw/capture.warc.gz": "warc"}
+                     "raw/screenshot.jpg": "screenshot", "raw/capture.warc.gz": "warc", "raw/action_log.txt": "action_log"}
             for name, info in meta.get("files", {}).items():
                 if name in kinds:
                     conn.execute("INSERT OR IGNORE INTO capture_artifact (capture_id, kind, sha256, path) VALUES (?, ?, ?, ?)",
-                                 (meta["capture_id"], kinds[name], info["sha256"], rel(bundle / name, root)))
+                                 (meta["capture_id"], kinds[name], info["sha256"], rel(bundle_file(captures_dir, meta, name), root)))
             n += 1
     return n
 
@@ -420,3 +422,78 @@ def retable(captures_dir: Path = CAPTURES, reason: str = "", only=None):
             changed += 1
         browser.close()
     return changed
+
+
+def bundle_from_snapshot(out_dir: Path, org_id: str, url: str, data: dict, method: str, collector_version: str,
+                         action_log: str):
+    """다른 브라우저(예: Ego Lite)에서 뽑은 페이지 스냅샷으로 번들을 만든다.
+
+    data: {"collected_at", "final_url", "http_status", "title", "text", "tables", "html", "error"}
+    WARC는 없다(응답을 가로채지 않음). 실행한 스크립트를 action_log로 남긴다.
+    """
+    collected_at = data.get("collected_at") or datetime.now(timezone.utc).isoformat(timespec="seconds")
+    capture_id = stable_id("cap", method, org_id, url, collected_at)
+    bundle = out_dir / capture_id
+    files = {}
+    meta = {"capture_id": capture_id, "org_id": org_id, "source_id": None, "requested_url": url, "url_basis": "discovered",
+            "collected_at": collected_at, "collector_version": collector_version, "method": method,
+            "final_url": data.get("final_url"), "http_status": data.get("http_status"), "title": data.get("title"),
+            "warc_scope": [], "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다"}
+    text = normalize_text(data.get("text") or "")
+    status = data.get("http_status")
+    if data.get("error"):
+        meta.update(status="failed", failure_reason=data["error"][:300])
+    elif status and status >= 400:
+        meta.update(status="failed", failure_reason=f"HTTP {status}")
+    elif not text.strip():
+        meta.update(status="failed", failure_reason="빈 본문")
+    else:
+        meta["status"] = "ok"
+    text_bytes = text.encode("utf-8")
+    quality, basis = classify(text)
+    meta.update(text_sha256=sha256_bytes(text_bytes), doc_quality=quality, quality_basis=basis,
+                tables=len(data.get("tables") or []))
+    _write(bundle / "text.txt", text_bytes, True, files, bundle)
+    tables = [{"frame": 0, **t} for t in (data.get("tables") or [])]
+    _write(bundle / "tables.json", (json.dumps(tables, ensure_ascii=False, indent=1) + "\n").encode("utf-8"), True, files, bundle)
+    if data.get("html"):
+        _write(bundle / "raw/dom.html", data["html"].encode("utf-8"), False, files, bundle)
+    _write(bundle / "raw/action_log.txt", action_log.encode("utf-8"), False, files, bundle)
+    meta["files"] = files
+    (bundle / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return meta
+
+
+def dedupe_bundles(captures_dir: Path = CAPTURES):
+    """같은 URL의 이전 번들과 text·tables가 바이트 단위로 같으면 새 번들에서 그 두 파일을 지우고 dedup_of를 남긴다.
+    캡처 사건(수집 시각)은 meta.json으로 남고, 내용은 원본 번들을 가리킨다. 지운 번들 수를 돌려준다."""
+    metas = []
+    for meta_path in captures_dir.glob("*/meta.json"):
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        if meta.get("status") == "ok":
+            metas.append((meta.get("collected_at", ""), meta_path, meta))
+    first = {}
+    removed = 0
+    for _, meta_path, meta in sorted(metas, key=lambda x: x[0]):
+        files = meta.get("files", {})
+        key = (meta.get("requested_url"), files.get("text.txt", {}).get("sha256"), files.get("tables.json", {}).get("sha256"))
+        if None in key[1:] or meta.get("dedup_of"):
+            continue
+        if key not in first:
+            first[key] = meta["capture_id"]
+            continue
+        bundle = meta_path.parent
+        for name in ("text.txt", "tables.json"):
+            (bundle / name).unlink(missing_ok=True)
+        meta["dedup_of"] = first[key]
+        meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        removed += 1
+    return removed
+
+
+def bundle_file(captures_dir: Path, meta: dict, name: str) -> Path:
+    """dedup_of를 따라가 실제 파일 경로를 돌려준다."""
+    path = captures_dir / meta["capture_id"] / name
+    if path.exists() or not meta.get("dedup_of"):
+        return path
+    return captures_dir / meta["dedup_of"] / name

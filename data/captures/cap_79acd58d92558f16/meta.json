@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_79acd58d92558f16",
+ "org_id": "org:셀트리온",
+ "source_id": "src_6395db48a5569a1a",
+ "requested_url": "https://celltrion.com/en-us/terms/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://celltrion.com/en-us/terms/privacy-policy",
+ "http_status": 200,
+ "title": "셀트리온 Celltrion",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://celltrion.com/en-us/terms/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1dc49776760f67e69ed11e60fc73d33aa359c265aa840c7e58c6d04bf645dafe",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "1dc49776760f67e69ed11e60fc73d33aa359c265aa840c7e58c6d04bf645dafe",
+   "bytes": 18861,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0c569810751f6ab3c49d65de2851e542813f5ffc79d9a01f3434a2bd5aa66bde",
+   "bytes": 69093,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "812de903748e030d334cea15602578deed004e617dbf07fb3eaefa0915a367d8",
+   "bytes": 13266,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1e35fb4d61c66334"
+}

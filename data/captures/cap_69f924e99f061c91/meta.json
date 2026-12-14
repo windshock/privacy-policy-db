@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_69f924e99f061c91",
+ "org_id": "org:세이브더칠드런",
+ "source_id": "src_527c43eec6611733",
+ "requested_url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1",
+ "url_basis": "manual",
+ "collected_at": "2026-12-14T03:06:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1",
+ "http_status": 200,
+ "title": "세이브더칠드런",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1"
+  },
+  {
+   "index": 1,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.sc.or.kr&origin=onetag&ceid=f0563b74-d799-4cad-9279-fe36f518aea2#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22sc.or.kr%22,%22topUrl%22:%22www.sc.or.kr%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22fd2c7826-1546-4061-b814-c1e28898cb28%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a0cd9d20faf1148894e4ea537517e624dc060e7cfaa2d7bb1c0ec61c6919a671",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "a0cd9d20faf1148894e4ea537517e624dc060e7cfaa2d7bb1c0ec61c6919a671",
+   "bytes": 28127,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "959003b778d39b629a53883915abec727ba3401e5f14406576c5f0275ecbf176",
+   "bytes": 15787,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fa2d155c2bec001bb6569a0843087c0cbe0c604ecddd826a870c2a9df4cf1f65",
+   "bytes": 182162,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "701f5e85d087ade775e1b4a00ea8406a6abee5874025c68f6835aa982d2d39f9",
+   "bytes": 50600,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4328aa28d739f402"
+}

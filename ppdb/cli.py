@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import appstore, audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions, wayback
+from . import appstore, audit, egolite, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions, wayback
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS, VERSION_LINKS
 
 
@@ -139,6 +139,8 @@ def cmd_collect(args):
         rows = conn.execute(sql + " ORDER BY org_id, discovered_via, url", params).fetchall()
         seen, targets = set(), []
         for r in rows:
+            if not r["url"].startswith(("http://", "https://")) or "javascript" in r["url"]:
+                continue  # mailto:, javascript: 같은 링크는 방침 페이지가 아니다
             if r["url"] not in seen:
                 seen.add(r["url"])
                 via = r["discovered_via"]
@@ -285,6 +287,31 @@ def cmd_appstore(args):
     print(f"{len(rows)} app(s) checked, {sum(1 for r in rows if r['developer_match'] and r['policy_url'])} policy URL(s) matched; {n} in DB")
 
 
+def cmd_ego_capture(args):
+    """자동 수집이 HTTP 차단으로 실패하고 성공한 적 없는 URL을 Ego Lite로 캡처한다(맥 로컬, 사람 확인 아래)."""
+    conn = db.connect(args.db)
+    rows = conn.execute(
+        "SELECT org_id, source_url, MAX(failure_reason) AS reason FROM capture c WHERE c.status = 'failed' "
+        "AND c.method = 'playwright' AND c.failure_reason LIKE ? AND c.source_url LIKE 'http%' AND NOT EXISTS "
+        "(SELECT 1 FROM capture c2 WHERE c2.source_url = c.source_url AND c2.status = 'ok') GROUP BY source_url ORDER BY org_id",
+        (f"%{args.reason}%",)).fetchall()
+    skip = set(args.skip_org or [])
+    targets = [(r["org_id"], r["source_url"]) for r in rows if r["org_id"][4:] not in skip]
+    if args.limit:
+        targets = targets[:args.limit]
+    print(f"Ego Lite capture for {len(targets)} URL(s)", flush=True)
+    metas, log = egolite.capture(targets)
+    print(log.strip()[-2000:])
+    for m in metas:
+        print(f"{m['status']:6} {m.get('doc_quality', '-'):12} tables={m.get('tables', 0):<3} {m['org_id']} {m['requested_url']} "
+              f"{m.get('failure_reason') or ''}")
+    print(f"{collect.load_bundles(conn, collect.CAPTURES, ROOT)} bundle(s) in DB; raw/는 NAS로 올린 뒤 지운다")
+
+
+def cmd_dedupe(args):
+    print(f"{collect.dedupe_bundles(collect.CAPTURES)} bundle(s) deduplicated (text/tables identical to an earlier capture)")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -354,6 +381,12 @@ def main(argv=None):
     ap.add_argument("--seed-for", default="SK플래닛", help="--company가 없으면 이 시드 대상 중 원문이 없는 조직")
     ap.add_argument("--limit", type=int)
     ap.set_defaults(func=cmd_appstore)
+    eg = sub.add_parser("ego-capture", help="차단(403 등)으로 실패한 URL을 Ego Lite로 캡처한다(맥 로컬)")
+    eg.add_argument("--reason", default="HTTP 403")
+    eg.add_argument("--skip-org", action="append", help="제외할 조직(정규화 이름)")
+    eg.add_argument("--limit", type=int)
+    eg.set_defaults(func=cmd_ego_capture)
+    sub.add_parser("dedupe-bundles", help="같은 URL·같은 내용의 재수집 번들에서 text/tables를 지우고 원본을 가리킨다").set_defaults(func=cmd_dedupe)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

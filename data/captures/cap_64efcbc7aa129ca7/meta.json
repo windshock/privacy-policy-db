@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_64efcbc7aa129ca7",
+ "org_id": "org:주성엔지니어링",
+ "source_id": "src_7cbe19a062927c74",
+ "requested_url": "https://jusung.com/document/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://jusung.com/document/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 주성엔지니어링",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://jusung.com/document/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ae645e604759acd1702ee882945f7033ba5845053406af75d3e470584b6250aa",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "ae645e604759acd1702ee882945f7033ba5845053406af75d3e470584b6250aa",
+   "bytes": 13162,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ef2731af1289186d48789d7e5b96f60ed29713879c4afd9745d0c74a53a4c334",
+   "bytes": 1890,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "32f5d1ccaac954d63497ab11d8a02df4fcaf2e435d5a34f7813feb4fb53fcb92",
+   "bytes": 54291,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "019fa49bfe7274efa792d48db4a4ed29412de674f8af5933118a838a393ac818",
+   "bytes": 11264,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4c925c392934ae2d"
+}

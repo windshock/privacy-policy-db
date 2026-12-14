@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_20e812773e600aad",
+ "org_id": "org:에듀윌",
+ "source_id": "src_fa1d93a294a9161f",
+ "requested_url": "https://company.eduwill.net/main/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:09:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://company.eduwill.net/main/privacy",
+ "http_status": 200,
+ "title": "에듀윌 회사소개",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://company.eduwill.net/main/privacy"
+  },
+  {
+   "index": 1,
+   "url": "https://kn.acrosspf.com/ads_1.0.2.ad?ad_ids=rb-adn-1-376eeb628edaed57829a0b9e405debe5&u=100072&t=Home&o=&p=&i=&r=32950781176"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1534ebb0029132b7604e56210b3144d51ec3116d1425f38ae801f7ef7490c779",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 19,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "1534ebb0029132b7604e56210b3144d51ec3116d1425f38ae801f7ef7490c779",
+   "bytes": 36409,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "391083790739041a26166ccb0267aa0f05ae47c6b56935985c874cce54409b72",
+   "bytes": 26833,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1a655eb61a785f90c93f2ab137b672a0306ec20ea623ed736f75785ef59b58ec",
+   "bytes": 136794,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "38a30d96f1776bedea24128e2471a851d1c5291107f428ef22fd9b3920d7a891",
+   "bytes": 21117,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_673863e6e6ec8991"
+}

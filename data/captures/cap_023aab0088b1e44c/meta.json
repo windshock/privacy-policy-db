@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_023aab0088b1e44c",
+ "org_id": "org:기아",
+ "source_id": "src_63c0c83da326384b",
+ "requested_url": "https://privacy.kia.com/overview/full-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:56:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.kia.com/kr/ko/overview/full-policy/",
+ "http_status": 200,
+ "title": "기아 프라이버시 센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.kia.com/kr/ko/overview/full-policy/"
+  },
+  {
+   "index": 1,
+   "url": "https://www.youtube.com/embed/0-dxlshAoh0?si=fYYvVYu6HVrLFr76"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2400e682737d5bfd35fdd6c9575dafd5c99218b35a7649bc443ee37517225f29",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 23,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "2400e682737d5bfd35fdd6c9575dafd5c99218b35a7649bc443ee37517225f29",
+   "bytes": 323154,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "159e1afeb2e018be4cd19cd99a075e1e6e33ac048fcb9ca28d1eb9f4892e28ff",
+   "bytes": 307216,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "caf84c8ab3942e8fdf969a3acf806ec0e1476ec2475efbf77de7ce0bfd7f38db",
+   "bytes": 910722,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5ebdfd0d493f9307a400b4e821f0e4ce16649e717e7adac54add0ee028b70c65",
+   "bytes": 149563,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4e329938854b339c"
+}

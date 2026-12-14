@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8ecbbb4eb911efda",
+ "org_id": "org:한진",
+ "source_id": "src_7cc29fc7ffe62a57",
+ "requested_url": "https://www.hanjin.com:443/kor/CMS/Contents/Contents.do?mCode=MN178",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:27:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanjin.com/kor/CMS/Contents/Contents.do?mCode=MN178",
+ "http_status": 200,
+ "title": "글로벌 종합물류기업 (주)한진>기타>알기쉬운 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanjin.com/kor/CMS/Contents/Contents.do?mCode=MN178"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0cfe3dc47f3fe5432dc65bd009aabd79ab21712d08579b21acee5b823b19fcd0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "0cfe3dc47f3fe5432dc65bd009aabd79ab21712d08579b21acee5b823b19fcd0",
+   "bytes": 14849,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4579b4fbde5c78bd8fbcaa42a535fed71b1e7f52ade799786d5439361ebee329",
+   "bytes": 564,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "5c5b1de821d4c9847d2abbb3ef81aabc7399bc354a343edb9c5dc762273cceeb",
+   "bytes": 117828,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "27fde7c75d915240be981fc8d2421d7ce8d1e1e474c8b48daa03ef637b024600",
+   "bytes": 20479,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_54facded8cf0ff76"
+}

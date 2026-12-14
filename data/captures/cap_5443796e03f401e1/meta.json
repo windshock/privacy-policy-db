@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5443796e03f401e1",
+ "org_id": "org:두산",
+ "source_id": "src_a70e1c3144a21a82",
+ "requested_url": "https://www.doosan.com/kr/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.doosan.com/kr/privacy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 : 두산그룹 | (주)두산",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.doosan.com/kr/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9edb840526d8fd4e11626fd5df497c4bc60f5dbade99cffe5d8761c7edb91cda",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 44,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "9edb840526d8fd4e11626fd5df497c4bc60f5dbade99cffe5d8761c7edb91cda",
+   "bytes": 143523,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "65a102591480600054dbe7a65bad60833563c8453c663077aa58408bcb2049e7",
+   "bytes": 23907,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ef531e3ea5bf72aa28043e12aef6ce87bf8cff0cd4d878e96c38af9bb000f3ab",
+   "bytes": 373475,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d7b6e498f51cf2b37edebadb9d55570404405bd393e4e0cee0cbbd8244836eb5",
+   "bytes": 32769,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dfb2a5a7b8e58c17"
+}

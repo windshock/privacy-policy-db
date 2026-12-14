@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_46e26e72755e904b",
+ "org_id": "org:지에스건설",
+ "source_id": "src_85d5b7bd9d83c07f",
+ "requested_url": "http://gsenc.com/Service/Policy.aspx",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:18:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.gsenc.com/Service/Policy.aspx",
+ "http_status": 200,
+ "title": "개인정보처리방침 < 부가정보 < GS건설",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.gsenc.com/Service/Policy.aspx"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "55a062b34c97c0de0bf0ba183629aa8c00288c10b3a34490decab77baebfbc60",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "55a062b34c97c0de0bf0ba183629aa8c00288c10b3a34490decab77baebfbc60",
+   "bytes": 21854,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4daeb0716742a065560079df205707d8731e8040ed9d7263e121d187fde9a96f",
+   "bytes": 3839,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "31456f78fe6e78b17ad19320ff6a378ac5805b3504bfab55f609383a5ff0586b",
+   "bytes": 79993,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ef7941448126ce82383f00e2f36d40c62885fd9d22ac6225fea8ab3ed9f5315b",
+   "bytes": 26852,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_fefa8a160383aad2"
+}

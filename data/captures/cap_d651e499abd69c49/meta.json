@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_d651e499abd69c49",
+ "org_id": "org:라포랩스",
+ "source_id": "src_dcfda1550f897263",
+ "requested_url": "https://rapportlabs.notion.site/f57a40b0df234a6e890b6856b1e33205",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:01:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://rapportlabs.notion.site/f57a40b0df234a6e890b6856b1e33205",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://rapportlabs.notion.site/f57a40b0df234a6e890b6856b1e33205"
+  },
+  {
+   "index": 1,
+   "url": "https://aif.notion.com/aif-production.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ac96c7938a209a1fc038ba241760b4785d9649b0e25883b5f8d7bb9059af81b6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 47,
+ "files": {
+  "text.txt": {
+   "sha256": "ac96c7938a209a1fc038ba241760b4785d9649b0e25883b5f8d7bb9059af81b6",
+   "bytes": 3811,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "cb5983d0c85195cb0eb859da013d9e94d774951f74c9b3abe6c92c6b7ed4b76c",
+   "bytes": 1725,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "65c08bffd2f19df680189518cd716ec67eaa97277a2198c426a029d18135de49",
+   "bytes": 106240,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e58d3eb55a3e5683ebcae9c3b58307b8d73973e37ba77e599080102acddc0029",
+   "bytes": 1012004,
+   "committed": false
+  }
+ }
+}

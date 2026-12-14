@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_fa8cb8446fc1a5fb",
+ "org_id": "org:더네이쳐홀딩스",
+ "source_id": "src_b9669a1add9dcd6b",
+ "requested_url": "https://thenatureholdings.co.kr/privacy/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=173833700&t=board",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:58:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://thenatureholdings.co.kr/privacy/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=173833700&t=board",
+ "http_status": 200,
+ "title": "(주)더네이쳐홀딩스 개인정보 처리 방침 (VER 2.0) : The Nature Holdings",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://thenatureholdings.co.kr/privacy/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=173833700&t=board"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e4c54ce68d614fa6857499f706b7b0c7b6d729790d69cbc3fe668dd654f047a2",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "e4c54ce68d614fa6857499f706b7b0c7b6d729790d69cbc3fe668dd654f047a2",
+   "bytes": 12595,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "82e26fd1fb4573ea92304afd6b2da7b223742de597b6f6985d2c5ae1f53a5d3f",
+   "bytes": 1933,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c26cabd4ea087a732d94088d284812c6c74b7d84eadcc8cd61793669ab4bd72c",
+   "bytes": 628822,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "42e6c6228d0b1c18b5c8a717bb2deeffc3cb7cae5d4994afaf998e5e1fc83b2a",
+   "bytes": 93302,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1fba20205bdeae61"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b9946d26a5aedbbf",
+ "org_id": "org:삼양패키징",
+ "source_id": "src_5b34453e8998ff15",
+ "requested_url": "https://samyangpackaging.co.kr/kr/guide/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:05:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samyangpackaging.co.kr/kr/guide/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침ㅣ삼양패키징",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samyangpackaging.co.kr/kr/guide/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2d32981fafc65014c0888ffbbc1ee214f4ecc4c97159611ae41c3723a87ff86f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "2d32981fafc65014c0888ffbbc1ee214f4ecc4c97159611ae41c3723a87ff86f",
+   "bytes": 29117,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9918f32b60ff6bd55fb5a7a43e266448ee2655a74eb78181f980d5d86e74867b",
+   "bytes": 6044,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fbe287f2292221f35a99fdb817c4b42dbd07bf00e4b05e15c0e33e929bbc4cfd",
+   "bytes": 133129,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f09c9e0ce13495e1281fbd6b871726ce5c19a12b366b320617e23089b9cedae2",
+   "bytes": 18676,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d555440f362b366f"
+}

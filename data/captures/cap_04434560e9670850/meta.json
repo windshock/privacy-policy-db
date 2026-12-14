@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_04434560e9670850",
+ "org_id": "org:패스트레인",
+ "source_id": "src_9f0f0c390ee9f189",
+ "requested_url": "https://flane.co.kr/company.php?action=AjaxPolicy&view_type=iframe",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://flane.co.kr/company.php?action=AjaxPolicy&view_type=iframe",
+ "http_status": 200,
+ "title": "패스트레인, 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://flane.co.kr/company.php?action=AjaxPolicy&view_type=iframe"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8c04208407bdf356541b2ce7d1f48044273fe6a4ff8cdee5b17d2d268cb3815e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8c04208407bdf356541b2ce7d1f48044273fe6a4ff8cdee5b17d2d268cb3815e",
+   "bytes": 14167,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c4924865894fdcf67b37764c4d893d3ff3e055f130a404ee6ab65acbea951deb",
+   "bytes": 55619,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1522db710667d88030240d798085413b5fa613c62cb18cedb7ff3d99ae25ad7c",
+   "bytes": 12373,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f246657099bc19bf"
+}

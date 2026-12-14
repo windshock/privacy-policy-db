@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_a9416f277c615c22",
+ "org_id": "org:티모넷",
+ "source_id": "src_090b42c059092bbd",
+ "requested_url": "https://t-monet.com/cate01/page044",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://t-monet.com/cate01/page044",
+ "http_status": 200,
+ "title": "TMONET",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://t-monet.com/cate01/page044"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "75a5af4a998c2a00f229643a19be06bb924d666813ff400dc068aafe81425fcc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "75a5af4a998c2a00f229643a19be06bb924d666813ff400dc068aafe81425fcc",
+   "bytes": 9753,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "5354761f1f0336e4647752c1491d21058f661d883f8399747a0e1142fa6e24cb",
+   "bytes": 33182,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fc947e5f7471bc3d927cfe8575e121aa02ced6e53cea33ccf97545a6814e8cf9",
+   "bytes": 8286,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9dd352b62b292314"
+}

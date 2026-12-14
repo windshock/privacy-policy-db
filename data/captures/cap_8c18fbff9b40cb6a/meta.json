@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_8c18fbff9b40cb6a",
+ "org_id": "org:에스케이커뮤니케이션즈",
+ "source_id": "src_c8d94efeecb88d71",
+ "requested_url": "https://www.nate.com/policy/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:10:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.nate.com/policy/privacy.html",
+ "http_status": 200,
+ "title": "개인정보 처리방침&청소년 보호정책 - 네이트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.nate.com/policy/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "39476f4cdfba3b09233ac0ebd3447f5e30a781b9cd2329495e06cd9f73d17a41",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "39476f4cdfba3b09233ac0ebd3447f5e30a781b9cd2329495e06cd9f73d17a41",
+   "bytes": 23355,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aa5ce5d2c03293b0158ebbb65d5e0727e731417ecb5d5c75fe74e189047842ea",
+   "bytes": 1819,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "55cd7bfd7fcd835a4ef5497bd04938cf2d755f9bed4c3eeb7447eb8f73879396",
+   "bytes": 42988,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d633fd2a2b221b073e6af7e0d24b4cfee8a5d1b36bc1e77abae0e05027c87ce5",
+   "bytes": 12064,
+   "committed": false
+  }
+ }
+}

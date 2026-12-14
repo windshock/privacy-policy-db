@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_a99b1c5a00988731",
+ "org_id": "org:경창산업",
+ "source_id": "src_dc01577f2f41943b",
+ "requested_url": "https://kc.co.kr/kci/html.do?menu_idx=47",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:54:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kc.co.kr/kci/html.do?menu_idx=47",
+ "http_status": 200,
+ "title": "경창산업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kc.co.kr/kci/html.do?menu_idx=47"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e68109f1a39b79d92b9f6121e0d87272362e952a6871c2335b79bf5001f6d239",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e68109f1a39b79d92b9f6121e0d87272362e952a6871c2335b79bf5001f6d239",
+   "bytes": 13662,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "500906ed6ae5e1f058d81de341e2da1bf7c75a7e7668c5afa264a55759fb275f",
+   "bytes": 47866,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b0f890b5a3da2066683ad93ed0985288def2780016d3f727008ccba5f8663883",
+   "bytes": 10425,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e12051302defae0e"
+}

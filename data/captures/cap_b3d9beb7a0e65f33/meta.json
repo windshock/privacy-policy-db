@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_b3d9beb7a0e65f33",
+ "org_id": "org:티머니",
+ "source_id": "src_fac546f9f8a5b34a",
+ "requested_url": "https://tmoney.co.kr/aeb/html/privacyPolicy/privacyPolicyCurrent.dev",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://tmoney.co.kr/aeb/html/privacyPolicy/privacyPolicyCurrent.dev",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 티머니",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://tmoney.co.kr/aeb/html/privacyPolicy/privacyPolicyCurrent.dev"
+  },
+  {
+   "index": 1,
+   "url": "https://tmoney.co.kr/aeb/html/privacyPolicy/privacyPolicy12.dev"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d6e7883d8b20f20c772e0720bdace95a30b5c77d0b7616c13cc05e4d085c8c93",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "d6e7883d8b20f20c772e0720bdace95a30b5c77d0b7616c13cc05e4d085c8c93",
+   "bytes": 16542,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "574c50fe289d5bb2e09bdfc3dd8f665521a85f02713602c3c5068b616779338a",
+   "bytes": 2280,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "985e0cd73643389bb6f7a952c633c58483217e605e649add8760afcf968df09f",
+   "bytes": 62630,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d081af6f6d04028f42a8f3fd898a5e496e5fbf9777791a52cd0bbd076e6b69ce",
+   "bytes": 11824,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_24376e4fabfe83f3"
+}

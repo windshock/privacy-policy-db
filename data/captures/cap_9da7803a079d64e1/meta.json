@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_9da7803a079d64e1",
+ "org_id": "org:한솔제지",
+ "source_id": "src_0db78c74c8f980b4",
+ "requested_url": "http://hansolpaper.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:26:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://hansolpaper.co.kr/privacy",
+ "http_status": 200,
+ "title": "한솔제지",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://hansolpaper.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fa057aaaabd09dda036a95bad63282f90eddeb45d77b2b84696c75183cda557a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fa057aaaabd09dda036a95bad63282f90eddeb45d77b2b84696c75183cda557a",
+   "bytes": 8683,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "519628ec859734c91fb91a7119ed4cc7f8f31a0e58846c39a677d8e1f373d7ed",
+   "bytes": 439,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "36505d1b2817b91ec8b11ee607cb3f2e5d888d1d6309bb9260720c232295288d",
+   "bytes": 20992,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7867126bcab6a73b49fffae482ee975ae91498b99ebd2821ecab57a4d3ac6796",
+   "bytes": 6315,
+   "committed": false
+  }
+ }
+}

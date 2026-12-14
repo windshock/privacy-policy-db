@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_57442694e90134ea",
+ "org_id": "org:신원",
+ "source_id": "src_6809fecf3e77a099",
+ "requested_url": "http://service.sw.co.kr/policy/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:07:52+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://service.sw.co.kr/policy/privacy.html",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://service.sw.co.kr/policy/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3319198b9a36a5f80917de6030fe619c83e2a606371b9ced3b8e5e929372b258",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3319198b9a36a5f80917de6030fe619c83e2a606371b9ced3b8e5e929372b258",
+   "bytes": 18651,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2f0a67dfc7a6a0ea83f9fd874e6610fb9200c7cf73832c1a5b4dc65740332e82",
+   "bytes": 915,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ce4952c2a67cf118966d4a0a07922e81dba507dc42127022f42e9933cf1b0834",
+   "bytes": 28247,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "cfc1b6e39f61e696c5a9e0c4b55ce46898eacf786afab15f4f90ecd7a9836555",
+   "bytes": 7846,
+   "committed": false
+  }
+ }
+}

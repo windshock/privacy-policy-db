@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_65fe63fbff09b03c",
+ "org_id": "org:이용기간및이후정보처리방법",
+ "source_id": "src_c278bc565275e704",
+ "requested_url": "https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=414",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:16:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=414",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 개인정보 포털",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.privacy.go.kr/front/contents/cntntsView.do?contsNo=414"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bdfadc40e73386d54c74dc463799e64cad866051daa6b57ab120e821bede2507",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "bdfadc40e73386d54c74dc463799e64cad866051daa6b57ab120e821bede2507",
+   "bytes": 40564,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "90ff60ef34fbc5af95450517a999a910f64af43eb098163c2915173abb71579a",
+   "bytes": 10068,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "afea7e87e4826e4bae856c3da5201393fe25368597f8a4d473e97973bd5999a3",
+   "bytes": 895894,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5a66c4120a690a4f9acc487d96b103d18081eaa8b567dabef6557cc60acf8aa4",
+   "bytes": 56274,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_416dd9d587a2b434"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3e06a50c50e44ac8",
+ "org_id": "org:두산테스나",
+ "source_id": "src_ec5915fbdb4abea4",
+ "requested_url": "http://doosan-tesna.com/policy/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:00:01+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://doosan-tesna.com/policy/privacy.html",
+ "http_status": 406,
+ "title": "WebKnight Application Firewall Alert",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://doosan-tesna.com/policy/privacy.html"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 406",
+ "text_sha256": "dacba9a5b828d3821116d87f2043f99f2650f1ade7b675a7048eb13d95c1f2d1",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "dacba9a5b828d3821116d87f2043f99f2650f1ade7b675a7048eb13d95c1f2d1",
+   "bytes": 560,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "75821a5fa74248f416ff39d480cbed3b9e7aae2e6b43174edfaa5cc49fd1314a",
+   "bytes": 664,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c4f170ee0a74575d33ce940e1b9a95037280b5aa853a7759d41befb5821f2d64",
+   "bytes": 1217,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "78a90f9861ccd4ac97f1b6b827bfad62a1978d8b06dd4ef4e67b20abc5c2639c",
+   "bytes": 1312,
+   "committed": false
+  }
+ }
+}

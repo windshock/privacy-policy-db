@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b723e3ee0c146e20",
+ "org_id": "org:경희대학교",
+ "source_id": "src_36c1405f98e40689",
+ "requested_url": "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200231",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:54:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200231",
+ "http_status": 200,
+ "title": "경희대학교",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.khu.ac.kr/kor/user/contents/view.do?menuNo=200231"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5f55c4736b000f51ce77b03ec82a9a6f9e012bcb6f9311481ed6fee17cfc4a38",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5f55c4736b000f51ce77b03ec82a9a6f9e012bcb6f9311481ed6fee17cfc4a38",
+   "bytes": 64466,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8c0bfbec044438e6911d5cdfa231275c4b5e7952cafdc927b95d37c63f792091",
+   "bytes": 59560,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c1cfb70c3b65e95847cee874c7f6b61193fddc7fe71b6862ec7506e35b4c19fa",
+   "bytes": 198792,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e31264666a83e0b97496dc43c89bba23090a744ab1b81e52d7d0ec390c8d16ca",
+   "bytes": 33008,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c7c852beffb606e7"
+}

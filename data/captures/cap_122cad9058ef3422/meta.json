@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_122cad9058ef3422",
+ "org_id": "org:웅진씽크빅",
+ "source_id": "src_3b7b82ff5c55b9a8",
+ "requested_url": "https://www.wjthinkbig.com/other/content.do?masterSeq=1",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:14:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.wjthinkbig.com/other/content.do?masterSeq=1",
+ "http_status": 200,
+ "title": "개인정보 처리방침 ㅣ 웅진씽크빅",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.wjthinkbig.com/other/content.do?masterSeq=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ec902fb3affbb28d8210d50d848882d3915c65fbd708c703c59c7a58610318b5",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 20,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "ec902fb3affbb28d8210d50d848882d3915c65fbd708c703c59c7a58610318b5",
+   "bytes": 81049,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d9cf3bdd55e37f023e10be7494d7ce86f32a798a72cd7153ac1f4d7a0bab8e58",
+   "bytes": 58270,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "82f18c811e23e6aa5d3b6f9e946f2a450bf80968a49e936cd3ac564681de0c84",
+   "bytes": 250404,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "071338bf2cf7b13b3b21c8a865e266b1cb3748af9f9a14d64fcd54f0a78f4b31",
+   "bytes": 44230,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_438dd1b49762d9ed"
+}

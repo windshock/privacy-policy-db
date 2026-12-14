@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_bf3fe2fea67ac588",
+ "org_id": "org:위즈코어",
+ "source_id": "src_e14b553659036ab8",
+ "requested_url": "https://wizcore.co.kr/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:15:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://wizcore.co.kr/privacy-policy/",
+ "http_status": 200,
+ "title": "PRIVACY POLICY – WIZCORE",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://wizcore.co.kr/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7c02cbcb692811df956cd82f108187cdf79bd5497a9be6106cf8e1261822855f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "7c02cbcb692811df956cd82f108187cdf79bd5497a9be6106cf8e1261822855f",
+   "bytes": 9027,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6e85dbdc881dfdf92002d80c9d8cef65f00330979ae81ad9063f9455a18ee9d4",
+   "bytes": 43454,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7636705fec5fba5ecef3811dbd805cd9079c3855500bc8a3087a833e1fd0ab05",
+   "bytes": 10232,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9f5ef00840c4ec26"
+}

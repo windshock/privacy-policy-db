@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_7a9ae11ea20f7aa4",
+ "org_id": "org:산하정보기술",
+ "source_id": "src_1c989d7dd39271ba",
+ "requested_url": "https://www.sanhait.co.kr/view/viewLink.do?page=homepage/KOR/rules/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:03:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sanhait.co.kr/view/viewLink.do?page=homepage/KOR/rules/privacy",
+ "http_status": 200,
+ "title": "산하정보기술",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sanhait.co.kr/view/viewLink.do?page=homepage/KOR/rules/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1d6aa129b15e3c40f4414272d13d6f6a2fd8df3f83bde44e1214efb41a671e05",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 35,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "1d6aa129b15e3c40f4414272d13d6f6a2fd8df3f83bde44e1214efb41a671e05",
+   "bytes": 116655,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e948875d474a2a78fa109f8f53df9d7af2ae37a57680a4ba79173fe3d94028cc",
+   "bytes": 28449,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c6518cd3ffbd8188b266fc5bafe63d31d429da345bcc3948da3d767bb45c25ce",
+   "bytes": 188074,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "67a19cade176aeac5231a1e01a2ec76d4cc96e9d0418601c9a3fd994f0dfb5b7",
+   "bytes": 17846,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_bd5b464634ff6f38"
+}

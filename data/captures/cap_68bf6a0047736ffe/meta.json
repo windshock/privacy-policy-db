@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_68bf6a0047736ffe",
+ "org_id": "org:콜마비앤에이치",
+ "source_id": "src_cf50980a50a774b7",
+ "requested_url": "https://kolmarbnh.co.kr/privacyv3",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:21:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kolmarbnh.co.kr/privacyv3/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - Kolmar BNH",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kolmarbnh.co.kr/privacyv3/"
+  },
+  {
+   "index": 1,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lftdz8qAAAAAM4be0p92oBJzd_vIxeykg4FcWDE&co=aHR0cHM6Ly9rb2xtYXJibmguY28ua3I6NDQz&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=3v5xm9tpt8"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c32dc23591ae23d550bedb8ba5266def4f788aae115346de58e12d70e6a89f0d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "c32dc23591ae23d550bedb8ba5266def4f788aae115346de58e12d70e6a89f0d",
+   "bytes": 13235,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "624f17ad6fb8c1c3d0e21efd01c8d8e063ab03ee1b23eff3248bd5e96a53a95f",
+   "bytes": 3978,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1feac57e4b9ee2c9942a5433475d52233c5b1014df930a1f01787c68a148c3e5",
+   "bytes": 358958,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0dd64514b4737f3f2c757cad6a6f87be4b017282676949b24821d4adfb6becef",
+   "bytes": 89701,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c4caadfa74c19379",
+ "org_id": "org:제이씨케미칼",
+ "source_id": "src_0e960e3392cb40a4",
+ "requested_url": "http://jcchemical.co.kr/user_data/jcc/content/editor/html/service.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://jcchemical.co.kr/user_data/jcc/content/editor/html/service.html",
+ "http_status": 200,
+ "title": "제이씨케미칼",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://jcchemical.co.kr/user_data/jcc/content/editor/html/service.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e009e3603820f387bddf5fa95e0857e2686e06ca39738207bec0123893f8a9e8",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e009e3603820f387bddf5fa95e0857e2686e06ca39738207bec0123893f8a9e8",
+   "bytes": 22263,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1473729125ed6aa40a0147c3369c4e0ca0ad33ae8252485a239ed147dbf7ac89",
+   "bytes": 25463,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "73df4517ff0c5bb98d7c34c56490e1e2ce6ecc1f7c33b5cf7e5974cf30a7cb6e",
+   "bytes": 8680,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4a1285c21023cd0b"
+}

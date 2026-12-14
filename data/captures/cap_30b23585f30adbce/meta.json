@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_30b23585f30adbce",
+ "org_id": "org:한온시스템",
+ "source_id": "src_9456ae6c50e56f99",
+ "requested_url": "https://www.hanonsystems.com/En/Main/Policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:26:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanonsystems.com/En/Main/Policy",
+ "http_status": 200,
+ "title": "Privacy Policy | Hanon Systems",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanonsystems.com/En/Main/Policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8fb176b06c13b1d5c46ea9acb09dda48eadedc75fc69a8b827dc2aa865df5169",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8fb176b06c13b1d5c46ea9acb09dda48eadedc75fc69a8b827dc2aa865df5169",
+   "bytes": 23024,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4bb4dddf42eb1423c30637964f1824dc624dc9c154c0875dd54c7eb6eb329631",
+   "bytes": 104017,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "aa84cbed2647544acc9a84fdfeddb022b7cafbd9ce7624753e5d711de21361f0",
+   "bytes": 22042,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ded819715c5f50da"
+}

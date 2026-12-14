@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5e951c7123b61843",
+ "org_id": "org:효성첨단소재",
+ "source_id": "src_8d417d04a9011788",
+ "requested_url": "https://www.hshyosungadvancedmaterials.com/kr/customer/privacy-info",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:29:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hshyosungadvancedmaterials.com/kr/customer/privacy-info",
+ "http_status": 200,
+ "title": "개인정보처리방침 | HS효성첨단소재",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hshyosungadvancedmaterials.com/kr/customer/privacy-info"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8d0fbdb778c4b11e67030253667f27d0ed38b5ac40209fee4348f1eb66fa9ef0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8d0fbdb778c4b11e67030253667f27d0ed38b5ac40209fee4348f1eb66fa9ef0",
+   "bytes": 16798,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ac7df56e7e85bd0f58b490897d60444530c6cfc73f920ab1cdef297391c72785",
+   "bytes": 1104,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e0c607d7fdb2b4d1ee9aa1b3e0167d67fcf7726f40737c5b3471518ae18536a2",
+   "bytes": 68585,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1301379ea5c38216d1ade03b01fb6e525158951da7bfdd703ec29276d10ae26f",
+   "bytes": 11950,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9d2638a66030ac4c"
+}

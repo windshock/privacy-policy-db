@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_4d534cc4b7520633",
+ "org_id": "org:한섬",
+ "source_id": "src_1b28457a4f2ad956",
+ "requested_url": "https://www.thehandsome.com:443/ko/CP/privacyPolicyTheHandsome",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:25:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.thehandsome.com/ko/CP/privacyPolicyTheHandsome",
+ "http_status": 200,
+ "title": "더한섬닷컴 | THE HANDSOME.COM",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.thehandsome.com/ko/CP/privacyPolicyTheHandsome"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.thehandsome.com&origin=onetag&ceid=fb71211f-6837-4cbe-b1da-ca0604c8b194#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22thehandsome.com%22,%22topUrl%22:%22www.thehandsome.com%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22baacddde-eab0-46a4-82c6-f235d16afc79%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "772e309b3a781de01ce4ce7b87f00a6156d370f6039131344bff551a50d32b68",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 17,
+ "warc_responses": 11,
+ "files": {
+  "text.txt": {
+   "sha256": "772e309b3a781de01ce4ce7b87f00a6156d370f6039131344bff551a50d32b68",
+   "bytes": 56040,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b38895a327c58a642e6af27a8cd83c822b9885f27f7080db0033f50e95c97283",
+   "bytes": 25493,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "23a83bb9e8edf5f3d9f5154d19fdf19c61af579a6213db055638ef45d48939a9",
+   "bytes": 5128586,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8c817f0cf9c94f2bda71cb32037fb5cc12cb0ca6b6f78a6861a09e1f025930e9",
+   "bytes": 783267,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_fc092e926e2782fb"
+}

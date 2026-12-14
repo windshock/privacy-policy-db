@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b882fc63f12abff5",
+ "org_id": "org:에스와이",
+ "source_id": "src_39bc72eb587aab9d",
+ "requested_url": "https://syworld.kr/guide/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:10:00+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://syworld.kr/guide/policy",
+ "http_status": 200,
+ "title": "에스와이 - 종합건축자재전문기업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://syworld.kr/guide/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "46579324fac9d4fd9d0b31da86b4cd6b0f9bd7bea92ecb4f622857242ab36b39",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "46579324fac9d4fd9d0b31da86b4cd6b0f9bd7bea92ecb4f622857242ab36b39",
+   "bytes": 11305,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "be01c1e786000a7294f7a9783c9ff6daaff266e0c9f2a4dffdce6adddd678eb9",
+   "bytes": 46329,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6475c42e3525af43e575ff4c897be43cc360289acbbf7d729242fdc400065805",
+   "bytes": 10586,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1cd836622105f05c"
+}

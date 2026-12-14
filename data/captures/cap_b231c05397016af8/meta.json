@@ -1,0 +1,75 @@
+{
+ "capture_id": "cap_b231c05397016af8",
+ "org_id": "org:예스24",
+ "source_id": "src_a6381c9b33e82acb",
+ "requested_url": "https://www.yes24.com/notice/privacypolicy.aspx",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:13:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.yes24.com/notice/privacypolicy.aspx",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - 예스24",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.yes24.com/notice/privacypolicy.aspx"
+  },
+  {
+   "index": 1,
+   "url": "https://www.yes24.com/Product/Scripts/Common/XDS/xds-serve.html?v=20200410"
+  },
+  {
+   "index": 2,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 3,
+   "url": "https://astg.widerplanet.com/delivery/storage"
+  },
+  {
+   "index": 4,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-3256968b62df6ac5d8545c8edd5a8256-s1797218004.202506%7Cetc%7Cwebview-1g3q4i4&qsc=8fuu9q"
+  },
+  {
+   "index": 5,
+   "url": "https://kn.acrosspf.com/ads_3.0.1.ad?ad_ids=rb-adn-1-da2032c7a57990ae625733a227cc0a33&u=110114&t=home&ts=5745455813"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7389a2de4811cd3b5d3a823eb134844f3f535fe0b7fce2c768fb137fd6646814",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 19,
+ "files": {
+  "text.txt": {
+   "sha256": "7389a2de4811cd3b5d3a823eb134844f3f535fe0b7fce2c768fb137fd6646814",
+   "bytes": 51074,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0177e0e33bc213b3ea6e447400ab38500cd92d30676310577d433bd6b56d0df0",
+   "bytes": 33708,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d2bae801eda00f0153820cd379ded70ad4b5cafb274d632773fa8c87213d1572",
+   "bytes": 227969,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "64b13a6e869b59faaea03c1f8f537b3f094906680c931eddad584f0880ab8cf5",
+   "bytes": 58898,
+   "committed": false
+  }
+ }
+}

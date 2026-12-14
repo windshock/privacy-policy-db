@@ -14,16 +14,16 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "db_confirmed",
-     "policy_docs": 13,
-     "docs_naming_subject": 13,
-     "claims": 800,
-     "reverse_claims": 62,
+     "policy_docs": 15,
+     "docs_naming_subject": 15,
+     "claims": 914,
+     "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
-     "service_matched_claims": 14,
-     "latest_collected_at": "2026-12-14T01:01:47+00:00",
+     "service_matched_claims": 16,
+     "latest_collected_at": "2026-12-14T02:53:51+00:00",
      "examples": [
       {
        "claim_id": "clm_4dc69d5196905610",
@@ -98,16 +98,16 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "business_only",
-     "policy_docs": 13,
-     "docs_naming_subject": 13,
-     "claims": 800,
-     "reverse_claims": 62,
+     "policy_docs": 15,
+     "docs_naming_subject": 15,
+     "claims": 914,
+     "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T01:01:47+00:00",
+     "latest_collected_at": "2026-12-14T02:53:51+00:00",
      "examples": [
       {
        "claim_id": "clm_56aa4285cc64f5bc",
@@ -266,7 +266,7 @@
      "policy_docs": 13,
      "docs_naming_subject": 0,
      "claims": 0,
-     "reverse_claims": 3,
+     "reverse_claims": 5,
      "service_scoped": false,
      "in_current_version": null,
      "last_seen_effective": null,
@@ -297,7 +297,7 @@
      "policy_docs": 13,
      "docs_naming_subject": 0,
      "claims": 0,
-     "reverse_claims": 3,
+     "reverse_claims": 5,
      "service_scoped": false,
      "in_current_version": null,
      "last_seen_effective": null,
@@ -326,14 +326,14 @@
      "verdict": "db_confirmed",
      "policy_docs": 13,
      "docs_naming_subject": 13,
-     "claims": 13,
+     "claims": 16,
      "reverse_claims": 0,
      "service_scoped": false,
      "in_current_version": true,
      "last_seen_effective": "2026-12-01",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T01:02:15+00:00",
+     "latest_collected_at": "2026-12-14T03:03:15+00:00",
      "examples": [
       {
        "claim_id": "clm_c85769eca541ddad",
@@ -378,14 +378,14 @@
      "verdict": "db_confirmed",
      "policy_docs": 1,
      "docs_naming_subject": 1,
-     "claims": 1,
+     "claims": 2,
      "reverse_claims": 0,
      "service_scoped": false,
      "in_current_version": true,
      "last_seen_effective": null,
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-13T22:46:56+00:00",
+     "latest_collected_at": "2026-12-14T03:23:41+00:00",
      "examples": [
       {
        "claim_id": "clm_83e417c9f5d1e4dc",
@@ -393,6 +393,13 @@
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
        "source_url": "https://www.plankorea.or.kr/additional/privacy-policy/",
        "collected_at": "2026-12-13T22:46:56+00:00"
+      },
+      {
+       "claim_id": "clm_c417b9c14c00e5e2",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
+       "source_url": "https://www.plankorea.or.kr/additional/privacy-policy/",
+       "collected_at": "2026-12-14T03:23:41+00:00"
       }
      ]
     },
@@ -402,14 +409,14 @@
      "verdict": "db_confirmed",
      "policy_docs": 13,
      "docs_naming_subject": 2,
-     "claims": 2,
+     "claims": 3,
      "reverse_claims": 0,
      "service_scoped": false,
      "in_current_version": false,
      "last_seen_effective": "2023-03-20",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T01:02:17+00:00",
+     "latest_collected_at": "2026-12-14T03:06:34+00:00",
      "examples": [
       {
        "claim_id": "clm_4da48327ac7875e8",
@@ -424,6 +431,13 @@
        "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
        "source_url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1",
        "collected_at": "2026-12-13T22:46:51+00:00"
+      },
+      {
+       "claim_id": "clm_a4d58b79155f3ab1",
+       "kind": "outsourcing",
+       "task_or_purpose": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 전달",
+       "source_url": "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1",
+       "collected_at": "2026-12-14T03:06:34+00:00"
       }
      ]
     }
@@ -447,35 +461,35 @@
      "verdict": "db_confirmed",
      "policy_docs": 1,
      "docs_naming_subject": 1,
-     "claims": 9,
-     "reverse_claims": 31,
+     "claims": 18,
+     "reverse_claims": 49,
      "service_scoped": false,
      "in_current_version": true,
      "last_seen_effective": null,
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-13T22:46:39+00:00",
+     "latest_collected_at": "2026-12-14T02:53:19+00:00",
      "examples": [
       {
-       "claim_id": "clm_e478fa21e16aa924",
+       "claim_id": "clm_a210fc285cc4c2dd",
        "kind": "third_party_provision",
        "task_or_purpose": "· OK 캐쉬백 서비스 가입 및 서비스 제공 · OK 캐쉬백 제휴 가맹점과의 각종 포인트 정산 · OK 캐쉬백 서비스 제공 관련 고지사항 전달, 본인의사 확인, 서비스 관련 상담, 불만 처리 등 원활한 의사소통 경로",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
-       "collected_at": "2026-12-13T22:46:39+00:00"
+       "collected_at": "2026-12-14T02:53:19+00:00"
       },
       {
-       "claim_id": "clm_2368b94b9a5e2a7b",
+       "claim_id": "clm_fd6899d2637ea208",
        "kind": "outsourcing",
        "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
-       "collected_at": "2026-12-13T22:46:39+00:00"
+       "collected_at": "2026-12-14T02:53:19+00:00"
       },
       {
-       "claim_id": "clm_cd0db7b6fcaef86e",
+       "claim_id": "clm_8f6c7cc9ea584e8a",
        "kind": "outsourcing",
        "task_or_purpose": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
        "source_url": "https://www.happylpg.com/etc/privacy.aspx",
-       "collected_at": "2026-12-13T22:46:39+00:00"
+       "collected_at": "2026-12-14T02:53:19+00:00"
       }
      ]
     }
@@ -575,16 +589,16 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "business_only",
-     "policy_docs": 13,
-     "docs_naming_subject": 13,
-     "claims": 800,
-     "reverse_claims": 62,
+     "policy_docs": 15,
+     "docs_naming_subject": 15,
+     "claims": 914,
+     "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T01:01:47+00:00",
+     "latest_collected_at": "2026-12-14T02:53:51+00:00",
      "examples": [
       {
        "claim_id": "clm_56aa4285cc64f5bc",
@@ -625,16 +639,16 @@
      "counterparty": "SK텔레콤",
      "org_id": "org:SK텔레콤",
      "verdict": "business_only",
-     "policy_docs": 13,
-     "docs_naming_subject": 13,
-     "claims": 800,
-     "reverse_claims": 62,
+     "policy_docs": 15,
+     "docs_naming_subject": 15,
+     "claims": 914,
+     "reverse_claims": 99,
      "service_scoped": true,
      "in_current_version": true,
      "last_seen_effective": "2026-11-25",
      "verified": 0,
      "service_matched_claims": 0,
-     "latest_collected_at": "2026-12-14T01:01:47+00:00",
+     "latest_collected_at": "2026-12-14T02:53:51+00:00",
      "examples": [
       {
        "claim_id": "clm_56aa4285cc64f5bc",
@@ -734,7 +748,7 @@
      "policy_docs": 13,
      "docs_naming_subject": 0,
      "claims": 0,
-     "reverse_claims": 3,
+     "reverse_claims": 5,
      "service_scoped": false,
      "in_current_version": null,
      "last_seen_effective": null,

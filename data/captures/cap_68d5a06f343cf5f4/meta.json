@@ -1,0 +1,81 @@
+{
+ "capture_id": "cap_68d5a06f343cf5f4",
+ "org_id": "org:삼성전자",
+ "source_id": "src_fe74967bd85e6651",
+ "requested_url": "https://www.samsung.com/sec/info/privacy/02",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:04:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.samsung.com/sec/info/privacy/02/",
+ "http_status": 200,
+ "title": "[개인정보처리방침] 진행중인 이벤트 개인정보 처리방침 | Samsung 대한민국",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.samsung.com/sec/info/privacy/02/"
+  },
+  {
+   "index": 1,
+   "url": ""
+  },
+  {
+   "index": 2,
+   "url": "https://samsungsec.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.samsung.com"
+  },
+  {
+   "index": 3,
+   "url": "https://image.cauly.co.kr/script/caulytracker4.html"
+  },
+  {
+   "index": 4,
+   "url": "https://image.cauly.co.kr/websdk/common/lasted/template/get_scode.html"
+  },
+  {
+   "index": 5,
+   "url": "https://samsungkr.api.useinsider.com/worker-new.html"
+  },
+  {
+   "index": 6,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.samsung.com&origin=onetag&ceid=a318c79d-7f6a-43bc-a1f2-a95610555cc0#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22samsung.com%22,%22topUrl%22:%22www.samsung.com%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%2205a75ea4-e7f1-4800-87f4-18e2d6c44899%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4eb027a4cac748ba03e6677cd786853acf3c296827b63cd718595ab4bce3f6fc",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 46,
+ "files": {
+  "text.txt": {
+   "sha256": "4eb027a4cac748ba03e6677cd786853acf3c296827b63cd718595ab4bce3f6fc",
+   "bytes": 12348,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cb402696982cb0e2858758e55332f9750f269ef8a2e83b8555100cbb0831a488",
+   "bytes": 514880,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "125323b21dc539f6d71d78d02eb94f7df81bbc8d36ce2101546a0c9d8aa7144a",
+   "bytes": 525285,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ef3798af5e84ef00"
+}

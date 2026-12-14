@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e1f9c6f5e38e9b41",
+ "org_id": "org:하이스틸",
+ "source_id": "src_4171ce30bb6bda56",
+ "requested_url": "http://hi-steel.co.kr/home/sub0502.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:24:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://hi-steel.co.kr/home/sub0502.php",
+ "http_status": 200,
+ "title": "HISTEEL",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://hi-steel.co.kr/home/sub0502.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "248c5ae2b8486ee8c95ce939d4e46fcb03143e96f92f917ed91428c092051df3",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "248c5ae2b8486ee8c95ce939d4e46fcb03143e96f92f917ed91428c092051df3",
+   "bytes": 2077,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ea8bad4ac54d746596b778477825aecc266bbca114dee9cbc9c07b08e7242662",
+   "bytes": 1189,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4aeaf8f52da6d241eb45224c83dd8b8b6bc202f557402147cab7c8106ede3c98",
+   "bytes": 13695,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7f57274a279fd1a78b041a7b18bf0494be66f66f9e15ed8b30ef3d2ac0ad1f82",
+   "bytes": 4861,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b6bf08ad163ca969"
+}

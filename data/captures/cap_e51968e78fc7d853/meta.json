@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e51968e78fc7d853",
+ "org_id": "org:피에스케이",
+ "source_id": "src_8de52665f76d6ba9",
+ "requested_url": "https://pskinc.com/privacy_policy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:23:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://pskinc.com/privacy_policy.php",
+ "http_status": 200,
+ "title": "PSK - The global leader in the semiconductor equipment industry",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://pskinc.com/privacy_policy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4e6eca03bd56220a3732927c6a6ca1d7894becb999f28529590b402c24324fe8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4e6eca03bd56220a3732927c6a6ca1d7894becb999f28529590b402c24324fe8",
+   "bytes": 7123,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1f2d2d7faa37a60c2c8a4493dc23bd89306fb90b14e4f825253e21d9134c3c6f",
+   "bytes": 43135,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "199f7786a679aa374e4778cf954290b1286c2adf44bb74b0a9a65a2ea4e54838",
+   "bytes": 10742,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f407d3c7d1d3c92f"
+}

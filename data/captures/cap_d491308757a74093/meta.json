@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d491308757a74093",
+ "org_id": "org:에이치케이이노엔",
+ "source_id": "src_8e9abfaad82ccd84",
+ "requested_url": "https://www.inno-n.com/frontCommon/personal",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:11:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.inno-n.com/frontCommon/personal",
+ "http_status": 200,
+ "title": "HK이노엔",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.inno-n.com/frontCommon/personal"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4b1d11db66cd389129a1d1eed64bae55f20163c14672f5a96c35561473cad58f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 29,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "4b1d11db66cd389129a1d1eed64bae55f20163c14672f5a96c35561473cad58f",
+   "bytes": 157912,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37bc7185347018c4f277413725d9a5489de41a7c0c1c7480c06c96c1ebc7ab26",
+   "bytes": 26394,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b3dab7b73aa6d0c2940661f22bf99b10d49d59303fe8aa19162096d13f88a36c",
+   "bytes": 273342,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "352e0f00ee132ae58623508308fafd436670a4b9210854827cecb67077e3c419",
+   "bytes": 19129,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_552a2864709b378d"
+}

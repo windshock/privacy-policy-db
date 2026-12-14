@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_de6d32c5285ea55b",
+ "org_id": "org:에이치엘홀딩스",
+ "source_id": "src_61faddbc8a2d11bf",
+ "requested_url": "https://hlholdings.co.kr/etc/privacy_policy.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:11:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hlholdings.co.kr/etc/privacy_policy.jsp",
+ "http_status": 200,
+ "title": "개인처리방침 | HL홀딩스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hlholdings.co.kr/etc/privacy_policy.jsp"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "062c2754ff051b44163c8d489de0c6305a8692df960e85aca9e26a8ee5461677",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "062c2754ff051b44163c8d489de0c6305a8692df960e85aca9e26a8ee5461677",
+   "bytes": 12558,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "93e4946044acdc702ebdff4ac47e6b7f7a2f322e561cb26e7ae698042e619320",
+   "bytes": 2492,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bdace2b6448327a684a7cb06de031861aa69889b3760f25cdccb6212a1f5c873",
+   "bytes": 45367,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "75c0cb7f8aacee89f3e673dde4a8425cdb5a274f7db8927e53fdf5b33bb56cc1",
+   "bytes": 11394,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_18a5d09d3bbc87a9"
+}

@@ -1,0 +1,3005 @@
+logo
+NHN CLOUD
+
+소개
+
+소개
+
+Overview
+
+NHN Cloud 서비스 특징과 기술 개요
+
+새 소식
+
+NHN Cloud의 주요 소식과 업데이트
+
+데이터 센터
+
+안정적인 서비스를 뒷받침하는 데이터 센터
+
+고객 사례
+
+다양한 산업군에서 입증된 고객 성공 사례
+
+보안 센터
+
+안전한 클라우드 서비스를 위한 보안 인증과 주요 정보
+
+솔루션
+
+Featured
+
+기술별
+
+산업별
+
+Featured
+
+AI 인프라
+
+검증된 실전 운영 경험으로 안정성과 성능을 동시에 보장하며 AX 혁신을 가속화하는 고성능 GPU 인프라
+
+프라이빗 클라우드
+
+최고 수준의 보안 요건과 규제를 준수하며, 고객의 방식으로 이용할 수 있는 맞춤형 프라이빗 클라우드 환경
+
+Notification
+
+고객 커뮤니케이션을 위한 모든 채널을 제공하는 클라우드 기반 통합 메시징 플랫폼
+
+공공
+
+가장 많은 공공기관이 신뢰하고 선택한 안정성과 규제 준수를 갖춘 검증된 공공 클라우드
+
+금융
+
+대규모 금융 서비스 운영 경험과 높은 안정성을 기반으로 금융 환경에 최적화된 금융 특화 클라우드 서비스
+
+게임
+
+게임 회사 출신이 만들고 게임 전문가가 지원하여 최적화된 성능과 안정성을 제공하는 게임 전용 클라우드
+
+기술별
+
+보안
+
+보안 위협을 사전 차단하고 신속히 대응하여 안정적인 비즈니스 환경을 보장하는 통합 보안 서비스
+
+프라이빗 클라우드
+
+최고 수준의 보안 요건과 규제를 준수하며, 고객의 방식으로 이용할 수 있는 맞춤형 프라이빗 클라우드 환경
+
+클라우드 네이티브
+
+민첩한 서비스 개발과 운영을 지원하며 안정성과 효율성을 동시에 갖춘 검증된 클라우드 네이티브 환경
+
+AI 서비스
+
+국내 최대 규모 AI 특화 인프라를 기반으로 기술 장벽을 넘어 현장에서 바로 쓸 수 있는 AI 서비스
+
+AI 인프라
+
+검증된 실전 운영 경험으로 안정성과 성능을 동시에 보장하며 AX 혁신을 가속화하는 고성능 GPU 인프라
+
+DaaS
+
+안전성과 유연성을 모두 갖추고 어디서나 효율적인 스마트 워크를 지원하는 클라우드 기반 데스크톱 서비스
+
+Notification
+
+고객 커뮤니케이션을 위한 모든 채널을 제공하며 안정적인 고객 소통을 지원하는 클라우드 기반 통합 메시징 플랫폼
+
+산업별
+
+공공
+
+가장 많은 공공기관이 신뢰하고 선택한 안정성과 규제 준수를 갖춘 검증된 공공 클라우드
+
+게임
+
+게임 회사 출신이 만들고 게임 전문가가 지원하여 최적화된 성능과 안정성을 제공하는 게임 전용 클라우드
+
+금융
+
+대규모 금융 서비스 운영 경험과 높은 안정성을 기반으로 금융 환경에 최적화된 금융 특화 클라우드 서비스
+
+커머스
+
+NHN의 이커머스 운영 경험과 공공·금융 수준의 강력한 보안으로 완성한 안정적인 커머스 클라우드
+
+서비스
+
+Compute
+
+Container
+
+Network
+
+Storage
+
+Database
+
+Monitoring
+
+Hybrid & Private Cloud
+
+Game
+
+Security
+
+Content Delivery
+
+Notification
+
+AI Service
+
+Machine Learning
+
+Application Service
+
+Integration
+
+Search
+
+Data & Analytics
+
+Dev Tools
+
+Management
+
+Bill
+
+Collaboration
+
+Contact Center
+
+Governance & Audit
+
+전체 서비스 보기
+
+Compute
+
+Instance
+UPDATE
+
+클라우드 환경에서 안전하고 유연하게 서버 생성
+
+GPU Instance
+
+병렬 처리에 특화된 GPU 인스턴스를 제공하여 고성능 컴퓨팅 환경 구성을 지원
+
+Cloud Functions
+UPDATE
+
+이벤트 기반으로 코드를 실행해 애플리케이션을 빠르게 개발하고 배포할 수 있는 서버리스 컴퓨팅 서비스
+
+Instance Template
+UPDATE
+
+인스턴스 설정 정보를 템플릿으로 보관하여 인스턴스를 간편하게 생성하도록 지원
+
+Image
+
+가상 하드웨어에 최적화된 사용자 이미지를 손쉽게 생성해 주는 서비스
+
+Image Builder
+
+이미지 템플릿에 기반하여 사용자 이미지를 자동으로 생성 및 배포하는 이미지 빌더 서비스
+
+Auto Scale
+UPDATE
+
+트래픽 변화에 따라 인스턴스를 자동으로 생성 또는 삭제하는 서비스
+
+Virtual Desktop
+
+NHN Cloud 인프라 기반에서 가상 PC를 사용하는 DaaS 서비스
+
+Container
+
+NHN Kubernetes Service(NKS)
+UPDATE
+
+NHN Cloud에서 Kubernetes를 쉽게 구축하고 운영할 수 있도록 도와주는 서비스
+
+NHN Container Registry(NCR)
+
+컨테이너 이미지를 안전하게 저장, 관리, 배포할 수 있는 비공개 컨테이너 이미지 저장소
+
+NHN Container Service(NCS)
+
+컨테이너 실행 환경 구성 없이 컨테이너화된 애플리케이션을 실행할 수 있는 컨테이너 오케스트레이션 서비스
+
+Network
+
+VPC
+
+클라우드 환경에서 다른 네트워크와의 완전한 격리를 통해 안전한 가상 네트워크 공간을 생성해 주는 서비스
+
+Network Interface
+
+인프라 리소스를 네트워크에 연결해 데이터 송수신을 할 수 있도록 하는 논리적 네트워킹 구성 요소
+
+Flow Log
+
+사용자의 네트워크 인터페이스로 들어오고 나가는 패킷들을 분석하여 통계를 제공하는 서비스
+
+Floating IP
+
+인스턴스나 로드 밸런서에 고정된 외부 IP 주소를 동적으로 할당하여 유연한 네트워크 구성을 제공하는 서비스
+
+Network ACL
+
+네트워크 트래픽 제어를 위한 특정 IP 주소, 포트, 프로토콜 기반으로 접근 권한을 정의한 보안 규칙 목록
+
+Security Groups
+
+클라우드 환경에서 인스턴스의 인바운드 및 아웃바운드 트래픽을 제어하는 방화벽 역할을 하는 서비스
+
+Load Balancer
+UPDATE
+
+여러 서버로 네트워크 트래픽을 분산하여 시스템 부하를 줄이고 서비스 성능과 안정성을 향상시키는 서비스
+
+Load Balancer(DSR)
+
+응답 트래픽이 로드 밸런서를 거치지 않는 DSR 방식의 고성능 부하 분산 서비스
+
+NAT Instance
+
+사설 네트워크의 인스턴스들이 외부 네트워크에 접근할 수 있도록 트래픽을 중계하는 네트워크 주소 변환 서비스
+
+Transit Hub
+
+단일 게이트웨이를 통해 여러 VPC를 중앙 집중식 연결로 구성하고 VPC 간 통신을 제공하는 서비스
+
+Internet Gateway
+
+VPC 내 리소스와 인터넷 간의 통신을 제공하는 서비스
+
+Peering Gateway
+
+서로 다른 두 개의 VPC를 연결하여 데이터를 안전하고 효율적으로 주고받을 수 있도록 하는 서비스
+
+Colocation Gateway
+
+NHN Cloud의 VPC와 고객의 온프레미스 네트워크를 하이브리드 형태로 연결하는 서비스
+
+NAT Gateway
+
+인터넷 게이트웨이에 연결되지 않은 인스턴스를 인터넷에 액세스할 수 있도록 하는 서비스
+
+VPN Gateway(Site-to-Site VPN)
+
+VPC와 고객의 온프레미스 네트워크 사이에 암호화된 네트워크 연결을 제공하는 서비스
+
+Service Gateway
+
+인터넷 경유 없이 NHN Cloud의 내부 네트워크를 통해 NHN Cloud 서비스를 연결
+
+Traffic Mirroring
+
+네트워크 패킷을 캡처하여 보안 위협 감지 도구로 라우팅하는 서비스
+
+Private DNS
+
+가상 네트워크의 도메인 이름을 관리하는 서비스
+
+DNS Plus
+
+전 세계 어디서나 안정적이고 빠른 접속을 제공하는 DNS 서비스
+
+Direct Connect
+
+NHN Cloud 리소스와 외부 인프라 리소스를 전용 회선으로 연결하기 위한 물리적 네트워크 접점
+
+Storage
+
+Block Storage
+
+인스턴스에 연결하여 사용하는 고성능 스토리지 서비스로 빠른 백업과 복원이 가능
+
+NAS
+UPDATE
+
+여러 개의 인스턴스에서 네트워크를 통해 접근할 수 있는 확장 가능한 공유 스토리지
+
+NAS (offline)
+
+여러 개의 인스턴스에서 네트워크를 통해 접근할 수 있는 확장 가능한 공유 스토리지로 전문 엔지니어가 지원
+
+NAS for BigData
+
+대용량 데이터를 안정적으로 저장하고 여러 인스턴스에서 공유할 수 있는 네트워크 스토리지 서비스
+
+Object Storage
+UPDATE
+
+비정형 데이터를 원하는 만큼 저장하고 필요할 때 사용하는 REST API 기반의 대용량 객체 스토리지 서비스
+
+Backup
+
+가상화 환경에 최적화하여 데이터 복제본을 만들고 안전하게 보관 및 복구를 지원
+
+Data Transporter
+ALPHA
+
+온프레미스의 대용량 데이터를 빠르고 안전하게 클라우드로 이동
+
+Storage Gateway
+BETA
+
+하나 이상의 인스턴스 또는 온프레미스 장비에 NHN Cloud 스토리지를 연결
+
+Database
+
+RDS for MySQL
+UPDATE
+
+고가용성의 MySQL 데이터베이스를 클라우드 환경에서 제공하는 서비스
+
+RDS for PostgreSQL
+
+고가용성의 PostgreSQL 데이터베이스를 클라우드 환경에서 제공하는 서비스
+
+RDS for MariaDB
+UPDATE
+
+고가용성의 MariaDB 데이터베이스를 클라우드 환경에서 제공하는 서비스
+
+RDS for MS-SQL
+
+고가용성의 MS-SQL 데이터베이스를 클라우드 환경에서 제공하는 서비스
+
+EasyCache
+UPDATE
+
+클라우드에서 고가용성의 인메모리 데이터스토어 환경 또는 인메모리 캐시 환경을 간단하게 관리할 수 있는 서비스
+
+MS-SQL Instance
+
+설치 과정에 대한 고민 없이 인스턴스 생성만으로 사용 가능한 MS-SQL 데이터베이스
+
+MySQL Instance
+
+설치 과정에 대한 고민 없이 인스턴스 생성만으로 사용 가능한 MySQL 데이터베이스
+
+PostgreSQL Instance
+
+DBMS 설치 과정 없이 인스턴스 생성만으로 사용 가능한 오픈 소스 기반의 고성능 관계형 데이터베이스
+
+Tibero Instance
+
+효율적인 아키텍처와 보안, 성능, 호환성 및 확장성으로 대규모 운영 환경에 적합한 국산 DBMS
+
+CUBRID Instance
+
+대용량 데이터 처리 능력 및 성능, 안정성, 가용성, 편의성을 제공하는 한국 오픈 소스 관계형 DBMS
+
+MariaDB Instance
+
+설치 과정에 대한 고민 없이 인스턴스 생성만으로 MariaDB 환경을 제공하는 고성능 관계형 데이터베이스
+
+Valkey Instance
+
+설치 과정 없이 인스턴스 생성만으로 Valkey 환경을 제공하는 인메모리 데이터스토어
+
+Database Migration Service
+NEWBETA
+
+데이터베이스를 클라우드 환경으로 이전할 수 있도록 지원하는 완전 관리형 데이터베이스 마이그레이션 서비스
+
+Monitoring
+
+Service Monitoring
+
+웹 서비스를 모니터링하여 탐지된 장애를 전파하는 서비스
+
+Cloud Monitoring
+BETA
+
+인스턴스와 NHN Cloud 리소스들에 대한 시스템 및 서비스 지표를 수집해 제공하는 서비스
+
+Hybrid & Private Cloud
+
+NHN Cloud Private Deck
+
+맞춤형 프라이빗 클라우드 구축을 위한 올인원 어플라이언스
+
+NHN Cloud Private Station
+
+NHN Cloud의 가용 영역과 동일한 환경을 로컬에서 운영할 수 있도록 제공하는 관리형 프라이빗 클라우드
+
+NHN Cloud Private Region
+
+NHN Cloud의 리전과 동일한 환경을 로컬에서 운영할 수 있도록 제공하는 고가용성 프라이빗 클라우드
+
+NHN Hybrid Cloud
+
+맞춤형 프라이빗 인프라와 클라우드의 연동을 제공
+
+Game
+
+Gamebase
+UPDATE
+
+인증, 결제 등 공통 모듈을 제공하는 게임 플랫폼 서비스로 게임 콘텐츠 개발에만 집중할 수 있도록 지원
+
+GameAnvil
+ALPHA
+
+실시간 멀티플레이 게임을 손쉽게 개발할 수 있게 도와주는 고성능 게임 서버 엔진 및 통합 솔루션 서비스
+
+GameStarter
+ALPHA
+
+PC 앱의 설치, 업데이트, 실행 기능을 제공하는 게임 런처 서비스
+
+Leaderboard
+ALPHA
+
+대규모 트래픽에서도 게임 내 랭킹을 빠르고 안정적으로 제공하는 서비스로 게임 유저 간 다양한 경쟁 요소 지원
+
+Launching
+
+모바일 앱 운영에 필요한 앱 론칭 관리 서비스
+
+Security
+
+NHN AppGuard
+UPDATE
+
+모바일 앱 서비스에서 발생할 수 있는 다양한 보안 침해 행위를 사전에 탐지하고 방어하는 SaaS 솔루션
+
+App Security Check
+
+애플리케이션의 보안 취약점 검수를 수행하고 발견된 취약점에 대한 대응 방법을 제공하는 서비스
+
+Server Security Check
+
+시스템의 보안 취약점을 점검하고 발견된 취약점에 대한 대응 방법을 제공하는 서비스
+
+Basic Security
+
+NHN Cloud 한국 리전을 이용하는 모든 고객에게 제공하는 무료 보안 서비스
+
+Webshell Threat Detector
+
+시스템에 존재하는 웹 셸을 점검하고 발견된 웹 셸에 대한 대응 방법을 제공하는 서비스
+
+Security Monitoring
+
+IDS, DDoS Guard, WEB Firewall, Vaccine을 한 곳에서 제공하는 통합 보안 서비스
+
+Secure Key Manager
+UPDATE
+
+사용자의 중요 데이터를 안전하게 보관하고 접근 권한을 제어하는 서비스
+
+Security Compliance
+
+효과적인 정보보호 인증 및 컴플라이언스 대응을 위한 보안 인증서와 상세한 가이드
+
+SIEM
+
+로그 관리, 보안 이벤트 및 페이로드(payload) 분석을 일원화된 관제 환경에서 제공하는 통합 보안 관리 솔루션
+
+Security Advisor
+
+클라우드 환경의 보안 상태를 점검하고, 보안 설정 권장 가이드를 제공
+
+Network Firewall
+
+NHN Cloud에서 사용하는 인프라 자산을 안전하게 보호하기 위한 관리형 네트워크 방화벽 서비스
+
+NHN Bastion
+
+NHN Cloud의 인스턴스에 안전하게 접근할 수 있도록 제공하는 서버 접근 제어 서비스
+
+Cloud Access
+
+제로 트러스트 보안 모델을 기반으로 NHN Cloud 리소스에 안전하게 접속할 수 있도록 지원하는 서비스
+
+Content Delivery
+
+CDN
+
+전 세계에 분포한 에지 서버 네트워크를 통해 사용자에게 빠르고 안정적으로 콘텐츠를 전송하는 서비스
+
+Image Manager
+
+이미지 파일을 스토리지에 저장하고 CDN 서비스를 통해 이미지 파일에 접근 가능하도록 제공하는 서비스
+
+Notification
+
+Notification Hub
+UPDATE
+
+하나의 API로 SMS, Email, Push, 알림톡, RCS 등 다양한 채널로 메시지를 발송할 수 있는 통합 메시징 서비스
+
+SMS
+UPDATE
+
+SMS, LMS, MMS를 지원하는 문자 메시지 발송 서비스
+
+KakaoTalk Bizmessage
+UPDATE
+
+휴대폰 번호를 기반으로 카카오톡 사용자에게 알림톡, 브랜드 메시지를 발송하는 서비스
+
+Push
+
+Push 메시지 발송 및 관리를 위한 다양한 기능을 지원
+
+RCS Bizmessage
+ALPHA
+
+RCS 비즈메시지 발송 서비스로 기업 브랜딩 기회를 제공
+
+Email
+UPDATE
+
+대량 메일 발송, 예약 발송, 템플릿 등 손쉬운 메일 발송 및 관리를 위한 다양한 기능을 지원
+
+AI Service
+
+Face Recognition
+
+NHN Cloud의 AI 얼굴 인식 기술을 이용한 얼굴 감지, 분석, 비교, 신원 인증
+
+OCR
+
+NHN Cloud의 광학 문자 인식 기술을 이용한 편리한 문자 인식·추출·처리
+
+Text to Speech
+
+자동 응답, 오디오 콘텐츠 제작 등 다양한 분야에 활용 가능한 AI 문자 인식 및 음성 합성 서비스
+
+Speech to Text
+
+디바이스 음성 제어, 음성 챗봇과 같은 다양한 분야에 활용 가능한 AI 음성 인식 및 문자 합성 서비스
+
+Machine Learning
+
+Deep Learning Instance
+
+Deep Learning Framework가 설치된 가상 서버를 제공하는 서비스
+
+AI EasyMaker
+
+인공 지능 학습 및 고도화를 위해 개발 환경과 알고리즘 학습, 모델과 엔드포인트 관리를 제공하는 서비스
+
+NHN Cloud Foundry
+NEWBETA
+
+흩어진 데이터를 통합하고 머신 러닝 모델로 더 나은 의사결정을 지원하는 서비스
+
+Application Service
+
+ROLE
+ALPHA
+
+역할 기반 접근 제어 및 속성 기반 접근 제어를 통해 사용자 접근 제어 환경을 체계적으로 구성
+
+API Gateway
+
+API 통합 호출, 손쉬운 관리와 모니터링을 지원하는 서비스
+
+ShortURL
+
+단축 URL을 생성하고 관리할 수 있는 서비스
+
+File-Crafter
+BETA
+
+파일을 이용해 특정 API URL에 반복적인 요청을 보내거나 API 응답 결과를 파일로 내려받는 기능 제공
+
+Cloud Scheduler
+BETA
+
+다양한 작업을 원하는 일정에 실행하도록 설정할 수 있는 서비스
+
+Integration
+
+EventBus
+NEWBETA
+
+규칙에 맞는 이벤트만 선별해 필요한 서비스로 자동 전달해 주는 관리형 이벤트 연결 서비스
+
+Search
+
+Cloud Search
+
+별도의 서버 및 플랫폼 구축 없이 간편하게 구현하는 검색 서비스
+
+Autocomplete
+
+별도의 서버 및 플랫폼 구축 없이 간편하게 구현하는 자동 완성 검색 서비스
+
+Corporation Search
+
+사업자등록번호의 유효성을 검증하고 재무/세무/ERP 시스템과 연동해 활용할 수 있는 서비스
+
+Data & Analytics
+
+Log & Crash Search
+
+클라이언트와 서버 애플리케이션의 로그를 수집 및 저장하고 이를 조회하거나 빠르게 검색할 수 있는 서비스
+
+DataFlow
+UPDATE
+
+다양한 데이터 소스로부터 데이터를 추출해 가공한 뒤 다양한 데이터 소스로 적재하는 플로우를 생성하고 실행
+
+DataQuery
+
+표준 SQL 사용을 통해 누구나 대규모 데이터를 쉽게 분석할 수 있는 서비스
+
+EasyQueue
+BETA
+
+NHN Cloud의 완전 관리형 Kafka 클러스터를 통해 즉시 토픽을 생성하고 활용할 수 있는 메시지 큐 서비스
+
+Kafka Instance
+
+별도의 설치 과정 없이 Kafka가 포함된 인스턴스를 생성하여 사용할 수 있는 서비스
+
+Data Lake Storage
+
+확장성과 유연성을 바탕으로 대용량 데이터를 손쉽고 빠르게 저장·사용할 수 있는 객체 스토리지 서비스
+
+Dev Tools
+
+Pipeline
+
+애플리케이션 출시의 각 단계를 파이프라인으로 구성하고 자동화하여 지속적 배포를 구현하도록 지원
+
+Deploy
+
+다양한 환경별 애플리케이션 배포를 쉽고 빠르게 지원하는 서비스
+
+Native Deck
+
+다양한 Kubernetes 환경에서 개발, 배포, 실행, 운영을 쉽고 체계적으로 진행할 수 있도록 DevOps 환경 제공
+
+Management
+
+Support Plan
+
+TAM(technical account manager)이 고객 비즈니스에 대한 이해를 기반으로 체계화된 기술 지원 제공
+
+Certificate Manager
+UPDATE
+
+인증서, 도메인 등 만료 기한이 있는 자산을 관리하고 만료일 알림을 제공하는 서비스
+
+Private CA
+BETA
+
+조직 내·외부에서 사용하는 사설 인증서를 발급부터 폐기까지 자동화 및 표준화하는 서비스
+
+Bill
+
+eTax
+
+기업에 최적화된 사용자 환경을 제공하는 편리한 전자세금계산서 발행/관리 서비스
+
+Collaboration
+
+Dooray!
+
+다양한 협업 기능을 하나의 플랫폼에서 제공하는 올인원 협업 도구
+
+Contact Center
+
+Contiple
+
+강력한 올인원 통합 상담 솔루션
+
+Governance & Audit
+
+CloudTrail
+BETA
+
+NHN Cloud 콘솔 및 API에서 발생한 다양한 활동 로그와 이벤트를 수집해 주는 무료 서비스
+
+Resource Watcher
+BETA
+
+조직의 서비스에서 생성한 리소스를 효율적으로 관리할 수 있는 서비스
+
+요금
+
+요금
+
+요금 소개
+
+합리적인 선택을 위한 요금 안내
+
+요금 계산기
+
+예산에 맞는 최적 요금 계산기
+
+마켓플레이스
+
+Storage
+
+Database
+
+Security
+
+Content Delivery
+
+Notification
+
+AI Service
+
+Application Instance
+
+Application Service
+
+Data & Analytics
+
+Dev Tools
+
+Management
+
+Medical&Healthcare
+
+Manufacturing
+
+Finance
+
+Machine Learning
+
+IoT
+
+전체 목록 보기
+
+Storage
+
+Veeam
+
+빔 소프트웨어는 퍼블릭 클라우드와 프라이빗 클라우드 백업 솔루션 1위 기업으로, 전 세계 400,000개 이상의 고객을 통해 검증된 기술력과 최고의 가성비를 제공합니다.
+
+ZConverter Cloud Backup
+
+ZConverter Cloud Backup 제품은 시스템 이미지 백업 기술을 이용하여 운영체제, 애플리케이션 및 데이터 백업 및 복구를 지원합니다.
+
+ZConverter Cloud Migration
+
+“ZConverter Cloud Migration(제트컨버터 클라우드 마이그레이션)”은 안전하고 신속한 디지털 전환 여정을 위한 마이그레이션 기술을 제공합니다.
+
+ZConverter Cloud Disaster Recovery
+
+온프레미스 환경 서버 및 이종 클라우드 환경 VM 재해 상황 발생 시 DR 센터 클라우드 환경으로 OS/APP 재설치 없이 복구 전환하여 고객의 기존 운영환경과 동일한 구성으로 신속 재운영할 수 있도록 지원하는 서버리스 클라우드 재해복구 서비스입니다.
+
+Commvault Backup & Recovery
+
+컴볼트 소프트웨어는 업계에서 가장 폭넓은 호환성을 제공합니다.
+
+NetBackup
+
+COHESITY NetBackup(구 VERITAS)은 글로벌 1위 데이터 보호 기술과 코헤시티의 AI 역량이 결합된, 업계를 선도하는 프리미엄 엔터프라이즈 백업 플랫폼입니다.
+
+SIOS Lifekeeper
+
+SIOS사의 Lifekeeper 제품은 Windows와 Linux 물리적인 서버 및 모든 가상화 환경을 지원하며 기본적인 공유 스토리지 하의 이중화 구성 및 서버 자체 스토리지 간 실시간 동기화 구성을 통하여, 공유 스토리지 없는 SANLess Cluster를 구축할 수가 있습니다.
+
+Acronis Cyber Protect Cloud
+
+Acronis Cyber Protect Cloud는 클라우드 기반의 통합 솔루션으로, 데이터 백업, 복구, 재해복구, 보안, 모니터링 기능 등을 통해 기업의 데이터 및 시스템을 사이버 위협으로부터 안전하게 보호합니다.
+
+Phummy Backup
+
+푸미(Phummy)는 중소기업, 중소기관의 데이터 보호를 위한 백업 서비스입니다.
+
+RoseMirrorHA
+
+RoseMirrorHA는 서버, 응용프로그램, 네트워크, 스토리지 뿐만 아니라 시스템 리소스를 모니터링하고 자동 페일오버하여 서비스 연속성을 보장하고 가용성을 극대화 시키는 고가용(HA) 솔루션입니다.
+
+FCOS
+
+FCOS의 대시보드는 수주, 매출, 매입 데이터를 실시간 차트로 시각화 하여 비즈니스 성과를 즉각적으로 파악할 수 있게 해줍니다.
+
+innoECM
+
+innoECM은 조직 문서·도면·멀티미디어를 전용 서버에 집중해 저장·공유·보안을 통합하는 문서중앙화 플랫폼입니다.
+
+Cloudian Object Storage
+
+엔터프라이즈 레벨 Native S3 오브젝트 스토리지
+: 검증된 보안성과 최고 수준의 S3 호환성을 제공합니다.
+
+DatArk File DR
+NEW
+
+단 1Bit의 미세한 위·변조나 손상도 자동으로 탐지하며, 복구 이후에도 원본 데이터와의 완벽한 정합성을 검증할 수 있는 차세대 데이터 보호 구조를 제공합니다.
+
+Database
+
+Altibase Enterprise DBMS
+
+ALTIBASE DBMS는 데이터 급증에 따른 기존 On-Disk DBMS 성능 저하의 우려를 In-Memory 기술을 통한 처리 성능과 병렬처리를 통한 처리용량 개선으로 극복하며, 국산 SW로써 원천기술을 보유함으로써 신속하게 문제를 해결할 수 있도록 지원합니다.
+
+eXperDB
+
+eXperDB는 가장 강력한 오픈소스 DBMS PostgreSQL 기반의 통합 데이터 플랫폼으로서 10여 년간 축적된 기술 경험과 전문성을 바탕으로 기업고객의 중요한 데이터를 안정적이고 효율적으로 관리할 수 있도록 다양한 기능을 플랫폼 형태로 제공하여 DBMS의 총 소유비용을 획기적으로 절감할 수 있는 신개념 데이터 플랫폼을 제공합니다.
+
+GOLDILOCKS
+
+Goldilocks는 다양한 IT 서비스로 폭주하는 데이터 처리에 대응할 수 있는 최적의 NewSQL DBMS입니다.
+
+jCopy suite
+
+jCopy suite는 DB 간 데이터 이행 솔루션으로, 대량 데이터의 1:1 이행에 최적화되어 있으며, 특히 이기종 간 또는 클라우드로 데이터 이행 작업 시 자동 매핑을 통해 대량 데이터를 신속하고 정확하게 이동할 수 있도록 합니다.
+
+Tmax OpenSQL
+
+Tmax OpenSQL은 국내 최고의 DBMS 전문 소프트웨어 기업인 티맥스티베로의 PostgreSQL 기반 DBMS 서비스 플랫폼 브랜드입니다.
+
+HyperFrame_Redis
+
+HyperFrame은 클라우드 아키텍처에 최적화된 오픈 소스 솔루션 제공으로, 고객 맞춤 컨설팅부터 구축, 운영, 유지 보수, 기술 지원 등 원스톱 서비스를 제공합니다.
+
+InnoQuartz
+
+InnoQuartz는 Talend를 기반으로 한 데이터 통합 솔루션으로, 다양한 유형의 데이터의 통합과 운영 업무를 수행합니다.
+
+CUBRID
+
+CUBRID는 25년 이상 개발된 관계형 DBMS 제품으로 엔터프라이즈 시장에서 요구하는 대용량 데이터 처리 능력 및 성능, 안정성, 가용성, 관리 편의성을 제공하고 있습니다.
+
+DSM
+
+DSM(Data Sync Manager)은 데이터 수집/변환/적재/동기화/이관 시 효율성 제고 및 데이터 정합성을 검증하고 이기종 DBMS 간 테이블 스키마/데이터 자동 이관을 제공해 주는 JAVA 기반의 순수 국내 기술로 개발된 ETL/데이터 통합 솔루션입니다.
+
+Gridgain-Apache Ignite
+
+Apache Ignite는 인메모리 컴퓨팅 플랫폼(In-memory computing platform)으로 데이터 레이어와 사용자 애플리케이션 레이어 사이에 완벽하게 들어갈 수 있습니다.
+
+EPAS
+
+Postgres Advanced Server®는 완성도 높은 오픈소스 RDBMS인 PostgreSQL 엔진을 기반으로, 오라클DB 호환 기능, 기업 환경에 맞는 관리 도구, 기술지원 체계 등을 추가 제공합니다.
+
+Confluent Platform
+
+Confluent Platform은 오픈소스 Apache Kafka의 창시자가 만든 엔터프라이즈급 메시징 및 이벤트 스트림 프로세싱 플랫폼입니다.
+
+VMware Greenplum
+
+VMware Greenplum은 오픈 소스 Greenplum 데이터베이스로 구동되는 모든 기능을 갖춘 상업용 MPP(대용량 병렬 처리) 데이터 웨어하우스 플랫폼입니다.
+
+Denodo Platform
+
+디노도는 조직이 모든 데이터에 실시간으로 연결하여 비즈니스 민첩성을 크게 높일 수 있도록 지원합니다.
+
+AgensSQL for Postgres
+
+AgensSQL은 PostgreSQL에 대한 전문성과 노하우를 바탕으로 강력한 기능과 성능을 제공하는 오픈소스 기반의 관계형 DBMS입니다.
+
+Foster DBMS Platform
+
+Foster DBMS Platform은 PostgreSQL 기반의 DBMS Platform입니다.
+
+Ark for CDC
+
+Ark for CDC는 서로 다른 OS와 DB 환경에서 빠르고 안전하게 데이터를 복제하는 실시간 이기종 DB 복제 솔루션 입니다.
+
+SILCROAD v2
+
+SILCROAD v2는 이기종 IT 환경에서 ‘Direct Redo Log Access’ 기술을 구현하여 실시간 데이터 통합 및 복제를 위한 포괄적인 소프트웨어 패키지입니다.
+
+Vertica
+
+버티카는 엑사바이트급의 대용량 데이터를 관리하고, 쿼리 집약적인 애플리케이션을 위한 빠른 쿼리 성능을 제공하는 SQL 기반 분석 전용 DBMS로서 예측 분석을 위한 머신 러닝 기능뿐만 아니라 HDFS/Object Storage 데이터와의 연계 분석을 위한 Data Federation이 가능하며, Data Lakehouse로의 전환을 위한 아키텍처 및 기반 기술을 제공하여 Data Silo 없는 분석 플랫폼의 기반을 확보할 수 있습니다.
+
+SILCROAD for Big Data
+
+SILCROAD for Big Data는 기존 시스템 DB에서 빅데이터 플랫폼 데이터를 분석하기 위해 사용되는 카프카(또는 카프카 클러스터)로 실시간 데이터 동기화를 지원합니다.
+
+X-LOG for IDL
+
+X-LOG for IDL는 다양한 DBMS의 온라인 변환 복제 기술과 CDC (Change Data Capture) 기술을 적용하여 DBMS 시스템에 대한 시스템 교체, 업그레이드 및 이기종 DBMS 간 데이터 이관 시 별도의 스토리지 공간을 사용하지 않고 소프트웨어 에이전트를 통해 무중단으로 DBMS 데이터를 이관하는 서비스를 제공합니다.
+
+X-LOG for CDC
+
+X-LOG for CDC는 CDC (Change Data Capture) 기반 복제 방법을 사용하여 DB의 변경된 트랜젝션만 Redo Log로부터 추출하여 복제하는 실시간 DB 복제 솔루션 서비스로 DBMS 실시간 복제를 통한 DW, 빅데이터 저장소 등의 DBMS 데이터 수집 및 통합, DBMS 업무 분산, 실시간 DR, DBMS 무중단 마이그레이션, 이기종 DBMS 간 실시간 복제 등에 안정적인 서비스를 제공합니다.
+
+ARCUS-Cache
+
+ARCUS-Cache(아커스 캐시)는 memcached와 ZooKeeper 오픈소스 기반으로 고성능과 운영 안정성을 가지도록 개발한 인-메모리 캐시 클러스터 시스템입니다.
+
+YugabyteDB Anywhere
+
+YugabyteDB는 클라우드 네이티브 애플리케이션에 적합한 고성능 분산 DBMS입니다.
+
+SQLCanvas ILM
+
+SQLCanvas ILM은 기업에서 사용 중인 대용량 데이터 중 미사용 데이터를 운영 DBMS에서 ILM DBMS 또는 파일로 자동 이관해 주는 정보 수명주기 관리 솔루션입니다.
+
+Rathon-LDAP
+
+Rathon-LDAP은 포괄적인 사용자 계정관리 애플리케이션과 웹 서비스 등 과 같은 고급 소프트웨어 아키텍쳐를 배치할 수 있는 토대로서 강력한 LDAP (LightWeight Directory Access Protocol) 사용자 계정 인프라를 제공합니다.
+
+Tmax ProSync
+
+ProSync는 Tibero 혹은 오라클로 운영 중인 데이터베이스에서 필요한 정보만을 추출하여 목적지 데이터베이스에 실시간으로 정확하게 반영해주는 데이터베이스 통합 솔루션입니다.
+
+ExaCC
+
+ExaCC는 고객이 클라우드에서 고성능의 Oracle RAC 기반 데이터베이스를 사용할 수 있는 가장 간단한 방법이며, 기존 On-Premise 의 모든 Oracle 요구사항을 충족합니다.
+
+BlueSQL
+
+오픈소스 RDBMS인 PostgreSQL과 memory DB가 융합된 Hybrid형 데이터베이스 관리 시스템으로 AI, Big data, Machine Learning 등 대용량 데이터 처리 능력과 초고속 집계 성능을 제공합니다.
+
+SharePlex for CDC
+
+SharePlex for CDC는 CDC (Change Data Capture) 기반 복제 방법을 사용하여 DB의 변경된 트랜젝션만 Redo Log로부터 추출하여 복제하는 실시간 DB 복제 솔루션 서비스 입니다.
+
+TarzanDB
+
+TarzanDB는 오픈소스 PostgreSQL의 검증된 성능과 안정성을 기반으로, NTELS의 축적된 기술력과 비즈니스 노하우가 결합된 엔터프라이즈급 DBMS 플랫폼입니다.
+
+Time Series DBMS
+
+마크베이스 NEO는 산업용 IoT데이터 처리에 최적화된 초고속 시계열DBMS로, 소형 엣지 장비부터 클러스터 환경까지 다양한 산업 환경에 이상적인 솔루션입니다.
+
+SingleStore DB
+NEW
+
+SingleStoreDB는 OLTP 및 OLAP 를 동시 수용하며, 서비스 중단 없이 확장과 축소가 자유로운 분산처리 관계형 데이터베이스입니다.
+
+Security
+
+DATACRYPTO
+
+DATACRYPTO는 국내에서 유일한 Kernel, Agent, API 방식의 비정형 데이터 암호화 솔루션으로, 개인정보 보호법이 요구하는 비정형 데이터의 암호화, 접근 및 통제, 로그 위변조 방지 기준을 충족합니다.
+
+DBSAFER AM
+
+DBSAFER AM은 사용자의 시스템 접근통제 및 작업 이력 감사 등을 수행하는 솔루션으로 DBSAFER DB(DB 접근통제)와 연동하여 서버에 접근하는 모든 행위에 대해 강력한 시스템 접근통제 기능을 수행합니다.
+
+DBSAFER IM
+
+DBSAFER IM은 다양한 인스턴스의 OS계정을 수집하여 중앙에서 통합으로 관리할 수 있으며, OS상의 계정 및 비밀번호를 중앙에서 빠르고 쉽게 관리할 수 있습니다.
+
+DBSAFER DB
+
+DBSAFER DB는 국내 시장 점유율 1위의 데이터베이스 접근통제 솔루션으로 DB에 대한 접근 및 권한 통제, SQL 감사 및 로깅 등을 통해 정보 유출을 사전에 차단하고 발생 위험을 최소화합니다.
+
+AhnLab CPP
+
+AhnLab CPP (Cloud Protection Platform)는 컨테이너 및 호스트 워크로드를 보호하는 클라우드 보안 플랫폼입니다.
+
+AhnLab V3 Net Server
+
+V3 Net Server는 NHN Cloud에 최적화된 서버 보안을 책임집니다.
+
+AIWAF-VE
+
+클라우드 환경에 최적화된 국내 점유율 1위의 웹방화벽인 AIWAF-VE는 OWASP TOP 10, 국정원 8대 취약점, KISA 홈페이지 취약점 등 주요 웹 취약성 공격과 웹 애플리케이션 기반의 공격에 대한 강력한 방어기능을 제공합니다.
+
+D’Amo
+
+D’Amo는 클라우드 암호화 솔루션으로, 다양한 클라우드 시스템 환경에서 클라우드 암호화 키 관리 솔루션인 D’Amo KMS for Cloud를 중심으로 뛰어난 암호화 성능을 제공합니다.
+
+VirusChaser
+
+VirusChaser는 다양하고 지능적으로 변하는 사이버 공격 및 악성코드 보안 위협에 대비하기 위해 개발된 강력한 시스템 보호 기능을 갖춘 통합 안티 바이러스 솔루션입니다.
+
+RedCastle
+
+RedCastle은 클라우드 환경에서 사용자 행위 기반의 시스템 접근 통제를 구현해 기존의 시그니처 기반의 네트워크보안 솔루션이 탐지하지 못하는 공격 행위를 효과적으로 탐지하고 차단할 수 있는 OS 커널(kernel) 기반의 완벽한 시스템 접근 제어 솔루션입니다.
+
+IDFILTER
+
+IDFILTER는 빅데이터 환경에서 데이터의 안전한 활용을 위해 정형 데이터 내 포함된 민감·개인 정보의 비식별(가명) 처리를 안전하게 수행하는 솔루션입니다.
+
+WEBFILTER
+
+WEBFILTER는 운영하고 있는 홈페이지의 목적과 맞지 않는 주민등록번호 등의 민감·개인 정보와 욕설/상업적 광고 글 등의 유해 게시물이 게재 혹은 유입되지 않도록 차단하는 솔루션입니다.
+
+SERVERFILTER
+
+SERVERFILTER는 파일 서버, DB 서버(관리하는 모든 서버), 웹 소스, 파일, DB 데이터(파일 및 DB)를 대상으로 민감·개인 정보 포함 여부를 검색하고, 결과를 보고해 주는 솔루션입니다.
+
+PCFILTER
+
+PCFILTER는 PC 내 민감·개인 정보 포함 문서 및 이미지 파일을 검사하고 암호화, 완전 삭제 등 기술적 보호 조치가 가능하며 실시간 모니터링을 통해 민감·개인 정보 노출 위험을 사전 예방할 수 있습니다.
+
+SecureGate
+
+SecureGate for CLOUD는 클라우드 기반의 망 연계서비스를 제공하며 분리된 망 간의 안전한 파일 전송 기능을 제공합니다.
+
+WhiteSource
+
+WhiteSource는 오픈소스 보안 및 라이선스 규정 준수를 위한 선도적인 솔루션입니다.
+
+AppSuit Premium
+
+AppSuit Premium은 모바일 앱 보안 솔루션입니다.
+
+TLS/SSL Certificate
+
+TLS/SSL은 인터넷 연결을 안전하게 유지하고 민감한 데이터를 보호하는 표준 기술이며, TLS는 SSL을 개선한 더 안전한 버전입니다.
+
+WAPPLES SA
+
+WAPPLES SA(WAPPLES Software Appliance)는 아시아 태평양 1위 웹 방화벽인 WAPPLES의 기술을 바탕으로 개발되어, 다양한 가상화 및 클라우드 환경에서 제품을 설치하고 운용할 수 있는 웹 방화벽입니다.
+
+MetiEye for Cloud
+
+MetiEye for Cloud는 실시간 웹쉘 삽입 탐지 및 대응 서비스로 방화벽, IPS, WAF 등의 보안 장비에서 탐지하지 못하는 신·변종 웹쉘에 대해 실시간으로 탐지 및 차단, 격리 조치 등 선제적 대응 서비스를 제공합니다.
+
+PETRA
+
+Petra는 사용자가 DBMS에 로그인하거나 SQL을 수행하려고 할 때 미리 정의된 보안 규칙에 따라 권한 여부를 판단하여 통제하는 솔루션입니다.
+
+PETRA Cipher
+
+PETRA Cipher는 칼럼 단위 암호화, 안전한 키 관리, 공인된 암/복호화 알고리즘을 지원합니다.
+
+OfficeHARD CLOUD
+
+오피스하드 클라우드는 기관 및 기업이 요구하는 다양한 상황에서의 권한 및 보안설정을 완벽하게 지원하며 언제 어디서든 자료의 안전한 저장과 전송을 할 수 있는 보안파일서버 클라우드입니다.
+
+DocuONE CLOUD
+
+기업의 중요 정보 유출 방지 및 내외부 보안 위협 대응이 필요하지만 솔루션 구축 비용과 IT 전문가의 부재로 보안 운영 및 관리가 어려운 중소·중견기업을 위한 클라우드 문서 보안 서비스입니다.
+
+Claroty
+
+벤더 전용 및 비표준 프로토콜을 사용하고 있는 제조시스템, 산업설비, 빌딩관리시스템 등의 산업제어시스템들을 대상으로 하는 사이버 위협은 점점 증가하고 있지만 ICS네트워크에 연결되어 있는 자산의 가시성을 확보하는 것이 불가능하고, 전반적인 ICS보안에 대한 점검 시스템도 갖춰지지 않은 상황입니다.
+
+OsAppGuard
+
+OsAppGuard는 멀웨어 감염을 완벽하게 방지하는 엔드포인트 보안 솔루션으로, 낮은 CPU 사용률 및 메모리를 점유해 클라우드 환경에 가장 적합한 보안 솔루션입니다.
+
+KSignSecureDB
+
+KSignSecureDB는 정보 보호 관리의 최종적이고 핵심적인 관리 대상인 데이터베이스를 비인가된 변경, 파괴, 정보 유출로부터 가장 안전한 방법으로 보호하며, 기업/기관 내의 중요 데이터에 대한 가치 증대 및 불법적인 데이터 유출 위협으로부터 개인정보를 완벽하게 보호하는 통합 DB암호화 솔루션입니다.
+
+PrivacyDB
+
+PrivacyDB는 클라우드 암호화 솔루션으로, 다양한 방식의 중요 정보를 안전하게 보호할 수 있는 고성능의 대용량 데이터베이스 암호화 전문 솔루션입니다.
+
+INTIN Security Consulting
+
+INTIN은 보안과 클라우드 전문 기업으로 다양한 우량 기업 고객을 보유하고 있으며 컨설팅, 클라우드 및 디지털 플랫폼 서비스를 제공합니다.
+
+INNO Security Consulting
+
+이노시큐리티가 제공하는 정보 보호 컨설팅은 국내 최고 품질을 보장합니다.
+
+Aimhigh Security Consulting
+
+Aimhigh Security Consulting은 (개인)정보 보호 관련 법적 컴플라이언스 준수, 국내외 인증 제도 획득 및 IT인프라 진단과 모의 해킹 수행 등을 위한 (개인)정보 보호 전문가 서비스이며, 사업자가 필요한 영역을 선택해서 진단받을 수 있도록 세분화된 컨설팅 서비스를 제공합니다.
+
+Server-i
+
+Server-i는 국내 시장 점유율 1위의 서버 개인정보 보호 솔루션으로 서버 내 파일과 DBMS에 평문으로 보관된 개인정보를 검출·분석합니다.
+
+Privacy-i
+
+Privacy-i는 국내 시장 점유율 1위의 엔드포인트 보안 솔루션으로, PC 단말을 통한 중요 정보 유출을 방지합니다.
+
+usign
+
+WebTrust 인증을 받은 AATL(Adobe Approved Trust List) 인증서로 전자 서명된 PDF 문서로, 대한민국뿐만 아니라 미국, 유럽, 중국 등 약 27개국에서 법적 효력을 보장하며, 보안성과 신뢰성을 확보한 국제 표준 전자 문서 서명 솔루션입니다.
+
+AISWG-VE
+
+웹 프로토콜(HTTP/HTTPS)을 완전하게 분석해 비즈니스 요구 사항에 필요한 비업무 및 유해 사이트 접근을 통제하고, 다양한 웹 기반 위협으로부터 기업 내부 사용자를 보호하는 클라우드 전용 웹 게이트웨이입니다.
+
+SECUI Security Consulting
+
+SECUI Security Consulting은 정보보호 컨설팅 분야에서의 풍부한 경험과 전문성을 바탕으로 고객 지향적인 서비스를 제공합니다.
+
+D’Guard Cloud
+
+D’Guard Cloud는 API, Plug-In, Hybrid 방식 등 다양한 DB 암호화 방식을 지원하고 로그 파일, 데이터 파일에 대한 파일 암호화를 지원하여 클라우드 환경에서 뛰어난 보안성을 보장합니다.
+
+NGS
+
+NGS는 내부 시스템에 접속하는 경로를 일원화하여 시스템 접근제어와 안전한 계정관리 및 패스워드 관리 기능을 제공하는 솔루션입니다.
+
+i-oneNet
+
+망연계솔루션 i-oneNet은 시장점유율 1위로 검증된 제품입니다.
+
+Hacking Testing
+
+㈜시큐어루트는 고품질의 모의해킹 서비스와 최적의 보안 솔루션을 제공하고자 창립한 법인회사입니다.
+
+TigerCNS Security Service
+
+타이거씨엔에스는 2012년 1월에 타이거팀으로 시작하여 현재까지 약 400여 건의 모의해킹을 포함한 보안컨설팅을 수행한 다양한 경험과 능력을 보유한 석∙박사의 우수 인재들로 구성되어 있습니다.
+
+Security Vulnerability Check
+
+정보서비스 및 정보자산의 보안 취약점을 진단한 후 보안 위협을 식별하여 조치하며, 각종 정보보호 Compliance에 대응할 수 있습니다.
+
+HIWARE PSM
+
+HIWARE PSM은 원격 접속 프로토콜(Telnet, SSH, FTP, SFTP, RDP)을 이용하여 서버 및 네트워크에 접근하는 사용자의 모든 접속과 작업에 대해 사전에 인증 및 접근 권한을 관리하고, 인적 실수 또는 장애 발생 시 사후 로그 분석을 통해 추적 및 원인 분석하여 인프라의 장애를 최소화하며 장애의 복구 및 명백한 감사 자료를 제공하여 보다 효율적인 관리 환경을 제공하는 보안 솔루션입니다.
+
+SECUI BLUEMAX NGF VE
+
+BLUEMAX NGF VE는 가상화 클라우드 네트워크 보안을 위한 차세대 방화벽이며, 다양한 가상 환경의 모든 위협 요소를 탐지·차단하는 통합 보안 플랫폼의 가상화 버전입니다.
+
+DB-i Cloud
+
+DB-i Cloud는 NHN Cloud 기반으로 구축된 데이터베이스 보안 솔루션입니다.
+
+ACRA Point
+
+국내 특허 획득 및 CC 인증 (EAL3)을 받은 터미널 모니터링과 시스템 라이브러리 통제 기술을 바탕으로 서버에서 사용자의 모든 작업 활동을 통제/감시 하고 시스템의 계정을 관리하는 접근제어 및 계정관리 솔루션입니다.
+
+Secuve TOS
+
+시큐브 토스(Secuve TOS)는 전자서명 기반의 강력한 사용자 인증과 다양한 접근통제 정책(MAC, MLS, RBAC)을 통해 해커, 크래커, 또는 비인가된 내부 사용자 등 불법 침입자에 대한 접근 권한 통제, 홈페이지 및 파일에 대한 위변조 방지, 불법 정보 유출 방지는 물론 컴퓨터 운영체제 상에 내재된 보안상의 결함으로 인하여 발생할 수 있는 각종 해킹으로부터 컴퓨터 시스템을 보호하는 서버보안(Secure OS) 솔루션입니다.
+
+IDENTITY SHIELD
+
+정보 집합물(데이터)에 개인 식별 요소에 대한 다양한 가명 처리 방법을 제공하는 솔루션으로, 가명 처리 기법과 익명 처리, 비정형 개인정보 탐지 및 가명 처리를 제공하고, 가명 처리 결과에 대한 적정성 평가 시뮬레이션 기능을 제공하는 솔루션입니다.
+
+UBI SAFER-PSM
+
+UBI SAFER-PSM은 개인정보보호 법규 및 감독기관의 규정과 지침을 바탕으로 안정성 확보를 충족하는 개인정보 유출 및 오·남용 방지를 위한 내부통제 솔루션으로, GS인증 1등급을 획득했고, 나라장터 우수제품으로 등록되어 있습니다.
+
+U-PRIVACY SAFER
+
+U-PRIVACY SAFER는 개인정보보호 법규 및 감독기관의 규정과 지침을 바탕으로 안정성 확보를 충족하는 개인정보 유출·노출 방지 솔루션으로, 국내에서 유일하게 CC인증 EAL3 등급을 보유하고 있으며 국내에서 유일하게 개인정보 필터링 분야의 클라우드 품질, 성능 인증을 완료하였습니다.
+
+Deep Security
+
+클라우드에 최적화된 Deep Security는 바이러스/멀웨어, 방화벽, IPS/IDS, 취약점 탐지 및 차단, 응용 프로그램 통제, 변경 감시, 로그 관리 등 다차원 분석과 통합적인 클라우드 보안 서비스를 제공합니다.
+
+PrivacyCenter on CLOUD
+
+셜록홈즈 PrivacyCenter는 홈페이지 웹 게시판, 블로그 텍스트 본문 뿐만 아니라 첨부 파일(문서, 이미지) 내의 개인정보 입력 및 열람을 차단하는 개인정보보호 솔루션입니다.
+
+WEEDS BlackBox Suite
+
+WEEDS BlackBox Suite는 기업 내 IT 인프라상에서 발생되는 모든 정보 사용 행위 및 각종 시스템 조직 행위 등을 사람의 행동으로 규명하고 이를 기록하고 보존합니다.
+
+Xtrain VPN Managed
+
+NHN Cloud를 이용하시는 고객사가 보안성 강화를 위해 암호화된 사설망 통신이 필요한 경우, NHN IDC 내 클라우드 서비스와 고객사 간 보안이 검증된 VPN 장비를 고객사에 임대하고 VPN 운영 매니지드를 제공하는 서비스입니다.
+
+Fortinet-VM
+
+FortiGate-VM은 가상화 어플라이언스로 클라우드 환경에서 콘텐츠 및 네트워크 보호를 제공 합니다.
+
+SNIPER ONE cloud
+
+SNIPER(스나이퍼) ONE cloud는 네트워크상에서의 다양해지는 통신 트렌드와 새로운 위협으로부터 효과적으로 대응할 수 있는 새로운 보안 솔루션입니다.
+
+Vormetric Encryption
+
+Vormetric Encryption은 전자적으로 저장되는 모든 파일에 대한 암호화를 실시간으로 별도 개발 없이 운영체제상에서 고성능 커널 암호화를 제공합니다.
+
+SNIPER TMS-PCRE cloud
+
+SNIPER(스나이퍼) TMS-PCRE cloud는 국가기관에서 배포하는 PCRE/SNORT, YARA 룰을 관리 및 배포하여 국가적 사이버위협에 대응하는 체계를 지원합니다.
+
+Palo Alto Networks VM-Series
+
+VM-Series는 애플리케이션을 식별 및 제어하고, 사용자를 기준으로 액세스 권한을 부여하며, 알려진 위협 및 알려지지 않은 위협을 방지합니다.
+
+Document Security
+
+문서보안 Document Security는 전자 문서를 암/복호화하고 사용자 인증 및 권한 제어를 통한 전자 문서의 오남용 방지, 실수 혹은 고의로 전자 문서가 외부로 유출 된경우문서내용에대한보안, 그리고 편리한 사용자 관리기능을 제공합니다.
+
+Pass-Ni SSO
+
+Pass-Ni SSO 솔루션은 국제용 CC 인증 및 GS 인증 1등급을 획득하였으며, 국가정보원 인증을 받은 자체 개발 암호모듈(KCMVP)을 탑재한 제품으로 사용자 편의성 및 강력한 보안을 자랑합니다.
+
+Prisma Cloud
+
+Palo Alto Networks – Prisma Cloud는 업계에서 유일하게 하이브리드 및 멀티 클라우드 환경에서 포괄적으로 인프라, 네이티브 애플리케이션, 데이터의 보안 서비스를 제공합니다.
+
+Pass-Ni Smart Login
+
+모바일 앱을 이용하여 FIDO, PIN, 패턴, OTP 등 다양한 인증수단 및 보안 기능을 제공합니다.
+
+S-Work
+
+영역 DRM인 S-Work은 MS office, 한글, PDF 등의 문서 애플리케이션 뿐만 아니라, 도면, 디자인, 음원, 소스코드 등 모든 애플리케이션에 대한 보안을 제공합니다.
+
+Criminal IP for Brand
+
+인텔리전스 기반 브랜드 침해 자동 탐지 솔루션 Criminal IP for Brand는 저작권, 재산권 침해 사이트의 탐지 및 폐쇄 경고장을 자동으로 발송하는 솔루션입니다.
+
+Criminal IP for FDS
+
+인텔리전스 기반 이상 유저 감지 솔루션 Criminal IP for FDS는 로그인, 회원가입, 금융거래 시 이상 IP로 접속하는 유저를 실시간으로 식별할 수 있는 솔루션입니다.
+
+Criminal IP for Privacy
+
+인텔리전스 기반 생활보안 서비스 Criminal IP for Privacy는 일상생활 속 피싱, 공유기 및 IoT 기기 해킹 등의 보안 위협을 점검하는 서비스입니다.
+
+Criminal IP for ASM
+
+인텔리전스 기반 공격 표면 관리 자동화 솔루션 Criminal IP for ASM은 모든 인터넷 연결 자산과 취약점을 자동으로 모니터링하는 SaaS솔루션 입니다.
+
+AhnLab vTrusGuard
+
+AhnLab vTrusGuard는 방화벽/VPN 기반의 정교한 클라우드 네트워크 보안과 강력한 보안 위협 대응 기술력이 결합된 차세대 클라우드 네트워크 통합 보안 시스템입니다.
+
+SQML-DI
+
+SQML-DI는 인공지능 기술을 활용한 개인정보(얼굴, 차량번호판 등), 위치정보(표지판 등) 등 정보보호를 위하여 비식별 처리하는 솔루션으로, 동영상 및 이미지 내의 특정 RORCP를 탐지하여 비식별 처리하는 솔루션입니다.
+
+SECTIGO SSL CERITIFICATE
+
+SSL(Secure Sockets Layer)이란 TLS라고도 하며 고객 웹 브라우저(Client)와 웹서버 간의 개인정보, 데이터를 안전하게 주고 받기위해 암호화하여 통신하는 프로토콜입니다.
+
+CoolFilter
+
+CoolFilter(쿨필터)는 홈페이지 게시글, 첨부파일에 개인정보가 등록, 유출되지 않도록 차단 기능을 수행하는 시스템입니다.
+
+MOAI
+
+모아이는 간단한 설정과 가벼운 프로그램으로 데이터를 자동 백업받고, 데이터를 랜섬웨어로부터 보호하는 PC 보안 백업 솔루션입니다.
+
+Remoteview SE
+
+리모트뷰는 End-To-End 방식이 아닌 서버 경유방식 원격접속을 통해 원격접속 관리 및 모니터링이 가능하며, 강력한 보안기능을 통해 외부 위협으로부터 안전한 원격접속 환경을 제공합니다.
+
+Luna Network HSM
+
+안전하게 구성된 Luna Network HSM은 인프라에 간단한 설정을 통해 초기 비용 없이 이용할 수 있습니다.
+
+AhnLab vAIPS
+
+AhnLab vAIPS는 클라우드 환경에서 발생하는 다양한 취약점 기반의 공격은 물론 다양한 유형의 네트워크 기반 공격 및 악성코드를 통한 공격을 탐지하고 차단하는 새로운 클라우드 네트워크 침입 탐지/방지 시스템입니다.
+
+DeepFinder
+
+DeepFinder는 온프레미스 환경을 비롯하여 퍼블릭 클라우드, 프라이빗 클라우드, 하이브리드 클라우드 등 다양한 환경에 구축 가능한 클라우드 웹 방화벽으로 100% SSL 가시성을 보장합니다.
+
+SecuwaySSL vVPN
+
+인터넷과 같은 외부에 노출된 취약한 네트워크에서 암호화 통신 및 보안기능을 제공하는 SSL VPN솔루션으로 다양한 형태의 사이버 공격으로부터 데이터를 안전하게 보호합니다.
+
+iTracer AF
+
+iTracer AF는 Agent 설치 없이 웹표준 기반으로 단말정보를 수집하고, 해당 단말에 대한 고유키를 부여하며, 고유키의 연속성을 유지할 수 있는 기능을 제공하는 솔루션입니다.
+
+Dfinder FDS
+
+비대면 금융거래시 접속 단말기 정보, 거래 정보 등을 수집 및 분석하여 설정한 의심패턴 시나리오(정책 Rule)에 의해 탐지되는 이상 거래를 실시간으로 대응이 가능하며, 사용자 정의가 가능한 통합 대시보드를 통해 추가 개발 없이 시스템 관리 및 운영에 필요한 모니터링(CUP상태, 각종 분석 결과 등)과 감사기능을 제공합니다.
+
+Akamai AAP
+
+Akamai AAP(App & API Protector)는 다양한 위협으로부터 웹 자산을 보호합니다.
+
+Skyhigh Security Service Edge
+
+Skyhigh Security는 데이터의 위치에 관계없이 데이터를 보호하는 것이 얼마나 중요한지 잘 알고 있습니다.
+
+ShellCop
+
+ShellCop(쉘캅)은 웹쉘 및 악성코드 공격에 대한 신속한 대응 및 최적의 운영환경을 제공하는 차세대 웹 통합보안 솔루션으로 웹쉘 뿐 아니라, 웹서버와 관련한 다양한 보안 기능을 올인원으로 제공하는 솔루션 입니다.
+
+ChakraMax SAC
+
+System에 접근하는 모든 사용자(및 시스템)를 식별하고, Telnet, (s)FTP, SSH, R-Login, R-Command, Windows Terminal, Mainframe 등 다양한 시스템 접근 이력 및 명령어 수행을 기록하고 통제합니다.
+
+ChakraMax DAC
+
+DB 접근제어 솔루션 ChakraMax는 감시 대상 DB에 접근제어를 통한 실시간 감시 및 통제, 접근 이력 100% 기록, 기록된 자료의 재분석을 통해 기존 시스템에 부하를 주지 않으면서 DB 유출에 대한 모든 위협 요소로부터 중요 정보를 보호합니다.
+
+Magic Line
+
+Magic Line은 PKI 기술규격을 준수하며, 인증서 기반의 로그인 및 전자서명, 데이터 암복호화 기능을 제공하는 공동인증솔루션이며, HTML5 기술규격을 준수하여 무설치 기반으로 PC와 모바일웹 환경에서 멀티 OS 및 브라우저를 지원합니다.
+
+Magic EAM
+
+각각의 시스템마다 분산되어 운영되고 있는 자원을 하나의 관리툴로 관리하여 각 사용자에 따라 사용 권한을 차등 부여하는 권한 관리 기능을 제공합니다.
+
+Awesome SecureTrust
+
+사용자가 서비스에 직접 접근하는 것을 차단하고, 프록시를 통해 네트워크를 분리하는 SecureTrust는 기존 VPN 서비스와 독립적으로 또는 연동하여 이용할 수 있습니다.
+
+ALYac for Server
+
+알약 for Server는 강력한 악성코드 탐지와 빈틈없는 사전 방역 기능을 탑재하여 글로벌 위협요소로부터 시스템을 빈틈없이 보호하고, 최신 엔드포인트 보안 기술을 적용하여 원천적으로 위협 요소의 유입을 차단합니다.
+
+CodeSign Certificate
+
+개발한 프로그램 및 어플리케이션을 CA(인증기관)의 인증서로 디지털 서명 후 온라인상으로 사용자들에게 배포 및 구동할 수 있도록 하는 인증서입니다.
+
+SecureGuard AM
+
+SecureGuard AM은 Linux/Windows Server, Storage, Network System 등 다양한 클라우드 서비스 및 내부 정보시스템 영역으로의 사용자 원격 접속을 실시간 모니터링 및 통제하는 시스템접근관리솔루션 입니다.
+
+SecureGuard PM
+
+SecureGuard PM은 자체 개발한 Rule 엔진을 통해 서버 및 네트워크 장비의 패스워드 일괄 변경, 일회용 패스워드를 발급(workflow를 통한 승인)하며, 대상 시스템에 Agent-less 방식으로 패스워드를 관리하는 솔루션입니다.
+
+SecureGuard IM
+
+SecureGuard IM은 계정관리에 필요한 수집/배포, 프로세스관리, 위험분석 및 셀프서비스 단일 플랫폼으로 제공합니다.
+
+AVAST
+
+세계 최대 글로벌 백신인 AVAST는 윈도우 서버와 리눅스 서버에 필수적으로 설치해야 하는 백신으로 인터넷 위협으로부터 서버 보안을 지켜주는 안티바이러스 솔루션입니다.
+
+Magic SSO
+
+Magic SSO는 한번의 로그인을 통해 접근 권한이 있는 다른 업무시스템까지 별도의 인증절차 없이 이용하는 통합 인증 솔루션으로 사용자 편의성, 업무 효율성을 보장합니다.
+
+TESS TMS Cloud
+
+‘TESS TMS Cloud’는 CSP에서 제공하는 Cloud VM(또는 KVM) 환경에서 설치가 가능한 IDS 소프트웨어로, Cloud(VPC) 환경에 인입되는 트래픽을 수집하고 분석하는 제품입니다.
+
+WizIN-Delfino G11
+
+전자서명 인증사업자들의 간편 인증서 및 공동 인증서의 인증 및 전자서명을 통합 관리하는 솔루션입니다.
+
+SSL CERTIFICATE
+
+웹 사이트와 웹 서버 간 이루어지는 모든 정보 전송을 HTTPS로 안전하게 암호화합니다.
+
+Inzent InfoSeer-Trans
+
+민감한 개인정보를 가상의 정보로 변환하여 개발 및 테스트 환경으로 이관함으로써 유출 시 피해를 차단합니다.
+
+SPiDER TM on Cloud
+
+SPiDER TM on Cloud는 이글루코퍼레이션 20년 보안 관제 경험과 빅데이터 활용 역량이 집약된 통합보안관리 솔루션으로 최초 탐지부터 로그, 보안이벤트 및 Payload 분석까지 일원화된 관제 환경 구성을 통해 관제업무의 기민성과 효율성을 높이는 동시에 인프라 전반에 대한 완벽한 가시성을 확보합니다.
+
+MazeBolt RADAR
+
+MazeBolt RADAR는 시스템 무중단 DDoS 공격 취약성 테스트 및 시뮬레이션 솔루션으로, 보안 레이어에서 기존의 DDoS 미티게이션 솔루션을 보완하여 DDoS 공격 방어 능력을 강화합니다.
+
+Cloudflare WAAP
+
+Cloudflare는 웹 및 인프라 보안 전문 기업으로 2010년 설립되어 글로벌 285개 PoP, 192Tb 규모의 인프라를 구축하여 다양한 보안 서비스를 제공하고 있습니다.
+
+DataGenor PDS
+
+DataGenor PDS는 엔터프라이즈 환경에서 고성능의 처리로 파기 대상 선정, 분리보관 및 파기, 복원, 분리보관 Data의 유효기간 만료에 의한 파기까지 개인정보의 생명주기를 관리하는 분리보관 업무에 최적화된 솔루션으로 1금융권을 포함한 다양한 분야에 적용되어 성공적으로 운영되고 있는 검증된 시스템입니다.
+
+F5 Advanced WAF
+
+F5 AWF(Advanced WAF)는 애플리케이션 보호를 위한 가장 혁신적인 기능을 제공하는 업계 최고의 WAF(Web Application Firewall)입니다.
+
+Kaspersky Hybrid Cloud Security
+
+Kaspersky Hybrid Cloud Security는 Windows 및 Linux 워크 로드 보호를 위한 솔루션으로 클라우드 워크 로드의 완전하고 즉각적인 검색, 보안 에이전트의 자동 배포 및 구성을 제공합니다.
+
+Cloud IAM
+
+NETS Cloud IAM은 Multi-Cloud 환경의 IAM 계정·권한을 통합하여 관리합니다.
+
+SafeDB
+
+DB 데이터 유출을 원천적으로 방지하는 정형 및 비정형 데이터에 대한 암호화를 제공하는 솔루션입니다.
+
+CubeOne
+
+CubeOne 솔루션은 컬럼 단위 암호화 제품으로 DB 암호화 CC 보안 인증을 획득한 제품입니다.
+
+Fortify products
+
+1,039 개 이상 보안 카테고리 및 업계 최다인 29 개의 개발 언어 대상 코드 레벨 정적 보안 취약점 분석 지원(COBOL, ABAP, Go, Kotlin, Xcode 등) Application 보안 테스팅 기술 제공 (SAST+SCA+DAST 기능 제공) IDE Plugin 지원 (Eclipse, Visual Studio, VS Code, Android Studio, IntelliJ IDEA, PyCharm, WebStorm.
+
+SQLCanvas CLM
+
+SQLCanvas CLM은 개인정보 보호를 목적으로 거래가 종료된 고객의 선정, 분리보관 및 파기 등의 절차를 효율적으로 처리하기 위한 개인정보 라이프사이클 관리 솔루션입니다.
+
+DataGenor TDM
+
+DataGenor TDM은 뛰어난 성능과 관리의 편리성, 접근성이 좋은 웹 기반의 직관적인 사용자 인터페이스, 엄격한 자체 보안 기능 등 품질의 우수성을 시장에서 인정받은 마켓쉐어 1위 테스트 데이터 변환 솔루션입니다
+
+ASTRON-CWS
+
+ASTRON-CWS는 클라우드 보안의 핵심 기능인 CSPM, CWPP, CIEM, CNS의 기능을 하나의 솔루션에서 통합적으로 제공합니다.
+
+DBinside
+
+DBinside는 운영 시스템의 DB 원장 정보를 비인가된 변경으로부터 보호하기 위하여 사전 승인 작업을 실행하고 사전/사후 데이터를 기록하여 사후감사 자료로 활용할 수 있도록 지원하는 시스템입니다.
+
+QueryPie DAC
+
+QueryPie는 클라우드 환경에서 관리되는 데이터베이스, 시스템 등의 리소스 접근을 효과적으로 관리하고 보호하기 위한 클라우드 데이터 보호 플랫폼(CDPP: Cloud Data Protection Platform)입니다.
+
+QueryOne S
+
+QueryOne S는 주요 시스템 DB 작업에 대한 결재 관리 솔루션으로 제안 드리는 QueryOne S의 특장점은, 통합 DB Tool을 바탕으로 한 결재 승인 솔루션이라는 점이며, 기업 인프라 운영 환경에 원활히 적용될 수 있도록 계정 연동, ITSM 연동 등을 제공하며,, 추후 감사에 대응하기 위한 다양한 형태의 리포트 제공합니다.
+
+vAegis
+
+vAegis는 보안 기능을 수행하는 Agent, 정책/로그관리를 수행하는 Management Server, 관리 UI인 Manager로 구성됩니다.
+
+eyeCloudSIM
+
+각종 정보시스템에서 발생하는 보안 이벤트 로그 및 시스템 성능 정보를 수집하고 데이터는 정규화 및 기관의 보안정책에 근거해 특정 보안 이벤트를 생성하여 관리자에게 전사적인 보안 현황에 대한 관리체계를 제공하는 통합로그관리시스템 입니다.
+
+Bandi SSO
+
+Bandi SSO는 불필요한 로그인 절차를 최소화하여 보안성을 높이고 사용자의 편의를 증대시키는 환경을 제공하며, 인증·인가 및 관리기능을 제공하는 서비스입니다.
+
+HashiCorp Vault Enterprise
+
+Vault Enterprise는 서비스의 액세스를 위해 필요한 인증 정보 및 클라이언트 간의 전송 중인 모든 키를 중앙에 통합하여 관리합니다.
+
+Checkmarx
+
+Checkmarx One을 통해 앱 보안 프로그램의 Shift-Everywhere를 구축할 수 있습니다.
+
+Nanny-Sys
+
+내서버지키미 Nanny-Sys(나니시스)는 기업·기관에서 운영 중인 서버 시스템에 대한 서버 접근통제 뿐만 아니라 시스템의 운영 환경을 검사하여 취약점을 최소화하도록 보안 정책을 자동으로 생성하고 적용하는 차세대 서버 보안 서비스입니다.
+
+Tatum CSPM
+
+클라우드 보안 업무를 자동화를 통해 업무의 효율성을 높이고 지속적으로 안전한 클라우드 보안 상태를 유지할 수 있습니다.
+
+ePrism SSL VA
+
+ePrism SSL VA는 국내 시장 점유율 1위의 SSL 가시성 (복호화) 솔루션으로, 암호화된 SSL/TLS 통신을 복호화 합니다.
+
+TouchEn Wiseaccess SSO
+
+서비스 고가용성을 보장하며 보안성이 강화된 통합 계정 권한 관리 플랫폼입니다.
+
+N-PIE
+
+N-PIE는 개인정보(민감정보)를 가명(익명)정보로 처리하여 정보주체 동의 없이 안전한 데이터 활용 지원, 가명(익명)정보에 대한 결합을 통해 안전한 데이터 활용 지원하는 프레임웍 기반의 개인정보 가명처리 및 가명정보결합 솔루션 입니다
+
+SQLCanvas Trans
+
+SQLCanvas Trans는 운영계 시스템 원본 데이터의 주요 정보를 개발/테스트 시스템으로 이관 시 가장 효율적이며 경제적으로 데이터를 변형하여 주기 때문에 근본적인 정보 유출을 차단할 수 있는 솔루션입니다.
+
+OnePass
+
+FIDO는 온라인 환경에서 기존의 패스워드를 대체하기 위해 만들어진 국제 표준의 인증 기술로서 특히, 지문이나 핀, 패턴 등 사용자에게 익숙하고, 편리한 인증수단을 제공하여 서비스의 접근성을 향상시키고, 사용자의 생체 정보 유출 차단을 보장하여 보다 안정적인 인증 플랫폼입니다.
+
+Q Care Connect
+
+현재 암호화 알고리즘을 해독할 수 있는 양자컴퓨팅 환경에서는 새로운 암호화 알고리즘, 양자내성암호(PQC)가 필수입니다.
+
+i-ONE PASS
+
+i-ONE PASS는 FIDO Alliance에서 권고하는 최신 규격인 FIDO UAF 1.
+
+i-ONE PASS mOTP
+
+i-ONE PASS mOTP는 보안성을 강화한 안전 인증 시스템으로, 휴대폰에 일회용 패스워드 발생 소프트웨어를 탑재한 사용자 인증 수단입니다.
+
+SPiDER SOAR on Cloud
+
+이글루코퍼레이션의 20여 년 이상의 보안관제 노하우와 독자적인 인공지능(AI) 기술력에 기반한 SOAR 솔루션으로, 보안 위협 대응 프로세스를 자동화해 보안 업무의 효율성을 높입니다.
+
+SSO/EAM
+
+넷츠는 1998년에 설립하여 인증(Authentication), 계정(Identity), 권한(Authorization) 영역의 솔루션을 공급하였습니다.
+
+MISO
+
+Management Information Security Objects.
+
+Logpresso Sonar 4.0
+
+Logpresso Sonar 4.0은 최신 IT 아키텍처를 지원하는 통합보안 관제 플랫폼입니다.
+
+Magic KMS
+
+암호 키의 라이프 사이클을 관리하는 솔루션으로, 국내 및 국제 표준 규격을 준수하여 암호 키를 안전하게 관리하고 보호하며, 암호 키 생성, 저장, 백업, 복구, 파기 등의 암호 키 라이프사이클 관리 기능을 제공합니다.
+
+F5 SSL Offload
+
+F5 SSL Offload 솔루션은 사용자와 서버 중간에 위치하여 서버를 대신하여 사용자의 SSL 프로토콜을 처리함으로써 서버의 처리능력을 향상시켜 응답시간을 줄이고 그로 인해 사용자의 대기시간을 줄여주는 역할을 하는 솔루션 입니다.
+
+Magic DB Plus
+
+Magic DB Plus는 국가정보원 검증필 암호모듈을 탑재한 정형, 비정형 데이터를 암호화하여 저장하는 솔루션입니다.
+
+Magic FIDO
+
+공인인증서를 연계한 FIDO 기반의 바이오 인증 솔루션으로 인증서 비밀번호를 대체하여 지문 등의 생체정보를 활용하고, 인증 및 전자서명 기능을 제공합니다.
+
+Server Scan on CLOUD
+
+공공기관 또는 기업체의 파일서 버에서 개인정보가 무분별하게 보관되어 유출 되지 않도록 스캔하여 삭제/비식별화(마스킹) 처리 하여 개인정보보호를 수행하는 개인정보보호 솔루션 입니다.
+
+PC Information Security on CLOUD
+
+PC Information Security on CLOUD는 엔드포인트 개인정보보호 솔루션으로 업무용 PC 내 산재된 개인정보를 검출하고 암호화 및 완전삭제할 수 있습니다.
+
+SecuLetter MARS
+
+SecuLetter MARS는 리버스 엔지니어링을 통해 기존 시그니처, 행위 기반 보안 솔루션의 대응 취약점을 보완하고 악성코드 공격을 근원적으로 탐지하는 솔루션을 제공함으로써 지능형 보안 위협을 사전 방어합니다.
+
+SEQRITE EPS (Cloud)
+
+SEQRITE EPS (Cloud)는 기업 전용 안티바이러스 및 랜섬웨어 백신 기능을 기본으로 매체제어 및 (유출방지) DLP 기능을 선택적으로 사용 하실 있도록 제공 드리는 클라우드형 플랫폼입니다.
+
+SNIPER APT cloud
+
+SNIPER APT cloud는 클라우드 상에서 네트워크 트래픽과 이메일에 대한 행위/파일 분석을 통하여 지능형 위협(랜섬웨어) 공격을 시도하는 비정상 행위를 정확히 판별•차단하여 기존 보안 시스템을 우회하는 APT 공격의 확산을 사전에 예방합니다.
+
+Tenable Security Center
+
+Tenable Security Center는 취약점 진단 분야 세계 점유율 1위 취약점 스캐너 네서스의 진단 기술을 기반으로 탄생한 시스템 보안 취약점 관리 솔루션 입니다.
+
+KEYRKE(CSAM)
+
+IT 운영 환경 변화로 다양한 시스템과 플랫폼에 걸쳐 일관된 보안 정책을 적용하고 유지하는 어려움이 있습니다.
+
+Rathon-IAM
+
+Rathon-IAM은 전사 응용시스템의 계정 라이프 사이클관리 기능(IM)과 세부권한 제어/관리(EAM)기능을 통합하여 제공하며
+Good Software 1등급 인증을 받은 제품입니다.
+
+Rathon-SSO
+
+Rathon-SSO는 GS인증 1등급을 획득한 제품입니다.
+
+AhnLab vMDS
+
+샌드박스 기반 파일 분석 솔루션인 AhnLab MDS에는 파일 분석에 관한 안랩의 모든 노하우가 적용되어 있습니다.
+
+Netscout - Arbor Adaptive DDoS Solution
+
+NetScout Arbor DDoS 대응 솔루션은 진화하는 DDoS (Dynamic DDoS) 공격에 매우 효과적이고 혁신적으로 방어를 가능하게하는
+머신러닝 / 인라인 기반의 Adaptive DDoS 방어 솔루션입니다.
+
+Data Encryption
+
+Hancom xDB TSS는 스토리지 기반의 데이터 자동 암복호화 솔루션으로 정형, 비정형, 클라우드, 블록체인, 스마트 시티 등 다양한 서비스 분야에 쉽고 빠르게 적용하여 고객의 민감한 정보를 소스 수정 없이 간편하고 빠르게 보호할 수 있습니다.
+
+INFOSAFER
+
+컴플라이언스 완벽 준수 개인정보 접속기록 관리 – INFOSAFER는 개인정보처리시스템에 접속하는 모든 경로(3 Tier/2 Tier)의 사용자에 대해 접속 및 활용 기록을 로깅하고 실시간 모니터링 기능을 제공함으로써 완벽한 컴플라이언스 준수를 지원합니다.
+
+Bandi mOTP
+
+Bandi mOTP는 사용자의 스마트폰에 설치하는 모바일 앱을 통해 OTP를 구현한 제품으로, Soft-Key 방식으로 영구적인 사용이 가능합니다.
+
+TouchEn nxFirewall
+
+TouchEn nxFirewall은 방화벽과 백신 기능을 제공하는 온라인 PC 보안 솔루션으로, 네트워크 제어 / 프로그램 제어 / 바이러스 탐지 및 기록 기능을 제공하여 온라인 서비스 이용 환경을 안전하게 보호합니다.
+
+DBSAFER OS
+
+DBSAFER OS는 파일에 대한 사용자별, 프로세스별, 디렉토리별 접근 제어 및 권한 제어 기능에 더하여 작업 이력 감사 등의 보안 기능을 수행합니다.
+
+DataEye PIDI
+
+DataEye PIDI 솔루션은 개인 정보의 안전한 사용을 보장하기 위해 '가명 정보 처리 가이드라인'을 준수하며 식별자 암호화 등 다양한 가명 처리 기술을 지원합니다.
+
+Magic TSA
+
+타임스탬프 토큰을 이용하여 전자문서 위변조여부를 검증하며, PDF 전자문서에 토큰 삽입, 문서 열람 시 토큰 검증을 통해 진본마크를 표시하는 솔루션입니다.
+
+NGINX App Protect WAF
+
+NGINX App Protect WAF는 클라우드 네이티브 및 컨테이너 환경을 위한 고성능 웹 애플리케이션 방화벽(WAF)입니다.
+
+NGINX App Protect DoS
+
+NGINX App Protect DoS는 최신 애플리케이션과 API를 Layer 7 DoS 공격으로부터 보호하기 위한 고성능 솔루션입니다.
+
+ITU cloud series
+
+WeGuardia™ ITU는 방화벽 및 VPN 기반의 클라우드 보안 기술과 고성능 트래픽 처리 능력을 결합한 차세대 클라우드 네트워크 통합 보안 솔루션입니다.
+
+SpamSniper
+
+스팸&정크메일 차단 및 바이러스 블러킹과 인/아웃바운드의 모든 메일을 대상으로 한 스캐닝을 통해 불필요한 메일 및 메일에 포함 유해 컨텐츠를 차단하고 메일 서버를 보호하는 솔루션.
+
+CMS Business
+
+보안 솔루션 제품을 쉽게 관리할 수 있는 엔드포인트 중앙 관리 솔루션입니다.
+
+AppCheck Pro
+
+체크멀은 특허받은 100% Signatureless 안티랜섬웨어 회사로, 대표 제품인 앱체크는 차세대 안티랜섬웨어 전문 솔루션으로 랜섬웨어 사전 탐지, 차단, 자동 복구까지 한 번에 해결합니다.
+
+EMASS AI
+
+엑스큐어넷은 콘텐츠 보안과 AI 분석을 결합한 정보보안 전문 기업입니다.
+
+WEBFRONT-KS
+
+WEBFRONT-KS는 PIOLINK 에서 개발한 웹 보안 솔루션으로, OWASP Top10, OWASP API Top 10, KISA 웹취약점 등과 같은 웹 트래픽 및 API에 대한 공격을 전문적으로 보호합니다.
+
+PacketGo
+
+구독 즉시 사용하는 완전한 제로 트러스트 인터넷 플랫폼
+통신 시작 지점부터 검증하는 진짜 제로 트러스트를 만나보세요.
+
+NEPYX NetworkBridge
+
+망 분리로 구분된 업무 망과 인터넷 망에 외부와 내부를 전용 프로토콜로 안전하게 연계하고 초고속 전송 속도로 실시간 데이터를 전송하여 스트림연계 및 자료전송을 구현한 망연계 솔루션입니다.
+
+Docu AD
+
+Docu AD(다큐에이디)는 웹 기반 뷰어에서 별도의 사본 생성 없이 문서를 열람하는 순간 자동으로 개인정보를 검출하고 마스킹하는 솔루션입니다.
+
+Erta-Sim
+
+Erta-Sim은 분산되어 있는 여러 서버의 계정 정보를 통합 관리하여 각각의 보안 정책을 강화하고 계정 관리 업무 전반을 자동화하는 서버 계정 통합관리 시스템입니다.
+
+SentinelOne Next-Gen EDR Service
+
+SentinelOne은 AI 기반 자율형 차세대 백신 EDR/XDR 솔루션으로, 기존 보안 솔루션이 탐지하기 어려운 위협과 랜섬웨어를 실시간 차단하며 자동 복구까지 제공합니다.
+
+TouchEn mTranskey
+
+모바일 환경에서 보안성과 편의성이 검증된 모바일 가상 키패드 솔루션인 TouchEn mTranskey는 가상 키패드 특허 기술과 국가정보원 검증필 암호모듈 적용을 통해 사용자가 입력한 중요 정보를 안전하게 보호하며, 고객사 맞춤형 커스터마이징 지원을 통해 사용성을 향상시킨 솔루션입니다.
+
+SPiDER ExD on Cloud
+
+이글루코퍼레이션의 SPiDER ExD는 AI 기반 XDR 보안 플랫폼으로, 다양한 데이터 수집·AI/ML 분석·위협 스코어링·자동 대응을 수행합니다.
+
+TScan
+
+개인정보 접속 기록 관리 솔루션 TScan은 내부 개인정보 처리 시스템의 실시간 접근 감시 및 분석을 위한 솔루션으로, 개인정보 보호법에 따라 개인정보 접속 기록을 실시간으로 생성하고 안전하게 보관합니다.
+
+RansomZERO
+
+엔피코어는 AI기반 신∙변종 악성코드 대응 솔루션 전문기업으로 최적의 보안솔루션을 제공합니다.
+
+HIWARE DBIM
+
+HIWARE DBIM(DB 계정관리)은 관리 대상 DBMS에 존재하는 수많은 DB 계정들을 수집하여 중앙에서 통합 관리합니다.
+
+HIWARE IM
+
+HIWARE IM(시스템 계정 관리)은 관리 대상 시스템에 존재하는 수많은 OS 계정들을 수집하여 중앙에서 통합 관리합니다.
+
+HIWARE DBAM
+
+HIWARE DBAM(DB 접근제어)은 Oracle, MS-SQL, MySQL 등 다양한 DBMS에 대한 원격 접근 권한을 사용자별로 최소한으로 부여하고, 인가된 사용자만 접근하도록 강력한 접근통제 기능을 제공합니다.
+
+KSignAccess
+
+사용자 계정 및 권한을 통합 관리함으로써 정보시스템 접근 경로 및 권한을 일원화하고, 사용자에게는 인증서 또는 단일 ID/비밀번호를 제공함으로써 다양한 정보시스템의 최적의 보안성과 사용자 편의성을 제공하는 인증 보안 솔루션 입니다.
+
+KSignCASE for Web
+
+KSignCASE for Web은 서버 구간 또는 웹 구간에서 송/수신되는 데이터 영역에서 기밀성이 요구되는 정보에 대한 암/복호화를 적용하여 데이터 유출을 방지하며, 사용자 인증서에 대한 검증 및 전자서명을 다양한 저장매체를 통해 지원하는 PKI 툴킷(Toolkit) 솔루션입니다.
+
+KSignKMS
+
+KSignKMS는 암호화 솔루션의 가장 핵심인 키 자료의 생성, 등록, 인증, 분배, 저장, 파기 등 보안정책에 따라 행해지는 일련의 업무를 하는 통합 암호키 관리 솔루션으로 키 접근 시 보안 정책에 따른 접근통제, 관리자 및 사용자의 키 접근 이력 감사 및 암/복호화 기능을 제공합니다.
+
+WizPass for FIDO
+
+WizPass for FIDO는 국제 표준 FIDO 프로토콜을 준수한 생체 정보 기반 서비스(간편인증) 제공 솔루션으로, 로그인 보안, 해킹방지, 보안강화, 부인방지를 통한 사용자 인증 제품입니다.
+
+PassGuard
+NEW
+
+서버, 네트워크, 보안, CCTV 등 전산장비의 지속적인 증가로 계정정보(ID/PW) 관리의 어려움과 계정정보 유출사고가 발생하여 패스워드에 대한 체계적인 관리와 업무 효율성을 위한 패스워드 관리 솔루션입니다.
+
+PassGuard AM
+NEW
+
+PassGuard AM은 무분별한 시스템 접근 경로를 일원화하여 관리하는 통합 접근제어 솔루션입니다.
+
+Spector RBI
+NEW
+
+Spector RBI(Remote Browser Isolation)는 웹 콘텐츠를 사용자 단말이 아닌 클라우드 격리 환경에서 실행하여 악성코드, 피싱, 랜섬웨어 및 제로데이 공격을 차단하는 웹 보안 서비스입니다.
+
+DGuardEYE
+NEW
+
+서버에 존재할 수 있는 개인정보 데이터는 언제든 생성될 수 있습니다.
+
+LOGuard
+NEW
+
+데이터가 4차 산업혁명의 핵심이자 기반으로 자리 잡아가고 있습니다.
+
+VestWeb
+NEW
+
+웹 위변조방지 및 난독화 솔루션 입니다.
+
+VestMail
+NEW
+
+개인정보가 포함된 메일(본문, 첨부파일)을 발송 시 암호화하는 제품입니다.
+
+VestSign
+NEW
+
+공동인증 솔루션 입니다.
+
+VestPIN
+NEW
+
+웹 기반 간편인증/간편서명 솔루션 입니다.
+
+Content Delivery
+
+Kollus
+
+온라인에서 동영상 서비스를 하고 있거나 준비하고 있는 기업과 기관에서 손쉽게 사용할 수 있는 비디오 클라우드 서비스입니다.
+
+Kollus Live Commerce Service
+
+Kollus Live Commerce 서비스를 통해 판매자는 언제 어디서든 판매 방송을 송출할 수 있으며, 구매자는 웹 또는 앱에서 손쉽게 접근하여 라이브 방송을 보며 쇼핑할 수 있습니다.
+
+bookers
+
+bookers는 국내 유일의 B2B 독서 교육 전문 플랫폼으로써, 기존 업체들과는 차별화된 독서교육 서비스를 제공합니다.
+
+Hancom Document Viewer
+
+통합문서뷰어는 다양한 형식의 문서를 다양한 디바이스에서 열람할 수 있도록 pdf/html/이미지 등의 문서로 변환하여 주는 솔루션입니다.
+
+Web HWP Control
+
+웹한글기안기는 한글을 PC에 설치하지 않고 브라우저에서 편집을 할 수 있는 솔루션으로 hwp/hwpx 문서 편집뿐만 아니라 기안기를 html로 작성하여 적용할 수 있어 전자결재시스템, 각종 보고서 작성 시스템 등에 활용 가능합니다.
+
+Zenlayer GA
+
+젠레이어 글로벌 액셀러레이터는 리소스가 풍부하고 혼잡이 없는 젠레이어의 글로벌 네트워크를 사용하여 사용자 근처의 애플리케이션 엔드포인트로 TCP 및 UDP 트래픽을 라우팅합니다.
+
+ACNS Docu Check-i V3.0
+
+ACNS Docu Check-i V3.0(다큐 체크 아이)은 사람의 육안을 대신하여 전자기록물의 오류 및 손상 현상을 자동으로 검출하는 솔루션입니다.
+
+WECANDEO Livepack
+
+10만건 이상의 방송 횟수와 100만 시간 이상의 방송 시간 동안 큰 문제 없이 라이브 방송을 치루었습니다.
+
+WECANDEO Videopack
+
+미디어 서비스와 비즈니스를 준비하는 사업자에게 인프라에 대한 초기 투자 부담 없이 사용한 만큼만 비용을 지불하는 VOD 플랫폼입니다.
+
+ACNS Docu Conversion v2.0 Enterprise
+
+ACNS Docu Conversion v2.0 Enterprise(다큐 컨버전)는 대량의 PDF 문서를 자동으로 처리해야 하는 업무에 적용하여 업무의 효율성을 증대할 수 있습니다.
+
+ACNS Docu Viewer V2.0
+
+ACNS Docu Viewer V2.0(다큐 뷰어)은 Active-X, Plug-in 설치 없이 이용자의 웹 브라우저만으로 PDF 문서 및 다양한 전자화 문서(TIFF, JPEG, GIF, PNG, BMP, DJVU, JPEG2000, JBIG2, DICOM)를 열람할 수 있는 웹 스트리밍 기반의 PDF 뷰어 솔루션입니다.
+
+ACNS Docu Braille V1.0
+
+ACNS Docu Braille V1.0(다큐 브레일)은 텍스트(TXT)와 웹페이지(HTML) 뿐만 아니라 다양한 전자 문서(PDF, DOC, DOCX, ODT, HWP, HWPX, EPUB, DAISY)를 자동으로 점역하여, 시각장애인이 이용하는 점자정보 단말기용 포맷(BRL)과 점자프린트용 포맷(BRF)를 제공하고, 비시각장애인이 점역 결과를 확인할 수 있도록 묵자와 점자 형상을 웹 페이지로 제공하는 솔루션 입니다.
+
+Notification
+
+Massive Mail Delivery Service(for Japan)
+
+NHN Techorus Corp.
+
+AI Service
+
+Pickbot
+
+다이퀘스트의 자연어 처리 및 딥러닝 기술을 활용한 Pickbot을 사용하면, 클라우드 기반으로 챗봇을 구축하고 상담원 없이 24시간 365일 고객 문의에 대응할 수 있습니다.
+
+HyperData
+
+Tmax HyperData는 빅데이터-AI분석 통합 플랫폼입니다.
+
+DeepMiningCA
+
+콜센터 상담 응대 현장에서 음성 대화를 인식하여 텍스트로 변환하고, 변환된 텍스트를 분석하여 시각화 결과를 제공하는 상담 분석 서비스입니다.
+
+ATS
+
+AI를 이용한 증권 매매 서비스입니다.
+
+danbee.Ai
+
+danbee.Ai는 자연어 처리 및 시나리오형 챗봇을 쉽게 만들고 운영할 수 있는 챗봇 빌더 서비스로 온라인 고객센터 또는 디지털 마케팅에서 반복되는 대화를 챗봇으로 자동화할 수 있습니다.
+
+Hyper-personalization Solution
+
+메타마케팅의 초개인화 솔루션은 고객사의 비즈니스 이슈와 데이터 특성에 맞춰 커스터마이즈 할 수 있는 맞춤형 초개인화 추천 솔루션을 제공하여, 고객사별 최고의 성과를 보장합니다.
+
+T3Q.search
+
+T3Q.search (지능형 검색엔진, 이하 “T3Q.search”)는 대용량의 문서, 영상, 음성, 이미지 등 다양한 정형, 비정형 데이터를 인공지능 기반의 검색엔진을 활용하여 의미기반 검색, 키워드기반 검색, 문장기반 검색 등으로 텍스트 뿐 아니라 영상이나 음성, 이미지를 빠르게 찾을 수 있어 업무 효율성 증대에 기여할 수 있는 엔진입니다.
+
+D-Vision
+
+D-Vision 은 AI 기반 비파괴검사 이미지 판독을 통해 근본적인 ‘Human error’를 차단하고 품질 관리체계를 고도화하여 결함으로 인한 설비고장, 안전사고를 예방할 수 있는 서비스입니다.
+
+Talkbot v3.6
+
+Talkbot Studio은 인공지능 기반 대화처리 기술이 적용된 대화 플랫폼입니다.
+
+Voice Studio 2.0
+
+VOICE STUDIO는 다양한 음성 비즈니스에 활용 가능한 고품질 음성인식, 음성합성의 생성형AI 제품입니다.
+
+ModelOps Ai
+
+AI모델 성능 관리 솔루션으로 ModelOpsAi는 시스템 운영자, 비전문가도 AI 모델을 모니터링 할 수 있는 운영의 용이성을 제공합니다.
+
+SaifeX
+
+세이프엑스(SAIFE X)는 AI 활용, 보안, 운영 효율을 하나의 플랫폼에서 해결합니다.
+
+Superb Platform
+
+Superb Platform 은 슈퍼브에이아이의 AI 개발 플랫폼으로, 데이터 가공부터 모델 개발 및 배포를 단 하나의 플랫폼에서 해결 가능하도록 제공합니다.
+
+DO Solution
+
+DO Solution 2는 RAG(Retrieval-Augmented Generation) 기반의 기업용 데이터 검색 및 AI 모델 통합 플랫폼입니다.
+
+Monocare
+
+Monocare는 뇌 디지털 트윈 기술을 활용한 뇌파 기반 신경신호 분석 시스템입니다.
+
+DocuRAG
+
+DocuRAG는 문서 기반 RAG·AI 에이전트·보안 가드레일을 하나로 묶은 엔터프라이즈 생성형 AI 플랫폼입니다.
+
+DAON Commerce AI Agent
+
+본 서비스는 상품 등록부터 운영 분석까지 쇼핑몰 관리를 자동화하는 AI 올인원 솔루션입니다.
+
+Runyour AI
+NEW
+
+Runyour AI는 고성능 GPU 인프라 구축이나 복잡한 환경 세팅 없이, 클라우드에서 즉시 나만의 AI 모델 학습을 시작할 수 있는 플랫폼입니다.
+
+OneHacker
+NEW
+
+OneHacker는 공격자 관점에서 시스템 취약점을 스스로 탐지하고 상시 검증하여 완전 자율 AI 모의침투를 수행하는 Agentic AI 모의해커 솔루션 입니다.
+
+Application Instance
+
+LENA Web Application Server
+
+LENA는 클라우드 환경과 데이터 센터 운영 노하우가 결집된 Web Application Server로 편리한 관리 기능, 안정성 및 고가용성을 위한 다양한 기능을 제공합니다.
+
+LENA Web Server
+
+LENA Web Server는 웹에서 대규모 트랜잭션 처리에 적합하도록 설계되어, 안정성 및 고가용성을 위한 다양한 기능을 제공하는 웹 서버입니다.
+
+HyperFrame_Apache
+
+HyperFrame은 클라우드 아키텍처에 최적화된 오픈 소스 솔루션 제공으로, 고객 맞춤 컨설팅부터 구축, 운영, 유지 보수, 기술 지원 등 원스톱 서비스를 제공합니다.
+
+HyperFrame_Nginx
+
+HyperFrame은 클라우드 아키텍처에 최적화된 오픈 소스 솔루션 제공으로, 고객 맞춤 컨설팅부터 구축, 운영, 유지 보수, 기술 지원 등 원스톱 서비스를 제공합니다.
+
+HyperFrame_Tomcat
+
+HyperFrame은 클라우드 아키텍처에 최적화된 오픈 소스 솔루션 제공으로, 고객 맞춤 컨설팅부터 구축, 운영, 유지 보수, 기술 지원 등 원스톱 서비스를 제공합니다.
+
+HyperFrame_Wildfly
+
+HyperFrame은 클라우드 아키텍처에 최적화된 오픈 소스 솔루션 제공으로, 고객 맞춤 컨설팅부터 구축, 운영, 유지 보수, 기술 지원 등 원스톱 서비스를 제공합니다.
+
+NGINX Plus API Gateway
+
+NGINX Plus API Gateway 솔루션은 베어메탈 서버, VM, 컨테이너, 클라우드, 하이브리드 클라우드, 멀티 클라우드 모든 플랫폼에서 배포 가능한 고성능 API Gateway 솔루션입니다.
+
+Azul Platform Prime
+
+Azul Platform Prime은 고성능 JVM으로 기존 서버 및 Cloud 환경에서 업무 프로그램의 성능 향상과 시스템 안정성을 크게 개선시킬 수 있습니다.
+
+Azul Platform Core
+
+Azul Platform Core는 OpenJDK와 동일한 빌드 과정을 거쳤으며, Java 유료화에 대응하실 수 있습니다.
+
+DevOn Boot
+
+오픈 소스 기반의 프레임워크로 엔터프라이즈 시스템 구축을 지원하는 경량 프레임워크입니다.
+
+JEUS
+
+"탁월한 안정성과 확장성, 고성능을 토대로 클라우드 네이티브에 최적화된 국내 1위 WAS, JEUS" JEUS는 웹 환경에서 필요한 각종 서비스를 제공해 주는 웹 애플리케이션 서버(Web Application Server)입니다.
+
+WebtoB
+
+"차별화된 아키텍처의 고성능 웹 서버, WebtoB" WebtoB는 기존 웹 서버를 개선하여 성능 및 안정성에서 탁월한 기능을 제공하는 차세대 웹 서버(Web Server)입니다.
+
+NGINX STORE_NGINX OSS Web Server
+
+NGINX STORE_NGINX OSS Web Server는 클라우드 및 컨테이너 환경에 최적화된 고성능 오픈소스 웹 서버 솔루션입니다.
+
+NGINX Open Source Subscription
+
+NGINX OSS Subscription Bundles는 NGINX Open Source 사용자에게 엔터프라이즈 수준의 지원과 기능을 제공하는 상업적 구독 서비스입니다.
+
+NGINX Plus Load Balancer
+
+NGINX Plus는 고성능 L4/L7 로드 밸런서로, 클라우드 네이티브 환경에서 안정적이고 유연한 트래픽 관리가 가능합니다.
+
+NGINX Plus Kubernetes Ingress Controller
+
+쿠버네티스 환경에서 고성능 L4/L7 로드 밸런싱을 제공하는 솔루션입니다.
+
+NGINX STORE_NGINX Unit OSS WAS
+
+NGINX Unit OSS WAS는 다양한 프로그래밍 언어(Java, Python, PHP, Go 등)를 지원하는 고성능 애플리케이션 서버로, 클라우드 및 쿠버네티스 환경에 최적화된 솔루션입니다.
+
+Red Hat JBoss Web Server
+
+Red Hat® JBoss® Web Server는 Apache Tomcat 기반의 오픈소스 웹 애플리케이션 서버로, 대규모 웹 사이트와 경량 Java™ 웹 애플리케이션 구축·배포·관리를 위한 단일 솔루션을 제공합니다.
+
+Red Hat Enterprise Linux
+
+Red Hat Enterprise Linux는 하이브리드 및 멀티클라우드 환경에 최적화된 엔터프라이즈 운영 체제로, 일관된 플랫폼, 강화된 보안, 자동화 기능을 통해 클라우드 전반의 효율적인 운영을 지원합니다.
+
+Red Hat OpenShift Platform
+
+OpenShift는 쿠버네티스(Kubernetes)를 기반으로 구축된 엔터프라이즈 컨테이너 플랫폼으로, 애플리케이션 개발과 운영을 위한 안정적이고 표준화된 환경을 제공합니다.
+
+Red Hat JBoss Enterprise Application Platform
+
+Red Hat® JBoss® EAP 8은 Jakarta EE 기반의 경량 고성능 Java 애플리케이션 서버로, 온프레미스와 클라우드 환경 전반에서 안정적인 애플리케이션 실행을 지원합니다.
+
+Application Service
+
+MANGO BUS
+
+망고 버스는 GPS 기반의 통학 차량 안전 운행 모니터링 서비스입니다.
+
+CruzAPIM Cloud on Kube
+
+CruzAPIM은 복잡한 API 거래의 엔드포인트를 단일화하고 실시간 시스템 변화를 반영하여 중단 없는 운영 환경을 제공합니다.
+
+MetaVu Remote
+
+MetaVu Remote는 원격지 간 업무 협업 및 관련 문제를 명확하고 쉽고 빠르게 해결하는 가장 스마트한 방법입니다.
+
+Clovine
+
+클로바인은 복잡하고 변동이 많은 다양한 프로젝트를 직관적이고 효과적으로 관리하는 프로젝트 포트폴리오 솔루션 제품입니다.
+
+Real Search
+
+리얼써치 서비스는 실제 담보 대출 업무를 취급하는 금융사 및 관련 기업의 업무 프로세스를 분석하여, 담당자(심사, 채권 관리 등)들의 업무 편의성을 제고하고자 개발되었습니다.
+
+PriAssist
+
+온라인 및 오프라인 채널에서의 고객 경험을 통합 분석하여 다양한 채널들을 시간과 장소의 제약 없이 끊임없이 연결하고 서비스를 고도화함으로써 상담 센터의 상담 효율성을 극대화하여 고객에게 보다 가치 있는 서비스를 가능하게 하는 통합 콘택트 센터 시스템을 제공합니다.
+
+Felice for Apache Kafka
+
+여러 Kafka 클러스터를 동시에 등록할 수 있으며, Kafka 브로커, 토픽 및 컨슈머를 모니터링할 수 있을 뿐 아니라 이상 징후 알림까지 제공합니다.
+
+RFC
+
+전자정부 표준프레임워크 기반의 웹 서비스 통합구축 솔루션인 RFC는 편리한 개발, 운영을 할 수 있도록 도메인 관리 및 메뉴, 콘텐츠, 게시물, 설문, 통계 관리와 조직도, 사용자, 권한, 접근, 보안, 통계 관리 기능을 제공합니다.
+
+Blue Prism
+
+Blue Prism 은 다양한 신기술을 보유한 글로벌 기업과의 생태계를 구축하고, 이들과 손쉽게 연동할 수 있는 기능을 Digital Exchange(DX)를 통해 배포, 업종별, 업무별, 기능별로 이미 구현되어 있는 자산을 이용하여 쉽고 빠르게 자동화 프로세스를 구현할 수 있습니다.
+
+Turaco
+
+클라우드 현대화에 필수적인 MSA 분석설계 플랫폼으로 기업들이 클라우드 전환 시 겪게 되는 과제를 해결하고, 숙련된 전문가처럼 쉽고 빠르게 클라우드 네이티브 서비스를 구현할 수 있는 플랫폼입니다.
+
+DX-Shift
+
+DX-Shift 자동화 솔루션은 현재 운영 중인 정보시스템을 클라우드로 전환 시, JDK 업그레이드, 이기종 DBMS 전환에 따른 SQL 문법 등을 자동으로 변환하여서, 정보시스템을 안정적으로 클라우드 전환을 가능하게 하는 솔루션입니다.
+
+AI Report
+
+순수 국산 기술의 HTML5 웹리포팅 툴로써 엑셀 기반 디자인 환경으로 익숙하고 편리한 보고서 개발 및 JAVA, JSP를 직접 활용해 개발자에게 익숙한 개발환경을 제공합니다.
+
+RemoteCall
+
+리모트콜은 PC, 모바일(Android, iOS)을 원격지원하여 기업의 ROI(return on investment)를 향상시키는 솔루션입니다.
+
+Turple 2.0
+
+Turple 2.0은 클라우드 네이티브로 가기 위한 최적화된 도구이자 플랫폼입니다.
+
+PaaSXpert v4.0
+
+PaaSXpert는 Kubernetes 기반의 클라우드 플랫폼으로 사용자 맞춤 개발 및 운영환경을 구성하고 사용자 친화적인 기능과 UI를 갖춘 포탈을 지원하며, 고품질의 애플리케이션을 보다 신속하게 프로비저닝 할 수 있습니다.
+
+MESIM ESB
+
+MESIM ESB는 IT 자원들을 서비스로 설계/생성/등록하여 유연한 조합을 통해 새로운 서비스로 생성하는 연계통합 미들웨어로, 엔진/에이전트/템플릿/개발툴/모니터링 등을 통해 편리한 데이터 통합과 직관적인 운영환경을 제공하는 솔루션입니다.
+
+Anylink
+
+Anylink는 온 프레미스/클라우드 환경에서 다양한 인터페이스 기능(MCI, FEP, EAI 등)을 제공합니다.
+
+CruzEIMS
+
+분산된 인터페이스와 전문의 관리 포인트를 일원화해 업무 효율성과 편의성을 향상시키는 통합 인터페이스 관리 솔루션입니다.
+
+CruzLink EAI
+
+다양한 거래 패턴의 전사 인터페이스 표준화로 업무 효율성을 향상시키는 EAI 솔루션입니다.
+
+INZENT EIMS
+
+INZENT EIMS(Enterprise Interface Management System)은 다양한 대내·외 시스템에서 사용하는 API 정보를 인터페이스로 표준화하여 통합 관리하는 서비스입니다.
+
+UbiReport e-Form Suite v22
+
+종이를 전혀 사용하지 않고 전자문서를 생성하는 체크박스, 텍스트, 바코드, 서명 등 데이터 입력과 저장까지 지원하는 전자문서로 모바일과 PC환경에서 동일하게 사용함으로써, 종이 기반의 문서접수, 데이터 입력, 송수신, 재발송, 고객 재방문 등의 업무 처리비용절감과 업무 처리단계 축소 / 자동화를 통하여 신속한 업무 처리 및 고객 만족도 향상, 효율적인 전자서식 및 데이터 관리, 문서관리를 통한 보관 / 검색 등의 재활용성 향상이 가능합니다.
+
+MESIM APIG(API Gateway)
+
+MESIM APIG은 다양한 환경의 마이크로 서비스 아키텍처(MSA) 기반을 통해 백엔드 서비스를 연계하기 위한 API 운영플랫폼입니다.
+
+INZENT iGate
+
+iGate는 SOA 기반의 ESB 엔진으로서 연계 통합 시스템을 구성하기 위해 반드시 필요한 ESB 연계 통합 솔루션 기능을 모두 수용합니다.
+
+INZENT APIM
+
+APIM은 API Gateway, API 관리자의 개발자 Portal, API Creator, Analytics로 구성되는 APIM 플랫폼을 통해 API 라이프 사이클의 전반적인 프로세스를 관리하는 기능을 제공합니다.
+
+GNi 4.0
+
+전자정부 표준프레임워크 4.
+
+ASTA
+
+ASTA 솔루션은 기업 IT 조직의 어플리케이션 통합 관리를 위해 소스코드 분석기술을 기반으로 어플리케이션 분석 및 품질관리 프로세스를 제공하는 통합 패키지로서 구축 목적에 따라 다양하게 구성되어 기업 IT 자산에 대한 기술 지식을 관리하기 위한 전반적인 솔루션을 IT 조직에 제공합니다.
+
+PAS-KS
+
+PAS-KS는 클라우드 인프라 최적화 솔루션으로 고객의 클라우드 인프라를 온프레미스 환경과 유사하게 구축할 수 있도록 도움을 드립니다.
+
+Namo CrossEditor4
+
+나모 크로스에디터4는 JavaScript기반의 Non-ActiveX 방식으로 개발되어 Chrome, Edge, Firefox, Safari, Opera 등 5대 모던 브라우저를 지원하며, Windows, Linux, Mac 등의 플랫폼에서도 문제없이 웹사이트 컨텐츠를 작성할 수 있습니다.
+
+AML-PRISM
+
+업무 시스템과 실시간 인터페이스를 통해 WLF/KYC를 수행하며, TMS(Transaction Monitoring System)를 통하여 STR/CTR(혐의 거래보고/고액 현금거래보고)를 수행할 수 있도록 지원하는 종합관리 시스템입니다.
+
+UbiContent
+
+업무 프로세스 상 발생하는 모든 문서, 동영상, 이미지, 서식 파일 등 모든 컨텐츠를 언제 어디서나 제약 없이 사용하고 관리할 수 있는 통합 컨텐츠 관리 시스템
+- 전자정부 프레임워크 기반하에 개발된 전자문서관리 솔루션 / 나만의 웹하드, 드라이브 저장소 제공 및 조직 내 자료 이용 현황 모니터링.
+
+Megaware
+
+Megaware는 내부 및 외부시스템 통합(EAI/ESB/FEP), 채널통합(MCI/MCA)을 위한 연계 통합 솔루션입니다.
+
+Megaapim
+
+Megaapim은 GUI 기반의 API 라이프사이클 관리, 다양한 방식의 인증/권한관리와 유량 제어 및 포맷 변환 등을 통한 편리하고 안정적인 개발환경과 대시보드 기반의 통합 모니터링을 통한 효율적인 운영환경을 제공하는 API 관리 플랫폼입니다.
+
+PubSub Plus Platform Event Broker
+
+Solace는 이벤트 기반 엔터프라이즈를 구현하는 이벤트 스트리밍 및 관리 플랫폼이며 하이브리드, 멀티 클라우드 및 IoT 환경에서 보다 이벤트 주도적으로 설계, 구축, 관리하고 실시간으로 운영할 수 있도록 지원합니다.
+
+HyperMeta V1
+
+HyperMeta v1은 교육 시스템과 학습 플랫폼에서 사용되는 교육 정보 및 콘텐츠 정보를 API를 통해 조회하고 가져올 수 있도록 지원하는 교육정보체계 관리 제품입니다.
+
+AnyAPI
+
+AnyAPI는 온프레미스 및 클라우드 환경으로 운영되는 API를 Front단에서 End-Point로 통합하여 API 설계, 개발, 유지, 관리를 지원하는 API 통합 관리 솔루션입니다.
+
+PoCAT Cloud-Native Platform
+
+PoCAT(Platform to Connect All Things)은 마이크로서비스 조작(MSA)을 혁신적인 플랫폼으로 내장된 마이크로서비스 개발 방법을 제공, 이를 활용하여 MSA의 구성 및 운영을 지원합니다.
+
+iNAVI Maps Platform Service
+
+‘iMPS(iNAVI Maps Platform Service)’란, Web과 Mobile 환경에서 지도정보를 제공하는 위치 기반 솔루션으로, 신속한 HTTP REST API를 통해 다양한 기능을 손쉽게 연계하고 확장할 수 있도록 설계된 Open API 플랫폼입니다.
+
+IDEATEC iPaaS
+
+API Gen은 비즈니스 API 개발 및 연결을 위한 노코드 플랫폼으로, 3가지 주요 기능을 제공합니다.
+
+IDEATEC APIM
+
+IDEATEC APIM은 데이터 및 비즈니스 통합을 담당하는 API 플랫폼 모듈로 포괄적인 API 관리 기능을 제공합니다.
+
+CLIP Report
+
+클립리포트(CLIP Report)는 웹이나 C/S 환경에서 다양한 리소스(RDB, CSV, XML, JSON, SAP 등)로부터 추출된 데이터를 표나 그래프 등을 사용해 각종 통계 양식 등으로 손쉽게 작성하여 조회 및 출력할 수 있게 해주는 리포팅툴 솔루션입니다.
+
+Data-driven cloud for equipment manufacturing
+
+제조 실행 시스템을 클라우드 인프라를 통해 제공하는 형태.
+
+Data & Analytics
+
+ACE Counter
+
+웹/앱 운영자에게 분석은 선택이 아닌 필수입니다.
+
+Dighty
+
+Dighty는 고객 행동 데이터의 폭넓은 이해와 활용을 통해 데이터의 가치를 높이는 고객 데이터 플랫폼(customer data platform)입니다.
+
+Datahunt
+
+데이터헌트는 AI 학습용 데이터 구축을 위한 데이터 수집과 가공 서비스를 제공합니다.
+
+Appen Data Annotation Platform
+
+Appen 데이터 어노테이션 플랫폼은 통제되고 일관되며 고품질 어노테이션 처리된 데이터를 속도와 규모에 맞게 제공하는 엔드 투 엔드 서비스를 제공합니다.
+
+Superb AI Suite
+
+Superb AI는 인공지능 모델 학습을 위한 데이터 구축·정제·분석·품질 관리 등 전반을 지원하는 DataOps 엔드-투-엔드 플랫폼인 스위트(Suite)를 제공하며 스위트를 활용한 데이터 구축 사업과 데이터 품질 관리 사업 등을 수행하고 있는 AI 기업입니다.
+
+ProDiscovery
+
+디지털 프로세스 이노베이션 플랫폼 ProDiscovery는 디지털 트랜스포메이션 시대 필수 분석 도구로서 시스템 이벤트 로그데이터를 기반으로 업무 프로세스 맵을 자동으로 생성, 가시화, 분석하는 플랫폼입니다.
+
+DSearch
+
+글로벌 검색엔진 Elastic 기반의 지능형 검색 플랫폼으로 키워드 및 AI 기반의 검색을 통한 사용자 맞춤형 정보를 제공합니다.
+
+Elastic
+
+Elastic Stack은 기술 Layer 상으로 Core, Function, Service, Target 및 활용 5가지의 구성요소를 가지며, 수집 -> 정제 -> 저장 -> 분석 -> 머신러닝을 처리하는 End to End 실시간 빅데이터 플랫폼입니다.
+
+HPE Ezmeral Software
+
+HPE Ezmeral 소프트웨어 포트폴리오는 Hewlett Packard Enterprise에서 제공하는 하이브리드 클라우드 환경에서 분석 애플리케이션을 원활하게 개발하고 배포할 수 있는 소프트웨어 기반을 고객에게 제공하며, 데이터 관리와 업무 시스템의 현대화, 데이터를 통한 미래 가치 창출 등 기업의 당면 과제를 해결하기 위한 소프트웨어 포트폴리오입니다.
+
+CLOUDERA DATA PLATFORM
+
+CDP(Cloudera Data Platform)는 기업을 위해 구축된 세계 최초의 엔터프라이즈 데이터 클라우드로 최적의 성능, 확장성, 보안 등을 기반으로 데이터에 대한 관리와 분석을 어디서나 쉽고 빠르게 제공합니다.
+
+eDSP
+
+eDSP (eBrother Data Service Platform)는 데이터 표준, 메타, ETL/배치, 분석 환경, 대시보드, 다양한 커뮤니티를 통합 관리하며, 데이터 카탈로그를 검색하고 데이터에 대한 접근통제 및 분석 환경 사용 권한 통제 등 빅데이터 전반의 권한 관리를 지원하며, 다양한 시각화 툴에서 생성된 대시보드의 통합적으로 유통할 수 있는 기능을 제공합니다.
+
+eBP
+
+eBP(eBrother Bigdata Platform) 에코 시스템은 유료화된 클라우데라, 호튼웍스 등의 대안을 제시하는 솔루션으로 빅데이터 분류, 가공, 분석, 시각화 등의 기능을 최적화된 플랫폼으로 짧은 시간에 구축할 수 있는 안정성이 검증된 솔루션입니다.
+
+eFM
+
+eFM (eBrother Flow Management)는 Dataflow 프로세서를 정의하여 시스템 간 자동화된 데이터 전달과 교환을 효율적으로 지원합니다.
+
+EDIP
+
+EDIP(Enterprise Data Insight Portal)는 데이터 환경을 위한 "데이터 거버넌스 역할별 관문"을 목표로 하며, 데이터 환경을 위한 가장 이상적인 방법으로 소통하는 플랫폼입니다.
+
+Airbridge
+
+에어브릿지는 데이터 수집, 광고 채널 연동, 딥링크 관리, 광고 사기 방지, 마케팅 성과 분석을 할 수 있는 마케팅 성과 측정 솔루션(MMP)입니다.
+
+DATAWARE META
+
+데이터 거버넌스 기반의 메타 데이터 관리 솔루션으로 국내〮외 유일의 단일〮통합 리파지토리 기반의 메타 정보 활용 및 확장이 용이한 솔루션입니다.
+
+DATAWARE DA
+
+기업 데이터 관리의 가장 기본인 데이터 구조를 체계화하고 데이터 아키텍처의 전 과정을 설계 및 관리하는 데이터 모델링 툴입니다.
+
+DATAWARE DF
+
+DF#은 기업의 중요한 자산인 시스템 및 데이터의 흐름을 종합적으로 추적하기 위해 복잡한 전사 데이터 구조를 종합적으로 수집 및 분석하여 체계적이고 효율적으로 관리하는데이터 흐름 분석 솔루션입니다.
+
+DATAWARE DQ
+
+데이터 거버넌스 기반의 데이터 품질관리 솔루션입니다.
+
+XMORSE
+
+XMORSE는 ‘빅데이터와 데이터의 시각화’, ‘실시간 대시보드 구현’, ‘협업 플랫폼’이라는 데이터 분석 프로젝트 완성에의 핵심 솔루션들을 클라우드 컴퓨팅 위에서 모두 융합 및 구현한 빅데이터 시각화 분석 플랫폼입니다.
+
+Sahara X
+
+사하라엑스(Sahara X)는 데이터의 시각화 처리 및 대시보드 개발과 UI/UX 디자인 프로토타이핑이 가능한 협업 툴로서 실시간 데이터의 대시보드 제작 활용이 가능하고, 라이브 콘텐츠 개발 및 공유를 통한 협업 플랫폼에도 활용할 수 있는 직관적이고 편리한 데이터 시각화 솔루션입니다.
+
+Strategy
+
+Strategy 솔루션은 AI 기반의 엔터프라이즈 BI 분석 솔루션입니다.
+
+Dev Tools
+
+Fleecy DevOps
+
+Fleecy DevOps는 자동화된 CI/CD DevOps 플랫폼입니다.
+
+Cloud Z Modernization Platform 2.0 ZCP
+
+멀티 클러스터, 멀티 프로젝트 환경의 서비스 워크로드를 통합 관리하는 콘솔을 제공하고, Kubernetes 상에서 민첩하게 개발, 배포할 수 있는 CI/CD 파이프라인, 배포된 컨테이너 애플리케이션 모니터링, Kubernetes 클러스터의 통합 관리 환경 등을 제공합니다.
+
+Intel oneAPI Base Toolkit
+
+Intel oneAPI Base Toolkit은 다양한 아키텍처에서 고성능 데이터 중심 응용 프로그램을 개발하기 위한 핵심 도구 및 라이브러리 집합입니다.
+
+ProObject
+
+ProObject는 티맥스소프트가 독자 개발한 애플리케이션 프레임워크로 잘 정의된 애플리케이션 아키텍처와 이를 구현하기 위한 컴포넌트 및 도구들로 구성되어 있습니다.
+
+Open-Source Carepack Service
+
+Open-Source Carepack Service는 기업이 오픈소스 기반의 시스템을 안정적으로 도입하고 효율적으로 운영할 수 있도록 필요한 전문 기술을 제공하는 서비스입니다.
+
+Accordion
+
+컨테이너 통합 관리 플랫폼 ‘아코디언’은 컨테이너와 쿠버네티스를 기반으로 애플리케이션을 효율적으로 개발/운영/관리할 수 있는 환경을 제공합니다.
+
+Clai-AMP
+
+Clai-AMP는 NHN Cloud의 매니지드 서비스를 활용해서 개발 초기 단계에서 클라우드 네이티브 개발 환경을 신속하게 구축하고, Microservice Architecture를 지원하는 프레임워크를 제공하며, Container, 자동화된 CI/CD 구성을 포함한 DevOps 플랫폼입니다.
+
+Management
+
+POLESTAR SMS
+
+Polestar SMS는 초 단위 실시간 모니터링 기능 및 구성, 성능, 장애, 이벤트, 통계/분석 및 대시보드 기능을 제공하는 모니터링 솔루션입니다.
+
+POLESTAR DPM
+
+POLESTAR DPM은 다양한 DBMS(Oracle, MS-SQL, Tibero, MySQL, Maria DB, DB2 등)를 동일 UI로 통합 모니터링 및 인프라 자원(서버, 네트워크 등)을 연계한 통합 관점의 DBMS 성능 장애 모니터링 기능을 제공합니다.
+
+POLESTAR WPM
+
+POLESTAR WPM은 다양한 WAS(Web Logic, Web Sphere, Jeus, JBOSS 등)에 대한 실시간 모니터링 및 구성, 성능, 장애, 이벤트, 통계/분석 및 대시보드 기능을 제공하며, 인프라 자원(서버, 네트워크 등)을 연계한 통합 관점의 WAS 성능 장애 모니터링 기능을 제공합니다.
+
+Loomex
+
+지상파 방송사, 홈쇼핑 채널 등 보유/생산한 대규모 콘텐츠를 외부 채널에 빠르게 배포할 수 있도록 해주는 비디오 유통 서비스 플랫폼입니다.
+
+Zenius-EMS
+UPDATE
+
+서버, 네트워크, 데이터베이스, K8s, 네트워크 트래픽 등 온프레미스 및 클라우드 환경에서의 다양한 자원들을 통합 관리할 수 있는 EMS(enterprise management system) 솔루션입니다.
+
+Zenius-APM
+
+다양한 WAS(web application server)의 성능과 장애를 실시간으로 모니터링하는 시스템입니다.
+
+Zenius-LogManager
+UPDATE
+
+Zenius-LogManager는 이기종의 다양한 장비에서 발생되는 대용량 로그(Log)를 수집/분석하고 통합적으로 모니터링하고 관리할 수 있는 시스템입니다.
+
+onTune VM-SMS
+
+onTune은 초 단위 성능 수집, 저장, 분석, 시각화를 통해 현재 발생하고 있는 시스템의 상황을 가장 정확하게 전달하며, 과거 이력 조회를 통한 시스템의 이상 현상 발생 시 그 원인을 추적할 수 있는 가장 효과적인 성능 관제 도구로서 국내/외 100여 개 고객의 사용을 통해 검증된 제품으로 전문 시스템 모니터링 솔루션입니다.
+
+WatchAll APM
+
+WatchAll APM은 트랜잭션을 다양한 각도로 분석하여 웹 서비스 종류/환경/상황에 관계없이 통합 모니터링하는 솔루션입니다.
+
+WatchAll DBMS
+
+WatchAll DBMS는 인프라 환경에서 운영되는 다양한 종류의 DBMS를 실시간으로 통합 모니터링하는 솔루션입니다.
+
+WatchAll SMS
+
+WatchAll SMS는 분산된 이기종 서버에 대하여 실시간 성능/운영/장애/구성 정보 통합 관리를 위한 모니터링 솔루션입니다.
+
+WatchAll LMS
+
+WatchAll LMS는 로그 라이프사이클 기반으로 IT 시스템에서 발생하는 로그를 실시간으로 수집/저장/분석하여 관리합니다.
+
+WatchAll NMS
+
+WatchAll NMS는 분산된 이기종 네트워크 장비 및 회선에 대하여 실시간 성능/운영/장애/구성 정보 통합 관리를 위한 모니터링 솔루션입니다.
+
+MaxGauge
+
+MaxGauge(맥스게이지)는 DBMS 성능 관리를 위한 전문 솔루션으로서, 데이터베이스 시스템의 가용성 및 성능을 효율적으로 관리합니다.
+
+exemONE
+
+하이브리드 환경에 대한 IT 운영 효율 극대화 및 한계 극복을 위한 필수 요소로 모니터링 솔루션은 필수입니다.
+
+InterMax
+
+InterMax(인터맥스)는 애플리케이션 성능 모니터링 및 서비스 Tier별 진단 분석을 통해 최적의 IT 비즈니스 환경을 제공하는 솔루션으로, 국내외 300여 개의 대형 시스템을 대상으로 한 모니터링 시스템 구축 경험과 노하우를 통해 시장에서 검증된 제품입니다.
+
+Rancher
+
+Rancher는 어떠한 환경에서도 쿠버네티스 업그레이드, 백업 및 배포가 가능하며, 일괄된 보안정책과 체계적인 사용자 관리를 통해 완전한 쿠버네티스 환경을 지원할 수 있는 멀티 클러스터 컨테이너 관리 플랫폼입니다.
+
+ProLinux8
+
+ProLinux8은 오픈소스 기반의 서버 OS로, 기업의 인프라 구분없이 다양한 조직의 니즈에 알맞은 운영체제 환경을 구성합니다.
+
+MAG-UX
+
+MAG-UX는 IT 서비스 인프라에 대한 성능 및 보안 진단을 위하여 서비스 전 구간에 대한 가시성과 직관성을 제공하며, 이 기능으로 서비스 장애에 대한 요소 및 구간 파악을 가능하게 하는 모니터링 솔루션입니다.
+
+JENNIFER
+
+제니퍼(JENNIFER)는 웹 애플리케이션 (Java EE, .
+
+Suse Liberty
+
+하나의 Support Subscription(SUSE Liberty Linux)으로 "SUSE, RedHat, CentOS에 대한 기술 지원 제공: 기존 운영 및 신규 설치 모두 지원”.
+
+HyperCloud
+
+HyperCloud는 표준 오픈 기술과 티맥스의 기술력을 통해 높은 안전성, 비용 절감을 제공하는 클라우드 플랫폼으로, 다양한 서비스를 탑재한 엔터프라이즈 및 사용자 주도의 선택적 환경을 제공합니다.
+
+IMQA MPM
+
+사용자 환경에서 실시간으로 모바일 성능을 모니터링하고 소스 코드 레벨로 원인을 분석합니다.
+
+MCCS - Mantech Continuous Cluster Server
+
+시스템 리소스, 상용 SW, 유저어플리케이션 등 장애 감지로 등록된 리소스 장애 감지, Active-Standby 구성을 통해 장애 시 자동 fail-over를 통해 고객 서비스 유지가 가능합니다.
+
+WhaTap Monitoring Service
+
+와탭랩스는 2015년 7월에 설립된 IT 모니터링 전문기업으로 Server 모니터링, Application Monitoring과 Infrastructure Monitoring, Database Monitoring, Kubernetes Monitoring 등을 지속적으로 런칭하여 모니터링 영역을 확대하고 있는 토탈 모니터링 플랫폼 서비스 회사입니다.
+
+MVShield
+
+CentOS, RockyLinux, Ubuntu와 같은 리눅스 배포판의 EOL(커뮤니티/벤더에 의한 지원 종료) 이후에도 안정적으로 기존 운영환경을 사용할 수 있도록 CVE Patch, Update, Bug Fix등 OS 유지보수와 기술지원을 제공하는 서비스입니다.
+
+CloudStudio
+
+CloudStudio(클라우드스튜디오)는 IaC를 기반으로 클라우드 인프라를 시각화하여 관리 할 수 있는 서비스로 인프라 비용 계산, 보안 진단, 버전 관리, 상태 관리 등의 다양한 기능을 제공하고 있습니다.
+
+iFlowKat
+
+iFlowKat은 오픈소스 APM 스카우터를 기반으로 개발한 Java 성능 관리 솔루션입니다.
+
+Sycros System Suite
+
+Sycros System Suite는 클라우드 환경의 가상 서버, 가상 머신, 이기종 서버 및 데이터베이스를 실시간 성능/운영/장애와 같은 통합 관리하는 모니터링 솔루션입니다.
+
+Tmax SysMaster DB
+
+Tibero 성능 관리에 최적화된 전용 Monitoring 솔루션으로 안정적인 시스템 운영을 위한 데이터베이스 실시간 감시 및 가동정보 수집, 진단, 분석, 성능 관리 기능을 제공합니다.
+
+Sycros Network Suite
+
+Sycros Network Suite는 복잡한 이기종 네트워크를 안정적이고 효율적으로 운영하기 위하여 구성, 성능, 장애 정보를 통합 관리하기 위한 모니터링 솔루션입니다.
+
+TIM
+
+기업 내 다양한 정형, 비정형 데이터의 수집, 연계, 정제 과정을 통해 기업이 필요로 하는 인사이트와 업무 활용에 필요한 정보를 제공하는 데이터통합 플랫폼입니다.
+
+Sycros Dashboard
+
+Sycros Dashboard는 직관적이고 시각적인 인포그래픽 화면을 사용자의 편의에 최적화된 화면으로 IT인프라 운영 현황 및 서비스 상태를 한눈에 볼 수 있는 통합 모니터링 환경을 제공합니다.
+
+Open POP
+
+오픈팝 (Open POP)은 SQL 개발부터 배포/운영/유지에 이르는 전 과정에서 SQL 품질을 점검하고 관리하며, SQL 성능에 대한 점검/검증/추적을 통해 DB 성능장애 유발요인 SQL에 대한 선제적조치를 가능케 함으로써, 24*365 운영 DB 성능 안정화를 유지할 수 있도록 지원합니다.
+
+MDRM - Mantech Dynamic Robotics Manager
+
+MDRM(Mantech Dynamic Robotics Manager)은 클라우드 환경에 최적화된 자원 관리 솔루션입니다.
+
+M-Console
+
+M-console은 Cloud와 Legacy IT 인프라를 하나의 화면에서 통합 모니터링하며, 실시간 성능 관리와 장애 예측 및 분석 기능을 제공합니다.
+
+OWLens
+
+OWLens(아울렌즈)는 SAP 시스템에 최적화된 성능관리 솔루션으로, 다수의 SAP 시스템을 단일 콘솔에서 통합 모니터링할 수 있습니다.
+
+WorkStudio PICASO
+
+- SaaS 기반 제조·경영 통합 관리
+- ERP·MES 기능을 SaaS 형태로 제공
+- 생산, 공정, 품질, 재고, 영업, 기준정보 등의 핵심 업무 관리
+- 클라우드 중심 데이터 수집 및 통합
+- 설비, 센서, 생산 실적 데이터의 클라우드 수집 및 저장
+- 표준 데이터 모델 기반의 데이터 정합성 및 확장성 확보
+- 업무 오케스트레이션 및 자동화
+- 주문 → 생산 → 출하 → 정산까지 업무 흐름 자동 연계
+- SaaS 운영 관리 기능
+- 테넌트별 데이터 분리 및 보안 관리
+- 사용자·권한·요금제 관리 등 SaaS 운영 기능 제공.
+
+ClusterPlex_v5
+
+안전하고 연속적인 서비스를 위해 완벽하게 설계된 단 하나의 솔루션! ClusterPlex v5는 운영 중인 시스템 및 서비스 장애 발생 시 자동으로 인지하여 대기 시스템에서 연속적인 서비스를 수행할 수 있는 HA/DR 솔루션입니다.
+
+WatcherN
+
+NHN클라우드 MSP 파트너를 위한 빌링업무 자동화 SaaS서비스로 매월 정기적으로 발행해야 하는 청구서 생성, 수정, 발행 업무를 비롯하여 고객사 관리, 계약 관리까지 가능합니다.
+
+CUBE i Flow
+
+CUBE i Flow는 대화형 AI Assistant와 Full Stack 통합 모니터링을 핵심 경쟁력으로 제공하는 Kubernetes 기반 지능형 클라우드 네이티브 플랫폼입니다.
+
+ICEWARP Email Server
+NEW
+
+기업을 위한 올인원 협업 메일 플랫폼 ICEWARP 메일서버
+
+SMTP, POP3, IMAP4, SSL/TLS, 대용량 메일, 웹메일.
+
+Elevisor
+NEW
+
+엘리바이저는 대규모 데이터센터 환경에서 검증된 통합 성능 관리(APM/DPM) 솔루션으로, WAS·DB·시스템 성능을 실시간 모니터링·분석합니다.
+
+Medical&Healthcare
+
+CAGOS
+
+CAGOS는 클라우드 기반으로 치과 기공소들이 치과들에 임플란트 수술용 가이드의 디자인 및 배송을 제공하는 서비스입니다.
+
+U2Mobile Cloud
+
+클라우드 서비스를 사용하면 병원의 의료 행정 서비스를 기존보다 간편하게 앱으로 구현할 수 있습니다.
+
+CareMe
+
+간호사가 모바일(태블릿, 휴대폰 등) 기기로 환자의 네임 밴드 및 투약제의 바코드나 QR 코드를 인식해 환자 및 투약 정보를 빠르게 확인할 수 있는 환자 안전 관리 클라우드 서비스입니다.
+
+Dr.palette
+
+닥터팔레트(Dr.palette)는 의료 기관과 의료인의 피드백을 바탕으로 의사가 직접 만든 전자 차트 프로그램입니다.
+
+OWL
+
+OWL(On-Line Wisdom Library, 의료보험 청구진료비 자동점검서비스)은 의료기관에서 보험자에게 의료보험 진료비를 청구하기 이전에 의료기관 자체적으로 오청구 및 청구 진료비의 적정성을 검증하는 서비스입니다.
+
+EDGE&NEXT
+
+엣지앤넥스트는 임상 현장의 실증을 토대로 개발된 클라우드 기반의 병원 정보 시스템입니다.
+
+hanchartcloud
+
+한차트클라우드(EMR): 서버 PC 유지 보수, 각종 보안 이슈와 랜섬웨어 등 바이러스 걱정으로부터 자유로워지세요! 인터넷 연결만 가능하다면 언제 어디서나 자유롭게 접속할 수 있습니다.
+
+IndoorPlus+ SmartCare
+
+IndoorPlus+ SmartCare는 신개념 IoT, IoMT 기술을 활용하여 병원 원내 업무 프로세스 효율을 개선하고 감염병 환자 안전 관리에도 적용하여 치료와 돌봄에 공백이 없도록 하는 환자 중심의 스마트 병원 IoMT 플랫폼입니다.
+
+AVIEW CRS
+
+흉부 CT 촬영 후 만성폐쇄성폐질환(Chronic Obstructive Pulmonary Disease)을 자동으로 분석하고, 분석 결과 리포트를 의료진에게 제공합니다.
+
+Health Habit Services
+
+회원 관리, 온라인 수강 신청 및 예약 결제, 시설 대관, 수익금 통계 관리 등 다양한 시설을 관리할 수 있고 이용자의 건강 정보와 이용 횟수 등 빅데이터를 이용해 AI 기반 헬스 케어 서비스를 제공합니다.
+
+GB Health
+
+PC에 부착된 카메라를 이용한 헬스 케어 서비스입니다.
+
+Manufacturing
+
+ELADIS
+
+ELADIS는 제조 AI 팩토리 플랫폼입니다.
+
+DADA Cloud
+
+중소 제조 업체(가공 설비 및 기계 부품 조립)에 최적화된 클라우드 기반 제조 실행(MES) 솔루션입니다.
+
+DAS MES SYSTEM
+
+현장 설치장비에 대응할 수 있는 데이터 수집 방법을 보유하고 있으며 이를 운영할 수 있는 Application 개발이 가능하고 수집된 DATA를 Legacy System 및 DMBS와 연동할 수 있는 Module을 보유, 장비 및 설비들에 대한 모니터링/데이터 수집 및 상위 시스템 연동 가능한 SCADA 시스템 구축이 가능합니다.
+
+ENS-MES
+
+정보와 설비의 인터페이스를 통해 현장 작업 및 물류 흐름에 대한 업무 프로세스의 효율을 극대화하고, 생산성 향상 및 원가 절감을 통하여 기업의 공장 운영 최적화를 지원하는 시스템입니다.
+
+FINE-MES
+
+수주에서 생산, 품질, 출하까지의 제조공정 시스템을 통합적으로 계획하고 관리하며 현장 실적, 설비 모니터링, 품질정보 등을 실시간 수집/분석할 수 있는 기능을 제공하는 MES 시스템입니다.
+
+wizMES
+
+wizMES는 다년간의 경험을 바탕으로 자동차 부품 제조 중소기업에서 쉽고, 편리하게 사용할 수 있도록 ERP, MES, SCM을 하나의 통합정보 관리 시스템으로 설계하여 개발한 솔루션 입니다.
+
+YH Smart factory MES
+
+제조업, 인쇄업, 식품업 등을 대상으로 하여 원자재 투입 및 제품 생산까지 공정의 전반적인 과정을 전산화하여 생산의 효율을 높일 수 있는 최적화된 정보를 제공합니다.
+
+Smart Factory Solutions
+
+제조 현장의 경쟁력 제고를 위해 회사별 맞춤 솔루션을 제시하고 구축할 수 있습니다.
+
+FM For U
+
+FM For U 프로그램은 에너지관리, 업무관리, 기계장비관리, 자재관리, 법정서류관리, KPI 보고서, 사업장 관리 등으로 구성되어 대형 유통시설뿐만 아니라 시설업무관리를 요하는 여러 사업장에서 적용 가능한 솔루션입니다.
+
+MICUBE Cloud MES
+
+수주부터 출하까지 모든 생산 활동을 추적, 투명하게 관리하여 생산 효율을 극대화하고 민첩한 의사 결정을 지원하는 클라우드 기반 MES 솔루션입니다.
+
+A·ONE Cloud
+
+제품 설계자 중심의 On-demand PDM 서비스: A·ONE Cloud 서비스는 사용자가 직접 필요한 서비스를 선택하여 즉시 사용할 수 있는 SaaS PDM 서비스입니다.
+
+Glassdome Omnibus
+
+글래스돔은 산업회사의 디지털 전환을 위한 소프트웨어 수직 통합 솔루션을 제공합니다.
+
+X-CLOUD
+
+X-CLOUD는 다양한 환경(기업,현장,개인 등)에 설치되어 있는 수많은 데이터(회계,설비,창고,개인 Data 등)을 안정적으로 수집하여 손쉽게 시각화하고 효율적으로 관리할 수 있는 SaaS 기반 솔루션으로, 디지털 전환과 완벽한 스마트 환경 구현에 최적화된 플랫폼입니다.
+
+Finance
+
+plum
+
+대출자와 투자자를 중개해 주는 P2P 금융 플랫폼으로 대출 신청자 소유의 주식을 담보로 대출 신청자가 요청한 대출 금액에 대하여 투자자가 일부 또는 전부를 투자할 수 있도록 서비스를 제공하는 플랫폼.
+
+e-Wallet
+
+국내 중대형 및 중소형 쇼핑몰 대상으로 자체 간편결제 시스템을 개발할 필요없이 대규모 금융 플랫폼에 대한 의존도 또한 줄이면서 SaaS 방식으로 간편결제 및 e-Wallet 서비스를 제공합니다.
+
+THECHEAT
+
+피해자로부터 접수된 피해 정보를 공유하여 추가 피해(2차 피해)를 방지하는 서비스로, 온라인 금융 사기 방지 API는 REST API를 통하여 제공됩니다.
+
+CashBerri
+
+현금 흐름, 신용 등급 관리, 환율 변동, 금리 변동 등 기업 재무 관리와 관련된 리스크를 낮추고, 기업에 주는 영향은 AI로 정확도를 높이고 클라우드로 비용을 확 낮추었습니다.
+
+Machine Learning
+
+T3Q.AI.Managed
+
+빅데이터 기반 인공지능 서비스를 개발/운영하고자 하는 공공/민간/개인들에게 쉬운 개발환경, 안정되고 편리한 운영환경을 구현하여, 목적과 목적에 맞는 데이터가 있는 누구든지 지능화 서비스의 기획/개발/운영이 가능하도록 실시간 빅데이터 인공지능 통합 플랫폼 환경과 Edge AI 환경을 제공합니다.
+
+Yennefer Labs
+
+Yennefer Labs는 데이터 중심의 인공지능을 도입하고자 할 때 가장 핵심적인 기반 인프라와 다양한 도구 및 서비스를 통합적으로 제공합니다.
+
+IoT
+
+OpsNow IoT Cloud Platform
+
+OpsNow IoT Cloud Platform(OICP)는 다양한 IoT와 에지 디바이스를 관리하고, 대용량 고가용성 기반 데이터 수집 및 저장을 자동화하며, 이를 손쉽게 분석하고 활용할 수 있도록 BI (business intelligence)와 AI (artificial intelligence), ML (machine learning) 서비스를 올인원(all-in-one) 형태로 제공하는 IoT 서비스입니다.
+
+파트너
+
+파트너
+
+파트너 프로그램
+
+함께 성장하는 파트너를 위한 맞춤 지원 체계
+
+파트너 리스트
+
+다양한 산업에서 협업 중인 파트너 소개
+
+고객지원
+
+고객지원
+
+공지사항
+
+서비스 이용에 필요한 주요 안내 모음
+
+FAQ
+
+자주 묻는 질문과 답변
+
+문의하기
+
+궁금한 내용을 빠르게 해결하는 상담 창구
+
+문의 내역 조회
+
+접수한 문의 내역 및 답변 확인
+
+도입문의
+
+도입/견적 상담 문의
+
+결제정보 도용 신고하기
+
+결제정보 도용 신고를 위한 안내
+
+리소스
+
+리소스
+
+시작하기
+
+NHN Cloud를 처음 이용하는 사용자를 위한 단계별 온보딩 가이드
+
+사용자 가이드
+
+콘솔 사용 가이드, API 가이드, 릴리스 노트 등 서비스별 기술 문서 모음
+
+교육/자격증
+
+맞춤형 학습과 자격 인증을 통한 클라우드 역량 강화 지원
+
+블로그
+
+NHN Cloud가 전하는 기술과 인사이트
+
+레퍼런스 아키텍처
+
+검증된 설계 패턴과 모범 사례를 제공하여 효율적인 시스템 구축을 지원
+
+용어 사전
+
+클라우드 전문 용어 및 NHN Cloud 서비스 용어 검색
+
+MeetUP!
+
+NHN Cloud 기술 블로그에서 제공하는 기술 콘텐츠
+
+로그인문의하기도입문의
+
+한국어
+
+English
+
+日本語
+
+Console
+
+logo
+
+error
+Not Found
+
+죄송합니다.
+
+잘못된 요청 또는 페이지 주소가 변경되거나
+
+삭제되어 요청하신 페이지를 찾을 수 없습니다.
+
+같은 문제가 계속하여 발생하면 [고객지원 > 문의하기] 또는
+
+고객 센터(1588-7967)로
+
+문의해 주시면 안내해 드리겠습니다.
+
+문의하기계산기TOP
+
+소개
+
+Overview
+
+새 소식
+
+데이터 센터
+
+고객 사례
+
+보안 센터
+
+솔루션
+
+보안
+
+프라이빗 클라우드
+
+클라우드 네이티브
+
+AI 서비스
+
+AI 인프라
+
+DaaS
+
+Notification
+
+공공
+
+게임
+
+금융
+
+커머스
+
+서비스
+
+전체 서비스
+
+Compute
+
+Container
+
+Network
+
+Storage
+
+Database
+
+Monitoring
+
+Hybrid & Private Cloud
+
+Game
+
+Security
+
+Content Delivery
+
+Notification
+
+AI Service
+
+Machine Learning
+
+Application Service
+
+Integration
+
+Search
+
+Data & Analytics
+
+Dev Tools
+
+Management
+
+Bill
+
+Collaboration
+
+Contact Center
+
+Governance & Audit
+
+요금
+
+요금 소개
+
+요금 계산기
+
+마켓플레이스
+
+전체 서비스
+
+Storage
+
+Database
+
+Security
+
+Content Delivery
+
+Notification
+
+AI Service
+
+Application Instance
+
+Application Service
+
+Data & Analytics
+
+Dev Tools
+
+Management
+
+Medical&Healthcare
+
+Manufacturing
+
+Finance
+
+Machine Learning
+
+IoT
+
+파트너
+
+파트너 프로그램
+
+파트너 리스트
+
+고객지원
+
+공지사항
+
+FAQ
+
+문의하기
+
+문의 내역 조회
+
+도입문의
+
+결제정보 도용 신고하기
+
+리소스
+
+시작하기
+
+사용자 가이드
+
+교육/자격증
+
+블로그
+
+레퍼런스 아키텍처
+
+용어 사전
+
+MeetUP!
+
+소개
+
+Overview
+
+새 소식
+
+데이터 센터
+
+고객 사례
+
+보안 센터
+
+솔루션
+
+보안
+
+프라이빗 클라우드
+
+클라우드 네이티브
+
+AI 서비스
+
+AI 인프라
+
+DaaS
+
+Notification
+
+공공
+
+게임
+
+금융
+
+커머스
+
+서비스
+
+전체 서비스
+
+Compute
+
+Container
+
+Network
+
+Storage
+
+Database
+
+Monitoring
+
+Hybrid & Private Cloud
+
+Game
+
+Security
+
+Content Delivery
+
+Notification
+
+AI Service
+
+Machine Learning
+
+Application Service
+
+Integration
+
+Search
+
+Data & Analytics
+
+Dev Tools
+
+Management
+
+Bill
+
+Collaboration
+
+Contact Center
+
+Governance & Audit
+
+요금
+
+요금 소개
+
+요금 계산기
+
+마켓플레이스
+
+전체 서비스
+
+Storage
+
+Database
+
+Security
+
+Content Delivery
+
+Notification
+
+AI Service
+
+Application Instance
+
+Application Service
+
+Data & Analytics
+
+Dev Tools
+
+Management
+
+Medical&Healthcare
+
+Manufacturing
+
+Finance
+
+Machine Learning
+
+IoT
+
+파트너
+
+파트너 프로그램
+
+파트너 리스트
+
+고객지원
+
+공지사항
+
+FAQ
+
+문의하기
+
+문의 내역 조회
+
+도입문의
+
+결제정보 도용 신고하기
+
+리소스
+
+시작하기
+
+사용자 가이드
+
+교육/자격증
+
+블로그
+
+레퍼런스 아키텍처
+
+용어 사전
+
+MeetUP!
+
+NHN Cloud 뉴스레터 구독하기
+Family Site
+Family Site
+
+회사 소개
+
+이용 약관
+
+서비스 수준 약정(SLA)
+
+개인정보 처리 방침
+
+브랜드 가이드
+
+상호: 엔에이치엔클라우드(주) 대표: 김동훈
+
+주소: 13487 경기도 성남시 분당구 대왕판교로645번길 16, NHN 플레이뮤지엄 4, 7층
+
+고객 센터: 1588-7967 이메일: support@nhncloud.com 사업자등록번호: 424-88-02352 통신판매업신고번호: 2022-성남분당C-0380호 사업자정보확인
+ⓒ NHN Cloud Corp. All rights reserved.

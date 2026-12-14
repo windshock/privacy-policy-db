@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_48f3fed14af475b9",
+ "org_id": "org:리더스에셋어드바이저",
+ "source_id": "src_d17c127f27b87225",
+ "requested_url": "https://leadersga.co.kr/106",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:02:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://leadersga.co.kr/106",
+ "http_status": 200,
+ "title": "(주) 리더스에셋어드바이저",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://leadersga.co.kr/106"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9a58506e2f7d82cc35c23d22b652096511317e6817f04b7de77d30c97be354e9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "9a58506e2f7d82cc35c23d22b652096511317e6817f04b7de77d30c97be354e9",
+   "bytes": 31308,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3f2216e0a9b685f369e7b6f3508eec893e93f46d9a9207e9a4c55351b7537b74",
+   "bytes": 3739,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "28b3ac045ee3571b7d218dd066475f1b252c3c29f2735702774173688108d4a6",
+   "bytes": 526018,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e53e8e17109303093efbe6caea75777486fef40371260366080e6a1c3a54c59a",
+   "bytes": 65724,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_2e5a0600ba8d8803"
+}

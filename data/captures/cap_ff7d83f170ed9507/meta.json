@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ff7d83f170ed9507",
+ "org_id": "org:한국호스트웨이",
+ "source_id": "src_b327f0a56c06b95d",
+ "requested_url": "https://www.hostway.co.kr/support/privacy_statement/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:25:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hostway.co.kr/support/privacy_statement/",
+ "http_status": 200,
+ "title": "Privacy Statement - 호스트웨이 IDC",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hostway.co.kr/support/privacy_statement/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b460603c27cb7391f2627e85408b6f0ce514aae0ded6b4db1f3a5e11fe182f4e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b460603c27cb7391f2627e85408b6f0ce514aae0ded6b4db1f3a5e11fe182f4e",
+   "bytes": 20183,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b474b6ab8e04b45bfe5698a296b13555fe692d453066512088c91fce49950de8",
+   "bytes": 4080,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c859fa1a356b878b9a605ee24432dbc2d0de6c0a21ce2b142dc7819a153e23e8",
+   "bytes": 184386,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0d270a0c2de012ad96ce108df6206c3685e4bd8f8ee4b70fd9c6ad197ff8b7f3",
+   "bytes": 36514,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_faca04b35c776287"
+}

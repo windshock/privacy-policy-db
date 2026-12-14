@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_17fd973ddb9b1a37",
+ "org_id": "org:에스피씨삼립",
+ "source_id": "src_5a558450509e44bc",
+ "requested_url": "https://spcsamlip.co.kr/terms",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:11:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://spcsamlip.co.kr/terms",
+ "http_status": 200,
+ "title": "삼립",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://spcsamlip.co.kr/terms"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ffc9915bd960a131a574cf8c9a478e2895ec8ce98710bc30e44e481e672971eb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "ffc9915bd960a131a574cf8c9a478e2895ec8ce98710bc30e44e481e672971eb",
+   "bytes": 24223,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2527c28e418cbfd0a720a990baec68c0523d01c21cd89a1f3e36c32c27f844a8",
+   "bytes": 4587,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4cf455cd7ee551f7330984d55ea898315db7275df67bc46d25408438e4fac391",
+   "bytes": 372846,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0f527ec62aa2ed2165d845c069301048d40dae771512e5b07363d0f2b6f6bd4b",
+   "bytes": 57139,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9579227dd39989a6"
+}

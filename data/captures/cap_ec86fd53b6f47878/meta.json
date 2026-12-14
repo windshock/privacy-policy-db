@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ec86fd53b6f47878",
+ "org_id": "org:엘지에너지솔루션",
+ "source_id": "src_27022057b5fcd020",
+ "requested_url": "https://www.lgensol.com/kr/etc/privacypolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:12:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lgensol.com/kr/etc/privacypolicy",
+ "http_status": 200,
+ "title": "개인정보처리방침｜LG에너지솔루션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lgensol.com/kr/etc/privacypolicy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e759a38665533363a7dd869c64f60224ac22592534695ae5bd240b99a2298926",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 18,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e759a38665533363a7dd869c64f60224ac22592534695ae5bd240b99a2298926",
+   "bytes": 47386,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5391ac9f8a16cb68988482b703ccb1c6ca7dfe649aaa53587a41eaa795ab6009",
+   "bytes": 11978,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8ca4bb35f608298255f2018c0f7578d33f187b0e4d303637b67f1bf815c3ef29",
+   "bytes": 240008,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "798088a59df80d85e15fb93e265f42265b05fc9206ba7e362df9171d58cecde8",
+   "bytes": 30640,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d4b50e4e4876e498"
+}

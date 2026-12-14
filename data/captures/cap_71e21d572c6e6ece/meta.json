@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_71e21d572c6e6ece",
+ "org_id": "org:마이크로소프트",
+ "source_id": "src_20676877858b2dde",
+ "requested_url": "https://go.microsoft.com/fwlink/?LinkId=521839",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:02:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.microsoft.com/ko-kr/privacy/privacysupplement",
+ "http_status": 200,
+ "title": "privacysupplement",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.microsoft.com/ko-kr/privacy/privacysupplement"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4c5d1f769186c10d5be46dcd28d3f4d53880f8fd8cccd0faf7b56f5743b9b48e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "4c5d1f769186c10d5be46dcd28d3f4d53880f8fd8cccd0faf7b56f5743b9b48e",
+   "bytes": 92498,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "cf3bae74c7fefe011146c0e0c942e304c90b58232be64e7ce33c8218ff30f604",
+   "bytes": 14871,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0805067df6ff29e8729f5d49ca186676dfc8dc5c8fa4963f10f6cd9755d457d4",
+   "bytes": 216243,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1a671951c6f31641cc351d0d3e3929d600c67888719ef4e59513b7499b091a39",
+   "bytes": 41564,
+   "committed": false
+  }
+ }
+}

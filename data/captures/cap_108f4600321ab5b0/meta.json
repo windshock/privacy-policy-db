@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_108f4600321ab5b0",
+ "org_id": "org:두산퓨얼셀",
+ "source_id": "src_e34bfb4e7486f3b1",
+ "requested_url": "https://www.doosanfuelcell.com/kr/serv-0401/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:00:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.doosanfuelcell.com/kr/serv-0401/",
+ "http_status": 200,
+ "title": "이용약관",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.doosanfuelcell.com/kr/serv-0401/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a92c29dae75c9f483b9d8a3a4b86d9653da0c5fa098a0bbbb59daebd6191c3d9",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "a92c29dae75c9f483b9d8a3a4b86d9653da0c5fa098a0bbbb59daebd6191c3d9",
+   "bytes": 9529,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f36e592213a6be85ba0c81206d928dc471358f2f1637ca8eaea45670daa8b97e",
+   "bytes": 30120,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8dddfcfacbfb8914283c7327255f661f9bdef9678a3fde05a883d885dcc5256f",
+   "bytes": 8367,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9b1b5224af461561"
+}

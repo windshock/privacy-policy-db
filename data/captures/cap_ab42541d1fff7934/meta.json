@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ab42541d1fff7934",
+ "org_id": "org:고려제강",
+ "source_id": "src_aac0554a25ac0342",
+ "requested_url": "https://kiswire.com/korean/other/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:55:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kiswire.com/korean/other/privacy.php",
+ "http_status": 200,
+ "title": "고려제강",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kiswire.com/korean/other/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "690edda89c49ae5f6221f82a0343a5392c9b81fdc5622ee44027a8d1453cb48c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "690edda89c49ae5f6221f82a0343a5392c9b81fdc5622ee44027a8d1453cb48c",
+   "bytes": 7482,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "566cd01cf85db58ba3fef7c2d7210452ba14e25586818be6eb8b9d5653962150",
+   "bytes": 30105,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fe04563f3821b6601c04a9382fa26b9896acc201973b2974a07332426f184e75",
+   "bytes": 8164,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5407037afb0fa1c4"
+}

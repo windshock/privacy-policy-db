@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_4c3970f94171691a",
+ "org_id": "org:테스",
+ "source_id": "src_a6e94aa96bc90ab2",
+ "requested_url": "https://hites.co.kr/bbs/content.php?co_id=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:21:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hites.co.kr/bbs/content.php?co_id=privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | TES",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hites.co.kr/bbs/content.php?co_id=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2aa3ead14f0a5468e746b619222cff4d96a1b2472131777d83248c3ea40d063f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "2aa3ead14f0a5468e746b619222cff4d96a1b2472131777d83248c3ea40d063f",
+   "bytes": 10551,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b048b54fa62fcf4110cd8882a6821f4babb09b26004389c58eed410e5a20ace5",
+   "bytes": 1181,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "72d14b39ada8d88b9cff5894aadbf79926d4c6177df9137bcef8133d8ed7737b",
+   "bytes": 78289,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2006045d506378fcbc57a79b23f99648b0d029d07c259e439ca4e7f88cf020df",
+   "bytes": 12935,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1de840da1f82e98f"
+}

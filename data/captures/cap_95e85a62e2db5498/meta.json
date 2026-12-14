@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_95e85a62e2db5498",
+ "org_id": "org:티씨케이",
+ "source_id": "src_b9102622b61066dc",
+ "requested_url": "https://tck.co.kr/kor/rules/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:22:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://tck.co.kr/kor/rules/privacy.php",
+ "http_status": 200,
+ "title": "티씨케이",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://tck.co.kr/kor/rules/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f20d6bdec2d423fbd4c3572755c2f87cebe5ff5a1dab44a033305964747109c3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "f20d6bdec2d423fbd4c3572755c2f87cebe5ff5a1dab44a033305964747109c3",
+   "bytes": 10180,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "779ba88220dde1d07b6ed466401ee9f3c3f7a9d95ad83a6afbafa4e62f10a576",
+   "bytes": 2926,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2f1d87bece91d3f79e890df9043f8bac44c299214f4469cbaf7b6dc35c973be2",
+   "bytes": 31400,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bc842119606ce300e33676214c768aed25986dceb1b2f59c82e690858cea524f",
+   "bytes": 7039,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_0ca00e2ec25df1b5"
+}

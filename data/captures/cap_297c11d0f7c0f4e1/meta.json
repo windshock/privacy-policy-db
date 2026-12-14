@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_297c11d0f7c0f4e1",
+ "org_id": "org:LG생활건강",
+ "source_id": "src_3478ebb9efcb6139",
+ "requested_url": "https://www.l-caremembers.com/customer/privacy.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:52:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.l-caremembers.com/customer/privacy.jsp",
+ "http_status": 200,
+ "title": "LG생활건강 통합멤버십",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.l-caremembers.com/customer/privacy.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "88afb39e92d6b274d3d6ce0a051e40377ab4d9028ad331e66db7a786ba96d526",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 18,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "88afb39e92d6b274d3d6ce0a051e40377ab4d9028ad331e66db7a786ba96d526",
+   "bytes": 41067,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ce973639c106deca094640131fe0331854cd8c1defb61dde1bed388cc4d9580f",
+   "bytes": 17908,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "846c122841bf27ee1febd4e32ec025122e86a1c0da84095b8d1e11cbc3c21e2a",
+   "bytes": 79553,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6fb8a1752496586a419dfe77a8b956335a5e035912556bf113e20d0b74599e66",
+   "bytes": 17764,
+   "committed": false
+  }
+ }
+}

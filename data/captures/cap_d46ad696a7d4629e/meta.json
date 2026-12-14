@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_d46ad696a7d4629e",
+ "org_id": "org:LG유플러스",
+ "source_id": "src_e5585f39e9a50413",
+ "requested_url": "https://privacy.lguplus.com/privacy/info/v1/1",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:52:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.lguplus.com/privacy/info/v1/1",
+ "http_status": 200,
+ "title": "LG유플러스 프라이버시센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.lguplus.com/privacy/info/v1/1"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "50ad8f4438faa64e93a2adb5ac59df4ffcc74832bc81ccfeaca6c4f1c1b01d2b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 38,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "50ad8f4438faa64e93a2adb5ac59df4ffcc74832bc81ccfeaca6c4f1c1b01d2b",
+   "bytes": 155209,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d542b6ea46fced02076473855fabc959ebbe0ab954037c9ac95f175d502147ab",
+   "bytes": 174927,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f9d0ef487256b90d503b99231779f236d0b338f9bb10303f20f3e17513230a2a",
+   "bytes": 274865,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9e4f2f063cef2166bfd09f9ed1aa87351554f749fe04c6d6bab68ee7f1e97d0a",
+   "bytes": 51252,
+   "committed": false
+  }
+ }
+}

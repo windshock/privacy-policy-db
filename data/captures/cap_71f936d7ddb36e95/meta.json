@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_71f936d7ddb36e95",
+ "org_id": "org:마이크로소프트",
+ "source_id": "src_bd4bfbbd2bed9345",
+ "requested_url": "https://go.microsoft.com/fwlink/?linkid=2259814",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:02:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.microsoft.com/en-us/privacy/microsoft-consumer-health-data-privacy-policy",
+ "http_status": 200,
+ "title": "Consumer Health Data Privacy Policy",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.microsoft.com/en-us/privacy/microsoft-consumer-health-data-privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "407daefe084ee8b81ce4f8a082fd7e6024ae29476de57819bbbfd973582b2c0a",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "407daefe084ee8b81ce4f8a082fd7e6024ae29476de57819bbbfd973582b2c0a",
+   "bytes": 11265,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4da8d42b2af4409840605a56362cfbe73096ded7218bb2244b60d8ba2752f666",
+   "bytes": 150322,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "10ae30937298bdbd58946788d5eb24f83531f533d466cefee28c6968151b5838",
+   "bytes": 19584,
+   "committed": false
+  }
+ }
+}

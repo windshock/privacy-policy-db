@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_032a973c3f16e754",
+ "org_id": "org:한화",
+ "source_id": "src_fdc44d760337b281",
+ "requested_url": "https://www.hanwhacorp.co.kr/hanwha/footer/perfonal_v4-9.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:27:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanwhacorp.co.kr/hanwha/footer/perfonal_v4-9.jsp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | ㈜한화",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanwhacorp.co.kr/hanwha/footer/perfonal_v4-9.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2d3ae328c0881b3cb30e34d38d66b5c55541ce68a7e15aac484feaae74c3c97b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "2d3ae328c0881b3cb30e34d38d66b5c55541ce68a7e15aac484feaae74c3c97b",
+   "bytes": 10760,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "022ba40b3bbc893629215693c0aa8594c94cac6845dd19c242a15fa22ca43e04",
+   "bytes": 424,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "65e3950f79ec23c55b96677b523eff87f589cdd1095f25cbe06493586cb559fa",
+   "bytes": 40793,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d6f7253bb03ea57ef78e07dabe027dc603bd948f9c607df1ec614792e6c0001f",
+   "bytes": 19072,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e643479d3d009a5e"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8f814e3fe05f5c29",
+ "org_id": "org:한국케이블텔레콤",
+ "source_id": "src_63b80b45bb756c96",
+ "requested_url": "https://kcttel.com/Policy/personal-new.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:25:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kcttel.com/Policy/personal-new.do",
+ "http_status": 200,
+ "title": "kct",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kcttel.com/Policy/personal-new.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4f27ce4576c68d6ce3bbcef84b1c43885841065b0fdbdc15048875e3e022ff77",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4f27ce4576c68d6ce3bbcef84b1c43885841065b0fdbdc15048875e3e022ff77",
+   "bytes": 27952,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e851110610cf06db687a5302ec9e14b4370f58576ed14de78bac600dbdbd4920",
+   "bytes": 13525,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d453e913602707a66f80deacd5954a896b7976cbb0d25ffe2792be31c6ea2c7b",
+   "bytes": 96250,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "034d6670e752b2e9ac7b538700e6e1b3688146c204ca26b760ce6da167c5120e",
+   "bytes": 18331,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4d8ae26a9b6d63bb"
+}

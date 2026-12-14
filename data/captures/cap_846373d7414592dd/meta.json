@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_846373d7414592dd",
+ "org_id": "org:NHN클라우드",
+ "source_id": "src_7403e047bb76141c",
+ "requested_url": "https://www.nhncloud.com/kr/error/CAoNCgYFAgw",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:52:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.nhncloud.com/kr/error/CAoNCgYFAgw",
+ "http_status": 200,
+ "title": "NHN Cloud : 유연하게 안전하게 비즈니스의 힘이 되는 통합 클라우드 서비스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.nhncloud.com/kr/error/CAoNCgYFAgw"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c7d115678b28ad5ad7eb0a303eed3d6a1258953345f3943ba4bba5e4bd9cd00c",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,subject_rights,title",
+ "tables": 0,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "c7d115678b28ad5ad7eb0a303eed3d6a1258953345f3943ba4bba5e4bd9cd00c",
+   "bytes": 125561,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a453b228b9ed58d43f0c7e9ce0d46ab40031e1f729516050c705766791104517",
+   "bytes": 832829,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e4e09eb1637509e07b5d95bde3b9e10695c3a76aa9b358f74ec29f11f082ebba",
+   "bytes": 523622,
+   "committed": false
+  }
+ }
+}

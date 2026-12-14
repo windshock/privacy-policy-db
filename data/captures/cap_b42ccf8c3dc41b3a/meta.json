@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b42ccf8c3dc41b3a",
+ "org_id": "org:아이디스파워텔",
+ "source_id": "src_f2475581758bb7d0",
+ "requested_url": "https://idispowertel.com/html/dh/cc1_privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:08:59+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://idispowertel.com/html/dh/cc1_privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 - IDIS powertel | 아이디스파워텔 홈페이지",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://idispowertel.com/html/dh/cc1_privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c68c43e0e106c7850c05124f79bd4e000674d8ecf57411091c246f99b11a1b91",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c68c43e0e106c7850c05124f79bd4e000674d8ecf57411091c246f99b11a1b91",
+   "bytes": 44349,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b43acdb4f57d659e99f578ea121430b1096823139035de4b682d79ae429dedc8",
+   "bytes": 20763,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a424c34ac6ee3e18c8d3db967caf4739381426f3feffcc85523f1c37fc8d7620",
+   "bytes": 94415,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a09dc6d7d3701fe9e3cabed1fafeb4c1610449e65395be2e24ea95665fc7efb0",
+   "bytes": 22219,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_29c7c73dea6e3ba4"
+}

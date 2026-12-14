@@ -1,0 +1,57 @@
+{
+ "capture_id": "cap_96d8f72ca68a16d0",
+ "org_id": "org:남해화학",
+ "source_id": "src_4cc1adf5f0e29d01",
+ "requested_url": "https://nhchem.co.kr/sub/personal.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:56:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://nhchem.co.kr/sub/personal.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 남해화학",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nhchem.co.kr/sub/personal.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e3e4eb2f25ed1b0ded83a6c85c12f3a8436f574b8bbbf3219ec9a032427d695d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "e3e4eb2f25ed1b0ded83a6c85c12f3a8436f574b8bbbf3219ec9a032427d695d",
+   "bytes": 12486,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1b7fe158a6de137a8cbc611fc9315e9ac0cb7f49361cb1473ea64a63d99bcb30",
+   "bytes": 2790,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "66c818aa467a45936ca279c2c885da4e768fdcc53c2c7576d69efeb1386f0569",
+   "bytes": 44294,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e6316edf1b9744ea0ae9d73872e0344de440f93a4c355b81bfd343bb3d0b8271",
+   "bytes": 12165,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_40e6e6d6185a81f7"
+}

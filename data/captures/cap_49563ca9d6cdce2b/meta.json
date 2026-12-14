@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_49563ca9d6cdce2b",
+ "org_id": "org:MetaPlatforms,Inc.",
+ "source_id": "src_5bfc59cc47eaa87b",
+ "requested_url": "https://www.facebook.com/privacy/policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:52:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.facebook.com/privacy/policy/",
+ "http_status": 200,
+ "title": "Meta 개인정보처리방침 - Meta에서 사용자 데이터를 수집하고 사용하는 방법 | 개인정보 보호 센터 | Facebook, Instagram 및 Messenger에서 개인정보를 관리해보세요 | Facebook 개인정보 보호",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.facebook.com/privacy/policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a09b2fa0d59b93185a073a9fe5186c0ad6b1a80dd119d3f1bb36ab7463ee784c",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 11,
+ "files": {
+  "text.txt": {
+   "sha256": "a09b2fa0d59b93185a073a9fe5186c0ad6b1a80dd119d3f1bb36ab7463ee784c",
+   "bytes": 61793,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "dfcb281d023ff763906d8008c9861cf2d15b52fd98632837d9a1a6dcafc0a320",
+   "bytes": 1594951,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "605914f66983a7db34d888b72bd5f52595d5db7bea34be313a4d7f9df21a3b84",
+   "bytes": 200868,
+   "committed": false
+  }
+ }
+}

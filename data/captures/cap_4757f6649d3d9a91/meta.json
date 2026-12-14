@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_4757f6649d3d9a91",
+ "org_id": "org:우리산업",
+ "source_id": "src_ef9f412fd7a7af62",
+ "requested_url": "https://woory.com/doc/private",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:14:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://woory.com/doc/private",
+ "http_status": 200,
+ "title": "우리산업(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://woory.com/doc/private"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0e600c18ca8c4c3c5af4e3e2b5f625408fd6a92c2211f40657ec33af31bf11c3",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0e600c18ca8c4c3c5af4e3e2b5f625408fd6a92c2211f40657ec33af31bf11c3",
+   "bytes": 2485,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "694f54e1bbf3447e6e8583baef4e835c5e8430d50e7b70dfae2599236b0fc6ae",
+   "bytes": 17324,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8c5731358db9fb4afad4ce850e02f90849895af20424d57684ae7b23631fee83",
+   "bytes": 4036,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5ab244a7c32dc6de"
+}

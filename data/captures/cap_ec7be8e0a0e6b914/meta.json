@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ec7be8e0a0e6b914",
+ "org_id": "org:휴마시스",
+ "source_id": "src_a78766af04d6e280",
+ "requested_url": "https://humasis.com/kr/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:30:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://humasis.com/kr/policy/privacy",
+ "http_status": 200,
+ "title": "휴마시스 Humasis",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://humasis.com/kr/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8dd298d96c06157e1cd3f631c74908d2ab0f9138b7b2e423b08b7a84385d9ae1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,title",
+ "tables": 2,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8dd298d96c06157e1cd3f631c74908d2ab0f9138b7b2e423b08b7a84385d9ae1",
+   "bytes": 7873,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4003efd291fddc1ad1e49286a3adb7b898b6dba6c31614c0af5812e2e818d1be",
+   "bytes": 486,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0bd7525d115ee7faac11a7f95a6ae4b3a162d968348eb976787f57dc89f3cac3",
+   "bytes": 21168,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8259b9d99dac7f2909a2189498c61ea3282c17a0b65ac15389829771539a146c",
+   "bytes": 6896,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4639304248167881"
+}

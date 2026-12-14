@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_eeba0cc6916b72ae",
+ "org_id": "org:동아에스티",
+ "source_id": "src_11b2dfc354a2cc09",
+ "requested_url": "https://www.donga-st.com/html/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.donga-st.com/html/privacy.php",
+ "http_status": 200,
+ "title": "동아ST",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.donga-st.com/html/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "faefdb97f089c2f70b4062855e05bf0b9584e6f9dbd211f1f793b974980a3604",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "faefdb97f089c2f70b4062855e05bf0b9584e6f9dbd211f1f793b974980a3604",
+   "bytes": 29646,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e145f1977e8400bf597f92947f92a5ed2543c94e708c7f579061f4cdbfb4d05f",
+   "bytes": 3075,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4a43d8a11b3865e1cefaab61f036419310da206048221e12ca00e130e8833aeb",
+   "bytes": 72586,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "56c525d99c26630783aafe65c22e028b84e4c7ffcb295a969a0576949cbc0577",
+   "bytes": 16412,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d6bcc568e96fea6e"
+}

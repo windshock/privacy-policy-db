@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_b6cc8b9e59fae642",
+ "org_id": "org:하이비젼시스템",
+ "source_id": "src_cf66dce470a597b6",
+ "requested_url": "https://hyvision.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:24:12+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hyvision.co.kr/privacy",
+ "http_status": 200,
+ "title": "(주)하이비젼시스템",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hyvision.co.kr/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d8270ee3318c4fcb58a6f6c2645f12e85109691c580ccc8bd7ed96f49ffe17c6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "d8270ee3318c4fcb58a6f6c2645f12e85109691c580ccc8bd7ed96f49ffe17c6",
+   "bytes": 15793,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fa5aa1f8325b09a1ac28755665f0c63d2e4ecb60ea076a1dd5ef434023199457",
+   "bytes": 416921,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d6484509a858ba4579ed301bfd5bcb4e3d40cfadf18307138e7a343b749ee49b",
+   "bytes": 60992,
+   "committed": false
+  }
+ }
+}

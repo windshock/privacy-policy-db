@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b9480c32249efa1e",
+ "org_id": "org:빌포스트",
+ "source_id": "src_ae4527520870cd4e",
+ "requested_url": "https://billpost.co.kr/bbs/board.private.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:03:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://billpost.co.kr/bbs/board.private.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 빌포스트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://billpost.co.kr/bbs/board.private.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7401fa8638f9d34e079e0fc61b4bdc230a2c39d623ab76a4ca2cf2b65ab64ec1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "7401fa8638f9d34e079e0fc61b4bdc230a2c39d623ab76a4ca2cf2b65ab64ec1",
+   "bytes": 21111,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f4795418c3a0353ee8a54a0f9ab55a9e00de15f2df70bc232c75c768211e44e3",
+   "bytes": 397,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "80b213e1f682caaf363a296dbf6c505b6cc8f162b897901a19455ec62c5808e5",
+   "bytes": 32088,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f0887c595bacb7a9477e37bed5154849ef4aa558b9f636705e4e8950a3c82923",
+   "bytes": 9821,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_779e3cfb0d1aac21"
+}

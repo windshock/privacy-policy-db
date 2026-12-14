@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_46fc314ca66b01d1",
+ "org_id": "org:삼원강재",
+ "source_id": "src_f3d8cd421c1d3793",
+ "requested_url": "http://samwon-steel.co.kr/etc/clause_01.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:05:51+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://samwon-steel.co.kr/etc/clause_01.php",
+ "http_status": 200,
+ "title": "개인정보취급방침 - 삼원강재",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://samwon-steel.co.kr/etc/clause_01.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5224ba3b2260bdfe052770fb0aa6d3f96c59139173a1b73479b144a143228bcf",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,retention,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5224ba3b2260bdfe052770fb0aa6d3f96c59139173a1b73479b144a143228bcf",
+   "bytes": 7071,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "5c177c52a1dbfeeb5510a47d1faa0d5712533386223b84ba2deffdaa7a0c5aeb",
+   "bytes": 14130,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9004fb40a35535e684a315541dbc291fee85b1f86531819ef0f7e3755eb4a267",
+   "bytes": 5317,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_747d9810104a6703"
+}

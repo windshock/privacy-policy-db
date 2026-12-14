@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_57482f45d14c98e2",
+ "org_id": "org:가비아",
+ "source_id": "src_0e1b528f9717dcc9",
+ "requested_url": "https://policy.gabia.com/policy_collect",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:54:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://policy.gabia.com/policy_collect",
+ "http_status": 200,
+ "title": "웹을 넘어 클라우드로. 가비아",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://policy.gabia.com/policy_collect"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9cffcd75b46279d0df6bcf7faad2f4d923de7f24401a93a13fba282fc4aaa98e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "9cffcd75b46279d0df6bcf7faad2f4d923de7f24401a93a13fba282fc4aaa98e",
+   "bytes": 30222,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6258728d027c60f4e17458d23523584594118e1e9188aff81fa1783221bf5b0d",
+   "bytes": 15328,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ddad8d39ce69190a50d8138984e17694a21647cb8d04f9a9e31ddde7bc0d09e8",
+   "bytes": 186416,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f1710030032a1ba914e05ca55b89bc04b082c7db1c5c5baf88004729f6991951",
+   "bytes": 28072,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d45a4bf42a994ac3"
+}

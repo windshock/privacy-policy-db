@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_7adcf28e6edb8a43",
+ "org_id": "org:셀트리온제약",
+ "source_id": "src_d39b02bd6b18ff3b",
+ "requested_url": "https://www.celltrionph.com/ko-kr/contact/private",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:06:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.celltrionph.com/ko-kr/contact/private",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.celltrionph.com/ko-kr/contact/private"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "73cdff8b8d679ca9b71193fce0e124b1f11be5a58b0062ad39a4f564d9d356aa",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "73cdff8b8d679ca9b71193fce0e124b1f11be5a58b0062ad39a4f564d9d356aa",
+   "bytes": 9543,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3319dc9546a0fd286a6658ee367e875f516d0bf859f76d4d01ea8d54f566e00f",
+   "bytes": 608,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7c54c4f786fcb3814e1098c70f8db1291865147ec7d3d3e19883baaa101e1a8c",
+   "bytes": 27535,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7341e24e2c4da5ff76998d58da202a2215da3a4a93ff9ad25e08a0d68ae0a9e4",
+   "bytes": 7824,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_be0e1b4ed2b3e386"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_845507c46d2c4206",
+ "org_id": "org:코오롱베니트",
+ "source_id": "src_fba5faa4cc9e1efb",
+ "requested_url": "https://www.kolonbenit.com/utility/policy/index.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:20:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kolonbenit.com/utility/policy/index.do",
+ "http_status": 200,
+ "title": "코오롱베니트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kolonbenit.com/utility/policy/index.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d0f3d6570f3b2e79157ebbe80672f23e9341ce2b430d3308bbb27e794fd14cdf",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "d0f3d6570f3b2e79157ebbe80672f23e9341ce2b430d3308bbb27e794fd14cdf",
+   "bytes": 16325,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0c285bfed07ecad1f77fe899135de7c510042f0c1984c7c76e4cdd954ba33f81",
+   "bytes": 752,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "26a1707a1b12f7f7c601cc622395bfcf95123a10cb0924bd1a9aec67ce92607c",
+   "bytes": 43204,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4348009b29de7ee17f31c5a93c1fd1ec5def7bc9763d326a12819dc74a9ca1ed",
+   "bytes": 12021,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dc0f3b8dd4dac124"
+}

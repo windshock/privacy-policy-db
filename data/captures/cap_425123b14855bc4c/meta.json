@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_425123b14855bc4c",
+ "org_id": "org:사조동아원",
+ "source_id": "src_a1fae76cbdf77d23",
+ "requested_url": "https://sajo.co.kr/2026/etc/personal_info.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:03:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sajo.co.kr/2026/etc/personal_info.asp",
+ "http_status": 200,
+ "title": "사조그룹 | 고객과 함께하는 종합식품기업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sajo.co.kr/2026/etc/personal_info.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c8a1ee322ff45500eb2f5ff52ab6897341a301f659ae91e76a3927b084a766c1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "c8a1ee322ff45500eb2f5ff52ab6897341a301f659ae91e76a3927b084a766c1",
+   "bytes": 15629,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "22562e23ff1c110176b9df7bfc7e2a89f7f7991ca4cede4f56e0bbb7be5d771e",
+   "bytes": 2147,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8a74661ec642501787bf5477c9a190c1c4938f04c67dc2059622e03a41b21df2",
+   "bytes": 42068,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f02ea661091c9357da0a40d84e16f7f94f480fa60c8f6265505e8bae15d06bf9",
+   "bytes": 11942,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_129c9331955250cd"
+}

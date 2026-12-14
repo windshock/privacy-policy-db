@@ -64,7 +64,7 @@ def app_ids(search_html):
 def app_details(detail_html, url):
     links = [(unwrap(h), t) for h, t in anchors(detail_html, url)]
     developer = next((t for h, t in links if re.search(r"/store/apps/(dev|developer)\?id=", h) and t), None)
-    policy = next((h for h, t in links if re.search(r"개인정보\s*처리\s*방침|privacy", t, re.I)
+    policy = next((h for h, t in links if re.search(r"개인정보\s*처리\s*방침|privacy", t, re.I) and h.startswith(("http://", "https://"))
                    and not GOOGLE_HOSTS.search(urlsplit(h).hostname or "")), None)
     website = next((h for h, t in links if re.search(r"웹사이트|website", t, re.I)
                     and not GOOGLE_HOSTS.search(urlsplit(h).hostname or "")), None)

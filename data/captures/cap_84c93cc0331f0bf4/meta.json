@@ -1,0 +1,68 @@
+{
+ "capture_id": "cap_84c93cc0331f0bf4",
+ "org_id": "org:이베이코리아유한책임회사",
+ "source_id": "src_b41ceca7bd2694e7",
+ "requested_url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:16:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.ebay.com/splashui/captcha?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fhelp%2Fpolicies%2Fmember-behaviour-policies%2Fuser-privacy-notice-privacy-policy%3Fid%3D4260&iid=106f11a7-393d-4a85-ad76-53239bf9151b&iim=qMjExLjU&iia=DQE4OC4ybw&iiz=aArMTQuMjAwjMW",
+ "http_status": 200,
+ "title": "Security Measure | eBay",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ebay.com/splashui/captcha?ap=1&appName=orch&ru=https%3A%2F%2Fwww.ebay.com%2Fhelp%2Fpolicies%2Fmember-behaviour-policies%2Fuser-privacy-notice-privacy-policy%3Fid%3D4260&iid=106f11a7-393d-4a85-ad76-53239bf9151b&iim=qMjExLjU&iia=DQE4OC4ybw&iiz=aArMTQuMjAwjMW"
+  },
+  {
+   "index": 1,
+   "url": "https://devicebind.ebay.com/signin/sub/tt.html?st=1797218163909&f=53000&e=0&pageid=2551517&rec=0&sc=0&sm=4&sig=y0sXyfjwqBbaLF6nNS6hZkml38Q6KWlBCrPob2FJwfyxfI1kG3cMKO6%2B9ZZTEB1C6P27b8t7hTQZgj20cGx08A%3D%3D"
+  },
+  {
+   "index": 2,
+   "url": "https://newassets.hcaptcha.com/captcha/v1/4b876d4e4a6dba58210a37155e1f3e044a16d03c/static/hcaptcha.html#frame=challenge&id=0rs8fel5ofef&host=www.ebay.com&sentry=true&recaptchacompat=true&custom=false&hl=ko&tplinks=on&andint=off&clientOptions=%7B%22sentry%22%3Atrue%2C%22reportapi%22%3A%22https%3A%2F%2Faccounts.hcaptcha.com%22%2C%22recaptchacompat%22%3A%22true%22%2C%22custom%22%3Afalse%2C%22hl%22%3A%22ko-KR%22%2C%22tplinks%22%3A%22on%22%2C%22andint%22%3A%22off%22%2C%22pat%22%3A%22on%22%2C%22pstissuer%22%3A%22https%3A%2F%2Fpst-issuer.hcaptcha.com%22%2C%22endpoint%22%3A%22https%3A%2F%2Fapi.hcaptcha.com%22%2C%22theme%22%3A%22light%22%2C%22size%22%3A%22normal%22%2C%22confirm-nav%22%3Afalse%7D&pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&reportapi=https%3A%2F%2Faccounts.hcaptcha.com&sitekey=195eeb9f-8f50-4a9c-abfc-a78ceaa3cdde&theme=light&origin=https%3A%2F%2Fwww.ebay.com"
+  },
+  {
+   "index": 3,
+   "url": "https://newassets.hcaptcha.com/captcha/v1/4b876d4e4a6dba58210a37155e1f3e044a16d03c/static/hcaptcha.html#frame=checkbox&id=0rs8fel5ofef&host=www.ebay.com&sentry=true&recaptchacompat=true&custom=false&hl=ko&tplinks=on&andint=off&clientOptions=%7B%22sentry%22%3Atrue%2C%22reportapi%22%3A%22https%3A%2F%2Faccounts.hcaptcha.com%22%2C%22recaptchacompat%22%3A%22true%22%2C%22custom%22%3Afalse%2C%22hl%22%3A%22ko-KR%22%2C%22tplinks%22%3A%22on%22%2C%22andint%22%3A%22off%22%2C%22pat%22%3A%22on%22%2C%22pstissuer%22%3A%22https%3A%2F%2Fpst-issuer.hcaptcha.com%22%2C%22endpoint%22%3A%22https%3A%2F%2Fapi.hcaptcha.com%22%2C%22theme%22%3A%22light%22%2C%22size%22%3A%22normal%22%2C%22confirm-nav%22%3Afalse%7D&pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&reportapi=https%3A%2F%2Faccounts.hcaptcha.com&sitekey=195eeb9f-8f50-4a9c-abfc-a78ceaa3cdde&theme=light&origin=https%3A%2F%2Fwww.ebay.com"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7373d56d16de6f18880922da7cd801377badee67a3d9816aff03ceb6829e2652",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "7373d56d16de6f18880922da7cd801377badee67a3d9816aff03ceb6829e2652",
+   "bytes": 4141,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7add53cbbf966574c83a70273bba4012b671691b14c54e133b05239e4f2330b3",
+   "bytes": 2521173,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "84f48aab00dbb4df3867ce3399d8e76733fe9d11e9ce4c7b5215f59c5e642a82",
+   "bytes": 866080,
+   "committed": false
+  }
+ }
+}

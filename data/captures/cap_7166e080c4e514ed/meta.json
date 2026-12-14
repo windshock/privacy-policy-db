@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_7166e080c4e514ed",
+ "org_id": "org:동성화인텍",
+ "source_id": "src_c6ad1466023d027c",
+ "requested_url": "https://dsfinetec.co.kr/kr/sub/policy/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:59:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dsfinetec.co.kr/kr/sub/policy/privacy.php",
+ "http_status": 200,
+ "title": "동성화인텍 Dongsung Finetec",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dsfinetec.co.kr/kr/sub/policy/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6a08974bfac5f787291de853925868c361216c9a82bb91a7d89e4a1c637781b3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "6a08974bfac5f787291de853925868c361216c9a82bb91a7d89e4a1c637781b3",
+   "bytes": 9401,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3368488cf4e445255418e962f56814d005f967774f17a3a63570d7eb7efbec58",
+   "bytes": 25106,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ee2b1b1816ecc32d9fa0f0890a71ebbee4ae3fc068d91271d623f5d29cfb826f",
+   "bytes": 7936,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4a22af8f4485888a"
+}

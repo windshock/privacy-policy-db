@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_2c96a43d0de04fe7",
+ "org_id": "org:엘에스일렉트릭",
+ "source_id": "src_608288d16726debf",
+ "requested_url": "https://ls-electric.com/etc/privacy-notice",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:12:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ls-electric.com/etc/privacy-notice",
+ "http_status": 200,
+ "title": "Privacy Notice",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ls-electric.com/etc/privacy-notice"
+  },
+  {
+   "index": 1,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LddoOMUAAAAAEXpvFSuvg3RJbLgX08TkGPthP3b&co=aHR0cHM6Ly9scy1lbGVjdHJpYy5jb206NDQz&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=efvd0d76kbv6"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3bb53301402e6682cb432c7b0d0e3cc7a5ce3e31cd755df5d4327f641f879759",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "3bb53301402e6682cb432c7b0d0e3cc7a5ce3e31cd755df5d4327f641f879759",
+   "bytes": 17432,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f658c249be7a446a2d0a1ac86177e19fa5c4ab1479d17e7cc4b4f9df797583ac",
+   "bytes": 168528,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8d775ade2801e448bd3a78bc513bb5e355881937cb600d9032c1a6630b96304c",
+   "bytes": 121381,
+   "committed": false
+  }
+ }
+}

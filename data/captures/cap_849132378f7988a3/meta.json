@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_849132378f7988a3",
+ "org_id": "org:대신증권",
+ "source_id": "src_c346eb1fae15a049",
+ "requested_url": "https://m.daishin.com/g.ds?m=4467&p=12452&v=12171",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:57:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://money2.daishin.com/E5/WTS/Customer/Note/DM_Private_Handle.aspx?m=4467&p=12452&v=12171",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://money2.daishin.com/E5/WTS/Customer/Note/DM_Private_Handle.aspx?m=4467&p=12452&v=12171"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "28b7eebbcc95f69483a26e885fe414c3ed8258249b7d601ad3d5d1cb83da8c47",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 14,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "28b7eebbcc95f69483a26e885fe414c3ed8258249b7d601ad3d5d1cb83da8c47",
+   "bytes": 67399,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "64a0c7ae518c5e6a7cc56e82c3fe496b324fced44688c05404dd626f4cef3770",
+   "bytes": 85673,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6f7265c5e93dc9d2b40233c4107c67f8357f4cd09cad4e54c5c186780e08293f",
+   "bytes": 219778,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "12489b6072ccbeeb42b507871d627d7693fcfaf2e96b7b7b020a8cd9b2e2ef41",
+   "bytes": 40226,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_67bb1c70252bf05e"
+}

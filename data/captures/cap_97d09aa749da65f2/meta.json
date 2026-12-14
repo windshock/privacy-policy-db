@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_97d09aa749da65f2",
+ "org_id": "org:제이씨엔울산중앙방송",
+ "source_id": "src_8b0077a357bd09e5",
+ "requested_url": "https://jcntv.co.kr/privacy2.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://jcntv.co.kr/privacy2.html",
+ "http_status": 200,
+ "title": "JCN울산중앙방송",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://jcntv.co.kr/privacy2.html"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d1d80dc3688bc14a8db100703d440497a01205a6b25a438a6445515f7dc3f3f7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 25,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "d1d80dc3688bc14a8db100703d440497a01205a6b25a438a6445515f7dc3f3f7",
+   "bytes": 65952,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "31797fc1a7e98bcafa1e7859a199918fe6f4529ae2b526385540608b5b25bc2f",
+   "bytes": 26578,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9ff9d783b261b39854517bdc1cc489344c3d36edc98a7859f4cf16fde75bc983",
+   "bytes": 142776,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "35d31ea1dd614e36b21d825215c70f6d14b4bb3bb6b239297e3ebaae2905509b",
+   "bytes": 34020,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a62329ed117f050f"
+}

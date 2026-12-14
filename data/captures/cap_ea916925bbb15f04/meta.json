@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_ea916925bbb15f04",
+ "org_id": "org:밀알복지재단",
+ "source_id": "src_6ef0aaf5ba899f46",
+ "requested_url": "https://www.miral.org/etc/privacy_230529.do",
+ "url_basis": "manual",
+ "collected_at": "2026-12-14T03:03:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.miral.org/etc/privacy_230529.do",
+ "http_status": 200,
+ "title": "밀알복지재단 | 개인정보처리방침(2023-05-29)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.miral.org/etc/privacy_230529.do"
+  },
+  {
+   "index": 1,
+   "url": "https://15539357.fls.doubleclick.net/activityi;dc_pre=CK_F1cL00ZgDFd2H0QQdefIkLg;src=15539357;type=pagev0;cat=pagev0;rcb=19;ord=4365631178397;npa=0;auiddc=894276783.1797217393;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c91v9223140641z8811059643za20gzb811059643zd811059643xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~120213116~120385422~123322201~124706729~124706737~124932870;epver=2;dc_random=1797217393_UeblFyxeX3jMV7I-BSlyqOJgPuD1sybzdA;_dc_test=1;~oref=https%3A%2F%2Fwww.miral.org%2Fetc%2Fprivacy_230529.do?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "20fe6cfb994f855fc030483cf02332733cd80ca514f324af48cb98c28fa6a51e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 6,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "20fe6cfb994f855fc030483cf02332733cd80ca514f324af48cb98c28fa6a51e",
+   "bytes": 21323,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0f0d05024e8985371a9c6b88553d3b2f764bbcb1c387da44785682d82adb035d",
+   "bytes": 5440,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "aad058ad9b797f0066d1b439fd996de32a623912b9791d7463b64bf71264aa71",
+   "bytes": 109127,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b8a0cd42f8b759b5750892ffae58697be0108c48f5ca58599017e012421d2c47",
+   "bytes": 24955,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1d6f601d357dd98e"
+}

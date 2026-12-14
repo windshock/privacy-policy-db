@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f48cd88f12667ebe",
+ "org_id": "org:종근당",
+ "source_id": "src_5be4de1fae551823",
+ "requested_url": "https://ckdpharm.com/etc/privacyPolicy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ckdpharm.com/etc/privacyPolicy.do",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ckdpharm.com/etc/privacyPolicy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "59017bf5661460ff1a3cb6c7899b6bffee6ebf837860492bb9a885aaf81327a7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "59017bf5661460ff1a3cb6c7899b6bffee6ebf837860492bb9a885aaf81327a7",
+   "bytes": 17136,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "035df88cfedafd50ffb6bb373595c05b0672352d7f926ec49bf43ab6c63f7b5a",
+   "bytes": 8929,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9294cde1679fbf492976420dc535177c69f01c119298cd839e6a249d63917529",
+   "bytes": 46500,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c6951b49aa4cb73215e912cedf8bc6f8607810f1d1b4e465ca0057d21dfe5c07",
+   "bytes": 9492,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_157ef134b09ffdb0"
+}

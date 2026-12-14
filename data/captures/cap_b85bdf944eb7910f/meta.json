@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b85bdf944eb7910f",
+ "org_id": "org:대한해운",
+ "source_id": "src_27dfb15bf5316e38",
+ "requested_url": "https://korealines.co.kr/default/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:58:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://korealines.co.kr/default/privacy.php",
+ "http_status": 200,
+ "title": "대한해운",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://korealines.co.kr/default/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fe0bbd98f0c0645757dd393cb894c2849c9f5aeb369e3d63f0cd9495d5114f81",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fe0bbd98f0c0645757dd393cb894c2849c9f5aeb369e3d63f0cd9495d5114f81",
+   "bytes": 8085,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "52c5d59b59bed7aff23fbed45f067fe2bce2fdfebbad7dea6b9f2bbd66612bde",
+   "bytes": 6388,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "dc240b36d740580ac5b3002546ef53e66fc5c438724ef4f65e6a915ed49c18ee",
+   "bytes": 27854,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e9140db25c9e060ffa26cbfa2b64a8fe87cc5b0b880d3226d1f8f2dffa068b46",
+   "bytes": 8006,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_0b7c281cf6cc3871"
+}

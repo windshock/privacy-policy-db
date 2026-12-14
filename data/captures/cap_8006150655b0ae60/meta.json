@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8006150655b0ae60",
+ "org_id": "org:현대무벡스",
+ "source_id": "src_0150de0304f9eeff",
+ "requested_url": "https://www.hyundaimovex.com/etc/policy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:28:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyundaimovex.com/etc/policy.php",
+ "http_status": 200,
+ "title": "현대무벡스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyundaimovex.com/etc/policy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d4f1ffbfba92ad489808e1de9cef29b4063f8db3c74936ce0f67fc4f5a633c51",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 23,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d4f1ffbfba92ad489808e1de9cef29b4063f8db3c74936ce0f67fc4f5a633c51",
+   "bytes": 173272,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c72405b35d27062b49ed240a6e917525d505e86339b3339ed168af8b0824c99c",
+   "bytes": 22658,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3e0880ae03cbd11fe9b8316db4333f6a47b9faa090634ec28e6d21fc125e3025",
+   "bytes": 233708,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3152aba17cd16627b36d8223c539a302c2bebccf6dcb0db46fc1a0a0f2dd6ee7",
+   "bytes": 16731,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_159ad46576129f59"
+}

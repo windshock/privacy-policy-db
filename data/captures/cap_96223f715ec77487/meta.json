@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_96223f715ec77487",
+ "org_id": "org:대유에이텍",
+ "source_id": "src_23d49e1ab50a62bb",
+ "requested_url": "http://dy-a.co.kr/?mode=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:58:08+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://dy-a.co.kr/?mode=privacy",
+ "http_status": 200,
+ "title": "DYA",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://dy-a.co.kr/?mode=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c58a508d0f27c18989c7ea81c4e52f193729dbdf95b0d921bb0d3ad47cabe4be",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "c58a508d0f27c18989c7ea81c4e52f193729dbdf95b0d921bb0d3ad47cabe4be",
+   "bytes": 11403,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5ed2b661d44bd12c476f840f0a10ed5dd64e01ca60329f4cd0bf76385f8ef8cf",
+   "bytes": 277,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9ce6912c3e97eef3e38370ca32ed49cc702ead718b29878424222ee1b2b0b2d8",
+   "bytes": 358952,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b6e294ef87f50948c822d857722b771326cc63e42c683cda66520e8d063f4e1c",
+   "bytes": 64699,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_04af7b3e9dff63f8"
+}

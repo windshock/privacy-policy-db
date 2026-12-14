@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c199a6556bab9bca",
+ "org_id": "org:LG CNS",
+ "source_id": "src_1879d9655593cb85",
+ "requested_url": "https://www.lgcns.com/kr/footer/privacy-policy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:52:08+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.lgcns.com/kr/footer/policies/privacy-policy?item=2026-04-23",
+ "http_status": 200,
+ "title": "개인정보처리방침 | LG CNS | Korea",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lgcns.com/kr/footer/policies/privacy-policy?item=2026-04-23"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d566aad002e5c5be2fae3ea5d2050352c06c33ace040c641e8d50a59e6e5685f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "d566aad002e5c5be2fae3ea5d2050352c06c33ace040c641e8d50a59e6e5685f",
+   "bytes": 35878,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c4394cdee215ff0728931207dad1efb0b5712e3840a8065cd3ef55be9e11cc72",
+   "bytes": 5483,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3cdee0269b9b3f3f5b8d3a2e828f2d12466d045fe96fcfb9fd37f33696abb65e",
+   "bytes": 211750,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "61f6327fbd4491ee88cbaf070bfd7e98f716bf4a7d17a16cfea23f483f5fbb33",
+   "bytes": 62979,
+   "committed": false
+  }
+ }
+}

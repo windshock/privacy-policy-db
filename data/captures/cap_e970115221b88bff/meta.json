@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e970115221b88bff",
+ "org_id": "org:케이쓰리아이",
+ "source_id": "src_94dccd174092e7a2",
+ "requested_url": "https://k3i.co.kr/web/page.do?menuIdx=118",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:19:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://k3i.co.kr/web/page.do?menuIdx=118",
+ "http_status": 200,
+ "title": "(주)케이쓰리아이 AI-Powered Middleware",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://k3i.co.kr/web/page.do?menuIdx=118"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7f394f45d147b085ab6263dbd110da3feefff7721fb4508f16b11bb6c38e5ca2",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "7f394f45d147b085ab6263dbd110da3feefff7721fb4508f16b11bb6c38e5ca2",
+   "bytes": 7247,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c987f80bced7e0f836e8852a9c2e45d1849ca44f80c2481ac8530a3ff9dfed2a",
+   "bytes": 25714,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8be3eade102eaee3a34aef1077451c7483e0477e72718a8d8dcbdf9848269c15",
+   "bytes": 5702,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a5b9296af6da7a4b"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_fb8f736bf4885322",
+ "org_id": "org:즐거운",
+ "source_id": "src_13e2ec1380048482",
+ "requested_url": "https://www.zlgoon.co.kr/terms/terms?product=HOME",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:17:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.zlgoon.co.kr/terms/terms?product=HOME",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.zlgoon.co.kr/terms/terms?product=HOME"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ecb03d5c68ce16e03d1bd81076a18a3d916a6be1d45d3b7471926f371c152852",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 22,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "ecb03d5c68ce16e03d1bd81076a18a3d916a6be1d45d3b7471926f371c152852",
+   "bytes": 33990,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b255d5c8a71caa2597a1726ac3d5f0791bb6e02573f526a7f222c5af3d960f77",
+   "bytes": 18417,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d86b8881645b75bf876076d4720569576c448413b616934a6b3511a4ba256581",
+   "bytes": 106694,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c920a2ee6cb9e79120bd95035b85f52b19912b40a65d7a4bc7f5d58f8276a5de",
+   "bytes": 23501,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_49fac2994cea24dd"
+}

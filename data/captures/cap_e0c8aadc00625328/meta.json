@@ -1,0 +1,68 @@
+{
+ "capture_id": "cap_e0c8aadc00625328",
+ "org_id": "org:오버테이크",
+ "source_id": "src_03a536e1f74ae1c9",
+ "requested_url": "https://www.overtake.co.kr/?mode=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:13:38+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.overtake.co.kr/?mode=privacy",
+ "http_status": 200,
+ "title": "오버테이크",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.overtake.co.kr/?mode=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://www.youtube.com/embed/?autoplay=1&autohide=1&modestbranding=0&rel=0&showinfo=0&controls=0&disablekb=1&enablejsapi=1&iv_load_policy=3&origin=https%3A%2F%2Fwww.overtake.co.kr&widgetid=1&forigin=https%3A%2F%2Fwww.overtake.co.kr%2F%3Fmode%3Dprivacy&aoriginsup=1&vf=6"
+  },
+  {
+   "index": 3,
+   "url": "https://www.youtube.com/embed/?autoplay=1&autohide=1&modestbranding=0&rel=0&showinfo=0&controls=0&disablekb=1&enablejsapi=1&iv_load_policy=3&origin=https%3A%2F%2Fwww.overtake.co.kr&widgetid=2&forigin=https%3A%2F%2Fwww.overtake.co.kr%2F%3Fmode%3Dprivacy&aoriginsup=1&vf=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "794d038aa0742ec2edd847f37cee2729c2160461ffd8a70f3a46973243339aec",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 23,
+ "files": {
+  "text.txt": {
+   "sha256": "794d038aa0742ec2edd847f37cee2729c2160461ffd8a70f3a46973243339aec",
+   "bytes": 15905,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b6052a86b7e9919d5f974e58021356ab0e9da1a9c1c034c5273398fdd8cf56d3",
+   "bytes": 1371579,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b5c23422d072b89fef28cab80013ac3d7aca838fb94a12a66a8acbf8e19c4ef9",
+   "bytes": 3642939,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c225cf58d83d555a"
+}
