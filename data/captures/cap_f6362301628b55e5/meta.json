@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_f6362301628b55e5",
+ "org_id": "org:세이브더칠드런",
+ "source_id": null,
+ "requested_url": "https://www.sc.or.kr/help/page08.do",
+ "url_basis": "discovered",
+ "collected_at": "2023-08-01T03:45:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20230801034545id_/https://www.sc.or.kr/help/page08.do",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T05:21:13+00:00",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://web.archive.org/web/20230801034545id_/https://www.sc.or.kr/help/page08.do",
+ "http_status": 200,
+ "title": "세이브더칠드런",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://web.archive.org/web/20230801034545id_/https://www.sc.or.kr/help/page08.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "973f746fb7f04066d71e83220be848b986aeec4e5269aa7636459a9cde9cd96e",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=outsourcing,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "973f746fb7f04066d71e83220be848b986aeec4e5269aa7636459a9cde9cd96e",
+   "bytes": 7976,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a22c1fc8465996741514cff2c023436dc417a3a22d2451f1ab4bd27edfdfd098",
+   "bytes": 4657,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "218a7f4fec030f407f0260e5891d4d832e64355430ad53a127bb6f6f08d4f859",
+   "bytes": 81589,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e472fc6450eab7e152b7f2ff79c5913344ff0fb1cb78f747728df6592790b970",
+   "bytes": 18943,
+   "committed": false
+  }
+ }
+}

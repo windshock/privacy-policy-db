@@ -1,0 +1,46 @@
+{
+ "capture_id": "cap_9340117712335f19",
+ "org_id": "org:SK텔레콤",
+ "source_id": "src_087c6b1a370ad08b",
+ "requested_url": "https://privacy.sktelecom.com/resources/download/20220429/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T05:17:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.sktelecom.com/resources/download/20220429/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+ "http_status": 200,
+ "title": null,
+ "frames": [],
+ "kind": "pdf",
+ "status": "ok",
+ "text_sha256": "5f686aa7fa519f486520c04a727aad4780d82461f950d6110c9875f52665e22c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "pdf_converter": "pdftotext version 24.02.0",
+ "files": {
+  "raw/document.pdf": {
+   "sha256": "a95b2bae6f1cd393f0f09e5e6053568d40f8b014cb0baae1a3c0056629e99d13",
+   "bytes": 661681,
+   "committed": false
+  },
+  "text.txt": {
+   "sha256": "5f686aa7fa519f486520c04a727aad4780d82461f950d6110c9875f52665e22c",
+   "bytes": 63742,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  }
+ }
+}

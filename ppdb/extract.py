@@ -231,6 +231,8 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter, ver
                         detail["header_from_table"] = t_index - 1
                     if cell(service_col):
                         detail["service"] = cell(service_col)[:MAX_CELL_CHARS]
+                        if r_index in table.get("carried_rows", ()):
+                            detail["service_carried"] = True  # PDF 이어지는 행: 윗행 서비스명을 물려받음
                     if parent:
                         detail["parent"] = parent
                     claim_id = stable_id("clm", capture["capture_id"], version, t_index, kind, r_index, p_index, name)
@@ -251,7 +253,7 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter, ver
                     counts[f"evidence_{status}"] += 1
 
 
-TEXT_VERSION = "text-v1"
+TEXT_VERSION = "text-v2"
 INLINE_VERSION = "inline-v1"
 # "위탁받는 자 (수탁자) : (주)A", "위탁 대상자 : B", "수탁업체: C", "제공받는 자 : D" 같은 한 줄 기재
 INLINE_LABEL = re.compile(r"^[\s\-•·*\d)①-⑳.]*(위탁\s*받는\s*자|수탁\s*(?:자|업체|사|기관)(?:명)?|위탁\s*대상자|재\s*수탁\s*자|"
@@ -313,25 +315,63 @@ def extract_inline(conn, capture, text, counts, existing):
             counts[f"inline_claims_{kind}"] += 1
 
 
+SECTION_START = re.compile(r"(제\s*\d+\s*조|\d+\s*[.)]|[가나다라마바사아자차카타파하]\s*[.)]|[\[<【■□▶●○◆◇]|부\s*칙)")
+
+
 def text_tables(text: str):
-    """본문의 탭 구분 블록을 표처럼 만든다. 머리글 줄 다음에 같은 열 수의 행이 이어진다(빈 줄 허용)."""
+    """본문의 탭 구분 블록을 표처럼 만든다. 머리글 줄 다음에 행이 이어진다(빈 줄 허용).
+
+    text-v2(PDF `pdftotext -layout` 대응, 위탁 표에만 적용):
+    - 머리글보다 한 칸 적은 행은 첫 칸(서비스명)이 병합된 이어지는 행으로 보고, 마지막 온전한 행의 첫 칸을 물려받는다.
+      예: '행복커뮤니티 / SK브로드밴드 / 서버 운용' 다음 'SK플래닛 / 서버 운용'은 같은 서비스의 다음 수탁자다.
+      물려받은 칸은 행의 "carried" 목록에 남긴다.
+    - 한 칸짜리 줄(80자 이하)은 줄바꿈으로 잘린 셀로 보고 윗행 마지막 칸에 붙인다. 연속 41줄째이거나 긴 줄·절 제목이면
+      표가 끝난 것으로 본다. 표 안의 ※ 주석 줄은 건너뛴다.
+    - 관계 표 머리글처럼 보이는 행이 나오면 새 표로 넘긴다. 머리글보다 칸이 많은 깨진 줄은 연속 3줄까지 건너뛴다.
+    제3자 제공 표는 열이 많고 줄바꿈이 심해 이어 붙이면 항목명이 이름으로 잡히므로, 예전 규칙(text-v1)을 쓴다.
+    """
     lines = text.split("\n")
     out, i = [], 0
     while i < len(lines):
         cells = lines[i].split("\t")
-        if len(cells) >= 2 and header_index([cells]) == 0 and classify_table(cells):
-            rows, j = [cells], i + 1
+        kinds = classify_table(cells) if len(cells) >= 2 and header_index([cells]) == 0 else []
+        if kinds:
+            lenient = all(k[0] in ("outsourcing", "sub_outsourcing") for k in kinds)
+            rows, carried, j, singles, last_full, skipped = [cells], [], i + 1, 0, None, 0
             while j < len(lines):
                 if not lines[j].strip():
                     j += 1
                     continue
                 row = lines[j].split("\t")
-                if len(row) < 2 or len(row) > len(cells) + 1:
+                if lenient and len(row) == 1 and len(rows) > 1:
+                    piece = row[0].strip()
+                    if piece.startswith("※"):
+                        j += 1  # 표 안의 주석 줄
+                        continue
+                    if singles >= 40 or len(piece) > 80 or SECTION_START.match(piece):
+                        break
+                    rows[-1][-1] = (rows[-1][-1] + " " + piece).strip()
+                    singles += 1
+                    j += 1
+                    continue
+                singles = 0
+                if lenient and len(row) > len(cells) + 1 and skipped < 3:
+                    skipped += 1  # 단어마다 칸이 갈라진 깨진 줄은 건너뛴다
+                    j += 1
+                    continue
+                if len(row) < 2 or len(row) > len(cells) + 1 or (lenient and header_index([row]) == 0 and classify_table(row)):
                     break
+                skipped = 0
+                if lenient and len(row) == len(cells) - 1 and last_full is not None:
+                    row = [last_full[0]] + row
+                    carried.append(len(rows))
+                elif len(row) == len(cells):
+                    last_full = row
                 rows.append(row + [""] * (len(cells) - len(row)))
                 j += 1
             if len(rows) > 1:
-                out.append({"frame": 0, "index": len(out), "header_row": 0, "rows": rows, "text_line": i + 1})
+                out.append({"frame": 0, "index": len(out), "header_row": 0, "rows": rows, "text_line": i + 1,
+                            "carried_rows": carried})
             i = j
         else:
             i += 1

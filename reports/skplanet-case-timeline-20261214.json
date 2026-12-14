@@ -12,7 +12,15 @@
      "counterparty": "SK텔레콤",
      "versions": [
       {
+       "list_date": "2018-10-04",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20181004/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181004/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181004/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2018-09-01",
        "first_collected_at": "2026-12-14T04:27:05+00:00",
        "methods": [
@@ -22,13 +30,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=5"
        ],
        "sha256": "59955457d6bb00a24da51ccab9d1e93a279e81062c49bf2d0eec196389f31db1",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2018-10-11",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20181011/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181011/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181011/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2018-10-05",
        "first_collected_at": "2026-12-14T04:27:22+00:00",
        "methods": [
@@ -38,13 +54,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=6"
        ],
        "sha256": "d14fff2383fc9eda33f986b07ec31f1f9717363928d7fdc51c19b3c6da74e4b4",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2018-10-25",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20181025/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181025/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181025/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2018-10-12",
        "first_collected_at": "2026-12-14T04:27:39+00:00",
        "methods": [
@@ -54,13 +78,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=7"
        ],
        "sha256": "d69bbf31db238f5450c1faeff0615317de52b909cafcd1e5bb0cc323c2b84cdc",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2018-11-22",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20181122/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181122/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181122/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2018-10-26",
        "first_collected_at": "2026-12-14T04:28:11+00:00",
        "methods": [
@@ -70,13 +102,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=8"
        ],
        "sha256": "fee673cefc1a7d8aee7accdb490255d5f773efaed9b41b8db6b44affd03fbba9",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2018-12-13",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20181213/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181213/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20181213/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2018-11-23",
        "first_collected_at": "2026-12-14T04:28:38+00:00",
        "methods": [
@@ -86,13 +126,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=9"
        ],
        "sha256": "7f12055b5bcc6778f419b99a4ae3dd00416753efdaa51f88826a6530e1c2fc21",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2019-01-29",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20190129/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190129/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190129/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2018-12-14",
        "first_collected_at": "2026-12-14T04:26:03+00:00",
        "methods": [
@@ -102,13 +150,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=10"
        ],
        "sha256": "3a1bb985a05535b836d9114b6768a3a7b84c50e93255ba22d27d16fd0b8a241c",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2019-02-21",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20190221/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190221/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190221/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-01-30",
        "first_collected_at": "2026-12-14T04:26:05+00:00",
        "methods": [
@@ -118,13 +174,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=11"
        ],
        "sha256": "66c68af52a0238c80670f1b7813a73c6c1d59ed5977d78dfdd58cfbe095a6d7e",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
+       "list_date": "2019-03-27",
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20190327/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190327/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190327/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-02-22",
        "first_collected_at": "2026-12-14T04:26:06+00:00",
        "methods": [
@@ -134,13 +198,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=12"
        ],
        "sha256": "d270f723db81fc324e6d8f45290b647639a81def094bf4cf62830c824f151daf",
-       "names_subject": false,
+       "names_subject": true,
        "claims": 0,
        "service_scoped": false,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2019-05-01",
+       "text_block_hit": false,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20190501/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190501/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190501/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-03-28",
        "first_collected_at": "2026-12-14T04:26:08+00:00",
        "methods": [
@@ -150,13 +222,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=13"
        ],
        "sha256": "f279cdb733152ac4ebbe75e711266eab23683b5f821423512fcaf09212573bec",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2019-06-24",
+       "text_block_hit": false,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20190624/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190624/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190624/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-05-02",
        "first_collected_at": "2026-12-14T04:26:10+00:00",
        "methods": [
@@ -166,13 +246,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=14"
        ],
        "sha256": "4bf18b3ad1da751a39fc6f26b9aa786c24adb6bf5bb7d78337026ad6e46a03f1",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2019-08-28",
+       "text_block_hit": false,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20190828/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190828/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20190828/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-06-25",
        "first_collected_at": "2026-12-14T04:26:11+00:00",
        "methods": [
@@ -182,13 +270,21 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=15"
        ],
        "sha256": "2e4ddb0cc034da0c652abba093059760dcfb1a88484e3a92b949a2fa270672d2",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 17,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2019-10-17",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20191017/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20191017/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20191017/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-08-29",
        "first_collected_at": "2026-12-14T04:26:13+00:00",
        "methods": [
@@ -198,13 +294,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=16"
        ],
        "sha256": "51759ea3fd76a24510e6c245df47b32b409c02a6a3c51aa876dc51035ca1dd7d",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_abfc09467876df50",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-01-09",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200109/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200109/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200109/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2019-12-05",
        "first_collected_at": "2026-12-14T04:26:16+00:00",
        "methods": [
@@ -214,13 +325,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=18"
        ],
        "sha256": "2c88d25ee04493b5449a311b739de854aad2bd0fd3c1e8eb1f07dfc7f323a6a7",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_92eae5496ea6cf04",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-02-26",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200226/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200226/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200226/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-01-10",
        "first_collected_at": "2026-12-14T04:26:17+00:00",
        "methods": [
@@ -230,13 +356,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=19"
        ],
        "sha256": "4f329ec731f70ff96a0b27886286a87ee7855f710d698b8e075b2f1493f7ecfd",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_2e4df00c56567428",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-02-27",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200227/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200227/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200227/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-02-27",
        "first_collected_at": "2026-12-14T04:26:19+00:00",
        "methods": [
@@ -246,13 +387,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=20"
        ],
        "sha256": "23e891897f20c657b9319fab7cc1983c7e24ede3b459e391552666b52cd0df4d",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_f65835229bfcc150",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-03-26",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200326/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200326/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200326/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-03-26",
        "first_collected_at": "2026-12-14T04:26:20+00:00",
        "methods": [
@@ -262,13 +418,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=21"
        ],
        "sha256": "c3a8b4a90bc193fbc1b3f8e75d17faefa38899b04fc3ea2555cde47fdfdd7dec",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 24,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_caa543a4df79dbb9",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-04-23",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200423/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200423/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200423/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-04-23",
        "first_collected_at": "2026-12-14T04:26:22+00:00",
        "methods": [
@@ -278,13 +449,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=22"
        ],
        "sha256": "c9ed1dfdaf999823be5b55ba0e59b5161b260df272aea1f2239fbabaf47ca891",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 24,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_8663808543bf3d2c",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-05-28",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200528/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200528/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200528/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-05-28",
        "first_collected_at": "2026-12-14T04:26:23+00:00",
        "methods": [
@@ -294,13 +480,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=23"
        ],
        "sha256": "1b906f4281775ef5e4d2dd849b6ed7e4b4043ddd4375afc1c9365b60a5b849fe",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 24,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_8541cd588019377d",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-07-02",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200702/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200702/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200702/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-07-02",
        "first_collected_at": "2026-12-14T04:26:25+00:00",
        "methods": [
@@ -310,13 +511,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=24"
        ],
        "sha256": "3b01adbad3083188402a4c1e5b5df7ca652d671239b8f46923b03a23e8c376a7",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 24,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_e2ff485985906105",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-08-05",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200805/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200805/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200805/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-08-05",
        "first_collected_at": "2026-12-14T04:26:26+00:00",
        "methods": [
@@ -326,13 +542,28 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=25"
        ],
        "sha256": "4306bdc82c45035799b29a83d46e111f693ac888ea9177457f918c84d85fe48f",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 24,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_f2a05458668890aa",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-09-10",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20200910/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200910/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20200910/Attachment_5.Provided_third_party_of_collected_personal_information.pdf"
+       ],
+       "attachments_captured": 3,
        "effective_at": "2020-09-10",
        "first_collected_at": "2026-12-14T04:26:28+00:00",
        "methods": [
@@ -342,13 +573,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=26"
        ],
        "sha256": "27ac88ff125ba30ce2933b2e619a20f981900922bca46c2ab0ed1991cdede994",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 24,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_2ef6b31764fbf4d3",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-10-15",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20201015/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201015/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201015/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201015/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2020-10-15",
        "first_collected_at": "2026-12-14T04:26:29+00:00",
        "methods": [
@@ -358,13 +605,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=27"
        ],
        "sha256": "97259a6371aaf7709447a88cd1eef15f862e8a728ec04906e66996a9a2ff7ad1",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 25,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_eb08377e6bf2ffbd",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-11-26",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20201126/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201126/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201126/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201126/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2020-11-26",
        "first_collected_at": "2026-12-14T04:26:31+00:00",
        "methods": [
@@ -374,13 +637,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=28"
        ],
        "sha256": "cff89a8e42f5206a21f52fa8a0ed304392ae35bbd2567ada7834e07d6b82af2b",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 25,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_69bc28e44f25be94",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2020-12-29",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20201229/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201229/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201229/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20201229/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2020-12-29",
        "first_collected_at": "2026-12-14T04:26:32+00:00",
        "methods": [
@@ -390,13 +669,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=29"
        ],
        "sha256": "265b7b27bca47b8bfcd85a8ca4384ac1f515ce8e9a2fb69a0fd3394bf4ec1c0b",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_32b611b25d95a039",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-01-28",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210128/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210128/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210128/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210128/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-01-28",
        "first_collected_at": "2026-12-14T04:26:34+00:00",
        "methods": [
@@ -406,13 +701,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=30"
        ],
        "sha256": "690b8de19f31aa710dd5dcdee6ac79eaf4079a31710866b69e24909e20c48a21",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 19,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_571f42e0bbb4c717",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-02-18",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210218/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210218/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210218/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210218/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-02-18",
        "first_collected_at": "2026-12-14T04:26:35+00:00",
        "methods": [
@@ -422,13 +733,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=31"
        ],
        "sha256": "a11d5e40a4521a979c96f4cb3ed014988b6f0c51de0af004ee0f03160a602930",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 19,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_c3b163186da9f603",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-03-04",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210304/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210304/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210304/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210304/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-03-04",
        "first_collected_at": "2026-12-14T04:26:37+00:00",
        "methods": [
@@ -438,13 +765,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=32"
        ],
        "sha256": "3e65cf74499e64490b1b176f175ff702f40c21037dc50d7e86d02b064160694a",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 19,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_9b64f0f45e929671",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-04-01",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210401/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210401/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210401/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210401/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-04-01",
        "first_collected_at": "2026-12-14T04:26:38+00:00",
        "methods": [
@@ -454,13 +797,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=33"
        ],
        "sha256": "0936bd3637f3fa383c78967b03172e1c43a2adf5326c5b2bb897aa95b8c41b90",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 19,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_81e02be8380eeb74",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-05-13",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210513/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210513/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210513/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210513/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-05-13",
        "first_collected_at": "2026-12-14T04:26:39+00:00",
        "methods": [
@@ -470,13 +829,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=34"
        ],
        "sha256": "d4b93dfd7f4775ee22e241a5b071ae2b26240eabb2b5dcd8d3a04aacf506584a",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_7af6ebb5b2935c65",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-06-17",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210617/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210617/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210617/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210617/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-06-17",
        "first_collected_at": "2026-12-14T04:26:41+00:00",
        "methods": [
@@ -486,13 +861,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=35"
        ],
        "sha256": "edb8e8b527211a4548105c359ee9a5ac1c4a233adc36e7250f58c25e79e53030",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_fba1a81f9ebc9ce9",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-07-15",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210715/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210715/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210715/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210715/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-07-15",
        "first_collected_at": "2026-12-14T04:26:43+00:00",
        "methods": [
@@ -502,13 +893,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=36"
        ],
        "sha256": "e9ad5bef5243d79dcb91b0e1d4d64e86dc37fd91256e2eb261bab0bf4d6af914",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_769baa12ee9ec1ec",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-08-12",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210812/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210812/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210812/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210812/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-08-12",
        "first_collected_at": "2026-12-14T04:26:44+00:00",
        "methods": [
@@ -518,13 +925,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=37"
        ],
        "sha256": "ee6075be695a070990a49e30a39fbe2aad7428f48627e999639f316bb3a2ca13",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 18,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_df0b08c9a0522ad2",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-09-16",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20210916/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210916/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210916/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20210916/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-09-16",
        "first_collected_at": "2026-12-14T04:26:46+00:00",
        "methods": [
@@ -534,13 +957,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=38"
        ],
        "sha256": "3202455dfce786a4e94e9911c6b4be3e89c9dbee0da44bf96352d91d8f4b8cfe",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 19,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_0300164d11e17013",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-10-21",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20211021/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211021/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211021/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211021/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-10-21",
        "first_collected_at": "2026-12-14T04:26:47+00:00",
        "methods": [
@@ -550,13 +989,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=39"
        ],
        "sha256": "e87b18c8ede60c28369af0645c99dbfc02114347cb1d5b367bb6428b0e22edfd",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_f54ffa8f065c90d2",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-11-18",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20211118/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211118/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211118/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211118/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-11-18",
        "first_collected_at": "2026-12-14T04:26:49+00:00",
        "methods": [
@@ -566,13 +1021,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=40"
        ],
        "sha256": "ef81ce6bc205c7b4cde91fa3add1970cdf1f41c1f44e7fd84b1965229835bcbd",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_85e497e4378cffc8",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2021-12-16",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20211216/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211216/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211216/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20211216/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2021-12-16",
        "first_collected_at": "2026-12-14T04:26:50+00:00",
        "methods": [
@@ -582,13 +1053,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=41"
        ],
        "sha256": "a9aef46ce897d7fa57d15abf73bb2eb5944a47eda48af3bc793816e7a5a5c951",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_1b10dd4d9e74dd99",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-01-20",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220120/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220120/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220120/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220120/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-01-20",
        "first_collected_at": "2026-12-14T04:26:52+00:00",
        "methods": [
@@ -598,13 +1085,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=42"
        ],
        "sha256": "0485aeee02e34dcceabd419ade9765c40ab61bcfcbf55e2aa037ce732e2f1e52",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_a6d63104789c5238",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-02-17",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220217/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220217/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220217/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220217/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-02-17",
        "first_collected_at": "2026-12-14T04:26:54+00:00",
        "methods": [
@@ -614,13 +1117,22 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=43"
        ],
        "sha256": "7c91be7aedb0c8bd8761c78805319f342de8f59e5436663d3ef66604cfbcc7e0",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-03-17",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220317/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220317/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220317/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220317/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-03-17",
        "first_collected_at": "2026-12-14T04:26:55+00:00",
        "methods": [
@@ -630,13 +1142,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=44"
        ],
        "sha256": "e3038e880f33ab3b4d0675fbebd4e080108c559e2b243c8c13ea2e12c45dd32f",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_f56b731c3b1f9427",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-04-21",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220421/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220421/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220421/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220421/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-04-21",
        "first_collected_at": "2026-12-14T04:26:57+00:00",
        "methods": [
@@ -646,13 +1174,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=45"
        ],
        "sha256": "f497154eb624c1d583a29f308a9dae6896e226d17d82aa8e184c59fa4b22bd40",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_4315a505797d73f1",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-04-29",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220429/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220429/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220429/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220429/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-04-29",
        "first_collected_at": "2026-12-14T04:26:58+00:00",
        "methods": [
@@ -662,13 +1206,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=46"
        ],
        "sha256": "1f70f59a622be5a80cea1ad6a1f81826d96ff31fca6df159783d1a7ea5954903",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_5554efef72a5c46a",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-05-19",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220519/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220519/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220519/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220519/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-05-19",
        "first_collected_at": "2026-12-14T04:27:00+00:00",
        "methods": [
@@ -678,13 +1238,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=47"
        ],
        "sha256": "3366a86dbde8713571703d2df73f25d4bfe30c276400ac7f0dacaaa287af185d",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_50582632a9805195",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-06-23",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220623/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220623/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220623/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220623/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-06-23",
        "first_collected_at": "2026-12-14T04:27:02+00:00",
        "methods": [
@@ -694,13 +1270,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=48"
        ],
        "sha256": "2bf010de0c00aeb0fe07c58e6dc8813a7ca01e68ba7ae372c68cadcd8fabd323",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_812bf32160528bda",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-07-21",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220721/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220721/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220721/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220721/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-07-21",
        "first_collected_at": "2026-12-14T04:27:03+00:00",
        "methods": [
@@ -710,13 +1302,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=49"
        ],
        "sha256": "7bb0244cbcd2d376e6b6778fb97b59bb86026bcd01863476d40f499e12f41ee6",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_e71dc0c8c2bbfc5e",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-08-18",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220818/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220818/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220818/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220818/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-08-18",
        "first_collected_at": "2026-12-14T04:27:06+00:00",
        "methods": [
@@ -726,13 +1334,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=50"
        ],
        "sha256": "e1e8e8275dea29c69172c9379024eb8fd2392f74486cf292ff524297000b2543",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_d4271279913c3ae4",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-09-22",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20220922/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220922/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220922/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20220922/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-09-22",
        "first_collected_at": "2026-12-14T04:27:08+00:00",
        "methods": [
@@ -742,13 +1366,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=51"
        ],
        "sha256": "d27a55fc2213faf65835eef77934555e1cfa9fc1d5a9abdf9d6f05b4ea28b88c",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_3287a423bc9cd05d",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-10-20",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20221020/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221020/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221020/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221020/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-10-20",
        "first_collected_at": "2026-12-14T04:27:10+00:00",
        "methods": [
@@ -758,13 +1398,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=52"
        ],
        "sha256": "6cd1144f9072f7f5105cc837220a06951c30729e07357854ed5e568246523451",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_4abced52e47cd017",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-11-17",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20221117/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221117/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221117/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221117/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-11-17",
        "first_collected_at": "2026-12-14T04:27:11+00:00",
        "methods": [
@@ -774,13 +1430,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=53"
        ],
        "sha256": "8d8ae9d3e033d21a10bbb65dec682c0aab18fb97a357db2ea77cd836950189e6",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_1d9de68866878607",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2022-12-15",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20221215/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221215/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221215/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20221215/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2022-12-15",
        "first_collected_at": "2026-12-14T04:27:13+00:00",
        "methods": [
@@ -790,13 +1462,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=54"
        ],
        "sha256": "52d705cda1daf8a3c098cf7e6065979d28cc3c2f1f0ad3408d0a3e131e71facb",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_a910ada87897c7b6",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-01-18",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230118/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230118/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230118/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230118/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-01-18",
        "first_collected_at": "2026-12-14T04:27:14+00:00",
        "methods": [
@@ -806,13 +1494,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=55"
        ],
        "sha256": "eeff5f181923be004803c3edb8cd797472e543cf16176b06b3c92c8f70c2f0ca",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_2ab60c329b97996b",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-02-15",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230215/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230215/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230215/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230215/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-02-15",
        "first_collected_at": "2026-12-14T04:27:16+00:00",
        "methods": [
@@ -822,13 +1526,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=56"
        ],
        "sha256": "a8d10743122e1f61f3009c4d47877287b26999da1efcfb717cee832b5b5cbe6a",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_75d2740357df560c",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-03-15",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230315/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230315/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230315/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230315/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-03-15",
        "first_collected_at": "2026-12-14T04:27:17+00:00",
        "methods": [
@@ -838,13 +1558,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=57"
        ],
        "sha256": "6e5d442a3a015670e64284bd366f5cf1f2be63a10481a62abd43f155282c952b",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_da896dfa452968e4",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-03-29",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230329/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230329/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230329/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230329/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-03-29",
        "first_collected_at": "2026-12-14T04:27:19+00:00",
        "methods": [
@@ -854,13 +1590,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=58"
        ],
        "sha256": "a85a346cab534f119619e289c587b17c7800ee2035f1a69d230a1382c1e3a060",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_3bd02bc52a3a669d",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-04-19",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230419/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230419/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230419/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230419/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-04-19",
        "first_collected_at": "2026-12-14T04:27:21+00:00",
        "methods": [
@@ -870,13 +1622,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=59"
        ],
        "sha256": "feccd45a61ca056f318ab74109c8b278e01673940eb555efc414774bd38739c6",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_fe056725e5894c95",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-05-17",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230517/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230517/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230517/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230517/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-05-17",
        "first_collected_at": "2026-12-14T04:27:24+00:00",
        "methods": [
@@ -886,13 +1654,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=60"
        ],
        "sha256": "cd41ebada59c579da258d5285b776700c8bffa51bf8446af4466e48498b0ad76",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_9d1bc4a40a9b4ebc",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-06-21",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230621/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230621/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230621/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230621/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-06-21",
        "first_collected_at": "2026-12-14T04:27:25+00:00",
        "methods": [
@@ -902,13 +1686,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=61"
        ],
        "sha256": "399309b168fb310a477eff25ede07ddbfa0ab514d0dc69dfa1628c1386df2821",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 23,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버운용",
+         "claim_id": "clm_a674d720a4379014",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-07-26",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230726/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230726/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230726/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230726/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-07-26",
        "first_collected_at": "2026-12-14T04:27:27+00:00",
        "methods": [
@@ -918,13 +1718,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=62"
        ],
        "sha256": "a676e17731e3b6ac979f716c10ba93aeb2d99d9efeceb2ffaddb3fa75d0e4072",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_e75ec1d7993afeaa",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-08-23",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230823/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230823/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230823/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230823/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-08-23",
        "first_collected_at": "2026-12-14T04:27:28+00:00",
        "methods": [
@@ -934,13 +1750,29 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=63"
        ],
        "sha256": "e42003a35b2847c8a20f658e7995087d426e3c5f0e18ca79866f3d6efbc0d7b0",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
-       "matched": []
+       "names_subject": true,
+       "claims": 22,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_46ebeeaa9535422a",
+         "service_carried": true
+        }
+       ]
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-09-20",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20230920/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230920/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230920/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20230920/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-09-20",
        "first_collected_at": "2026-12-14T04:27:30+00:00",
        "methods": [
@@ -950,13 +1782,22 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=64"
        ],
        "sha256": "f2fbaceaf031e2fbd952372acfc75be38c696431a6bac0c10f53526acc5c977f",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-10-25",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20231025/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231025/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231025/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231025/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-10-25",
        "first_collected_at": "2026-12-14T04:27:32+00:00",
        "methods": [
@@ -966,13 +1807,22 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=65"
        ],
        "sha256": "69fb01c6949eaeb841d01f25391c4dc72ec9dd7048e8aa7f33d7868a4cebb0a7",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-11-15",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20231115/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231115/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231115/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231115/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-11-15",
        "first_collected_at": "2026-12-14T04:27:33+00:00",
        "methods": [
@@ -982,13 +1832,22 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=66"
        ],
        "sha256": "e31bdda24ba26601708aaca3ec9041a4b68b102c6c2d3de9208792cc0ac054e1",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2023-12-20",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20231220/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231220/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231220/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20231220/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2023-12-20",
        "first_collected_at": "2026-12-14T04:27:35+00:00",
        "methods": [
@@ -998,13 +1857,22 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=67"
        ],
        "sha256": "2c0ea0eac4b0ca524d136636263872f996288f03a8fa53de760b7d50effe702e",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2024-01-24",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20240124/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20240124/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20240124/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20240124/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2024-01-24",
        "first_collected_at": "2026-12-14T04:27:36+00:00",
        "methods": [
@@ -1014,13 +1882,22 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=68"
        ],
        "sha256": "487a4cd0cae40715fa30e41248ef2db88a48e6f9d86445c98ae034fc5a2d1067",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": true,
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": "2024-01-29",
+       "text_block_hit": true,
+       "relation_list_found": true,
+       "attachments": [
+        "https://privacy.sktelecom.com/resources/download/20240129/Attachment_3.Information_provided_by_other_organizations_to_provide_basic_services.pdf",
+        "https://privacy.sktelecom.com/resources/download/20240129/Attachment_4.Consignment_of_personal_information_processing_duties.pdf",
+        "https://privacy.sktelecom.com/resources/download/20240129/Attachment_5.Provided_third_party_of_collected_personal_information.pdf",
+        "https://privacy.sktelecom.com/resources/download/20240129/Attachment_9.Processing_of_pseudonym_information.pdf"
+       ],
+       "attachments_captured": 4,
        "effective_at": "2024-01-29",
        "first_collected_at": "2026-12-14T04:27:38+00:00",
        "methods": [
@@ -1030,13 +1907,17 @@
         "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=69"
        ],
        "sha256": "e9a263ba7d20dd0c967860dc55349da067f89865a7155f920cae72cb55b68b34",
-       "names_subject": false,
-       "claims": 0,
-       "service_scoped": false,
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": true,
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-02-28",
        "first_collected_at": "2026-12-14T04:27:41+00:00",
        "methods": [
@@ -1053,12 +1934,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_190eb646c907355d"
+         "claim_id": "clm_190eb646c907355d",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-03-20",
        "first_collected_at": "2026-12-14T04:27:44+00:00",
        "methods": [
@@ -1075,12 +1961,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_aa87479f92148eba"
+         "claim_id": "clm_aa87479f92148eba",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-04-24",
        "first_collected_at": "2026-12-14T04:27:47+00:00",
        "methods": [
@@ -1097,12 +1988,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_20360720740fde94"
+         "claim_id": "clm_20360720740fde94",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-05-22",
        "first_collected_at": "2026-12-14T04:27:50+00:00",
        "methods": [
@@ -1119,12 +2015,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_96cba51e660d9e5c"
+         "claim_id": "clm_96cba51e660d9e5c",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-06-26",
        "first_collected_at": "2026-12-14T04:27:53+00:00",
        "methods": [
@@ -1141,12 +2042,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_1ecf58fe833444bc"
+         "claim_id": "clm_1ecf58fe833444bc",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-07-17",
        "first_collected_at": "2026-12-14T04:27:56+00:00",
        "methods": [
@@ -1163,12 +2069,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_d18d933f8a9bd98c"
+         "claim_id": "clm_d18d933f8a9bd98c",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-08-28",
        "first_collected_at": "2026-12-14T04:27:59+00:00",
        "methods": [
@@ -1185,12 +2096,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_d635b7314e76fa1e"
+         "claim_id": "clm_d635b7314e76fa1e",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-09-25",
        "first_collected_at": "2026-12-14T04:28:01+00:00",
        "methods": [
@@ -1207,12 +2123,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_dfb2788f6dbf99c6"
+         "claim_id": "clm_dfb2788f6dbf99c6",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": true,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-10-23",
        "first_collected_at": "2026-12-14T04:28:05+00:00",
        "methods": [
@@ -1229,12 +2150,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_5e611114257b9487"
+         "claim_id": "clm_5e611114257b9487",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-11-20",
        "first_collected_at": "2026-12-14T04:28:09+00:00",
        "methods": [
@@ -1251,12 +2177,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_f638298f337045f8"
+         "claim_id": "clm_f638298f337045f8",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-12-18",
        "first_collected_at": "2026-12-14T04:28:13+00:00",
        "methods": [
@@ -1273,12 +2204,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_cf8edb07eb56af3b"
+         "claim_id": "clm_cf8edb07eb56af3b",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-01-22",
        "first_collected_at": "2026-12-14T04:28:15+00:00",
        "methods": [
@@ -1295,12 +2231,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_7cfa24493a47491b"
+         "claim_id": "clm_7cfa24493a47491b",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-02-26",
        "first_collected_at": "2026-12-14T04:28:18+00:00",
        "methods": [
@@ -1317,12 +2258,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_f549d68e1496c121"
+         "claim_id": "clm_f549d68e1496c121",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-03-26",
        "first_collected_at": "2026-12-14T04:28:20+00:00",
        "methods": [
@@ -1339,12 +2285,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_0e9a8fa244b72c83"
+         "claim_id": "clm_0e9a8fa244b72c83",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-04-23",
        "first_collected_at": "2026-12-14T04:28:23+00:00",
        "methods": [
@@ -1361,12 +2312,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_d8b7731e4b6e86cf"
+         "claim_id": "clm_d8b7731e4b6e86cf",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-05-28",
        "first_collected_at": "2026-12-14T04:28:25+00:00",
        "methods": [
@@ -1383,12 +2339,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_790189cc750b33bf"
+         "claim_id": "clm_790189cc750b33bf",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-06-25",
        "first_collected_at": "2026-12-14T04:28:28+00:00",
        "methods": [
@@ -1405,12 +2366,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_d3dabe664706f68c"
+         "claim_id": "clm_d3dabe664706f68c",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-07-11",
        "first_collected_at": "2026-12-14T04:28:30+00:00",
        "methods": [
@@ -1427,12 +2393,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_3246ebd07347618c"
+         "claim_id": "clm_3246ebd07347618c",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-07-23",
        "first_collected_at": "2026-12-14T04:28:33+00:00",
        "methods": [
@@ -1449,12 +2420,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_2bd32ad946286e4f"
+         "claim_id": "clm_2bd32ad946286e4f",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-08-07",
        "first_collected_at": "2026-12-14T04:28:35+00:00",
        "methods": [
@@ -1471,12 +2447,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_579dc9955b0082ff"
+         "claim_id": "clm_579dc9955b0082ff",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-08-27",
        "first_collected_at": "2026-12-14T04:28:39+00:00",
        "methods": [
@@ -1493,12 +2474,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_e804c12ef69d49d4"
+         "claim_id": "clm_e804c12ef69d49d4",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-09-24",
        "first_collected_at": "2026-12-13T22:46:42+00:00",
        "methods": [
@@ -1515,12 +2501,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_cf3056d92b7e8024"
+         "claim_id": "clm_cf3056d92b7e8024",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-09-24",
        "first_collected_at": "2026-12-14T02:53:51+00:00",
        "methods": [
@@ -1537,12 +2528,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_b332b37455f6d52b"
+         "claim_id": "clm_b332b37455f6d52b",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-10-13",
        "first_collected_at": "2026-12-14T04:28:42+00:00",
        "methods": [
@@ -1559,12 +2555,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_002edb2be687847b"
+         "claim_id": "clm_002edb2be687847b",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-10-29",
        "first_collected_at": "2026-12-14T04:28:44+00:00",
        "methods": [
@@ -1581,12 +2582,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_1bb4b69571c5845f"
+         "claim_id": "clm_1bb4b69571c5845f",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-11-26",
        "first_collected_at": "2026-12-14T04:28:47+00:00",
        "methods": [
@@ -1603,12 +2609,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_60e57b953044d0e7"
+         "claim_id": "clm_60e57b953044d0e7",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-12-24",
        "first_collected_at": "2026-12-14T04:28:49+00:00",
        "methods": [
@@ -1625,12 +2636,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_66093a65c72c566c"
+         "claim_id": "clm_66093a65c72c566c",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-01-28",
        "first_collected_at": "2026-12-14T04:28:52+00:00",
        "methods": [
@@ -1647,12 +2663,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_43ad71402058e475"
+         "claim_id": "clm_43ad71402058e475",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-02-25",
        "first_collected_at": "2026-12-14T01:01:43+00:00",
        "methods": [
@@ -1669,12 +2690,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_b5aab8313bbf42b4"
+         "claim_id": "clm_b5aab8313bbf42b4",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-03-25",
        "first_collected_at": "2026-12-14T01:01:46+00:00",
        "methods": [
@@ -1691,12 +2717,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_06f0c45082799bbe"
+         "claim_id": "clm_06f0c45082799bbe",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-04-29",
        "first_collected_at": "2026-12-14T01:01:47+00:00",
        "methods": [
@@ -1713,12 +2744,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_3ba10c766e810f3e"
+         "claim_id": "clm_3ba10c766e810f3e",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-05-27",
        "first_collected_at": "2026-12-14T01:01:24+00:00",
        "methods": [
@@ -1735,12 +2771,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_0fc1fa9d49fe2031"
+         "claim_id": "clm_0fc1fa9d49fe2031",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-06-24",
        "first_collected_at": "2026-12-14T01:01:26+00:00",
        "methods": [
@@ -1757,12 +2798,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_8490bff833a14a32"
+         "claim_id": "clm_8490bff833a14a32",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-07-01",
        "first_collected_at": "2026-12-14T01:01:28+00:00",
        "methods": [
@@ -1779,12 +2825,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_b8be9e85a62d9b28"
+         "claim_id": "clm_b8be9e85a62d9b28",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-07-29",
        "first_collected_at": "2026-12-14T01:01:30+00:00",
        "methods": [
@@ -1801,12 +2852,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_a4ba6f83b3d6c6e9"
+         "claim_id": "clm_a4ba6f83b3d6c6e9",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-08-19",
        "first_collected_at": "2026-12-14T01:01:34+00:00",
        "methods": [
@@ -1823,12 +2879,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_94b663441654c926"
+         "claim_id": "clm_94b663441654c926",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-09-02",
        "first_collected_at": "2026-12-14T01:01:36+00:00",
        "methods": [
@@ -1845,12 +2906,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_f9abe36396cbdc1f"
+         "claim_id": "clm_f9abe36396cbdc1f",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-09-30",
        "first_collected_at": "2026-12-14T01:01:38+00:00",
        "methods": [
@@ -1867,12 +2933,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_f110d9af549f4936"
+         "claim_id": "clm_f110d9af549f4936",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-10-28",
        "first_collected_at": "2026-12-14T01:01:40+00:00",
        "methods": [
@@ -1889,12 +2960,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_4dc69d5196905610"
+         "claim_id": "clm_4dc69d5196905610",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-11-25",
        "first_collected_at": "2026-12-13T22:46:40+00:00",
        "methods": [
@@ -1912,12 +2988,17 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_c1ce10cfad79d451"
+         "claim_id": "clm_c1ce10cfad79d451",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-11-25",
        "first_collected_at": "2026-12-14T02:53:48+00:00",
        "methods": [
@@ -1934,12 +3015,13 @@
         {
          "kind": "outsourcing",
          "task": "서비스에 필요한 서버 운용",
-         "claim_id": "clm_2be76b7373114542"
+         "claim_id": "clm_2be76b7373114542",
+         "service_carried": false
         }
        ]
       }
      ],
-     "first_seen": "2024-02-28",
+     "first_seen": "2019-10-17",
      "last_seen": "2026-11-25",
      "earliest_version": "2018-09-01",
      "list_missing_before_first_seen": [
@@ -1950,57 +3032,18 @@
       "2018-11-23",
       "2018-12-14",
       "2019-01-30",
-      "2019-02-22",
-      "2019-03-28",
-      "2019-05-02",
-      "2019-06-25",
-      "2019-08-29",
-      "2019-12-05",
-      "2020-01-10",
-      "2020-02-27",
-      "2020-03-26",
-      "2020-04-23",
-      "2020-05-28",
-      "2020-07-02",
-      "2020-08-05",
-      "2020-09-10",
-      "2020-10-15",
-      "2020-11-26",
-      "2020-12-29",
-      "2021-01-28",
-      "2021-02-18",
-      "2021-03-04",
-      "2021-04-01",
-      "2021-05-13",
-      "2021-06-17",
-      "2021-07-15",
-      "2021-08-12",
-      "2021-09-16",
-      "2021-10-21",
-      "2021-11-18",
-      "2021-12-16",
-      "2022-01-20",
+      "2019-02-22"
+     ],
+     "absent_just_before": "2019-08-28",
+     "absent_with_list": [
+      "2019-05-01",
+      "2019-06-24",
+      "2019-08-28"
+     ],
+     "in_latest_version": true,
+     "dated_versions": 105,
+     "text_only": [
       "2022-02-17",
-      "2022-03-17",
-      "2022-04-21",
-      "2022-04-29",
-      "2022-05-19",
-      "2022-06-23",
-      "2022-07-21",
-      "2022-08-18",
-      "2022-09-22",
-      "2022-10-20",
-      "2022-11-17",
-      "2022-12-15",
-      "2023-01-18",
-      "2023-02-15",
-      "2023-03-15",
-      "2023-03-29",
-      "2023-04-19",
-      "2023-05-17",
-      "2023-06-21",
-      "2023-07-26",
-      "2023-08-23",
       "2023-09-20",
       "2023-10-25",
       "2023-11-15",
@@ -2008,17 +3051,28 @@
       "2024-01-24",
       "2024-01-29"
      ],
-     "absent_with_list": [],
-     "in_latest_version": true,
-     "dated_versions": 105,
+     "text_first_seen": "2019-10-17",
      "gaps": [],
-     "named_without_claim": []
+     "named_without_claim": [
+      "2018-09-01",
+      "2018-10-05",
+      "2018-10-12",
+      "2018-10-26",
+      "2018-11-23",
+      "2018-12-14",
+      "2019-01-30",
+      "2019-02-22"
+     ]
     },
     {
      "counterparty": "행복커넥트",
      "versions": [
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2017-11-10",
        "first_collected_at": "2021-03-02T17:37:44+00:00",
        "methods": [
@@ -2034,7 +3088,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2017-11-10",
        "first_collected_at": "2022-01-24T15:12:42+00:00",
        "methods": [
@@ -2050,7 +3108,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2017-11-10",
        "first_collected_at": "2026-12-13T22:55:23+00:00",
        "methods": [
@@ -2070,9 +3132,12 @@
      "last_seen": null,
      "earliest_version": "2017-11-10",
      "list_missing_before_first_seen": [],
+     "absent_just_before": null,
      "absent_with_list": [],
      "in_latest_version": false,
      "dated_versions": 3,
+     "text_only": [],
+     "text_first_seen": null,
      "gaps": [],
      "named_without_claim": []
     }
@@ -2089,7 +3154,11 @@
      "counterparty": "밀알복지재단",
      "versions": [
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2018-06-11",
        "first_collected_at": "2026-12-14T01:01:54+00:00",
        "methods": [
@@ -2106,12 +3175,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
-         "claim_id": "clm_230cbc883bd028e2"
+         "claim_id": "clm_230cbc883bd028e2",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2018-12-06",
        "first_collected_at": "2026-12-14T01:01:56+00:00",
        "methods": [
@@ -2128,12 +3202,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
-         "claim_id": "clm_e69ad8ca28be1fc7"
+         "claim_id": "clm_e69ad8ca28be1fc7",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2019-03-11",
        "first_collected_at": "2026-12-14T01:01:58+00:00",
        "methods": [
@@ -2150,12 +3229,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
-         "claim_id": "clm_d6971dcd864e978e"
+         "claim_id": "clm_d6971dcd864e978e",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2019-07-17",
        "first_collected_at": "2026-12-14T01:02:01+00:00",
        "methods": [
@@ -2172,12 +3256,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
-         "claim_id": "clm_31d781a72a031804"
+         "claim_id": "clm_31d781a72a031804",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2021-08-18",
        "first_collected_at": "2026-12-14T01:02:03+00:00",
        "methods": [
@@ -2194,12 +3283,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액)수집대행 및 전달",
-         "claim_id": "clm_e269f0b8f41aebe4"
+         "claim_id": "clm_e269f0b8f41aebe4",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2022-10-06",
        "first_collected_at": "2026-12-14T01:02:06+00:00",
        "methods": [
@@ -2216,12 +3310,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액)수집대행 및 전달",
-         "claim_id": "clm_6728bf63aa205175"
+         "claim_id": "clm_6728bf63aa205175",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-05-29",
        "first_collected_at": "2026-12-13T22:46:46+00:00",
        "methods": [
@@ -2238,12 +3337,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
-         "claim_id": "clm_1f5cd7a83f45a93b"
+         "claim_id": "clm_1f5cd7a83f45a93b",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-10-04",
        "first_collected_at": "2026-12-14T01:02:08+00:00",
        "methods": [
@@ -2260,12 +3364,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
-         "claim_id": "clm_d840aa9b8414bc57"
+         "claim_id": "clm_d840aa9b8414bc57",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-06-19",
        "first_collected_at": "2026-12-14T01:02:10+00:00",
        "methods": [
@@ -2282,12 +3391,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
-         "claim_id": "clm_6cb1d52c1ae4b8ea"
+         "claim_id": "clm_6cb1d52c1ae4b8ea",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-03-31",
        "first_collected_at": "2026-12-13T22:46:49+00:00",
        "methods": [
@@ -2304,12 +3418,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 ",
-         "claim_id": "clm_c85769eca541ddad"
+         "claim_id": "clm_c85769eca541ddad",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-07-29",
        "first_collected_at": "2026-12-14T01:02:13+00:00",
        "methods": [
@@ -2326,12 +3445,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 ",
-         "claim_id": "clm_7000fac20e97c02d"
+         "claim_id": "clm_7000fac20e97c02d",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-09-03",
        "first_collected_at": "2026-12-14T01:02:15+00:00",
        "methods": [
@@ -2348,12 +3472,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금의 세제혜택을 위하여 국세청 전자기부금영수증 등록 및 기부금영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
-         "claim_id": "clm_dd7d8a8fb85517aa"
+         "claim_id": "clm_dd7d8a8fb85517aa",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-12-01",
        "first_collected_at": "2026-12-13T22:46:44+00:00",
        "methods": [
@@ -2370,7 +3499,8 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금의 세제혜택을 위하여 국세청 전자기부금영수증 등록 및 기부금영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
-         "claim_id": "clm_753daf8e14958081"
+         "claim_id": "clm_753daf8e14958081",
+         "service_carried": false
         }
        ]
       }
@@ -2379,9 +3509,12 @@
      "last_seen": "2026-12-01",
      "earliest_version": "2018-06-11",
      "list_missing_before_first_seen": [],
+     "absent_just_before": null,
      "absent_with_list": [],
      "in_latest_version": true,
      "dated_versions": 13,
+     "text_only": [],
+     "text_first_seen": "2018-06-11",
      "gaps": [],
      "named_without_claim": []
     }
@@ -2398,7 +3531,11 @@
      "counterparty": "플랜코리아",
      "versions": [
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": null,
        "first_collected_at": "2026-12-13T22:46:56+00:00",
        "methods": [
@@ -2415,7 +3552,8 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
-         "claim_id": "clm_83e417c9f5d1e4dc"
+         "claim_id": "clm_83e417c9f5d1e4dc",
+         "service_carried": false
         }
        ]
       }
@@ -2424,9 +3562,12 @@
      "last_seen": "2026-12-13",
      "earliest_version": null,
      "list_missing_before_first_seen": [],
+     "absent_just_before": null,
      "absent_with_list": [],
      "in_latest_version": true,
      "dated_versions": 0,
+     "text_only": [],
+     "text_first_seen": "2026-12-13",
      "gaps": [],
      "named_without_claim": []
     },
@@ -2434,7 +3575,11 @@
      "counterparty": "세이브더칠드런",
      "versions": [
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2018-12-22",
        "first_collected_at": "2026-12-13T22:46:51+00:00",
        "methods": [
@@ -2451,12 +3596,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
-         "claim_id": "clm_b29b961fe1217617"
+         "claim_id": "clm_b29b961fe1217617",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-03-20",
        "first_collected_at": "2026-12-14T01:02:17+00:00",
        "methods": [
@@ -2473,12 +3623,17 @@
         {
          "kind": "outsourcing",
          "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
-         "claim_id": "clm_4da48327ac7875e8"
+         "claim_id": "clm_4da48327ac7875e8",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-05-17",
        "first_collected_at": "2026-12-14T01:02:20+00:00",
        "methods": [
@@ -2494,7 +3649,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-07-27",
        "first_collected_at": "2026-12-14T01:02:23+00:00",
        "methods": [
@@ -2510,7 +3669,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-11-03",
        "first_collected_at": "2026-12-14T01:02:25+00:00",
        "methods": [
@@ -2526,7 +3689,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-05-30",
        "first_collected_at": "2026-12-14T01:02:28+00:00",
        "methods": [
@@ -2542,7 +3709,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2024-09-10",
        "first_collected_at": "2026-12-14T01:02:32+00:00",
        "methods": [
@@ -2558,7 +3729,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-02-13",
        "first_collected_at": "2026-12-14T01:02:35+00:00",
        "methods": [
@@ -2574,7 +3749,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-03-11",
        "first_collected_at": "2026-12-14T01:02:37+00:00",
        "methods": [
@@ -2590,7 +3769,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2025-11-25",
        "first_collected_at": "2026-12-14T01:02:40+00:00",
        "methods": [
@@ -2606,7 +3789,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-07-23",
        "first_collected_at": "2026-12-14T01:02:43+00:00",
        "methods": [
@@ -2622,7 +3809,11 @@
        "matched": []
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": false,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2026-09-08",
        "first_collected_at": "2026-12-14T01:02:47+00:00",
        "methods": [
@@ -2638,7 +3829,13 @@
        "matched": []
       },
       {
-       "relation_list_found": false,
+       "list_date": null,
+       "text_block_hit": false,
+       "relation_list_found": true,
+       "attachments": [
+        "https://www.sc.or.kr/help/page08.do"
+       ],
+       "attachments_captured": 1,
        "effective_at": "2026-11-03",
        "first_collected_at": "2026-12-14T01:02:50+00:00",
        "methods": [
@@ -2648,19 +3845,29 @@
         "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=884&CATEGORY_NO=2&INDEX=0&FLAG=use"
        ],
        "sha256": "4338a33cd7d217dc8fc704833e4322c75217b8c976850dbe605c1fad29bc3427",
-       "names_subject": false,
-       "claims": 0,
+       "names_subject": true,
+       "claims": 1,
        "service_scoped": false,
-       "matched": []
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_c45b5a156f7f3145",
+         "service_carried": false
+        }
+       ]
       }
      ],
      "first_seen": "2018-12-22",
-     "last_seen": "2023-03-20",
+     "last_seen": "2026-11-03",
      "earliest_version": "2018-12-22",
      "list_missing_before_first_seen": [],
+     "absent_just_before": null,
      "absent_with_list": [],
-     "in_latest_version": false,
+     "in_latest_version": true,
      "dated_versions": 13,
+     "text_only": [],
+     "text_first_seen": "2018-12-22",
      "gaps": [],
      "named_without_claim": []
     }
@@ -2677,7 +3884,11 @@
      "counterparty": "SK가스",
      "versions": [
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2020-01-30",
        "first_collected_at": "2021-01-17T02:08:37+00:00",
        "methods": [
@@ -2694,17 +3905,23 @@
         {
          "kind": "third_party_provision",
          "task": "맞춤형 고객 혜택(맞춤형 정보, 쿠폰 등 제공)",
-         "claim_id": "clm_836c049d83bdc1a8"
+         "claim_id": "clm_836c049d83bdc1a8",
+         "service_carried": false
         },
         {
          "kind": "outsourcing",
          "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
-         "claim_id": "clm_a42d2389571dfc63"
+         "claim_id": "clm_a42d2389571dfc63",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2022-05-17",
        "first_collected_at": "2022-07-17T10:26:15+00:00",
        "methods": [
@@ -2721,17 +3938,23 @@
         {
          "kind": "third_party_provision",
          "task": "맞춤형 고객 혜택 (맞춤형 정보, 쿠폰 등 제공)",
-         "claim_id": "clm_552de2df2b34159f"
+         "claim_id": "clm_552de2df2b34159f",
+         "service_carried": false
         },
         {
          "kind": "outsourcing",
          "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
-         "claim_id": "clm_58ddb4e097bd9f4d"
+         "claim_id": "clm_58ddb4e097bd9f4d",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": "2023-07-19",
        "first_collected_at": "2023-09-24T00:17:09+00:00",
        "methods": [
@@ -2748,12 +3971,17 @@
         {
          "kind": "outsourcing",
          "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
-         "claim_id": "clm_990d9df4659a5a5b"
+         "claim_id": "clm_990d9df4659a5a5b",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": null,
        "first_collected_at": "2025-01-22T21:22:48+00:00",
        "methods": [
@@ -2770,12 +3998,17 @@
         {
          "kind": "outsourcing",
          "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
-         "claim_id": "clm_c2ac7809f903ab9a"
+         "claim_id": "clm_c2ac7809f903ab9a",
+         "service_carried": false
         }
        ]
       },
       {
+       "list_date": null,
+       "text_block_hit": false,
        "relation_list_found": true,
+       "attachments": [],
+       "attachments_captured": 0,
        "effective_at": null,
        "first_collected_at": "2026-08-15T09:09:19+00:00",
        "methods": [
@@ -2793,12 +4026,14 @@
         {
          "kind": "third_party_provision",
          "task": "· OK 캐쉬백 서비스 가입 및 서비스 제공 · OK 캐쉬백 제휴 가맹점과의 각종 포인트 정산 · OK 캐쉬백 서비스 제공 관련 고지사항 전달, 본인의사 확인, 서비스 관련 상담,",
-         "claim_id": "clm_a210fc285cc4c2dd"
+         "claim_id": "clm_a210fc285cc4c2dd",
+         "service_carried": false
         },
         {
          "kind": "outsourcing",
          "task": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
-         "claim_id": "clm_fd6899d2637ea208"
+         "claim_id": "clm_fd6899d2637ea208",
+         "service_carried": false
         }
        ]
       }
@@ -2807,9 +4042,12 @@
      "last_seen": "2026-08-15",
      "earliest_version": "2020-01-30",
      "list_missing_before_first_seen": [],
+     "absent_just_before": null,
      "absent_with_list": [],
      "in_latest_version": true,
      "dated_versions": 3,
+     "text_only": [],
+     "text_first_seen": "2020-01-30",
      "gaps": [],
      "named_without_claim": []
     }
@@ -2826,7 +4064,7 @@
     "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
     "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
     "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
-    "SK텔레콤: 공개 원문상 첫 기재는 2024-02-28이지만, 그 이전 버전은 위탁 목록이 본문에 없다. 실제 시작 시점은 계약서로 확인",
+    "SK텔레콤: 공개 원문상 2019-10-17 버전에서 처음 기재됐다. 직전 목록 버전(2019-08-28)에는 없었다. 계약 시작일과 대조",
     "행복커넥트: 방침에 SK플래닛 기재 없음. 이 기관과의 직접 계약이 있는지"
    ]
   },
@@ -2913,7 +4151,6 @@
     "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
     "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
     "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
-    "세이브더칠드런: 현재 방침에서 빠짐(마지막 기재 2023-03-20). 관계 종료 시점과 보유 개인정보의 반환·파기 기록",
     "플랜코리아: 시행일이 표시된 과거 버전이 없어 시작 시점을 공개 자료로 알 수 없음",
     "세이브더칠드런: 수집한 가장 이른 버전(2018-12-22)부터 기재됨. 실제 시작 시점은 계약서로 확인"
    ]

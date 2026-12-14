@@ -106,6 +106,13 @@ class TextTablesTest(unittest.TestCase):
         self.assertEqual(len(tables), 1)
         self.assertEqual(tables[0]["rows"][1:], [["(주)가상A", "결제", "탈퇴 시"], ["(주)가상B", "포인트", "탈퇴 시"]])
 
+    def test_pdf_layout_continuation_and_wrapped_rows(self):
+        text = ("구분 (서비스명)\t위탁 협력회사\t위탁 업무 내용\n가상돌봄\t가상망㈜\t서버운용\n가상플래닛\t서버운용\n"
+                "가상보안\t유지보수 및 웹\n사이트 운영\n제6조 제3자 제공\n")
+        rows = extract.text_tables(text)[0]["rows"][1:]
+        self.assertEqual(rows, [["가상돌봄", "가상망㈜", "서버운용"], ["가상돌봄", "가상플래닛", "서버운용"],
+                                ["가상돌봄", "가상보안", "유지보수 및 웹 사이트 운영"]])
+
 
 class VersionLinkTest(unittest.TestCase):
     def test_links_options_and_label_dates(self):

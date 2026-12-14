@@ -151,7 +151,7 @@
   3. `sitemap.xml`과 흔한 경로(`/privacy`, `/policy/privacy` 등)
   4. 앱 서비스는 Google Play 등록정보의 방침 URL
   5. 검색 엔진. 위 경로로 못 찾은 경우에만 쓴다. 결과 URL이 회사 도메인(또는 확인된 그룹 공통 방침 도메인)과 맞지 않으면 `candidate`로만 두고 수동 확인한다.
-- [x] **페이지 캡처** (`ppdb collect`, 2026-12-14. 첨부파일 열기는 남음):
+- [x] **페이지 캡처** (`ppdb collect`, 2026-12-14. 위탁·제공 목록 첨부(PDF·현황 페이지)는 `ppdb attachments` → `collect --via attachment`로 수집):
   - 클릭을 짐작하기 전에 모든 frame의 DOM을 숨김 요소까지 포함해 저장한다. 아코디언·탭 내용은 대개 이미 DOM 안에 있다.
   - DOM에 없는 내용이 XHR이나 PDF로 오는 경우에만 해당 탭·링크를 연다. 연 경로는 `action_log`에 기록한다.
   - 평탄화하기 전에 `<table>`을 행·열 JSON으로 추출한다. 수탁사·업무 열을 그대로 보존한다.
@@ -195,9 +195,9 @@
 
 - [x] `case-studies/skplanet/services.json`을 `service`/`asset`/`claim(origin=manual_research)`으로 옮긴다. 기존 `evidence_class`는 `kind`와 근거 등급으로 나눈다.
 - [x] (`ppdb case-report`, 2026-12-14) 수동 조사 S01~S12와 DB의 SK플래닛 `incoming`·`outgoing`을 서비스·기관·관계 유형별로 대조한다. 이름 대조에서 일치하지 않은 10개 기관은 원문 수집 공백인지 파싱 공백인지 구분한다.
-- [ ] 행복커뮤니티, 행복충전, 기부금 처리처럼 방침에 처리 업무가 나오는 사례부터 원문과 시점을 검증한다. 구축·공동사업은 `construction`/`partnership`으로 유지한다.
+- [x] (2026-12-14, `ppdb case-timeline` → `reports/skplanet-case-timeline-20261214.md`. SKT 과거 버전 105개와 첨부 PDF, SK가스·행복커넥트 Wayback, 세이브더칠드런 위탁현황 페이지를 수집해 확인) 행복커뮤니티, 행복충전, 기부금 처리처럼 방침에 처리 업무가 나오는 사례부터 원문과 시점을 검증한다. 구축·공동사업은 `construction`/`partnership`으로 유지한다.
 - [x] (2026-12-14: 보고서 §7의 공개 식별자를 `asset`/`service_asset`으로 적재. 공유 자산: OK캐쉬백 앱 내 기부·결제 기능 = S07·S09·S10. 해피해빗·에코얼라이언스는 S03 자산 식별자가 없어 미확인) 해피해빗·에코얼라이언스, 여러 기관의 OK캐쉬백 기부처럼 같은 시스템일 수 있는 행은 서비스와 자산을 나눠 검토한다.
-- [ ] 공개 자료로 확인할 수 없는 현재 계약, 운영 책임, 내부 자산대장 등록 여부는 `needs_internal_check`로 두고, 내부 확인 항목을 보고한다.
+- [x] (2026-12-14, 같은 보고서의 '내부 확인 항목'. 판정은 바꾸지 않고 행마다 확인할 내부 자료를 적었다) 공개 자료로 확인할 수 없는 현재 계약, 운영 책임, 내부 자산대장 등록 여부는 `needs_internal_check`로 두고, 내부 확인 항목을 보고한다.
 
 **완료 기준:** 사례 행마다 사례 판정(`db_confirmed`, `collection_gap`, `parsing_gap`, `business_only`, `needs_internal_check`) 하나와 그 근거가 붙는다. 공개 근거만으로 보안관리 누락을 확정하지 않는다.
 

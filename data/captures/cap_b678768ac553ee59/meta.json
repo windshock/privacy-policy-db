@@ -1,0 +1,46 @@
+{
+ "capture_id": "cap_b678768ac553ee59",
+ "org_id": "org:SK텔레콤",
+ "source_id": "src_c88431d86190391b",
+ "requested_url": "https://privacy.sktelecom.com/resources/download/20230726/Attachment_9.Processing_of_pseudonym_information.pdf",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T05:18:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.sktelecom.com/resources/download/20230726/Attachment_9.Processing_of_pseudonym_information.pdf",
+ "http_status": 200,
+ "title": null,
+ "frames": [],
+ "kind": "pdf",
+ "status": "ok",
+ "text_sha256": "33d421899025c15fcd197e931718c2e14481536b9a65fe51b925af1ab0fb999c",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,purpose,third_party",
+ "tables": 0,
+ "pdf_converter": "pdftotext version 24.02.0",
+ "files": {
+  "raw/document.pdf": {
+   "sha256": "de4c5b1130b39d1c397f50a14235e414f33967ca74168e0f7d4e1d43ccfe9802",
+   "bytes": 97603,
+   "committed": false
+  },
+  "text.txt": {
+   "sha256": "33d421899025c15fcd197e931718c2e14481536b9a65fe51b925af1ab0fb999c",
+   "bytes": 2062,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  }
+ }
+}

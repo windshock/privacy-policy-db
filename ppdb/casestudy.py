@@ -253,6 +253,11 @@ def timeline(conn, name: str, root: Path = ROOT):
                         apath = root / a["raw_path"]
                         text += "\n" + (apath.read_text(encoding="utf-8") if apath.exists() else "")
                 v["capture_ids"] = v["capture_ids"] + attach_caps
+                # 첨부 파일 경로에 날짜가 있으면(예: /download/20191017/) 목록의 날짜로 쓴다. SKT의 옛 버전 페이지는
+                # 시행일보다 늦은 날짜의 첨부를 연결하므로, 목록이 실제로 공개된 날은 첨부 날짜다.
+                attach_dates = sorted(f"{m.group(1)}-{m.group(2)}-{m.group(3)}" for u in attach_urls
+                                      for m in [re.search(r"/(20\d{2})(\d{2})(\d{2})/", u)] if m)
+                v["list_date"] = attach_dates[-1] if attach_dates and attach_caps else None
                 claims = conn.execute(
                     "SELECT claim_id, kind, task, purpose, origin_detail FROM claim WHERE capture_id IN (%s) "
                     "AND from_org_id = ? AND to_org_id = ?" % ",".join("?" * len(v["capture_ids"])),
@@ -260,36 +265,53 @@ def timeline(conn, name: str, root: Path = ROOT):
                 svc = lambda c: (json.loads(c["origin_detail"]).get("service") if (c["origin_detail"] or "").startswith("{") else None)
                 scoped = any(svc(c) for c in claims)
                 matched = [c for c in claims if not scoped or any(k and k in (svc(c) or "") for k in keys)]
-                seen = {}
+                seen, carried = {}, set()
                 for c in matched:
-                    seen.setdefault((c["kind"], (c["task"] or c["purpose"] or "")[:100]), c["claim_id"])
+                    key = (c["kind"], (c["task"] or c["purpose"] or "")[:100])
+                    seen.setdefault(key, c["claim_id"])
+                    if scoped and (c["origin_detail"] or "").startswith("{") and json.loads(c["origin_detail"]).get("service_carried"):
+                        carried.add(seen[key])
                 kind = "third_party_provision" if row["kind"] == "third_party_provision" else "outsourcing"
                 listed = conn.execute(
                     "SELECT COUNT(*) FROM claim WHERE capture_id IN (%s) AND kind = ?" % ",".join("?" * len(v["capture_ids"])),
                     (*v["capture_ids"], kind)).fetchone()[0]
+                # 원문 근접 확인: 서비스명 줄부터 8줄 안에 대상 이름이 있는지(PDF 표 추출 누락을 사람이 확인하도록 돕는 보조 근거).
+                text_lines = text.split("\n")
+                block_hit = any(names_in("\n".join(text_lines[i:i + 9]), subject_names)
+                                for i, line in enumerate(text_lines) if any(k and k in line for k in keys))
                 rows_out.append({
+                    "list_date": v["list_date"], "text_block_hit": block_hit,
                     "relation_list_found": bool(listed), "attachments": attach_urls,
                     "attachments_captured": len(attach_caps),
                     "effective_at": v["effective_at"], "first_collected_at": v["collected_at"],
                     "methods": sorted(v["methods"]), "urls": sorted(v["urls"]), "sha256": v["sha256"],
                     "names_subject": names_in(text, subject_names), "claims": len(claims),
-                    "service_scoped": scoped, "matched": [{"kind": k, "task": t, "claim_id": i} for (k, t), i in seen.items()]})
+                    "service_scoped": scoped, "matched": [{"kind": k, "task": t, "claim_id": i, "service_carried": i in carried}
+                                for (k, t), i in seen.items()]})
             rows_out.sort(key=lambda r: (r["effective_at"] or r["first_collected_at"][:10], r["first_collected_at"]))
+            when = lambda r: r["list_date"] or r["effective_at"] or r["first_collected_at"][:10]
             hits = [r for r in rows_out if r["matched"]]
+            text_only = [when(r) for r in rows_out if not r["matched"] and r["text_block_hit"]]
             dated = [r for r in rows_out if r["effective_at"]]
             latest = rows_out[-1] if rows_out else None
             per_cp.append({
                 "counterparty": cp, "versions": rows_out,
-                "first_seen": (hits[0]["effective_at"] or hits[0]["first_collected_at"][:10]) if hits else None,
-                "last_seen": (hits[-1]["effective_at"] or hits[-1]["first_collected_at"][:10]) if hits else None,
+                "first_seen": when(hits[0]) if hits else None,
+                "last_seen": when(hits[-1]) if hits else None,
                 "earliest_version": dated[0]["effective_at"] if dated else None,
                 "list_missing_before_first_seen": [r["effective_at"] or r["first_collected_at"][:10] for r in rows_out
                                                    if hits and not r["relation_list_found"] and rows_out.index(r) < rows_out.index(hits[0])],
-                "absent_with_list": [r["effective_at"] or r["first_collected_at"][:10] for r in rows_out
-                                     if r["relation_list_found"] and not r["matched"]],
+                "absent_just_before": next((when(r)
+                                            for r in reversed(rows_out[:rows_out.index(hits[0])] if hits else [])
+                                            if r["relation_list_found"]), None),
+                "absent_with_list": [when(r) for r in rows_out
+                                     if r["relation_list_found"] and not r["matched"] and not r["text_block_hit"]],
                 "in_latest_version": bool(latest and latest["matched"]),
                 "dated_versions": len(dated),
+                "text_only": text_only,
+                "text_first_seen": next((when(r) for r in rows_out if r["matched"] or r["text_block_hit"]), None),
                 "gaps": [r["effective_at"] for r in rows_out if hits and r["effective_at"] and not r["matched"]
+                         and r["relation_list_found"] and not r["text_block_hit"]
                          and hits[0]["effective_at"] and hits[-1]["effective_at"]
                          and hits[0]["effective_at"] < r["effective_at"] < hits[-1]["effective_at"]],
                 "named_without_claim": [r["effective_at"] or r["first_collected_at"][:10] for r in rows_out
@@ -318,7 +340,10 @@ def internal_checks(verdict_rows, timeline_rows):
                     items.append(f"{p['counterparty']}: 현재 방침에서 빠짐(마지막 기재 {p.get('last_seen_effective') or '미상'}). "
                                  "관계 종료 시점과 보유 개인정보의 반환·파기 기록")
             for p in (tl.get(r["id"]) or {}).get("counterparties", []):
-                if p.get("list_missing_before_first_seen"):
+                if p.get("absent_just_before"):
+                    items.append(f"{p['counterparty']}: 공개 원문상 {p['first_seen']} 버전에서 처음 기재됐다. 직전 목록 버전"
+                                 f"({p['absent_just_before']})에는 없었다. 계약 시작일과 대조")
+                elif p.get("list_missing_before_first_seen"):
                     items.append(f"{p['counterparty']}: 공개 원문상 첫 기재는 {p['first_seen']}이지만, 그 이전 버전은 위탁 목록이 본문에 없다. "
                                  "실제 시작 시점은 계약서로 확인")
                 elif p["first_seen"] and p["earliest_version"] and p["first_seen"] == p["earliest_version"]:
@@ -350,6 +375,10 @@ def render_timeline(tl, checks, date: str) -> str:
              "- 버전은 방침 문서의 내용 해시 하나다. 같은 내용을 여러 번 수집했으면 한 줄로 묶었다.",
              "- 시행일이 없는 버전은 최초 수집일로 정렬했다.",
              "- 서비스별로 수탁자를 적는 방침은 사례 서비스명이 맞는 주장만 셌다.",
+             "- '서비스명 윗행 승계'는 PDF 표에서 서비스 칸이 비어 윗행 서비스명을 물려받은 주장이다. 원문 PDF로 한 번 더 확인한다.",
+             "- '목록 날짜'는 첨부 파일 경로의 날짜다. 옛 SK텔레콤 버전 페이지는 시행일보다 늦은 날짜의 첨부를 연결하므로, 첫·마지막 기재는 이 날짜로 셌다.",
+             "- '원문 근접'은 서비스명이 나온 줄부터 8줄 안에 SK플래닛 이름이 있는지다. 주장이 없을 때 쓰는 보조 근거라 원문으로 확인한다.",
+             "- '관계 목록'은 그 버전(첨부 포함)에서 위탁·제공 주장이 하나라도 나왔는지다. 없으면 목록이 팝업·별도 페이지에 있어 판단할 수 없다.",
              "- 방침 기재는 그 시점에 공개된 사실일 뿐이다. 계약·운영 책임은 내부 확인 항목으로 남겼다.", "",
              "## 요약", "",
              "| ID | 서비스 | 상대 기관 | 시행일 있는 버전 | 첫 기재 | 마지막 기재 | 최신 버전 기재 |",
@@ -366,18 +395,26 @@ def render_timeline(tl, checks, date: str) -> str:
             if not p["versions"]:
                 lines += ["- 수집된 방침 버전 없음", ""]
                 continue
-            lines += ["| 시행일 | 최초 수집 | 수집 방법 | 관계 목록 | SK플래닛 이름 | 맞는 주장 | URL |", "|---|---|---|---|---|---|---|"]
+            lines += ["| 시행일 | 목록 날짜 | 최초 수집 | 수집 방법 | 관계 목록 | SK플래닛 이름 | 원문 근접 | 맞는 주장 | URL |",
+                      "|---|---|---|---|---|---|---|---|---|"]
             for v in p["versions"]:
-                tasks = "; ".join(f"{m['kind']}: {m['task']} (`{m['claim_id']}`)" for m in v["matched"]) or "-"
-                lines.append(f"| {v['effective_at'] or '미상'} | {v['first_collected_at'][:10]} | {', '.join(v['methods'])} | "
+                tasks = "; ".join(f"{m['kind']}: {m['task']} (`{m['claim_id']}`" + (", 서비스명 윗행 승계" if m.get("service_carried") else "")
+                                  + ")" for m in v["matched"]) or "-"
+                lines.append(f"| {v['effective_at'] or '미상'} | {v['list_date'] or '-'} | {v['first_collected_at'][:10]} | {', '.join(v['methods'])} | "
                              f"{'있음' if v['relation_list_found'] else '**없음**'}"
                              f"{' (첨부 ' + str(v['attachments_captured']) + '/' + str(len(v['attachments'])) + ')' if v['attachments'] else ''} | "
-                             f"{'있음' if v['names_subject'] else '없음'} | {esc(tasks)} | {esc(v['urls'][0])} |")
+                             f"{'있음' if v['names_subject'] else '없음'} | {'있음' if v['text_block_hit'] else '-'} | "
+                             f"{esc(tasks)} | {esc(v['urls'][0])} |")
             notes = []
             if p["gaps"]:
                 notes.append(f"첫 기재와 마지막 기재 사이에 기재가 없는 버전: {', '.join(p['gaps'])}")
             if p["named_without_claim"]:
                 notes.append(f"이름은 있으나 주장이 없는 버전(추출 누락 후보): {', '.join(p['named_without_claim'])}")
+            if p["text_only"]:
+                notes.append(f"주장은 없지만 원문에서 서비스명 근처에 SK플래닛이 있는 버전(PDF 표 추출 누락 후보, 원문 확인 필요): "
+                             f"{', '.join(p['text_only'][:12])}" + (" 외" if len(p["text_only"]) > 12 else ""))
+            if p["absent_just_before"]:
+                notes.append(f"{p['first_seen']} 버전에서 처음 기재됐다. 직전 목록 버전({p['absent_just_before']})에는 없었다")
             if p["list_missing_before_first_seen"]:
                 lost = p["list_missing_before_first_seen"]
                 notes.append(f"첫 기재 이전 버전 {len(lost)}개({lost[0]}~{lost[-1]})는 본문에 위탁·제공 목록이 없다(팝업·첨부로 추정). "
@@ -385,7 +422,7 @@ def render_timeline(tl, checks, date: str) -> str:
             if p["absent_with_list"] and p["first_seen"]:
                 notes.append(f"목록은 있으나 SK플래닛이 없는 버전: {', '.join(p['absent_with_list'][:12])}"
                              + (" 외" if len(p["absent_with_list"]) > 12 else ""))
-            if p["first_seen"] and p["first_seen"] == p["earliest_version"]:
+            if p["first_seen"] and p["first_seen"] == p["earliest_version"] and not p["absent_just_before"]:
                 notes.append("수집한 가장 이른 버전부터 기재돼 있다. 실제 시작은 더 이를 수 있다")
             lines += [""] + [f"- {n}" for n in notes] + ([""] if notes else [])
     lines += ["## 내부 확인 항목", "",

@@ -1,0 +1,31 @@
+{
+ "capture_id": "cap_cf2973502688023d",
+ "org_id": "org:세이브더칠드런",
+ "source_id": null,
+ "requested_url": "https://www.sc.or.kr/help/page08.do",
+ "url_basis": "discovered",
+ "collected_at": "2025-01-13T21:04:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20250113210411id_/https://www.sc.or.kr/help/page08.do",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T05:22:17+00:00",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 1,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "70473eb2d5e21dc3119c89de47364736dd1aa8edb4f54fb4714d300417c9cbd5",
+   "bytes": 23361,
+   "committed": false
+  }
+ }
+}
