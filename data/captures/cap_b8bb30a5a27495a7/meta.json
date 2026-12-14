@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b8bb30a5a27495a7",
+ "org_id": "org:행복커넥트",
+ "source_id": "src_fc4b1b96282c7999",
+ "requested_url": "https://www.aicare.biz/개인정보처리방침",
+ "url_basis": "manual",
+ "collected_at": "2026-12-14T03:44:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.aicare.biz/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8",
+ "http_status": 404,
+ "title": "Reconnect Your Domain | Wix.com",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.aicare.biz/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 404",
+ "text_sha256": "73ab67c47a14d86d534f8447f5128708fdd790e43d0b95377fa0824c1f9d9264",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "73ab67c47a14d86d534f8447f5128708fdd790e43d0b95377fa0824c1f9d9264",
+   "bytes": 289,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "583c4676e8f264faf8ea6e2d31ca1fb2370b35f62c31b28b88b4d20346253b92",
+   "bytes": 27717,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d07f50aec4bf41f623dd25d04c1546a3595b4c4c6d0d273d684179429f6d763c",
+   "bytes": 2111,
+   "committed": false
+  }
+ }
+}

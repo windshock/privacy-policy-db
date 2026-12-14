@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_9b0cede61e76a448",
+ "org_id": "org:화신정공",
+ "source_id": "src_46f2546c331c8e64",
+ "requested_url": "https://hwsj.co.kr:443/2013/etc_new/?c=3",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:44:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hwsj.co.kr/2013/etc_new/?c=3",
+ "http_status": 400,
+ "title": "HTTP 400 Bad Request",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hwsj.co.kr/2013/etc_new/?c=3"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 400",
+ "text_sha256": "98ed055609c899a1b6b6e92248c3a01a2ec487980df3dc1f3fcc53db5c778173",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "98ed055609c899a1b6b6e92248c3a01a2ec487980df3dc1f3fcc53db5c778173",
+   "bytes": 21,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2f57b3d5ebc316201f4b3d499286a783fdab4f6c40f11f23f5187b32fd49db54",
+   "bytes": 130,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a291369aa30f901b4c1d0127438413dcf3c225b0ed4eb14b4b7b27fa222f362c",
+   "bytes": 514,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bae9825cad666c8b639e5be04480cba0d9c297531260c5fd5863df04fdeafaf6",
+   "bytes": 973,
+   "committed": false
+  }
+ }
+}

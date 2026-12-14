@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_717e5c8a5cd33357",
+ "org_id": "org:코스맥스",
+ "source_id": "src_71f512358384ceb9",
+ "requested_url": "https://www.cosmax.com/ko-KR/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:44:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.cosmax.com/ko-KR/privacy-policy",
+ "http_status": 403,
+ "title": "잠시만 기다리십시오…",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cosmax.com/ko-KR/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/4twtb/0x4AAAAAAADnOjc0PNeA8qVm/light/fbE/new/normal?lang=auto"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "9bd4eb07f97ee9eeeaced4945e196a2d3519636530ea73ce84c6a944bd959888",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "9bd4eb07f97ee9eeeaced4945e196a2d3519636530ea73ce84c6a944bd959888",
+   "bytes": 422,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "afaf43a8f8b11427b97113b52405e7feb5a3bf13f302637c7793aa689d80ab64",
+   "bytes": 705363,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e2d001bec835decd7c7cffe33e7eef37f9dbd6442c4c988d6acaefb6d37393e5",
+   "bytes": 2025315,
+   "committed": false
+  }
+ }
+}

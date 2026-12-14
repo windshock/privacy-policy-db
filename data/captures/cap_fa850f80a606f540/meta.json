@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_fa850f80a606f540",
+ "org_id": "org:SK엠앤서비스",
+ "source_id": "src_3297dde99fdc30db",
+ "requested_url": "https://skmns.co.kr/resources/clause/old/privacy_insu_20230727.html",
+ "url_basis": "manual",
+ "collected_at": "2026-12-14T03:41:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://skmns.co.kr/resources/clause/old/privacy_insu_20230727.html",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "501d5788997c7a7abca4e4fca0a5ec0b1d306029476cb8f8ad4822db90fb86b4",
+   "bytes": 302,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_330abe43bffafd3d",
+ "org_id": "org:마이크로소프트",
+ "source_id": "src_3541b09dd0fc40a4",
+ "requested_url": "https://aka.ms/yourcaliforniaprivacychoices",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:41:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://aka.ms/yourcaliforniaprivacychoices",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "9ec99911e42c22bbd4ecf397092facd1cb9ef4c955a11b83fbe2949d91ce1faf",
+   "bytes": 302,
+   "committed": false
+  }
+ }
+}

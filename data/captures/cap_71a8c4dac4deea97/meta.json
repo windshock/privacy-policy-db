@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_71a8c4dac4deea97",
+ "org_id": "org:엘에스",
+ "source_id": "src_7bebd27fe3313cf8",
+ "requested_url": "https://lsholdings.com/ko/extra/personal-info",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:42:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lsholdings.com/ko/extra/personal-info",
+ "http_status": 999,
+ "title": "WebKnight Application Firewall Alert",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lsholdings.com/ko/extra/personal-info"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 999",
+ "text_sha256": "dacba9a5b828d3821116d87f2043f99f2650f1ade7b675a7048eb13d95c1f2d1",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "dacba9a5b828d3821116d87f2043f99f2650f1ade7b675a7048eb13d95c1f2d1",
+   "bytes": 560,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "75821a5fa74248f416ff39d480cbed3b9e7aae2e6b43174edfaa5cc49fd1314a",
+   "bytes": 664,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "278a556ca5a2aa1b5e6dc5dfeb0ce502f3920fdaeaa5c60074d5f87374703efa",
+   "bytes": 1219,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d92d4c4db64007012292793eeea23a5aa8b4592e5eb4593aa74911086fdc01ad",
+   "bytes": 1315,
+   "committed": false
+  }
+ }
+}

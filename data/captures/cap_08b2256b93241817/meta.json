@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_08b2256b93241817",
+ "org_id": "org:에스케이증권",
+ "source_id": "src_bca37f951416a5ac",
+ "requested_url": "https://www.sks.co.kr/main/common/view/CP_00030_4.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:41:59+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 6,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "7ff334b60edc577a2a4a14fa857fa5503b394a1f5981c661ffcc0ed80155d7c7",
+   "bytes": 13817,
+   "committed": false
+  }
+ }
+}
