@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_eef394b4e55752f1",
+ "org_id": "org:한미약품",
+ "source_id": "src_616bb10832dbdf5c",
+ "requested_url": "https://hanmi.co.kr/privacy-pollcy.hm",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hanmi.co.kr/privacy-pollcy.hm",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 한미약품",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hanmi.co.kr/privacy-pollcy.hm"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0b2cdea768c72e7439725234a0c72b09a8074ca976cf6728aa327a491e3e71b9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0b2cdea768c72e7439725234a0c72b09a8074ca976cf6728aa327a491e3e71b9",
+   "bytes": 28737,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9946b78f8d4870c7ce33dc89bd44a1201d88589769ef3b5a0e29148bb220a672",
+   "bytes": 9764,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "057f17f96176500fc1af323122d022a5716035d36b8cb184b9be758739584a18",
+   "bytes": 69352,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1e43cac1b5005c02dcd56c2489439cc26232f4b77655a3b476d38ad249a9fcb6",
+   "bytes": 14772,
+   "committed": false
+  }
+ }
+}

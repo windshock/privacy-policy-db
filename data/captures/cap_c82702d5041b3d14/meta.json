@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_c82702d5041b3d14",
+ "org_id": "org:카카오엔터테인먼트",
+ "source_id": "src_e1590cbf0032431d",
+ "requested_url": "https://kakaoent.com/privacy/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kakaoent.com/privacy/policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 카카오엔터테인먼트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kakaoent.com/privacy/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "719d96be6655b538fa06d0790acb49b8c70d88b4edb696d684e71a38e9a99be1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "719d96be6655b538fa06d0790acb49b8c70d88b4edb696d684e71a38e9a99be1",
+   "bytes": 30616,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "91c88cf88a7089946ea0ed5d805388878a81cbbbca8d84a069009ae696aa1304",
+   "bytes": 2216,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "12823b12a320d301d12ec5c62e5e254ce9dbda36a8a1b443cb68f38f9422a847",
+   "bytes": 121322,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d4a118d85a529d67b7c734955b1a5ac9a945e7f53377ff3262a9457a9d5314d5",
+   "bytes": 14074,
+   "committed": false
+  }
+ }
+}

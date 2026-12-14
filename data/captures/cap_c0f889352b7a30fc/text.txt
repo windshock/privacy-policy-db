@@ -1,0 +1,451 @@
+WEMADE | MADE FOR THE FUTURE
+
+WEMADE
+
+Home
+
+About Us
+
+Games
+
+Blockchain
+
+News
+
+Work with Us
+
+ENKR
+
+Privacy Policy
+
+WEMADE (hereinafter “the company”) complies with relevant personal information protection regulations in related laws that the company must comply with, such as the "Personal Information Protection Act,” and has composed the privacy policy in accordance with related laws, and the company is doing its best to protect the rights and interests of the principals of personal information.
+This privacy policy applies to all job applicants, visitors, and users (hereinafter “users”) of WEMADE and affiliated companies.
+
+2026.09.07
+
+Article 1 Purposes for the Processing of Personal Information
+
+1. The company processes personal information for the following purposes. Personal information
+processed by the company shall not be used for purposes other than the ones shown below. And
+in cases of changes in the purposes of the use of personal information, the company shall
+execute necessary measures such as acquiring consent separately in accordance with the
+"Personal Information Protection Act."
+
+(1) For job applicants: Personal information is processed for the following purposes -
+processing of the talent hiring process and guides for each step of the process, management
+of job applicants' application history, as basis for evaluation of applications and
+interviews as well as for determining the suitability of applicants, honorable treatment of
+and support for persons of distinguished service to the state, checking of applicants'
+information and determining of wages and benefits, preferential treatment of persons with
+disabilities in accordance with the Act on the Employment Promotion and Vocational
+Rehabilitation of Persons with Disabilities, and checking of reasons for disqualification of
+overseas travel as someone with military experience or exempt from military service.
+
+(2) For Applicant Pool Registration & Application (via Contact Us): Personal information
+is processed for the purposes of securing an applicant pool for ongoing recruitment,
+conducting continuous reviews of recruitment suitability based on registered information,
+and providing notifications and communications regarding future job openings and relevant
+recruitment processes.
+
+(3) Message (via Contact Us): Personal data is processed for the purposes of reviewing and
+responding to business partnerships, IR/Press inquiries, and general requests.
+
+(4) For ethical reports (name disclosed reports): Personal information is processed for the
+purposes of processing the report, and for notifying the reporter of the results.
+
+(5) For Blog Newsletter Subscription: Sending of the WEMADE blog newsletter and management
+of subscriptions.
+
+(6) For visitors to the offices: Personal information is processed for the purposes of
+checking visitor information, and support for parking fee registrations.
+
+Article 2 Categories of Personal Information Processed
+
+1. The company processes the following categories of personal information without the
+user's consent, pursuant to Article 15 (1) 4 of the "Personal Information
+Protection Act" (which pertains to the conclusion and performance of a contract).
+
+(1) For job applications and applicant pool registrations
+
+Name, Date of birth, Mobile phone number, Email address, Military service
+experience, Education, Work experience (Career experience)
+
+(2) For Blog Newsletter Subscription
+
+Email address.
+
+2. The company processes the following categories of personal information after obtaining
+the user's consent, based on Article 15 (1) 1 (Consent of the data subject) and Article
+23 (1) 1 (Consent to process sensitive information) of the "Personal Information
+Protection Act".
+
+(1) For job applications and applicant pool registrations
+
+Disability information if applicable, veteran information
+
+Gender, Desired compensation, Previously received compensation, How the applicant
+came to apply, Nationality, Place of address, Website/Blog, Transcript,
+Dissertation, Description of career experience, Portfolio, Language skills, Language
+proficiency certificates, International experience, Licenses and certificates and
+awards, Computer Specialist in Spreadsheet and Database, Completed education
+history, Academic and non-academic activities, Self-introduction, Identification
+photo
+
+(2) Application for Global Offices & Application (via Contact Us)
+
+[Required] Name, Email Address
+
+[Optional] Phone Number, Country Number, Website URL, Resume
+
+(3) Message (via Contact Us)
+
+[Required] Name,Email Address
+
+[Optional] Phone Number, Country Number, Website URL
+
+(4) For ethical reporting (name disclosed reports)
+
+[Required] Name, Phone Number, Email Address
+
+(5) For visitors to the offices
+
+[Required] Organization (company name), Name
+
+[Optional] License Plate Number
+
+Article 3 Duration of Personal Information Processing and Storage
+
+1. The Company shall retain and process personal information within the retention period
+notified to users upon consent, or within the period required under applicable laws, or as
+necessary for the conclusion and performance of a contract.
+
+2. The processing and retention period for each category of personal information is as
+follows:
+
+Personal information of job applicants: 1 year after the date of receipt
+
+Applicant Pool Registrations: 2 years from the date of receipt
+
+Application (via Contact Us) & Message (via Contact Us): 2 years from the date of
+receipt
+
+Ethical reporting (name disclosed reports): 1 year after the report is determined to be
+closed
+
+Blog newsletter subscription information: Destroyed immediately upon cancellation of
+subscription.
+
+Visitor information: 1 year after the date of visit
+
+Support for parking fee registration: 3 months after the date of visit
+
+3. In cases where personal information must be retained in accordance with applicable laws,
+the periods are as follows:
+
+Act on the Consumer Protection in Electronic Commerce, etc.
+
+Records of displays & advertisements: 6 months
+
+Records of contracts and/or policy withdrawals: 5 years
+
+Records of the supply of payments or goods: 5 years
+
+Records of the processing of customer complaints or disputes: 3 years
+
+Protection of Communications Secrets Act
+
+Records of website visits: 3 months
+
+Framework Act on National Taxes
+
+All ledgers and documentary evidence of all transactions as regulated by Tax Act: 5
+years
+
+Commercial Act
+
+In cases that are specified in a comprehensive report during the report audit
+process: Preserved indefinitely
+
+Article 4 Duration of Personal Information Processing and Storage
+
+1. In cases where personal information has become unnecessary due to reasons such as
+expiration of the retention period or achievement of processing objectives, the Company will
+destroy such personal information without delay.
+
+2. In cases where personal information must be retained in accordance with other laws
+despite the expiration of the agreed retention period or achievement of processing
+objectives, the Company will transfer such personal information to a separate database (DB)
+or separate storage location. Please refer to Article 3 (Duration of Personal Information
+Processing and Storage) for details.
+
+3. The procedure and method of destruction are as follows:
+
+Destruction procedure: Personal information subject to destruction is identified and
+destroyed either through automated system deletion or with the approval of the Personal
+Information Protection Officer.
+
+Destruction method: Personal information recorded or stored in electronic file formats
+is destroyed using technical means that render the information unrecoverable. Personal
+information recorded or stored in paper documents is destroyed by shredding or
+incineration.
+
+Article 5 Sharing and Provision of Personal Information to Third Parties
+
+1. The Company processes personal information of users only within the scope specified in
+"Article 1 - Purposes for the Processing of Personal Information." The Company
+only provides personal information to third parties in cases where the user has given
+consent, where special legal provisions apply, or where otherwise permitted under the
+"Personal Information Protection Act," and does not provide personal information
+to third parties in any other cases.
+
+2. For the purpose of fair hiring processes, applicant pool registrations may be shared with
+affiliated companies for hiring processes in the same area as the original application.
+
+Article 6 Delegation of Personal Information Processing
+
+1. The company entrusts personal information processing tasks to the following entities for
+the purpose of good personal information processing.
+
+Entities that are entrusted
+Content of tasks entrusted
+
+Manpower Korea Inc.
+Visitor management and parking fee support
+
+JOBKOREA LLC.
+Operation of the hiring website and hiring management system
+
+2. In accordance with the "Personal Information Protection Act," the company has
+specified matters related to the prohibition of personal information processing other than
+for the purposes of execution of the tasks entrusted, security measures, limit on
+re-entrusting the tasks entrusted, management and overseeing of the other entities that the
+company has entrusted the tasks of, and responsibilities such as compensation and
+indemnification for damages, and the company manages and oversees the safe processing of
+personal information by the other entities that the company has entrusted the tasks to.
+
+3. In cases where there are changes in the content of the tasks entrusted or of the other
+entities that the company has entrusted the tasks to, the company will disclose these
+changes through the privacy policy without delay.
+
+4. Cases where personal information processing tasks are entrusted to overseas entities are
+addressed in Article 7.
+
+Article 7 Overseas Collection and Transfer of Personal Information
+
+1. The company transfers personal data to overseas subsidiaries as follows, pursuant to
+Article 28-8(1)1 of the "Personal Information Protection Act" (separate consent
+obtained from the data subject), and provides the following information in accordance with
+paragraph 2 of the same Article:
+
+Recipient of personal data: WEMADE overseas subsidiaries (WEMADE USA,
+WEMADE Japan, WEMADE China, WEMIX PTE. LTD.)
+
+Destination countries: USA, Japan, China, Singapore
+
+Timing and method of transfer: Transmitted via network at the time of
+application for overseas subsidiaries or use of the "Contact Us" service.
+
+Recipient's purpose of use: Evaluation of global recruitment,
+management of the applicant pool (Talent Pool), and responding to global business
+partnership inquiries.
+
+Items of personal data provided: Name, Email address, Phone number,
+Country code, Website URL, Resume.
+
+Recipient's period of retention and use: 1 year from the date of
+receipt for job applications, and 2 years from the date of receipt for "Contact
+Us" inquiries.
+
+Method, procedure, and effect of refusing transfer: The overseas
+transfer is essential for recruitment evaluation, business collaboration, and inquiry
+response regarding overseas subsidiaries. If you refuse the transfer, you will be unable
+to use these services. To refuse or withdraw consent after submission, you may submit a
+request through the Contact Us feature on our website.
+
+2. The company transfers personal information overseas as follows to operate the blog
+newsletter subscription service, pursuant to Article 28-8(1)3 of the "Personal
+Information Protection Act" (overseas handling/entrustment or storage for contract
+fulfillment), and provides the following information in accordance with paragraph 2 of the
+same Article:
+
+Recipient of personal data: Ghost Foundation Ltd (Contact:
+hello@ghost.org)
+
+Destination country: Netherlands
+
+Timing and method of transfer: Transmitted via information and
+communications network upon subscription to the newsletter.
+
+Recipient's purpose of use: Provision of newsletter subscription
+service and blog hosting.
+
+Items of personal data provided: Email address.
+
+Recipient's period of retention and use: Until the termination of
+the blog service or upon the subscriber's cancellation of the subscription, after
+which the information will be deleted within 90 days.
+
+Method, procedure, and effect of refusing transfer: This is essential
+for sending the newsletter. If you refuse the transfer, your use of the newsletter
+subscription service will be restricted. If you do not wish to consent to the overseas
+transfer, you may opt out via the unsubscribe link at the bottom of the newsletter.
+
+Article 8 Measures to Ensure the Security of Personal Information
+
+1. The company takes the following measures to ensure security of personal information.
+
+Management measures: establishment and execution of internal management plans, operation
+of dedicated task force, regular employee training sessions
+
+Technical measures: management of access rights to systems such as the personal
+information processing system, installation of access control system, encryption of
+personal information, installation and updates of security programs
+
+Physical measures: control of access to computer room, document storage room
+
+2. To ensure the security of personal information, the company also executes the following
+activities in addition to measures stated in laws.
+
+Activities related to personal information protection, such as operation of dedicated
+task force for personal information protection, personal information protection training
+for personnel in charge of handling personal information and Acquiring of domestic
+information protection certifications
+
+Article 9 Installation and Operation of Automatic Personal Information Collection Devices, and
+How to Refuse
+
+1. To provide personalized services and convenience to individual users, the Company uses
+"cookies," which store and frequently retrieve usage information.
+
+2. Cookies are small units of information sent by the servers (HTTP) used to operate the
+website to users' browsers, and may be stored on users' computers or mobile
+devices.
+
+3. Users may refuse cookies through browser option settings.
+
+[How to block cookies on web browsers:]
+
+Chrome: Click '⋮' at the top right of the browser > New Incognito Window
+(Shortcut: Ctrl+Shift+N).
+
+Edge: Click '⋯' at the top right of the browser > New InPrivate Window
+(Shortcut: Ctrl+Shift+N).
+
+[How to block cookies on mobile browsers:]
+
+Chrome: Tap '⋮' at the top right of the mobile browser > New Incognito Tab.
+
+Safari: Device Settings > Apps > Safari > Advanced > Block All Cookies.
+
+Samsung Internet: Tap the 'Tabs' icon at the bottom of the mobile browser >
+Turn on Secret Mode > Start.
+
+4. The Company processes behavioral information in a manner that does not identify
+individuals as follows:
+
+Collected items: Website visit and usage history, traffic sources, browser and device
+information
+
+Collection method: Automatically collected during website visits and usage (Google
+Analytics 4)
+
+Purpose of collection: Statistical analysis of website visitor traffic and traffic
+sources
+
+Retention and use period: Destroyed 2 months from the date of collection
+
+Opt-out method: Block browser cookies (see paragraph 3) or install the Google Analytics
+Opt-out Browser Add-on (
+https://tools.google.com/dlpage/gaoptout)
+
+Article 10 Rights of Users and Legal Representatives, and How to Exercise Those Rights
+
+1. Users may exercise their rights against the Company at any time, including requests to
+access, transmit, rectify, delete, or suspend the processing of personal information, and to
+withdraw consent (hereinafter "exercise of rights").
+
+2. Requests to access personal information on behalf of children under 14 years of age must
+be made directly by their legal representative. Users who are minors aged 14 or older may
+exercise their rights themselves or through their legal representative.
+
+3. Rights may be exercised by contacting the Personal Information Protection Officer in
+writing or by email (privacy@wemade.com), and the Company shall take action without delay.
+However, where there is good reason to restrict a request to access or rectify personal
+information, in whole or in part, the Company may do so and shall notify the user of its
+intention to refuse along with the reasons therefor.
+
+4. The right to access or suspend the processing of personal information may be restricted
+pursuant to Article 35(4) and Article 37(2) of the "Personal Information Protection
+Act." Requests to delete personal information that is specified as a collection item
+under other laws cannot be accepted.
+
+Article 11 Personal Information Protection Officer and Handling of Complaints
+
+1. The Company appoints a Personal Information Protection Officer to take overall
+responsibility for personal information processing tasks and to handle user complaints and
+provide damage relief. Users may direct inquiries regarding personal information protection,
+complaints, and damage relief to the Personal Information Protection Officer. The Company
+will respond to and process such inquiries without delay.
+
+Category
+Name/Organization
+Phone number
+E-mail address
+
+Personnel responsible for the protection of personal information
+Yongwoon Ahn, Head of Technology Development
+02-3709-2000
+privacy@wemade.com
+
+Department responsible for processing access requests
+Information Security Team.
+02-3709-2000
+privacy@wemade.com
+
+2. All personal information protection-related complaints arising from use of the
+Company's services may be directed to the Personal Information Protection Officer or
+the relevant department. The Company will respond to and process user inquiries without
+delay.
+
+3. Users may seek dispute resolution, consultation, and damage relief from the following
+organizations in cases of infringement of personal information:
+
+Personal Information Dispute Mediation Committee: (without country code within Korea)
+1833-6972 (www.kopico.go.kr)
+
+Personal Information Infringement Report Center: (without country code within Korea)
+118(privacy.kisa.or.kr)
+
+Supreme Prosecutor's Office: (without country code within Korea) 1301(www.spo.go.kr)
+
+Korean National Police Agency: (without country code within Korea) 182 (ecrm.cyber.go.kr)
+
+Article 12 Amendments to the Privacy Policy
+
+This Privacy Policy is effective as of September 07, 2026.
+
+WEMADE
+
+SitemapHomeAbout UsGamesBlockchainNewsWork with Us
+
+InvestorsGovernanceFinancial InfoStock InfoIR Library
+
+ValuesESGEthical Report
+
+Family SiteWEMADE MAXWEMADE PLAYChuanQi IPMADNGINEWEMADE CONNECT
+
+ServicesWEMIXWEMIX PLAYWEPUBLIC
+
+Korea HeadquarterWEMADE Tower, 49, Daewangpangyo-ro 644, Bundang-gu, Seongnam-si, Gyeonggi-do, 13493, Korea
+
+Email contact@wemade.com
+
+Tel +82 02 3709 2000
+
+Fax +82 02 3709 2100
+
+ⓒ WEMADE Co., Ltd. All rights reserved.
+
+Privacy PolicyVideo Surveillance Policy
+
+Back to Top

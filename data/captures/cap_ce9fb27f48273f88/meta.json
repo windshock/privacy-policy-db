@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_ce9fb27f48273f88",
+ "org_id": "org:세아특수강",
+ "source_id": "src_e9a8d5c0de9e26ce",
+ "requested_url": "https://www.seahsp.co.kr/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:33:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.seahsp.co.kr/privacy.asp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 세아특수강",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.seahsp.co.kr/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5d760d11904e28e46e7cf2d83e713f93feed931522a5b599f27fa204b8995650",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5d760d11904e28e46e7cf2d83e713f93feed931522a5b599f27fa204b8995650",
+   "bytes": 18092,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1dc7ad0cac642d3286b02decb9ffa0d12554edc740c9854fd63319e65d0ad08f",
+   "bytes": 1178,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "efd3a741d82697f6279a42d09bd6fc1c5f6ebe21240e5d200e10770b11771bd0",
+   "bytes": 48281,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bb04991d73fd703e2885d90d93f0f70ed82dd4e7efb658fbfb74ea165ccab5eb",
+   "bytes": 12085,
+   "committed": false
+  }
+ }
+}

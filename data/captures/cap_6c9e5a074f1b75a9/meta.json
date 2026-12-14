@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_6c9e5a074f1b75a9",
+ "org_id": "org:씨큐하이",
+ "source_id": "src_1282709a4f6f52cf",
+ "requested_url": "https://hiq.co.kr/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:34:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hiq.co.kr/privacy/",
+ "http_status": 200,
+ "title": "privacy | (주)하이큐. HIQ",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hiq.co.kr/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3a985a2692dc7da4aa1469a153bb80bb022f114b9d444f69e80de10a8404184e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3a985a2692dc7da4aa1469a153bb80bb022f114b9d444f69e80de10a8404184e",
+   "bytes": 9495,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7d0ec7e2f31930b5098107e4e73f4ad8eaeb6c68ec731b1643027278026b1ce5",
+   "bytes": 348,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "270e0fc4d76b0ba3e72174e8eec8bb08c53c2a6be7ed6579d89b86f2692797b0",
+   "bytes": 73479,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e7a9ddabaa5703647e37b24d4ee34f8f768b11dc91893df33c968416dba6432d",
+   "bytes": 15207,
+   "committed": false
+  }
+ }
+}

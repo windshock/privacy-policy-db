@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3c0083fd587d0aa8",
+ "org_id": "org:에스비에스",
+ "source_id": "src_3e7845b189fbe7bb",
+ "requested_url": "https://www.sbs.co.kr/privacy/sbs/index.html?div=footer_pc",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:35:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sbs.co.kr/privacy/sbs/index.html?div=footer_pc",
+ "http_status": 200,
+ "title": "SBS | SBS개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sbs.co.kr/privacy/sbs/index.html?div=footer_pc"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e320fae33350915722a620c28ab69ce824aabc8da9cc88f86d057562e2128895",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "e320fae33350915722a620c28ab69ce824aabc8da9cc88f86d057562e2128895",
+   "bytes": 12629,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ab8779be53919d6e3e31ac4773c0ddbd95f9b71dc88fdcee8ffac057ed0bbf2d",
+   "bytes": 47140,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8fefaba4fbe2ca7e816116ccdd13290aae4aa4e84169567f6a045d9ec3cc54fa",
+   "bytes": 7877,
+   "committed": false
+  }
+ }
+}

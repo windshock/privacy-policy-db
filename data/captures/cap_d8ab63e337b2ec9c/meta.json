@@ -1,0 +1,57 @@
+{
+ "capture_id": "cap_d8ab63e337b2ec9c",
+ "org_id": "org:코스맥스",
+ "source_id": "src_71f512358384ceb9",
+ "requested_url": "https://www.cosmax.com/ko-KR/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:40:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.cosmax.com/ko-KR/privacy-policy?__cf_chl_rt_tk=CrX3L3PKw3f9c0p3VpvvymA8RwgCZXajlWvtICkcQ3AWWYgWm5m2C47xBShjTNByaCjfTYcQGeHtVcb-jmiQZmC7VEmT4co1jN_L4-LOhzIMoxbcEJacPowWVwGCjbAwtO5hisy0mAKVMH8dl7m15JPuXH5C61rACuLZIazMgOWSi2nTrW_vE8zPcQ6eE2lh8vooFoovLXdDLw",
+ "http_status": 403,
+ "title": "Just a moment...",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cosmax.com/ko-KR/privacy-policy?__cf_chl_rt_tk=CrX3L3PKw3f9c0p3VpvvymA8RwgCZXajlWvtICkcQ3AWWYgWm5m2C47xBShjTNByaCjfTYcQGeHtVcb-jmiQZmC7VEmT4co1jN_L4-LOhzIMoxbcEJacPowWVwGCjbAwtO5hisy0mAKVMH8dl7m15JPuXH5C61rACuLZIazMgOWSi2nTrW_vE8zPcQ6eE2lh8vooFoovLXdDLw"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "bytes": 1,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ac8a4aebab15cf5b95adf749479f2e93030f40bc53356b9e351703eead8f0025",
+   "bytes": 6746,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b9a843610b285b0abd28d88bfc5f372a92591b8a026584f2b8d857e55ff15e8b",
+   "bytes": 4856,
+   "committed": false
+  }
+ }
+}

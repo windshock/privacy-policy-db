@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_aae567a9793eb32f",
+ "org_id": "org:조일알미늄",
+ "source_id": "src_0164c738a20da691",
+ "requested_url": "https://choilal.co.kr/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://choilal.co.kr/etc/privacy",
+ "http_status": 200,
+ "title": "조일알미늄",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://choilal.co.kr/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2bf63d9616387f5cc75bce79715cb3b251d883e7c1f17406e73c9dfdcec9074f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "2bf63d9616387f5cc75bce79715cb3b251d883e7c1f17406e73c9dfdcec9074f",
+   "bytes": 9677,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "18f7459fed8e34fb91f35a1cfc7ad4ecb5cdf735cdf77463eddb8d6bc5737f9c",
+   "bytes": 349,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "52ce14b37be77e52d272f93996f2d1fd66197077c7e0f23b93b6a66b1a479d68",
+   "bytes": 32046,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bca6471c3fff631d7eee6cdcb26a957ca35c183163f40a31d0536decfa35a93f",
+   "bytes": 8201,
+   "committed": false
+  }
+ }
+}

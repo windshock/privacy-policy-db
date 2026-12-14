@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_ab595e0226b2cde7",
+ "org_id": "org:(학)성균관대학삼성창원병원",
+ "source_id": "src_c8fefc076367d3cf",
+ "requested_url": "https://smc.skku.edu/smc/board/list.do?mId=172",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:14:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://smc.skku.edu/smc/board/list.do?mId=172",
+ "http_status": 200,
+ "title": "삼성창원병원-개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://smc.skku.edu/smc/board/list.do?mId=172"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ce5cff362f901ab6c1d1126da55d64d7d4602c77f413f4d64b0989ab5f6d169a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "ce5cff362f901ab6c1d1126da55d64d7d4602c77f413f4d64b0989ab5f6d169a",
+   "bytes": 80510,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1e05f53a6ae0081bddb339c18072028d8dea6502ce4005b47aa09b88523f2326",
+   "bytes": 49388,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "483faef3524d37836fae2b7e088c967021f4d38d0ad8e8bc8e4d36e5d8cbf37f",
+   "bytes": 180318,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "26388d38eeceba50774dd7db7856c887ad5e44e26c52f0307300616de29b1646",
+   "bytes": 68251,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "44889462242281aa670de3e953760cb6162740acc142ac02451259bfcf69fa18",
+   "bytes": 33742,
+   "committed": false
+  }
+ }
+}

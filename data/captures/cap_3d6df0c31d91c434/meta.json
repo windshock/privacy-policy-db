@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3d6df0c31d91c434",
+ "org_id": "org:동국씨엠",
+ "source_id": "src_ed02d4cfd701fe1c",
+ "requested_url": "https://dongkukcm.com/ko/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:30:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dongkukcm.com/ko/etc/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 동국씨엠",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dongkukcm.com/ko/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4502a1570284922b7bc8e00472d844d547165fcabbdfe1fe8b1e7cad18ebcbee",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4502a1570284922b7bc8e00472d844d547165fcabbdfe1fe8b1e7cad18ebcbee",
+   "bytes": 23799,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0c735cfcbef955705a558b3a54ec00f76a7b1c984c66f492506943f54dbe9a3d",
+   "bytes": 7746,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d197d11f741d476e8701c3433f586f5839ff10ca48766635a14d50ea74197e6d",
+   "bytes": 61298,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6833c4c3b6c7d180cc14254c0ecaaef062013718c71e0ee8c141485f56b275f9",
+   "bytes": 13083,
+   "committed": false
+  }
+ }
+}

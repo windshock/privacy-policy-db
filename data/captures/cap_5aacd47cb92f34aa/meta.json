@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_5aacd47cb92f34aa",
+ "org_id": "org:엘앤에프",
+ "source_id": "src_4f70a76fb5c05949",
+ "requested_url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=291&page=1&action=read&column=&keyword=",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:52+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=291&page=1&action=read&column=&keyword=",
+ "http_status": 200,
+ "title": "(주)엘앤에프",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=291&page=1&action=read&column=&keyword="
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7c8d1f5594e3ed834c759a4dea46603b160cb35b08a81cca60774839ea18da4a",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "7c8d1f5594e3ed834c759a4dea46603b160cb35b08a81cca60774839ea18da4a",
+   "bytes": 4875,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "647da0e907244dfa8591dcac77a9c961e57125dcfb399aea3ddb9ad842235a88",
+   "bytes": 10256,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "77e00ad9aa026f1703e1fab3c49e987aacb649de581e5a367de93c40e9fbc3f3",
+   "bytes": 38506,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0e1239095b46bcea72f89889f005fe8411d472ddd634f1a0452a73028858d56e",
+   "bytes": 8389,
+   "committed": false
+  }
+ },
+ "tables_regenerated": [
+  {
+   "from": "raw/dom.html",
+   "dom_sha256": "77e00ad9aa026f1703e1fab3c49e987aacb649de581e5a367de93c40e9fbc3f3",
+   "at": "2026-12-14T00:45:36+00:00",
+   "collector_version": "ppdb-collect/0.1.0",
+   "reason": "rowspan 상한 50 버그 수정(HTML 상한 65534·0=표 끝까지)"
+  }
+ ]
+}

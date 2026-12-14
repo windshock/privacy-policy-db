@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b7acf0212cab776a",
+ "org_id": "org:벽산",
+ "source_id": "src_e42c3e97866b8296",
+ "requested_url": "https://byucksan.com/etc/policy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://byucksan.com/etc/policy.asp",
+ "http_status": 200,
+ "title": "벽산",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://byucksan.com/etc/policy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "dc08e3aab4aa2166f3b69b368cfe4bc776520cdf618cd146e7d0bd59eb0b3234",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "dc08e3aab4aa2166f3b69b368cfe4bc776520cdf618cd146e7d0bd59eb0b3234",
+   "bytes": 13028,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "221b81e9da183cfee29426ad3b7ab0f0d8c0fabc02c853f0d5edb3e2a4fa9705",
+   "bytes": 23079,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "621111d234557b29ecfeb0704a66d4482945a4bb10b4df620a0c7c80a72f5e43",
+   "bytes": 9345,
+   "committed": false
+  }
+ }
+}

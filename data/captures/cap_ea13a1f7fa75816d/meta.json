@@ -1,0 +1,68 @@
+{
+ "capture_id": "cap_ea13a1f7fa75816d",
+ "org_id": "org:한국석유공업",
+ "source_id": "src_e3c61610b0aaf152",
+ "requested_url": "http://www.koreapetroleum.com/?mode=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "http://www.koreapetroleum.com/?mode=privacy",
+ "http_status": 200,
+ "title": "KOREA PETROLEUM",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://www.koreapetroleum.com/?mode=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://player.vimeo.com/video/1251125805?title=0&muted=1&autoplay=1&autopause=0&controls=0&loop=1&background=1&app_id=122963"
+  },
+  {
+   "index": 3,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/3xbv8/0x4AAAAAAAbaszMygKLnGbeo/auto/fbE/new/normal?lang=auto"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "02ef886929522db273318ba8677c825736d862756627db962db9385f9ff0e82e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 12,
+ "files": {
+  "text.txt": {
+   "sha256": "02ef886929522db273318ba8677c825736d862756627db962db9385f9ff0e82e",
+   "bytes": 28384,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ae32691b2ed4c67d7fea7c3a9b6c9f4b431446024c29dbefe98161a988b670d3",
+   "bytes": 195,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ef9527e0a4e37c1a5fa596f4acd8f3552776b02ee3de88b1c9e1e96683a0c533",
+   "bytes": 1595256,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9067ebe37fab57732e1b8039b0d9676cf8bb3e4230e23433ae8c99c7dcb72d33",
+   "bytes": 1993419,
+   "committed": false
+  }
+ }
+}

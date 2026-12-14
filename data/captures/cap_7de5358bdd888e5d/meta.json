@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_7de5358bdd888e5d",
+ "org_id": "org:SK네트웍스",
+ "source_id": "src_0e46f7322b43fc38",
+ "requested_url": "https://sknetworks.co.kr/global/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:26:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sknetworks.co.kr/global/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 < SK Networks",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sknetworks.co.kr/global/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "49a9a7bb597c7b4710b3acb179e74dc8d369634532df51e71269fdd6e7a4392b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 27,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "49a9a7bb597c7b4710b3acb179e74dc8d369634532df51e71269fdd6e7a4392b",
+   "bytes": 270962,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "731c26fa15039c80fc6cc59beac37a48030e2fe330325544e3dc2c6efabb223c",
+   "bytes": 16596,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "264d5bb4a2a49d7a7e8bedababe4d4cba07222b9117562a8afac011de7c4af73",
+   "bytes": 792191,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ca6481285fc22ed5807ebfb2af55313e53e69202677280c434a890e8d9b767ea",
+   "bytes": 111709,
+   "committed": false
+  }
+ }
+}

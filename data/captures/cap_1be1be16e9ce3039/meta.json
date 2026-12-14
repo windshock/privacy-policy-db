@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_1be1be16e9ce3039",
+ "org_id": "org:온라인팜",
+ "source_id": "src_10de612e6600c0b3",
+ "requested_url": "https://online-pharm.co.kr/news/read5.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:37:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://online-pharm.co.kr/news/read5.html",
+ "http_status": 200,
+ "title": "온라인팜(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://online-pharm.co.kr/news/read5.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7ec6715e554abdecf432c18825bf50711dc83a96a9a2e7a5bc3831428972d77f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "7ec6715e554abdecf432c18825bf50711dc83a96a9a2e7a5bc3831428972d77f",
+   "bytes": 21959,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "608f990659e65bf0779cc4c89d4496802057eef0e54f2e6147a00e76b8cd339d",
+   "bytes": 27782,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0582fdfed60e2de2d8ad0f00ec4d1ab47e9ac3810294ffb3de67c15de3d7d82e",
+   "bytes": 52023,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e96225d7fc30ebcfad9939394cec8b71e13c561d0814f50d82524eb1764b1ccf",
+   "bytes": 10290,
+   "committed": false
+  }
+ }
+}

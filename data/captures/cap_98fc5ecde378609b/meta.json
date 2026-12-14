@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_98fc5ecde378609b",
+ "org_id": "org:팜스코",
+ "source_id": "src_76ba25f5135eeb25",
+ "requested_url": "https://farmsco.com/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://farmsco.com/privacy-policy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 – 팜스코",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://farmsco.com/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "90f77da8263b5bd5b105b05dd25fa1fc5da0667576ee4dffb8dfdc29f0da1bd0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "90f77da8263b5bd5b105b05dd25fa1fc5da0667576ee4dffb8dfdc29f0da1bd0",
+   "bytes": 12073,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8d679c87ea376b574813fe5409eb99656e45f57ee355ba1d4fc7dea4165e3507",
+   "bytes": 104495,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a3c5e64a5511f425fc94858eb04faf3af1557e6f2148e7b442169c447d9ec69b",
+   "bytes": 19546,
+   "committed": false
+  }
+ }
+}

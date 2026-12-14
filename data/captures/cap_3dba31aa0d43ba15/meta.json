@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3dba31aa0d43ba15",
+ "org_id": "org:세아베스틸",
+ "source_id": "src_8ba03a927f25ab50",
+ "requested_url": "https://www.seahbesteel.co.kr/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:33:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.seahbesteel.co.kr/privacy.asp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 세아베스틸",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.seahbesteel.co.kr/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "edf13d473939dc656891074b5f4c1764e6cbf4e9c435c211cd36e5011403a67b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "edf13d473939dc656891074b5f4c1764e6cbf4e9c435c211cd36e5011403a67b",
+   "bytes": 15336,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "33bdc6cf2415fc770ba772315bb58c5a2a56e72cefded84a053602c9cc3ae608",
+   "bytes": 1894,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1e3c0b199be0d3be314fddd94e69337c73f339ec9354fd87aab722cdbf4fccab",
+   "bytes": 35328,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "30c162634b10d77b0c78dc189c8a55f2ca5747ff0e34a12c5988dbb93f06e689",
+   "bytes": 9857,
+   "committed": false
+  }
+ }
+}

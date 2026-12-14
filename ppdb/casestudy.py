@@ -78,7 +78,10 @@ def verdicts(conn, name: str, root: Path = ROOT):
                 "AND json_extract(d.origin_detail, '$.parent') IS NOT NULL", (org,))
                    if canonical_name(json.loads(r["origin_detail"]).get("parent")) == canonical_name(case["subject"])]
             docs, mentions = _policy_mentions(conn, org, subject_names, root)
-            claims = list(evidence) + via
+            forward_from = subject if row["direction"] == "skp_to_counterparty" else org
+            reverse = [c for c in evidence if c["from_org_id"] != forward_from]
+            # 사례 방향과 반대인 주장(예: SKP 방침이 상대에게 제공)은 다른 관계일 수 있어 판정에 쓰지 않는다
+            claims = [c for c in evidence if c["from_org_id"] == forward_from] + via
             services = [json.loads(c["origin_detail"]).get("service") for c in claims
                         if c["origin_detail"] and c["origin_detail"].startswith("{")]
             keys = [k.split(" (")[0].strip() for k in row["service"].split(" / ")]
@@ -98,7 +101,7 @@ def verdicts(conn, name: str, root: Path = ROOT):
                 verdict = "collection_gap"
             per_cp.append({
                 "counterparty": cp, "org_id": org, "verdict": verdict, "policy_docs": docs, "docs_naming_subject": mentions,
-                "claims": len(claims), "service_scoped": service_scoped,
+                "claims": len(claims), "reverse_claims": len(reverse), "service_scoped": service_scoped,
                 "verified": sum(c["status"] == "verified" for c in claims),
                 "service_matched_claims": len(service_hits),
                 "latest_collected_at": max((c["collected_at"] or "" for c in claims), default=None) or None,
@@ -133,6 +136,8 @@ def render(result, date: str) -> str:
                 s += f", 서비스명 일치 {p['service_matched_claims']}"
             if p["verified"]:
                 s += f", verified {p['verified']}"
+            if p["reverse_claims"]:
+                s += f", 반대 방향 주장 {p['reverse_claims']}"
             parts.append(s + ")")
         lines.append(f"| {r['id']} | {esc(r['service'])} | {r['kind'] or '후보'} | **{r['verdict']}** | {esc('; '.join(parts))} |")
     lines += ["", "## 근거 예시", ""]

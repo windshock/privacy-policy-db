@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_bff53e678b96933e",
+ "org_id": "org:에이스솔루션",
+ "source_id": "src_2cd87267b9e465a2",
+ "requested_url": "https://acesolution.co.kr/sub/pop_privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://acesolution.co.kr/sub/pop_privacy.html",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://acesolution.co.kr/sub/pop_privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3ded05fdf3eb4ee649c4e98ef9b908743bdd074c2a4f66dc7855474b46595857",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3ded05fdf3eb4ee649c4e98ef9b908743bdd074c2a4f66dc7855474b46595857",
+   "bytes": 7835,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d52e9ca06d40fdf43b4f8113328956a1cb8a94829908b95814b07ed172f21663",
+   "bytes": 10252,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ecd46f9a0b8601b94e26e97bc39eb48a866bf841194f456c4a8cd7cca079dd6c",
+   "bytes": 4602,
+   "committed": false
+  }
+ }
+}

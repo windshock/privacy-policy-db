@@ -1,0 +1,63 @@
+{
+ "capture_id": "cap_9ab2085bebb929a1",
+ "org_id": "org:한국동서발전",
+ "source_id": "src_daa6f4c76fd9aeaa",
+ "requested_url": "https://www.ewp.co.kr/kor/subpage/content.html?pc=VWBY53WZ1X9L4T4KWUETZ9FC1F25NZK",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ewp.co.kr/kor/subpage/content.html?pc=VWBY53WZ1X9L4T4KWUETZ9FC1F25NZK",
+ "http_status": 200,
+ "title": "한국동서발전 개인정보처리방침 > ETC > 한국동서발전-KOREA EAST-WEST POWER",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ewp.co.kr/kor/subpage/content.html?pc=VWBY53WZ1X9L4T4KWUETZ9FC1F25NZK"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "710bbe5ede6125f30118c13d0d445283790c675bd1abb033ff178a9a0beda596",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "710bbe5ede6125f30118c13d0d445283790c675bd1abb033ff178a9a0beda596",
+   "bytes": 34966,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d0924c247c4de161a39282794fede0f0455e144d1f14dad199074fd7f1c5e254",
+   "bytes": 14679,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "938b2851a8b000a90d658c5cbb5527b6f63f7a3ce9d1c935fc32a88f9c45f478",
+   "bytes": 109292,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "509c2db769b700c19b1f5dd42a00137ec452724ceb6fe770e18b36b036c8e9de",
+   "bytes": 25777,
+   "committed": false
+  }
+ }
+}

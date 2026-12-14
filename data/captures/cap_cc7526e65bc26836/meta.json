@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_cc7526e65bc26836",
+ "org_id": "org:더존비즈온",
+ "source_id": "src_241cba786dda0749",
+ "requested_url": "https://www.douzone.com/board/read.jsp?id=3481&code=notice",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:42+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.douzone.com/board/read.jsp?id=3481&code=notice",
+ "http_status": 200,
+ "title": "더존ICT그룹",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.douzone.com/board/read.jsp?id=3481&code=notice"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "dd16a63f9fab9fc97c99ede36f39622cb8a725536c6ce2e6c118c492ed2d22f7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "dd16a63f9fab9fc97c99ede36f39622cb8a725536c6ce2e6c118c492ed2d22f7",
+   "bytes": 15950,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a39adebe4ec644a65ee2d862473e463fec88cd50dbcbd271108f47d2c44cd599",
+   "bytes": 4755,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "43cb5f5e4eeeb7fc941fdeb3ed7a2d66e6d8d1b7693e245a1c8054b588a34f40",
+   "bytes": 103408,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "07f25dad5595c137c63e37221781a0a75af0c85ac6cf9d923a1f7765f7557bae",
+   "bytes": 17062,
+   "committed": false
+  }
+ }
+}

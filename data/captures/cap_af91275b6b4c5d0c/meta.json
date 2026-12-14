@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_af91275b6b4c5d0c",
+ "org_id": "org:한국단자공업",
+ "source_id": "src_8504becfcd4e72d1",
+ "requested_url": "https://ket.com/kr/policy/privacy-policy.ket",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:42:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ket.com/kr/policy/privacy-policy.ket",
+ "http_status": 200,
+ "title": "개인정보처리방침 | KET",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ket.com/kr/policy/privacy-policy.ket"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "00e3d5d6ceb0c8e345bbbc358bb623f272d92a62ed15314b541b007a7612a934",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "00e3d5d6ceb0c8e345bbbc358bb623f272d92a62ed15314b541b007a7612a934",
+   "bytes": 15762,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b45074cf549a420283946f40af429ae508c004c62b28378cc797f8ff6133f2a3",
+   "bytes": 997,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3cbbb94b590fd853675b88ca5b81951f363e285d6db8bda25081bd6ee0ed7bd9",
+   "bytes": 62452,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "61ee887a98b31541e7456298a1feb785cc18d5ae90246649620f4c33aa52cfab",
+   "bytes": 11778,
+   "committed": false
+  }
+ }
+}

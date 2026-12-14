@@ -1,0 +1,68 @@
+{
+ "capture_id": "cap_df776bc5b16bc07e",
+ "org_id": "org:더화이트커뮤니케이션",
+ "source_id": "src_22d50edb07f18edb",
+ "requested_url": "https://thewc.co.kr/privacypolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://thewc.co.kr/privacypolicy/",
+ "http_status": 200,
+ "title": "Privacy Policy_개인정보처리방침_20260807 | 더화이트커뮤니케이션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://thewc.co.kr/privacypolicy/"
+  },
+  {
+   "index": 1,
+   "url": "https://www.youtube.com/embed/YhMSDJAl7xs?feature=oembed"
+  },
+  {
+   "index": 2,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a0a05f43b939e05e48e7f1614fd52a02125bba8dea50e234e4d617bae24ea489",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "a0a05f43b939e05e48e7f1614fd52a02125bba8dea50e234e4d617bae24ea489",
+   "bytes": 18439,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f6c9aa0902b8a3ac25f4a54b4135369e7a357d1bff16992c0ca2bbb9f4c373d8",
+   "bytes": 3558,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b630d3a673fdf54483f02e311e46d8cb336acb5b12728c5cc8501e222a6e377e",
+   "bytes": 832456,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "42cf3d0ffcc172c149cd7a0ab20878480808f69ed37d9747c91ff4aa8f3299e7",
+   "bytes": 175690,
+   "committed": false
+  }
+ }
+}

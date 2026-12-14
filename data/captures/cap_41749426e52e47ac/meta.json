@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_41749426e52e47ac",
+ "org_id": "org:아이마켓코리아",
+ "source_id": "src_cc4845622226014f",
+ "requested_url": "https://imarketkorea.com/footer/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:35:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://imarketkorea.com/footer/privacy/",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 아이마켓코리아",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://imarketkorea.com/footer/privacy/"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "26ff059bedb62f6b89e0338c3be4c275eabfd2a042df90f18ef19d8c65a4279c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "26ff059bedb62f6b89e0338c3be4c275eabfd2a042df90f18ef19d8c65a4279c",
+   "bytes": 15507,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aadf1428ab6646b10df6b9d70abc4ea02b35a00db87f4a3ccc0fe713fb31df20",
+   "bytes": 2262,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2f611fcf4800acabaab296b73ab70a41796f4b8317d7f5f3e19bac07203236c9",
+   "bytes": 431514,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a57b59ddbcc489ad019e4dcbac1f1d2a0b62760d6499db6c34614ceeac241f78",
+   "bytes": 17416,
+   "committed": false
+  }
+ }
+}

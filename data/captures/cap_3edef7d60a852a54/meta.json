@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3edef7d60a852a54",
+ "org_id": "org:호텔롯데",
+ "source_id": "src_40804242d1eb0d02",
+ "requested_url": "https://www.lottehotel.com/global/ko/privacy/lotte-hotel-and-resort",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:44:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.lottehotel.com/global/ko/privacy/lotte-hotel-and-resort",
+ "http_status": 200,
+ "title": "(주) 호텔롯데 개인정보 처리방침 - 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lottehotel.com/global/ko/privacy/lotte-hotel-and-resort"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f0e7c938cf99ff54040011e6abd9b64a1be9f21e9de97abf6e5c2bb5d765701c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 31,
+ "warc_responses": 48,
+ "files": {
+  "text.txt": {
+   "sha256": "f0e7c938cf99ff54040011e6abd9b64a1be9f21e9de97abf6e5c2bb5d765701c",
+   "bytes": 134564,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c79cccdf57aff463aa18a7458e43ecb7f66cbc5c1a43879a57482064e2a8cc6e",
+   "bytes": 150338,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8cc2c34d97f763552e28631267dd70fe9d240bcb751f96503da9085670ed3a18",
+   "bytes": 372856,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "cd297e54d21460fb2e59f9814e97147813a2c97c81767980607d4bd193fee63b",
+   "bytes": 863915,
+   "committed": false
+  }
+ }
+}

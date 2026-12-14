@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b20ba637bfeee4f8",
+ "org_id": "org:신성통상",
+ "source_id": "src_8e70fd78dd332248",
+ "requested_url": "https://ssts.co.kr/contents/privacy/content.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:34:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ssts.co.kr/contents/privacy/content.do",
+ "http_status": 200,
+ "title": "신성통상",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ssts.co.kr/contents/privacy/content.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0abae4aee5e020d0244b665476b1513d3877cc99f068c1beed2df4c8b5b47f22",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "0abae4aee5e020d0244b665476b1513d3877cc99f068c1beed2df4c8b5b47f22",
+   "bytes": 14308,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7aa59cc3104f4cb9c9a722df8d06d56db4a387964bfd12149a8c998832ac1bde",
+   "bytes": 5091,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "373d9604dec83eba59ee6ca9d3e07616270f2acec0eb988a4d423e6c7b5e799e",
+   "bytes": 51692,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c457d95e29d5e34282962d2da44f5061e257989d1562b2ade7d532b32864b87a",
+   "bytes": 17107,
+   "committed": false
+  }
+ }
+}

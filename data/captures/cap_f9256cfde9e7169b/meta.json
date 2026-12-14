@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_f9256cfde9e7169b",
+ "org_id": "org:애경케미칼",
+ "source_id": "src_7dadaae3001fca58",
+ "requested_url": "https://aekyungchemical.co.kr/kor/policy/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:35:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://aekyungchemical.co.kr/kor/policy/privacy.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 홈페이지 정책 | 애경케미칼(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://aekyungchemical.co.kr/kor/policy/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "98e7e4de807ec9f5822f7ddb357bfd2feb72e1c58058dc4968b816a811c4f34c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "98e7e4de807ec9f5822f7ddb357bfd2feb72e1c58058dc4968b816a811c4f34c",
+   "bytes": 38622,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "25e0311dcb72d9921a2a117d93e32b3edd31b802eee32e1e9a29449519632486",
+   "bytes": 3497,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9e8565d173fc31171a9f48d604b7ea3b635d6e055b2f3ec57ec04168dc0093cb",
+   "bytes": 230608,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "04d37a56e8f3c65f2f772defa958baafd192cafd469bc44d06235dad28903097",
+   "bytes": 25875,
+   "committed": false
+  }
+ }
+}

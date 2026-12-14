@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_a23197eaa289b967",
+ "org_id": "org:롯데에너지머티리얼즈",
+ "source_id": "src_5b7ce65fda24b6f3",
+ "requested_url": "https://lotteenergymaterials.com/utility/notice_detail.do?seq=7",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:31:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lotteenergymaterials.com/utility/notice_detail.do?seq=7",
+ "http_status": 403,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lotteenergymaterials.com/utility/notice_detail.do?seq=7"
+  },
+  {
+   "index": 1,
+   "url": "https://lotteenergymaterials.com/_Incapsula_Resource?CWUDNSAI=23&xinfo=10-10398510-0%200NNN%20RT%281797208279488%2012%29%20q%280%20-1%20-1%200%29%20r%280%20-1%29%20B15%2811%2c25498519%2c0%29%20U24&incident_id=1592000820116502000-59211157981369482&edet=15&cinfo=0b000000&rpinfo=0&cip=210.211.88.240&mth=GET"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "a12e597745c4aa0fdf2ad9f394ca2360e624da6a9213f5f004f3aea723640ee9",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='Access Denied'",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "a12e597745c4aa0fdf2ad9f394ca2360e624da6a9213f5f004f3aea723640ee9",
+   "bytes": 685,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "806af6518a15b3820acf31f44b2f6c60d39ad89bbb353c5e527a85a5ae5149fd",
+   "bytes": 10590,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "374256d4a1d53f5744da5ffff0948cd739b43d110871249e32016e0ce9a37c66",
+   "bytes": 6659,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_40974b826ef75cfa",
+ "org_id": "org:KG이니시스",
+ "source_id": "src_ac197eaab08601bc",
+ "requested_url": "https://www.inicis.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:15:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.inicis.com/privacy",
+ "http_status": 200,
+ "title": "KG이니시스 | 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.inicis.com/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3f715907c699f348e583364a82db07dc676418a722b7512972e504c102da01e1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3f715907c699f348e583364a82db07dc676418a722b7512972e504c102da01e1",
+   "bytes": 22361,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c157834b6a84559cd17959faecfa5f043927537bfa1ac60bf07e1db3f26ff2c3",
+   "bytes": 10341,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1e3727355c67184b4e54ff46b5e6c76372707895ce2da1e7c36bfbba2f9fe28f",
+   "bytes": 102015,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dcaab43ea07ddaef4edfcf087cd6b6f8591729a49d369cdaa982c6dccfe46cc6",
+   "bytes": 20978,
+   "committed": false
+  }
+ }
+}

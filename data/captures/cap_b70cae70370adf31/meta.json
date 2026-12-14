@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b70cae70370adf31",
+ "org_id": "org:에이치디씨랩스",
+ "source_id": "src_7bb1bbc69a6138d1",
+ "requested_url": "https://hdc-labs.com/common/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hdc-labs.com/common/privacy/",
+ "http_status": 200,
+ "title": "개인정보처리방침 | HDC랩스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hdc-labs.com/common/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "aa313f9760db60ae070f32bb7a0b7b57369a4c69f3dc562f763fb53d4b9e85bd",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 14,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "aa313f9760db60ae070f32bb7a0b7b57369a4c69f3dc562f763fb53d4b9e85bd",
+   "bytes": 23646,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aa80511ce1d7a9248f0e3b65c904b1775990bc6532a553d893b520f8b7a3d478",
+   "bytes": 9275,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "24c832bd9a53cf46f226399f78bc8d0c0f8cf5bf40618b32a421c68fa55e05fc",
+   "bytes": 208026,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "edf5ad8a1b9c1f8c4f11d9fcb1b594071e856263302d40ed60a92ba45f021058",
+   "bytes": 22391,
+   "committed": false
+  }
+ }
+}

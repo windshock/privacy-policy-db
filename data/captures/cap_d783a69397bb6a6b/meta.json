@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_d783a69397bb6a6b",
+ "org_id": "org:크라운제과",
+ "source_id": "src_e618a3287ddd24b2",
+ "requested_url": "https://crown.co.kr/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:40:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://crown.co.kr/etc/privacy",
+ "http_status": 200,
+ "title": "CROWN",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://crown.co.kr/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2175d52056214ba66de9c5242cbb18267f8c916dc8477177ef5bcc33a6d805a1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "2175d52056214ba66de9c5242cbb18267f8c916dc8477177ef5bcc33a6d805a1",
+   "bytes": 14390,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "980767514b149a58f2b6174cc338115f30f8b149632b97539badfdfa3f8abfe6",
+   "bytes": 752,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e113be347dc74a04ec4edc74b1d32682fa45ed41292cdd5579f811a1bbdd5f23",
+   "bytes": 31157,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6352820b7ec972783e9f1f3996ddac95908f13b97057121ed8c309b874e65018",
+   "bytes": 9835,
+   "committed": false
+  }
+ }
+}

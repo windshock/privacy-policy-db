@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_2221bab0e549270e",
+ "org_id": "org:엔피씨",
+ "source_id": "src_88ab393a8e809694",
+ "requested_url": "https://npc.co.kr/kr/utility/privacy-policy/index",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://npc.co.kr/kr/utility/privacy-policy/index",
+ "http_status": 200,
+ "title": "엔피씨주식회사",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://npc.co.kr/kr/utility/privacy-policy/index"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1a72453440086a54348e7ddc44135299a67530f4592882f75d4ef9a78257c738",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "1a72453440086a54348e7ddc44135299a67530f4592882f75d4ef9a78257c738",
+   "bytes": 11519,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "43df8b8f9c1a6cc8da6dfde12eba956b37b83f9110b81b83c8029029a80fc73b",
+   "bytes": 158157,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3a72266d466148b9742969196d3ce5fad0585b35ef88fb58e4fedcf089726f04",
+   "bytes": 14620,
+   "committed": false
+  }
+ }
+}

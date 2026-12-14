@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_21f195d0ae278f58",
+ "org_id": "org:커리어넷",
+ "source_id": "src_c5f742b70d655107",
+ "requested_url": "https://career.co.kr/help/Privacy_Policy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://career.co.kr/help/Privacy_Policy.asp",
+ "http_status": 200,
+ "title": "커리어 - 취업이 이뤄진다, 이직이 이뤄진다.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://career.co.kr/help/Privacy_Policy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5f984acbcce1d0a4c4f4e9b44e5a4560b5c6b346f4f9219881b79e56f95b14f9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "5f984acbcce1d0a4c4f4e9b44e5a4560b5c6b346f4f9219881b79e56f95b14f9",
+   "bytes": 27922,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9cfbfdff1d2191ab84dbf66dbaed905f7557fa7093ea81617b762ea3dd61624e",
+   "bytes": 11617,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "42ec8d59d472a7fa2080d177e606a4b9c669939d50ef8c069a3abad5911d1ba4",
+   "bytes": 80236,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e38c3bf663c3cb2f59d74bd8b02b93622e755c7e48757d8716680b2e132b5811",
+   "bytes": 21593,
+   "committed": false
+  }
+ }
+}

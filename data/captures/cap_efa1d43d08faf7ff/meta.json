@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_efa1d43d08faf7ff",
+ "org_id": "org:카카오엔터프라이즈",
+ "source_id": "src_df458a60677a8211",
+ "requested_url": "https://policy.kakaoenterprise.com/service_privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://policy.kakaoenterprise.com/service_privacy",
+ "http_status": 200,
+ "title": "카카오클라우드 서비스 정책",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://policy.kakaoenterprise.com/service_privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "07215c198fe65651d10a4d9b2e0df3b0acf858babd71f980856ae999add15eae",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "07215c198fe65651d10a4d9b2e0df3b0acf858babd71f980856ae999add15eae",
+   "bytes": 28186,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "cfd9293f1e4844b825a84c3af0dff279d144b2e07c571ed71ebf6fd30610311c",
+   "bytes": 8430,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9c9c3afd7ae8b0b19e905f46459bba69c18e20d315b15d6f88fe564a8afb8ba2",
+   "bytes": 50381,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "00ccae107a80a34b8f9bfaab9c35d7b26178acb6382a48096cd37b98e808ae2d",
+   "bytes": 4005,
+   "committed": false
+  }
+ }
+}

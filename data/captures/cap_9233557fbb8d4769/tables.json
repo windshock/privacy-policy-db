@@ -1,0 +1,68 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": "개인정보보호 담당부서 안내",
+  "header_row": 0,
+  "rows": [
+   [
+    "구분",
+    "개인정보보호 책임자",
+    "개인정보보호 관리 담당자"
+   ],
+   [
+    "이름/직책",
+    "김영민 / CPO",
+    "이윤정 / 책임매니저"
+   ],
+   [
+    "소속",
+    "Global HR Center",
+    "People Management"
+   ],
+   [
+    "전화",
+    "02-6244-2600",
+    "02-6244-2262"
+   ],
+   [
+    "이메일",
+    "youngmin.kim@hlcompany.com",
+    "yoonjeong.lee@hlcompany.com"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": "개인정보보호 담당부서 안내",
+  "header_row": 0,
+  "rows": [
+   [
+    "구분",
+    "개인정보보호 책임자",
+    "개인정보보호 관리 담당자"
+   ],
+   [
+    "이름/직책",
+    "김영민 / CPO",
+    "박미나 / 책임매니저"
+   ],
+   [
+    "소속",
+    "Global HR Center",
+    "Sustainable Value & Relations"
+   ],
+   [
+    "전화",
+    "02-6244-2600",
+    "02-6244-2345"
+   ],
+   [
+    "이메일",
+    "youngmin.kim@hlcompany.com",
+    "mina.park@hlcompany.com"
+   ]
+  ]
+ }
+]

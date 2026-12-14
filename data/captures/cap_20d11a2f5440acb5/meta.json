@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_20d11a2f5440acb5",
+ "org_id": "org:대원",
+ "source_id": "src_856e652c7f98ee30",
+ "requested_url": "https://daewon.co.kr/html/etc/etc_01_001.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://daewon.co.kr/html/etc/etc_01_001.html",
+ "http_status": 200,
+ "title": "DAEWON",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://daewon.co.kr/html/etc/etc_01_001.html"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "504a376f2a7505512605213c5fdec709391db0e52f6dc5e6a76ef8b2cc441d69",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "504a376f2a7505512605213c5fdec709391db0e52f6dc5e6a76ef8b2cc441d69",
+   "bytes": 16300,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "06912b63613c80e0abbede6b07ab0782a98129841faf911aa388028afb8581d6",
+   "bytes": 33422,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2a44a52749593f9efb129ab9c7fc818c7c8f2834e4f8470140ef424be6a61fc3",
+   "bytes": 9665,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b5173a3fe90eb019",
+ "org_id": "org:삼성전기",
+ "source_id": "src_c86b0859d7b73371",
+ "requested_url": "https://samsungsem.com/kr/guide/privacy/homepage/260728.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:32:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samsungsem.com/kr/guide/privacy/homepage/260728.do",
+ "http_status": 200,
+ "title": "2026년 07월 28일 시행일자 기준 | 개인정보처리방침 | 삼성전기",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samsungsem.com/kr/guide/privacy/homepage/260728.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "36ce95459ee604f4709e83eb857c2d09d88d316ae3b89b5a488f4ef82950950d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "36ce95459ee604f4709e83eb857c2d09d88d316ae3b89b5a488f4ef82950950d",
+   "bytes": 27768,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d8cbecbc6bc5824ea5e46a0798055a5d85ca0b7cee4a7343e50abfdbcdb75f2e",
+   "bytes": 6280,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "07e0d7f95fce92781b417b05eb149cb1ef0b3f8cb36bf144b7a4b3fc183dd088",
+   "bytes": 101054,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "69bc09a2a87b679043e4980d904a22b3652de63d05b9bfa54f98f53b38a0abea",
+   "bytes": 19851,
+   "committed": false
+  }
+ }
+}

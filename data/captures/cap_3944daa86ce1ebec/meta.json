@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3944daa86ce1ebec",
+ "org_id": "org:엔투비",
+ "source_id": "src_88310eddaf0e440a",
+ "requested_url": "https://entob.com/kor/common/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://entob.com/kor/common/privacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 - eNtoB",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://entob.com/kor/common/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c3c72d48bd40415edd4d380a2201eb3f051e4f7d319209eae3a378e65329e4fb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c3c72d48bd40415edd4d380a2201eb3f051e4f7d319209eae3a378e65329e4fb",
+   "bytes": 24308,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9a054180bdb6af252f91e1ea699c7c36f9030828e1d65912624635a62cadabb1",
+   "bytes": 6465,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fba99fd12d28006d27659f91019ee052480cb1412496459ec3caa9b5087ba0ab",
+   "bytes": 77287,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d02f5033a21ad08d4ac2410bb62b4aab9f71198f3a66d867e45e0485021fb93a",
+   "bytes": 15665,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_69f3e0fc418c60a9",
+ "org_id": "org:오씨아이홀딩스",
+ "source_id": "src_0be3c3cc67a6cceb",
+ "requested_url": "https://www.oci-holdings.co.kr/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:37:42+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.oci-holdings.co.kr/policy",
+ "http_status": 200,
+ "title": "OCI 홀딩스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.oci-holdings.co.kr/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "975e562204de10decf9005a9648365fff47c707b38c56361c5ef85a55ef5552a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "975e562204de10decf9005a9648365fff47c707b38c56361c5ef85a55ef5552a",
+   "bytes": 10587,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "817e8881611c5b28c63d3682122a319f9a0e4ff2ab04cd07dee0b1e0331dc58f",
+   "bytes": 4019,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "021acab8e476aab44d036b9f7b62ae7c876f5f310f3e8666f5a974c47a16e9f9",
+   "bytes": 36556,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bca6b607c310d24d9479d484ee64238cb01ca63c996eab88d79d139f113bc52c",
+   "bytes": 19552,
+   "committed": false
+  }
+ }
+}

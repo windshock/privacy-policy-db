@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_79b28a59103bbf36",
+ "org_id": "org:농협정보시스템",
+ "source_id": "src_fe547f37ebfd4954",
+ "requested_url": "https://nonghyupit.com/nonghyupit/4487/subview..do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nonghyupit.com/nonghyupit/4487/subview..do",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nonghyupit.com/nonghyupit/4487/subview..do"
+  },
+  {
+   "index": 1,
+   "url": "https://nonghyupit.com/Web-home/plugin/pdfjs/web/viewer.html?file=%2Fsites%2Fnonghyupit%2Fatchmnfl%2FcontVer%2F175%2Ftemp_1792126176550100.tmp#navpanes=0&toolbar=0&statusbar=0&scollbar=0&view=FitV&pagemode=none&page=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "899b78de73d7c66dca729fec1d9c568d9be68ab2625499a96a9b0654f076ef32",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "899b78de73d7c66dca729fec1d9c568d9be68ab2625499a96a9b0654f076ef32",
+   "bytes": 27302,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4de354382956ccd60405d49c0480e8a48496306050a8a27861c7e5ab4936d5ad",
+   "bytes": 14233,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fc86ddba65fd8a7372d6a39f37bdb4005a160d43d4ff0220b8e34eacf0d6ef82",
+   "bytes": 102506,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4b616c0c05df9d770b32cc8f5af6beacaca96ccf0fb5a66a954aa67c252643b9",
+   "bytes": 246229,
+   "committed": false
+  }
+ }
+}

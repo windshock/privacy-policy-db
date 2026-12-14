@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_a42a023b882e2479",
+ "org_id": "org:한화에어로스페이스",
+ "source_id": "src_c8f650daaed7ecbc",
+ "requested_url": "https://www.hanwhaaerospace.com/kor/privacy-policy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:43:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanwhaaerospace.com/kor/privacy-policy.do",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 한화에어로스페이스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanwhaaerospace.com/kor/privacy-policy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "30c972e0874d0042f161b962181f70302d8728e2102dfef0087b53a12ff4f245",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "30c972e0874d0042f161b962181f70302d8728e2102dfef0087b53a12ff4f245",
+   "bytes": 38572,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "04ad85be3497d617a4be36503b0d4fd099302ad39440705c1db08d1d43955080",
+   "bytes": 2798,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3bb4f008298b757c529c69af2d0ba8ca3e957a4682caf2cca1d4db1bea121790",
+   "bytes": 120367,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f7b3c1a79b5cbec63fb98ee6a7618542f8a50f6ef96def18bbc2e9eb238298d4",
+   "bytes": 30334,
+   "committed": false
+  }
+ }
+}

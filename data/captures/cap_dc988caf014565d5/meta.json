@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_dc988caf014565d5",
+ "org_id": "org:에스케이텔링크",
+ "source_id": "src_6c99c157980480b4",
+ "requested_url": "https://www.sktelink.com/view/customer/notice_contents/261",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sktelink.com/view/customer/notice_contents/261",
+ "http_status": 200,
+ "title": "공지사항 상세 | 고객센터 | SK텔링크",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sktelink.com/view/customer/notice_contents/261"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1ac68202829c4dbd0724b5a5dc0e14bb3d338cc001738e4e027839227ff9c441",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,third_party,title",
+ "tables": 1,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "1ac68202829c4dbd0724b5a5dc0e14bb3d338cc001738e4e027839227ff9c441",
+   "bytes": 4491,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ca97a90f06c664d9c1d7d17e49db1acd8b108abfbcbb38dbfc3b950edfd0d17d",
+   "bytes": 1299,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c553c809cc74ee7e847662f7eda45dd8a31e408fa5c9ab696de688002b40ef2c",
+   "bytes": 26575,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "05856bbf2692705266e9be770f8bf78330a2c84f7e2773b383eeb22999db9923",
+   "bytes": 7927,
+   "committed": false
+  }
+ }
+}

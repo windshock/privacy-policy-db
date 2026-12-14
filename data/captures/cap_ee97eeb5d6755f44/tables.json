@@ -1,7 +1,7 @@
 [
  {
   "frame": 0,
-  "index": null,
+  "index": 0,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -27,7 +27,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 1,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -47,7 +47,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 2,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -115,7 +115,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 3,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -135,7 +135,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 4,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -197,7 +197,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 5,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -235,7 +235,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 6,
   "caption": null,
   "header_row": 0,
   "rows": [
@@ -258,7 +258,7 @@
  },
  {
   "frame": 0,
-  "index": null,
+  "index": 7,
   "caption": null,
   "header_row": 0,
   "rows": [

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f7fdd0862f4e27e9",
+ "org_id": "org:한솔케미칼",
+ "source_id": "src_9db5ba5407a0cde1",
+ "requested_url": "https://hansolchemical.com/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:43:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hansolchemical.com/privacy-policy",
+ "http_status": 403,
+ "title": "NinjaFirewall 403 Forbidden",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hansolchemical.com/privacy-policy"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "4beee4e30e8a26b6bad079c60246e443d8ae00489fe592a88f1f363cd13085be",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4beee4e30e8a26b6bad079c60246e443d8ae00489fe592a88f1f363cd13085be",
+   "bytes": 238,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0932290987516e4e787562df2fde92007a7e4063d2dd79a7e4999340fd04bc9e",
+   "bytes": 756,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7c921edc5017becd1ad71aa7c02128c699165f8332d4cb444b2303151df56b32",
+   "bytes": 1311,
+   "committed": false
+  }
+ }
+}

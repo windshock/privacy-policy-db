@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_2a04f379545de3de",
+ "org_id": "org:크리테오코리아",
+ "source_id": "src_ea660e6df8785b23",
+ "requested_url": "https://www.criteo.com/corporate-privacy-notice/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:40:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.criteo.com/corporate-privacy-notice/",
+ "http_status": 200,
+ "title": "Criteo Corporate Privacy Notice | Criteo",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.criteo.com/corporate-privacy-notice/"
+  },
+  {
+   "index": 1,
+   "url": "https://widgets.tree-nation.com/widgets/v3/offset-website?code=62eb6f414d0fd&version=v3&lang=en&theme=light"
+  },
+  {
+   "index": 2,
+   "url": "https://web.cmp.usercentrics.eu/cdcs/v/1.1.0/index.html"
+  },
+  {
+   "index": 3,
+   "url": "https://15299229.fls.doubleclick.net/activityi;dc_pre=CI_F0tzU0ZgDFR9uwwYdYlQCRg;src=15299229;type=crite0;cat=uk_tm002;rcb=11;ord=5990100818824;npa=0;auiddc=1966630227.1797208856;gdid=dOThhZD;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=macOS;uapv=10_15_7;uaw=0;pscdl=noapi;frm=0;user_data_mode=a;_tu=KFA;gtm=45fe6c91v9209549821z877234826za20gzb77234826zd77234826xeaxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=2;tag_exp=115938466~115938469~120213116~120385423~123322201~124706729~124706737~124896445;epver=2;em=tv.1;emd=tvd.1;dc_random=1797208858_PJtiC6kj87EFS_PxzV2TDanHp-f104r2rA;_dc_test=1;~oref=https%3A%2F%2Fwww.criteo.com%2Fcorporate-privacy-notice%2F?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "de08220924b765cccf356af89211b38e6b4857ca95f7a2ba0f9c88d3d8ad3941",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 6,
+ "warc_responses": 22,
+ "files": {
+  "text.txt": {
+   "sha256": "de08220924b765cccf356af89211b38e6b4857ca95f7a2ba0f9c88d3d8ad3941",
+   "bytes": 32112,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4a5ac36c4875e3188e6536e99ca6a3dd526deb3245baaadd9dd079fc2b66614f",
+   "bytes": 14990,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bf8685953b617964d4c371ebcd3b7de8211d1bb6129b16fb863fba3d31b1e6c0",
+   "bytes": 381520,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "eff3466a107ffb1a34519a4fda69fd4fd4678a99e442832bea6368cde9b98424",
+   "bytes": 89463,
+   "committed": false
+  }
+ }
+}

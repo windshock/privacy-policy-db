@@ -1,0 +1,62 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Category",
+    "Examples"
+   ],
+   [
+    "A. Identifiers",
+    "Contact details, such as real name, alias, postal address, telephone or mobile contact number, unique personal identifier, online identifier, Internet Protocol address, email address, and account name"
+   ],
+   [
+    "B. Personal information as defined in the California Customer Records statute",
+    "Name, contact information, education, employment, employment history, and financial information"
+   ],
+   [
+    "C. Protected classification characteristics under state or federal law",
+    "Gender and date of birth"
+   ],
+   [
+    "D. Commercial information",
+    "Transaction information, purchase history, financial details, and payment information"
+   ],
+   [
+    "E. Biometric information",
+    "Not applicable"
+   ],
+   [
+    "F. Internet or other similar network activity",
+    "Browsing history, search history, online behavior, interest data, and interactions with our and other websites, applications, systems, and advertisements"
+   ],
+   [
+    "G. Geolocation data",
+    "Device location"
+   ],
+   [
+    "H. Audio, electronic, visual, thermal, olfactory, or similar information",
+    "Images and audio, video or call recordings created in connection with our business activities."
+   ],
+   [
+    "I. Professional or employment-related information",
+    "Business contact details in order to provide you our Services at a business level or job title, work history, and professional qualifications if you apply for a job with us"
+   ],
+   [
+    "J. Education Information",
+    "Student records and directory information"
+   ],
+   [
+    "K. Inferences drawn from collected personal information",
+    "Inferences drawn from any of the collected personal information listed above to create a profile or summary about, for example, an individual’s preferences and characteristics"
+   ],
+   [
+    "L. Sensitive personal Information",
+    "Not applicable"
+   ]
+  ]
+ }
+]

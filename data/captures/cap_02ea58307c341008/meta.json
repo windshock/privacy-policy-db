@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_02ea58307c341008",
+ "org_id": "org:SK이노베이션",
+ "source_id": "src_cd4f55ecff61adff",
+ "requested_url": "https://www.skinnovation.com/privacy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:27:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.skinnovation.com/",
+ "http_status": 200,
+ "title": "SK이노베이션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.skinnovation.com/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "79ba55b9af4b0dc879aab8ee4c5ec1489727da56aee2d5380f3d7b1edb6f3a5c",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "79ba55b9af4b0dc879aab8ee4c5ec1489727da56aee2d5380f3d7b1edb6f3a5c",
+   "bytes": 7782,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f94a56c762b062e712dc5b0ca78ac70c2cfc471d4379470f378257c9d2c26895",
+   "bytes": 79019,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ad71392b725d8feecbe4ba5b412bd9974ca683cb15298c9be373ff9055edca99",
+   "bytes": 14495,
+   "committed": false
+  }
+ }
+}

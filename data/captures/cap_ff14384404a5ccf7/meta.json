@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_ff14384404a5ccf7",
+ "org_id": "org:CJ제일제당",
+ "source_id": "src_184a1aa9f92cfbfe",
+ "requested_url": "https://www.cj.co.kr/kr/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:15:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cj.co.kr/kr/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | CJ제일제당",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cj.co.kr/kr/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f565599f86e15b6476268412fa383cd66a0e967c052dcd7913092fcf8018ee24",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f565599f86e15b6476268412fa383cd66a0e967c052dcd7913092fcf8018ee24",
+   "bytes": 43357,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "24c345a5c8549d0f12076b799da4efbeeb00e06ea8f93eae880af4230c85744e",
+   "bytes": 33427,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cc4f57d4fa3f114342843f96fa134cc616ce8f65f11587e3a11bce26f3e08ba6",
+   "bytes": 135403,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8ca456a5c0d35be510de67f6468f4c603069f1ec38782c082ba8a3ee2fcd66b1",
+   "bytes": 26056,
+   "committed": false
+  }
+ }
+}

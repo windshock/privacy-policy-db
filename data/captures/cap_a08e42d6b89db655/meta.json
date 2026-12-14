@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_a08e42d6b89db655",
+ "org_id": "org:엔비티",
+ "source_id": "src_faa46bb11544ace2",
+ "requested_url": "https://nbt.com/privacy_policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:36:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nbt.com/privacy_policy/",
+ "http_status": 403,
+ "title": "NinjaFirewall 403 Forbidden",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nbt.com/privacy_policy/"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "a3a38e9863e33847d6760d6a18c20c4a2a156bdaa110d12062237c40b1c1e9bc",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a3a38e9863e33847d6760d6a18c20c4a2a156bdaa110d12062237c40b1c1e9bc",
+   "bytes": 238,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4499d97167b281bb99c556cd2343ad8354f2ab0d06c479fa34450a3589838998",
+   "bytes": 752,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "896834189cc25b3cdd60a2be663b4b7241b60422a670db6b949d4efa4bebcad6",
+   "bytes": 1154,
+   "committed": false
+  }
+ }
+}

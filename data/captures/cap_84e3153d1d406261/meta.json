@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_84e3153d1d406261",
+ "org_id": "org:파라다이스",
+ "source_id": "src_dd7dd55db2cb2e1c",
+ "requested_url": "https://paradise.co.kr/ko/cs/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://paradise.co.kr/ko/cs/privacy",
+ "http_status": 200,
+ "title": "PARADISE | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://paradise.co.kr/ko/cs/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f404caa6b25a32650894bfaa14be791aa717129e343ef4db090a2dacd5491247",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 29,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "f404caa6b25a32650894bfaa14be791aa717129e343ef4db090a2dacd5491247",
+   "bytes": 98473,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "45bd22572b84fb9feb51a5be706e852976c7f8c101fd5e8c64dc181e8488e02f",
+   "bytes": 20076,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f14bb6b468bdec3d7c460a093e634ea03a1cb3912d719b318e09715d85bfc496",
+   "bytes": 172707,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5a7084ac5773a694e5062e8ef2f2182e842d56c9d0b8cc6a3faa97219a7bbc96",
+   "bytes": 19271,
+   "committed": false
+  }
+ }
+}

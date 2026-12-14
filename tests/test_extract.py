@@ -181,11 +181,14 @@ class CaseVerdictTest(unittest.TestCase):
             write_bundle(fx.root, "cap_test0000000002", "org:가상무관",
                          "개인정보 처리방침\n처리 목적, 보유 기간, 파기, 정보주체, 보호책임자, 위탁\n수탁업체\t위탁업무\n가상다른\t배송\n",
                          [{"frame": 0, "header_row": 0, "rows": [["수탁업체", "위탁업무"], ["가상다른", "배송"]]}])
+            write_bundle(fx.root, "cap_test0000000003", "org:가상플래닛",
+                         "개인정보 처리방침\n처리 목적, 보유 기간, 파기, 정보주체, 보호책임자\n제3자 제공\n제공받는 자\t제공 목적\n가상역방향\t경품 배송\n",
+                         [{"frame": 0, "header_row": 0, "rows": [["제공받는 자", "제공 목적"], ["가상역방향", "경품 배송"]]}])
             case_dir = fx.root / "case-studies/test"
             case_dir.mkdir(parents=True)
             rows = [("R1", "서비스A", ["가상상사"], "outsourcing"), ("R2", "다른서비스", ["가상상사"], "construction"),
                     ("R3", "없는서비스", ["없는기관"], "outsourcing"), ("R4", "처리", ["가상무관"], "outsourcing"),
-                    ("R5", "후보", ["가상무관"], None)]
+                    ("R5", "후보", ["가상무관"], None), ("R6", "역방향만", ["가상역방향"], "partnership")]
             (case_dir / "case_claims.json").write_text(json.dumps({"subject": "가상플래닛", "rows": [
                 {"id": i, "service": svc, "counterparties": cps, "kind": k, "relation": "-", "priority": None,
                  "direction": "counterparty_to_skp", "source_ref": "test"} for i, svc, cps, k in rows]},
@@ -193,10 +196,11 @@ class CaseVerdictTest(unittest.TestCase):
             conn = fx.connect()
             collect.load_bundles(conn, fx.root / "data/captures", fx.root)
             extract.run(conn, fx.root)
-            self.assertEqual(casestudy.load(conn, "test", fx.root), 4)
+            self.assertEqual(casestudy.load(conn, "test", fx.root), 5)
             got = {r["id"]: r["verdict"] for r in casestudy.verdicts(conn, "test", fx.root)["rows"]}
             self.assertEqual(got, {"R1": "db_confirmed", "R2": "business_only", "R3": "collection_gap",
-                                   "R4": "needs_internal_check", "R5": "business_only"})
+                                   "R4": "needs_internal_check", "R5": "business_only",
+                                   "R6": "collection_gap"})  # 상대 방침 없음, 반대 방향 주장만 있음
             self.assertEqual(check.run_checks(conn, fx.root), [])
             conn.close()
         finally:

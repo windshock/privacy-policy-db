@@ -1,0 +1,75 @@
+{
+ "capture_id": "cap_4debc10c15577f5e",
+ "org_id": "org:현대그린푸드",
+ "source_id": "src_f4c597f184ba9b9a",
+ "requested_url": "https://hyundaigreenfood.com/po/cm/cmn/CMCMN01V.hgc",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:43:38+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hyundaigreenfood.com/po/cm/cmn/CMCMN01V.hgc",
+ "http_status": 200,
+ "title": "현대그린푸드",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hyundaigreenfood.com/po/cm/cmn/CMCMN01V.hgc"
+  },
+  {
+   "index": 1,
+   "url": "https://hyundaigreenfood.com/Contents/finance/ONLINE_AGREE1.html"
+  },
+  {
+   "index": 2,
+   "url": "https://hyundaigreenfood.com/Contents/finance/ONLINE_AGREE4.html"
+  },
+  {
+   "index": 3,
+   "url": "https://hyundaigreenfood.com/Contents/finance/CUST_AGREE_VOC_FOOTER.html"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7df442aa241e994fb5e83e97b25f5f313a573910a72a737de7e3e596c0820738",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "7df442aa241e994fb5e83e97b25f5f313a573910a72a737de7e3e596c0820738",
+   "bytes": 20321,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d45b6854f5f5e95b6789ee5e2a6b8d925aa4897112ed4c68b1c4afd59b4b3aa2",
+   "bytes": 3869,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bbe3f112d429194330f54c0dae898c5e65abcebab2344b7c97911f97af3f29d9",
+   "bytes": 104502,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "807774cf1823d0b793ee056563c8f1b8d18ad1d66fd73444b8092dea734abfcf",
+   "bytes": 33646,
+   "committed": false
+  }
+ }
+}

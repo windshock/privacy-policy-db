@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_6f859638dc29c691",
+ "org_id": "org:안랩",
+ "source_id": "src_5e4faeb4d2040c88",
+ "requested_url": "https://www.ahnlab.com/ko/etc/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:35:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ahnlab.com/ko/etc/privacy-policy",
+ "http_status": 200,
+ "title": "AhnLab | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ahnlab.com/ko/etc/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://www.gartner.com/peer-insights/vendor-portal/public/Widget/data?widget_id=MTQ3MmNhYWItNzZkZC00ODVhLWI2OGYtMWVkMzE5ODdjZjlk&size=line&mode="
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bb0f74e29965fa1b3075dbb79269a6daa3fdd0f88eff75e8a6bf5bd800475dd1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "bb0f74e29965fa1b3075dbb79269a6daa3fdd0f88eff75e8a6bf5bd800475dd1",
+   "bytes": 25846,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ea1043cba7a19eed6ded35d6a52828cce71188559f14714fedc35115790c842a",
+   "bytes": 11326,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4f72c4a5c4f8994c4b486ddb75d820a70286518404c0d8a670f52d7813247df8",
+   "bytes": 1173834,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "67a6caf81f003df6a2ec3f240735257385acd0ec77d89cd8d5d6b49798f32912",
+   "bytes": 204654,
+   "committed": false
+  }
+ }
+}

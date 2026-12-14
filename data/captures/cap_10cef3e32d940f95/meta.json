@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_10cef3e32d940f95",
+ "org_id": "org:조흥",
+ "source_id": "src_7364a00b76e4de99",
+ "requested_url": "https://choheung.co.kr/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:39:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://choheung.co.kr/privacy-policy/",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://choheung.co.kr/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "007dbbf41b8cf878f7b877f891073a4ae6749e6e456fb050990b87fd856cff89",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "007dbbf41b8cf878f7b877f891073a4ae6749e6e456fb050990b87fd856cff89",
+   "bytes": 10846,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b7ff750a9497b7bcb641b4faa96c8d635def969dda273864d6f3f3331bda94b3",
+   "bytes": 325466,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dc4f5279027675a8dd03b0f25996cf3e86873774b45813cc3d6bef3675b5e363",
+   "bytes": 49938,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_dada375f0d2a03b0",
+ "org_id": "org:폴라리스오피스",
+ "source_id": "src_ca001390407cca9c",
+ "requested_url": "https://www.polarisoffice.com/en/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:41:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.polarisoffice.com/en/privacy",
+ "http_status": 200,
+ "title": "Privacy Policy - Polaris Office",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.polarisoffice.com/en/privacy"
+  },
+  {
+   "index": 1,
+   "url": "https://www.facebook.com/v2.9/plugins/login_button.php?app_id=604130069659449&auto_logout_link=false&button_type=login_with&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df4dcf0fa4ac776967%26domain%3Dwww.polarisoffice.com%26is_canvas%3Dfalse%26origin%3Dhttps%253A%252F%252Fwww.polarisoffice.com%252Ff865f0e86d79b381b%26relation%3Dparent.parent&container_width=0&locale=en_US&login_text=&max_rows=1&sdk=joey&show_faces=false&size=large&use_continue_as=true&width=100%25"
+  },
+  {
+   "index": 2,
+   "url": "https://www.facebook.com/v2.9/plugins/login_button.php?app_id=604130069659449&auto_logout_link=false&button_type=login_with&channel=https%3A%2F%2Fstaticxx.facebook.com%2Fx%2Fconnect%2Fxd_arbiter%2F%3Fversion%3D46%23cb%3Df8b6522945087e01d%26domain%3Dwww.polarisoffice.com%26is_canvas%3Dfalse%26origin%3Dhttps%253A%252F%252Fwww.polarisoffice.com%252Ff865f0e86d79b381b%26relation%3Dparent.parent&container_width=0&locale=en_US&login_text=&max_rows=1&sdk=joey&show_faces=false&size=large&use_continue_as=true&width=100%25"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cf2bd81ed9154c0ea54ba9a32ca5a359bbc57ed3c6f51624a388738a862cf15b",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=officer",
+ "tables": 2,
+ "warc_responses": 15,
+ "files": {
+  "text.txt": {
+   "sha256": "cf2bd81ed9154c0ea54ba9a32ca5a359bbc57ed3c6f51624a388738a862cf15b",
+   "bytes": 25719,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f06b5ec73e928c154bb62bb8ff918729aa6d2eadd9844c4f40cafa6554cda3d2",
+   "bytes": 325,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f6c8dfa39bad3eff6d2f1e0e20455159cb006a32d021548f9ec1b8a7f4bdefa5",
+   "bytes": 170624,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "529706758ea7685c6f6a39d1d29b0cea6b46c9b9cd5b3c686c17c728dca41e48",
+   "bytes": 50362,
+   "committed": false
+  }
+ }
+}

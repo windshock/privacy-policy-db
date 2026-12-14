@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_ce37c27df4e66fa6",
+ "org_id": "org:삼화페인트공업",
+ "source_id": "src_850c4e5ca6f56311",
+ "requested_url": "https://spsamhwa.com/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:33:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://spsamhwa.com/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | SP SAMHWA",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://spsamhwa.com/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4fa6a14f6ade4f469f9348296e3fbcd25cfe3ca6889448ca0fb614fb590560ff",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "4fa6a14f6ade4f469f9348296e3fbcd25cfe3ca6889448ca0fb614fb590560ff",
+   "bytes": 27617,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "93adb574585d928b41106b55e2a4d908c718dd94956197f32cb951ba94bcf877",
+   "bytes": 166692,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "eedb4c08f0614fe0ebef80f2d0009797e46d3d4ac382d80ae80a8008faef537e",
+   "bytes": 33691,
+   "committed": false
+  }
+ }
+}

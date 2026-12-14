@@ -69,8 +69,8 @@
    "committed": true
   },
   "tables.json": {
-   "sha256": "0e955d6c02ab6c28952e45b3b6f3d22a03c1d376b056e48cb67a475519511e2f",
-   "bytes": 99002,
+   "sha256": "9ef7c48d410d97df57ea66066f00ad953362d610671b56535e63fc4b9ad6e91a",
+   "bytes": 99462,
    "committed": true
   },
   "raw/dom.html": {
@@ -88,5 +88,14 @@
    "bytes": 82561,
    "committed": false
   }
- }
+ },
+ "tables_regenerated": [
+  {
+   "from": "raw/dom.html",
+   "dom_sha256": "c0922434be3bb66004e9a0a0b29b032faee7c38da1d484c044424bc46c848115",
+   "at": "2026-12-14T00:46:11+00:00",
+   "collector_version": "ppdb-collect/0.1.0",
+   "reason": "rowspan 상한 50 버그 수정(HTML 상한 65534·0=표 끝까지)"
+  }
+ ]
 }

@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_a60ddb651f384908",
+ "org_id": "org:SK에너지",
+ "source_id": "src_105b85cfa07127c1",
+ "requested_url": "https://www.skenergy.com/business/enclean/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:26:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 1,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "50cf00d6a8706d4c9ca24792d887183da001dadaaaaecb78a63731391f6bb68d",
+   "bytes": 16855,
+   "committed": false
+  }
+ }
+}

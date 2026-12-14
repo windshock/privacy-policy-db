@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_f77d5ce166836602",
+ "org_id": "org:SK엠앤서비스",
+ "source_id": "src_0f648d8f1c8a32c5",
+ "requested_url": "https://www.skmnservice.com/resources/clause/privacy_insu.html",
+ "url_basis": "manual",
+ "collected_at": "2026-12-14T00:21:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.skmnservice.com/resources/clause/privacy_insu.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 | SK m&service",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.skmnservice.com/resources/clause/privacy_insu.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "115ad3cd62df8275c25d325e94bcd473db4b27cb244fdd653b06b97a33b9ab31",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "115ad3cd62df8275c25d325e94bcd473db4b27cb244fdd653b06b97a33b9ab31",
+   "bytes": 32221,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "53219ee2c80775496d850838a8cf4d938df8e4d6f5aa0fe2715fdf83e08152c7",
+   "bytes": 19411,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "658706e3fd0ae236a962ddce7581657fe3d84f48315ed47fc4a3cb898942e005",
+   "bytes": 82695,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "d978d883d0c33bed16a79a10ce252dcac659b17e55bf01948ee444c2b914f80f",
+   "bytes": 68034,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c9ae35d769a830c311d43d6af3f49aacd99b5fd9818550c6de715865cce7af81",
+   "bytes": 14543,
+   "committed": false
+  }
+ }
+}

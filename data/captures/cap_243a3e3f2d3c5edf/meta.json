@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_243a3e3f2d3c5edf",
+ "org_id": "org:현대홈쇼핑",
+ "source_id": "src_865f0e61d2fe93af",
+ "requested_url": "https://www.hmall.com/mo/cod/psnHndl",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:44:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hmall.com/mo/cod/psnHndl",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hmall.com/mo/cod/psnHndl"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7b8c0c1929fa9c98bd078ea3b67c5308c1f9763063b57d908ee23431441f3cf3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 21,
+ "warc_responses": 19,
+ "files": {
+  "text.txt": {
+   "sha256": "7b8c0c1929fa9c98bd078ea3b67c5308c1f9763063b57d908ee23431441f3cf3",
+   "bytes": 42836,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2c4f5e5cf5ad94c5f9ef145912e8041032fba5af88b4d2425859629b4c032e3e",
+   "bytes": 16498,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "84718fb4d46631817070963e7f92a583e68e7641070a1e5a26e91f8c5dcf2037",
+   "bytes": 215905,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8cd9de3c86d95a16ce0dbad3e894aaf41eff39babd4f9cbe4dca1d6acc64bc1a",
+   "bytes": 66079,
+   "committed": false
+  }
+ }
+}

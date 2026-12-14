@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_2c9315bdf673a04b",
+ "org_id": "org:대동",
+ "source_id": "src_318f55ef56f1884f",
+ "requested_url": "https://ko.daedong.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:29:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ko.daedong.co.kr/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ko.daedong.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b9f0209f7e6fd84366a604690ca56109ef711daf188a8320b2e1eaa27643bb5f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b9f0209f7e6fd84366a604690ca56109ef711daf188a8320b2e1eaa27643bb5f",
+   "bytes": 31340,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "49f3b8fe8241f344f2351e3227e41f973b88a3c19813316fdf20a9582db8f8b7",
+   "bytes": 13665,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1c2cb7d3b9cac4ea99aa398ffb3f7ea49f1551fd4ff60ed6e30fc70a97530f79",
+   "bytes": 47519,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6f97bd75705df27aa6d8ee46f987fdfa8e4f6028cd35ae7a8371298a37920b7d",
+   "bytes": 14327,
+   "committed": false
+  }
+ }
+}

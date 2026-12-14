@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_97aafcb5e349d3f5",
+ "org_id": "org:강남제비스코",
+ "source_id": "src_1f2743f060117208",
+ "requested_url": "http://jevisco.com/kr/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:27:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://jevisco.com/kr/etc/privacy.do",
+ "http_status": 200,
+ "title": "제비스코",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://jevisco.com/kr/etc/privacy.do"
+  },
+  {
+   "index": 1,
+   "url": ""
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ed9228008725dda46fe9b47b5658f39e835bc3285f75ab71c2df40e8c38000c4",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "ed9228008725dda46fe9b47b5658f39e835bc3285f75ab71c2df40e8c38000c4",
+   "bytes": 9608,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b7aa02fbe73c8268201b2335fcb6d23f7dd717f7120774480a921c8c0e4fc92d",
+   "bytes": 38374,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dcc57354f42dddcc387d5d4f70200a51b0062edb86df5354fc529794995f9646",
+   "bytes": 11289,
+   "committed": false
+  }
+ }
+}

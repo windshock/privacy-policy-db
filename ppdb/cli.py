@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, changes, check, collect, db, discover, extract, legacy, pilot, query, reviews
+from . import audit, casestudy, changes, check, collect, db, discover, extract, legacy, pilot, query, reviews, stats
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
 
 
@@ -210,6 +210,13 @@ def cmd_retable(args):
     print(f"tables.json regenerated in {n} bundle(s); run build to re-extract")
 
 
+def cmd_stats(args):
+    result = stats.collect_stats(db.connect(args.db))
+    path = ROOT / "reports" / f"db-status-{args.date.replace('-', '')}.md"
+    path.write_text(stats.render(result, args.date), encoding="utf-8")
+    print(path.read_text(encoding="utf-8"))
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -258,6 +265,9 @@ def main(argv=None):
     rt.add_argument("--reason", required=True)
     rt.add_argument("--capture", action="append")
     rt.set_defaults(func=cmd_retable)
+    st = sub.add_parser("stats", help="DB 현황 보고서")
+    st.add_argument("--date", default=date.today().isoformat())
+    st.set_defaults(func=cmd_stats)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

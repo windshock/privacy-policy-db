@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_d16ce5a461d7c68d",
+ "org_id": "org:현대백화점면세점",
+ "source_id": "src_40a7e38e58a3f90d",
+ "requested_url": "https://www.hddfs.com/shop/om/consmCont/selectMbshJoinTcnd.do?mbshJoinTcndCd=008",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:43:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.hddfs.com/shop/om/consmCont/selectMbshJoinTcnd.do?mbshJoinTcndCd=008",
+ "http_status": 200,
+ "title": "현대면세점",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hddfs.com/shop/om/consmCont/selectMbshJoinTcnd.do?mbshJoinTcndCd=008"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.hddfs.com&origin=onetag&ceid=85c293d7-687f-4a11-bb2d-eb907a8f0990#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22hddfs.com%22,%22topUrl%22:%22www.hddfs.com%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%2223c27c2c-25dc-470e-aa4e-652892210098%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f225e9b06478571ade8226516f05a4bb576ae70acd0c30899f7187747ff9e7dc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 18,
+ "files": {
+  "text.txt": {
+   "sha256": "f225e9b06478571ade8226516f05a4bb576ae70acd0c30899f7187747ff9e7dc",
+   "bytes": 57505,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "834715690928faaaace61c63d265df573526aec3950fe3e8724e061120fcf4b4",
+   "bytes": 19302,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4dddb167d7c31583ca1f121fc08bee19b5a3f47956f2d0ba4d9919076a9de028",
+   "bytes": 815932,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f38e91051ebd75e00d9ec7d6b348fa5fcddc55e90c16e44796d08422c9244085",
+   "bytes": 83139,
+   "committed": false
+  }
+ }
+}
