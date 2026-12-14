@@ -11,5 +11,5 @@ data/db/*.building
 __pycache__/
 data/captures/*/raw/
 
-# 서비스 도메인·서버 후보(공격 표면 지도). 공개 자료에서 나왔어도 커밋하지 않는다.
+# 자산 조회 원시 결과와 HTTP 캐시(크기·재생성 가능). 요약 그림은 docs/overview/에 둔다.
 data/assets-private/

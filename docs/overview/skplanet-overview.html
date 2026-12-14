@@ -132,7 +132,7 @@ h2 .n { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; bac
   <div class="card tile"><div class="v">9 → 21<small>곳</small></div><div class="l">방침에 SK플래닛을 적은 원청 기관</div><div class="from">이전 레거시 파서 9곳</div></div>
   <div class="card tile"><div class="v">16<small>곳</small></div><div class="l">수동 조사에 없던 기관<br>(현대백화점, 홈플러스, 삼성전자, KT, 11번가 등)</div><div class="from">16곳 중 13곳은 SK플래닛을 모르고 넓게 모은 데서 나옴</div></div>
   <div class="card tile"><div class="v">1 → 11<small>개</small></div><div class="l">SK텔레콤 방침에서 SK플래닛이 맡은 서비스<br>(NUGU, T ARS, 휴대폰 보험, V컬러링 등)</div><div class="from">수동 조사는 행복커뮤니티 1개만 알았음</div></div>
-  <div class="card tile found"><div class="v">1<small>건</small></div><div class="l">기존 자산관리에서 몰랐던 외부 도메인 호스트(사용자 확인)</div><div class="from">SK플래닛 명의 인증서 공개 기록에서만 나옴</div></div>
+  <div class="card tile found"><div class="v">1<small>건</small></div><div class="l">기존 자산관리에서 몰랐던 호스트 <b>rbt.nate.com</b>(사용자 확인)</div><div class="from">SK플래닛 명의 인증서 공개 기록에서만 나옴</div></div>
 </div>
 
 <div class="cols" style="margin-top:16px">
@@ -177,8 +177,8 @@ h2 .n { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; bac
     <div class="lbl">경로별 성과</div>
     <ul class="ul">
       <li><b>방침 원문 · 앱스토어 · DNS/WHOIS</b> → 대부분 이미 아는 서비스를 다시 확인</li>
-      <li><b>SK플래닛 명의 인증서 공개 기록(조직명 검색)</b> → 남의 도메인인데 SK플래닛이 7년째 인증서를 관리하는 호스트. <b>몰랐던 자산 1건</b></li>
-      <li><b>사업 단어로 이름 추측 + 공개 DNS</b> → 와일드카드 인증서 뒤라 기록에 없는 이미 알던 진입점을 다시 찾음(방법 검증). 같은 대역 대조로 협력 기관 도메인의 관리 서버 후보 발견</li>
+      <li><b>SK플래닛 명의 인증서 공개 기록(조직명 검색)</b> → 남의 도메인(rbt.nate.com)인데 SK플래닛이 7년째 인증서를 관리하는 호스트. <b>몰랐던 자산 1건</b></li>
+      <li><b>사업 단어로 이름 추측 + 공개 DNS</b> → 와일드카드 인증서 뒤라 기록에 없는 AIR 진입점(air.skplanet.com)을 다시 찾음(방법 검증). 같은 대역(211.188.213.0/24) 대조로 행복커넥트 도메인의 NUGU 관리 서버 후보 발견</li>
     </ul>
   </div>
   <div class="card">
@@ -186,7 +186,7 @@ h2 .n { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; bac
     <ul class="ul">
       <li>방침 기재 = 그 시점에 그렇게 <b>적혀 있었다</b>는 사실. 계약·운영 책임은 내부 확인</li>
       <li>IP 소유자는 운영 주체가 아님. SK플래닛 서버도 SKT·SKB 대역이나 클라우드에 있음</li>
-      <li>자산 목록(호스트·IP)은 공격 표면 지도라 <b>비공개 저장소에만</b> 둠</li>
+      <li>모두 공개 자료에서 나온 정보다. 판정은 공개 근거 기준이며 확정은 내부 대조로 한다</li>
       <li>대상 서버에 스캔하지 않음. 공개 기록 조회만</li>
     </ul>
   </div>
@@ -210,7 +210,7 @@ h2 .n { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; bac
   <div class="card"><div class="p">P3</div><h4>API · MCP 연계</h4><p>asm, spofInCybersecurity, secbot에서 조회</p></div>
 </div>
 
-<p class="foot">근거: reports/skplanet-case-verdicts-20261214.md, reports/skplanet-case-timeline-20261214.md, PLAN.md(네 번째 작업 묶음). 수치는 DB(python3 -m ppdb build) 기준. 자산 발굴 세부 결과는 비공개 저장 위치에만 있음.</p>
+<p class="foot">근거: reports/skplanet-case-verdicts-20261214.md, reports/skplanet-case-timeline-20261214.md, PLAN.md(네 번째 작업 묶음). 수치는 DB(python3 -m ppdb build) 기준. 상세 그림: skplanet-chain.png, skplanet-stack.png, skplanet-layers.png.</p>
 </div>
 </body>
 </html>

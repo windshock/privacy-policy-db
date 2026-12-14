@@ -1,8 +1,8 @@
 """서비스에서 도메인·서버를 찾는다: 서비스 → 도메인 후보 → IP → 소유자.
 
 공개 자료만 쓴다(방침 원문, Google Play, 인증서 투명성 로그 crt.sh, 공개 DNS(DoH), RIPEstat, RDAP).
-능동 스캔은 하지 않는다. 결과는 공격 표면 지도가 되므로 공개 저장소에 커밋하지 않는다(기본 출력 data/assets-private/,
-.gitignore). 클러스터에서 돌리면 NAS에만 남는다.
+능동 스캔은 하지 않는다. 원시 결과는 data/assets-private/(gitignore, 크기·재생성 가능)에 쓰고,
+요약 그림은 scripts/overview/가 docs/overview/에 만든다.
 
 판정은 후보다. 도메인 명의·IP 소유자는 운영 주체와 다를 수 있다(예: SKT 명의 서비스를 SK플래닛이 운영).
 """
@@ -305,7 +305,7 @@ def render(res) -> str:
     owner = lambda h: "; ".join(sorted({(o["asns"][0] if o["asns"] else "?") + (f" / {o['netname']}" if o.get("netname") else "")
                                         for o in h.get("owners", [])})) or ("응답 없음" if not h["dns"]["ips"] else "?")
     lines = [f"# {res['subject']} 서비스의 도메인·서버 후보 ({res['as_of']})", "",
-             "비공개 결과다. 공개 저장소에 커밋하지 않는다. 공개 자료(방침 원문, Google Play, crt.sh, 공개 DNS, RIPEstat, RDAP)만 썼고 "
+             "공개 자료(방침 원문, Google Play, crt.sh, 공개 DNS, RIPEstat, RDAP)만 썼고 "
              "능동 스캔은 하지 않았다. 도메인 명의와 IP 소유자는 운영 주체와 다를 수 있다.", "",
              f"- 서비스 {len(res['services'])}개, 호스트 후보 {len(hosts)}개, 해석되는 호스트 {sum(bool(h['dns']['ips']) for h in hosts.values())}개",
              f"- IP 소유자에 대상 이름이 나오는 호스트 {sum(h['owner_is_subject'] for h in hosts.values())}개", "",
@@ -417,7 +417,7 @@ def guess(conn, root: Path, out_dir: Path, hints_path: Path, delay=0.15):
 def render_guess(res) -> str:
     esc = lambda v: str(v or "").replace("|", "/")
     real = [f for f in res["found"] if not f["wildcard_dns"]]
-    lines = ["# 사업 맥락으로 추측한 호스트 이름 (비공개)", "",
+    lines = ["# 사업 맥락으로 추측한 호스트 이름", "",
              f"- 시도한 이름 {res['tried']}개, 기반 도메인 {len(res['bases'])}개. 공개 DNS(dns.google)만 물었고 서버에는 접속하지 않았다.",
              f"- 와일드카드 DNS인 기반 도메인: {', '.join(f'{b} → {v}' for b, v in res['wildcard_bases'].items()) or '없음'}",
              f"- 해석된 이름 {len(res['found'])}개 중 와일드카드 기준선이 아닌 것 {len(real)}개", "",
