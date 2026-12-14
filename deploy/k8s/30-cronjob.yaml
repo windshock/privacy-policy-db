@@ -22,7 +22,7 @@ spec:
             env:
             - {name: PPDB_REF, value: "main"}
             - {name: PPDB_CMD, value: "collect --via footer_link --via known_path --via manual --status active --status candidate --no-screenshot"}
-            resources: {requests: {cpu: 500m, memory: 1Gi}, limits: {memory: 3Gi}}
+            resources: {requests: {cpu: 500m, memory: 1Gi, ephemeral-storage: 1Gi}, limits: {memory: 3Gi, ephemeral-storage: 4Gi}}
             volumeMounts: [{name: data, mountPath: /data}, {name: shm, mountPath: /dev/shm}]
           volumes:
           - {name: data, persistentVolumeClaim: {claimName: ppdb-data}}

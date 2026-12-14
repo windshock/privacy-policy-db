@@ -1,0 +1,1184 @@
+{
+ "subject": "SK플래닛",
+ "rows": [
+  {
+   "id": "S01",
+   "service": "행복커뮤니티 / 인공지능 돌봄",
+   "kind": "operation",
+   "relation": "서버 운영",
+   "direction": "counterparty_to_skp",
+   "counterparties": [
+    {
+     "counterparty": "SK텔레콤",
+     "versions": [
+      {
+       "effective_at": "2025-09-24",
+       "first_collected_at": "2026-12-13T22:46:42+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=91"
+       ],
+       "sha256": "a134412396c592cd7acc8d46da1153a7a193fe6e835bbfb2322c5eb2d1af6c24",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_cf3056d92b7e8024"
+        }
+       ]
+      },
+      {
+       "effective_at": "2025-09-24",
+       "first_collected_at": "2026-12-14T02:53:51+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=91"
+       ],
+       "sha256": "ccaa92eb15e9b13edbf8a256d98b268a26819586d8c5f11ffdc8755d5ec2ddae",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_b332b37455f6d52b"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-02-25",
+       "first_collected_at": "2026-12-14T01:01:43+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=97"
+       ],
+       "sha256": "74c15b6bc4ff6f4f7b34f9ac4fe41a82ccd1b53f0697654f7896067163ae00d5",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_b5aab8313bbf42b4"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-03-25",
+       "first_collected_at": "2026-12-14T01:01:46+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=98"
+       ],
+       "sha256": "9137c205b3e6d971f3803b99be0e41b3f1c0fc23b2d07f7a5e538a0f40bb82bd",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_06f0c45082799bbe"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-04-29",
+       "first_collected_at": "2026-12-14T01:01:47+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=99"
+       ],
+       "sha256": "a2b9e32d14c4a12d9843cadc909773b3f315e61a0ae838f369b08cb15f663355",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_3ba10c766e810f3e"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-05-27",
+       "first_collected_at": "2026-12-14T01:01:24+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=100"
+       ],
+       "sha256": "50f2859b8a9f5f9546c6591f1ea5d0a7b73d76e3ff753d27422901eb69495d97",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_0fc1fa9d49fe2031"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-06-24",
+       "first_collected_at": "2026-12-14T01:01:26+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=101"
+       ],
+       "sha256": "f3feb1763ebb974bd03d6aef83e21603d336321573357d9d5c53c58d1cfaf0aa",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_8490bff833a14a32"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-07-01",
+       "first_collected_at": "2026-12-14T01:01:28+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=102"
+       ],
+       "sha256": "dc4e2b3bf70f4cd7664a599748e7d6c93c58858347608ac0865093234112f5e7",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_b8be9e85a62d9b28"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-07-29",
+       "first_collected_at": "2026-12-14T01:01:30+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=103"
+       ],
+       "sha256": "99011167f3ac53720e0b17fee15876140c06d53a57cd46e3fe33f41893517f1e",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_a4ba6f83b3d6c6e9"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-08-19",
+       "first_collected_at": "2026-12-14T01:01:34+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=104"
+       ],
+       "sha256": "218c8ec17717f4936a3f4a1f410f7e111007d0783274f381519365a530972eba",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_94b663441654c926"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-09-02",
+       "first_collected_at": "2026-12-14T01:01:36+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=105"
+       ],
+       "sha256": "64c7b28bab9e917aabc3dac9fcc8a849c72970812cb196a49711324f1dc4050a",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_f9abe36396cbdc1f"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-09-30",
+       "first_collected_at": "2026-12-14T01:01:38+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=106"
+       ],
+       "sha256": "bb666e66c18300834cae8a42e7784a3b46a71324ac3ade05e93e9d280e25b758",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_f110d9af549f4936"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-10-28",
+       "first_collected_at": "2026-12-14T01:01:40+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=107"
+       ],
+       "sha256": "426e6e9598f543a430d1b4b3b739801108e9456de62079469fd7d06e8ee5f505",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_4dc69d5196905610"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-11-25",
+       "first_collected_at": "2026-12-13T22:46:40+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy",
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=108"
+       ],
+       "sha256": "ad8f4e727a88c76f1c41b38ccafa4cfdd2cd92fc298a8c4a3bdaf8a3aebd702a",
+       "names_subject": true,
+       "claims": 68,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_c1ce10cfad79d451"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-11-25",
+       "first_collected_at": "2026-12-14T02:53:48+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy"
+       ],
+       "sha256": "6e14e3f2fc93c7a19c403923d7233f7a626da3b74bc040e35376861b8f7b8838",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_2be76b7373114542"
+        }
+       ]
+      }
+     ],
+     "first_seen": "2025-09-24",
+     "last_seen": "2026-11-25",
+     "earliest_version": "2025-09-24",
+     "in_latest_version": true,
+     "dated_versions": 15,
+     "gaps": [],
+     "named_without_claim": []
+    },
+    {
+     "counterparty": "행복커넥트",
+     "versions": [
+      {
+       "effective_at": "2017-11-10",
+       "first_collected_at": "2026-12-13T22:55:23+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "http://happyconnect.co.kr/html/sub5_1.php"
+       ],
+       "sha256": "9ee0e965ce560e7fdfcb3fbbf3087d203c9d84f1ddc38ea9deede6dd1e3a32e7",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      }
+     ],
+     "first_seen": null,
+     "last_seen": null,
+     "earliest_version": "2017-11-10",
+     "in_latest_version": false,
+     "dated_versions": 1,
+     "gaps": [],
+     "named_without_claim": []
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "service": "OK캐쉬백 기부금 처리 (밀알복지재단)",
+   "kind": "outsourcing",
+   "relation": "기부금영수증 관련 개인정보 수집·전달",
+   "direction": "counterparty_to_skp",
+   "counterparties": [
+    {
+     "counterparty": "밀알복지재단",
+     "versions": [
+      {
+       "effective_at": "2018-06-11",
+       "first_collected_at": "2026-12-14T01:01:54+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_180611.do"
+       ],
+       "sha256": "52ce608b2548337d05f94a5b412255c064c88440f7c0cac5e93a806b16232c13",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
+         "claim_id": "clm_230cbc883bd028e2"
+        }
+       ]
+      },
+      {
+       "effective_at": "2018-12-06",
+       "first_collected_at": "2026-12-14T01:01:56+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_181206.do"
+       ],
+       "sha256": "a81466588cfdca57a0bd88a09cfa4082e2d5f6df614cde8ab3050ae628386c2f",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
+         "claim_id": "clm_e69ad8ca28be1fc7"
+        }
+       ]
+      },
+      {
+       "effective_at": "2019-03-11",
+       "first_collected_at": "2026-12-14T01:01:58+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_190311.do"
+       ],
+       "sha256": "32fe1e9780d6c4c81842a75496ee9ab6c5eab8da06ef823d688f8ae1091d545d",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
+         "claim_id": "clm_d6971dcd864e978e"
+        }
+       ]
+      },
+      {
+       "effective_at": "2019-07-17",
+       "first_collected_at": "2026-12-14T01:02:01+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_190717.do"
+       ],
+       "sha256": "ee70d31e24091a609b867bdb855812bc66b62d2f00b908dd389ab21066b93941",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호,이름,기부금액)수집대행 및 전달",
+         "claim_id": "clm_31d781a72a031804"
+        }
+       ]
+      },
+      {
+       "effective_at": "2021-08-18",
+       "first_collected_at": "2026-12-14T01:02:03+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_210818.do"
+       ],
+       "sha256": "ad8d5d916ddeeed097e4c573264dfd1633068d38460f9a8ceadf9af65dd056f3",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액)수집대행 및 전달",
+         "claim_id": "clm_e269f0b8f41aebe4"
+        }
+       ]
+      },
+      {
+       "effective_at": "2022-10-06",
+       "first_collected_at": "2026-12-14T01:02:06+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_221006.do"
+       ],
+       "sha256": "36e6d9a216a4adc62af423a196edd18c665a88fe96fb5455d1d0b259e24b4682",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액)수집대행 및 전달",
+         "claim_id": "clm_6728bf63aa205175"
+        }
+       ]
+      },
+      {
+       "effective_at": "2023-05-29",
+       "first_collected_at": "2026-12-13T22:46:46+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_230529.do"
+       ],
+       "sha256": "20fe6cfb994f855fc030483cf02332733cd80ca514f324af48cb98c28fa6a51e",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_1f5cd7a83f45a93b"
+        }
+       ]
+      },
+      {
+       "effective_at": "2023-10-04",
+       "first_collected_at": "2026-12-14T01:02:08+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_231004.do"
+       ],
+       "sha256": "6591f61a87bef2b9e2ac19aab8488261e767297504f11a579c60609d41e32c34",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_d840aa9b8414bc57"
+        }
+       ]
+      },
+      {
+       "effective_at": "2024-06-19",
+       "first_collected_at": "2026-12-14T01:02:10+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_240619.do"
+       ],
+       "sha256": "c3a8d5029b1f3b08bf0273dbd79798fcc4f614a8a41688bcfa17d7fdf27f32b5",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_6cb1d52c1ae4b8ea"
+        }
+       ]
+      },
+      {
+       "effective_at": "2025-03-31",
+       "first_collected_at": "2026-12-13T22:46:49+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_250331.do"
+       ],
+       "sha256": "c1a90b47250b253c0cfa288be396a8161258c69a9a2955251d7f6c50883b2f59",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 ",
+         "claim_id": "clm_c85769eca541ddad"
+        }
+       ]
+      },
+      {
+       "effective_at": "2025-07-29",
+       "first_collected_at": "2026-12-14T01:02:13+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_250729.do"
+       ],
+       "sha256": "cf33a2554bd1023bd9de9816e657afcb2e6f0f6293694bf58d097d28ed0fc1ad",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 세액공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 ",
+         "claim_id": "clm_7000fac20e97c02d"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-09-03",
+       "first_collected_at": "2026-12-14T01:02:15+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy_260903.do"
+       ],
+       "sha256": "7595fb49f3c845765df7d1829ff17a04acab8ecb6a00a5847a253d32068246de",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금의 세제혜택을 위하여 국세청 전자기부금영수증 등록 및 기부금영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
+         "claim_id": "clm_dd7d8a8fb85517aa"
+        }
+       ]
+      },
+      {
+       "effective_at": "2026-12-01",
+       "first_collected_at": "2026-12-13T22:46:44+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.miral.org/etc/privacy.do"
+       ],
+       "sha256": "d36cae78cccd09ba0a9eca1ca80c505d4271c888aef70d95a2d8404ee259986f",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금의 세제혜택을 위하여 국세청 전자기부금영수증 등록 및 기부금영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액 등) 수집 대행 및 전달",
+         "claim_id": "clm_753daf8e14958081"
+        }
+       ]
+      }
+     ],
+     "first_seen": "2018-06-11",
+     "last_seen": "2026-12-01",
+     "earliest_version": "2018-06-11",
+     "in_latest_version": true,
+     "dated_versions": 13,
+     "gaps": [],
+     "named_without_claim": []
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "service": "OK캐쉬백 기부금 처리 (플랜코리아·세이브더칠드런)",
+   "kind": "outsourcing",
+   "relation": "기부금 관련 개인정보 수집·전달",
+   "direction": "counterparty_to_skp",
+   "counterparties": [
+    {
+     "counterparty": "플랜코리아",
+     "versions": [
+      {
+       "effective_at": null,
+       "first_collected_at": "2026-12-13T22:46:56+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.plankorea.or.kr/additional/privacy-policy/"
+       ],
+       "sha256": "2e01ac2f15da7c2089d97f45817ad3cb3e1a3dc78b8ec3e394a17dcfe10b645e",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_83e417c9f5d1e4dc"
+        }
+       ]
+      }
+     ],
+     "first_seen": "2026-12-13",
+     "last_seen": "2026-12-13",
+     "earliest_version": null,
+     "in_latest_version": true,
+     "dated_versions": 0,
+     "gaps": [],
+     "named_without_claim": []
+    },
+    {
+     "counterparty": "세이브더칠드런",
+     "versions": [
+      {
+       "effective_at": "2018-12-22",
+       "first_collected_at": "2026-12-13T22:46:51+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?ID=204&pageIndex=1"
+       ],
+       "sha256": "a0cd9d20faf1148894e4ea537517e624dc060e7cfaa2d7bb1c0ec61c6919a671",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_b29b961fe1217617"
+        }
+       ]
+      },
+      {
+       "effective_at": "2023-03-20",
+       "first_collected_at": "2026-12-14T01:02:17+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=604&CATEGORY_NO=2&INDEX=11&FLAG=use"
+       ],
+       "sha256": "99585c9df25abea49b8622bd510703196ecb35ee01262ae9ebe012d02fba9414",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "OK캐쉬백 포인트로 결제한 기부금 소득공제를 위하여 국세청 연말정산 간소화 서비스 자료 제공 및 기부금 영수증 발급을 위한 개인정보(주민등록번호, 이름, 기부금액) 수집 대행 및 ",
+         "claim_id": "clm_4da48327ac7875e8"
+        }
+       ]
+      },
+      {
+       "effective_at": "2023-05-17",
+       "first_collected_at": "2026-12-14T01:02:20+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=624&CATEGORY_NO=2&INDEX=10&FLAG=use"
+       ],
+       "sha256": "824ea8a565cb6a940e82ea4d89eb9eb0e7285ed8763119f30fa2b5932c73f4ee",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2023-07-27",
+       "first_collected_at": "2026-12-14T01:02:23+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=664&CATEGORY_NO=2&INDEX=9&FLAG=use"
+       ],
+       "sha256": "2fdf1335044d7fbe11a3a6e725d4a49204692247025ff055d3c55ead67de91d6",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2023-11-03",
+       "first_collected_at": "2026-12-14T01:02:25+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=684&CATEGORY_NO=2&INDEX=8&FLAG=use"
+       ],
+       "sha256": "aea88845fe6b65046b9098663b668edff22ca275c2657abd3e2e372f89037d8a",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2024-05-30",
+       "first_collected_at": "2026-12-14T01:02:28+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=724&CATEGORY_NO=2&INDEX=7&FLAG=use"
+       ],
+       "sha256": "d9dd3ed403aee140d38202c4446a90ac3b724715710331a1c67bc2e5155ac05d",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2024-09-10",
+       "first_collected_at": "2026-12-14T01:02:32+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=744&CATEGORY_NO=2&INDEX=6&FLAG=use"
+       ],
+       "sha256": "8079b6575040d8086b7d68b15ab363c5739bf1da2e635092cabb03f265ec2015",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2025-02-13",
+       "first_collected_at": "2026-12-14T01:02:35+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=764&CATEGORY_NO=2&INDEX=5&FLAG=use"
+       ],
+       "sha256": "8893a7c3fdf0d93ad80e45eff788fa934bcb71a875e4649397fc38f96bc7eadb",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2025-03-11",
+       "first_collected_at": "2026-12-14T01:02:37+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=784&CATEGORY_NO=2&INDEX=4&FLAG=use"
+       ],
+       "sha256": "553196d9f42397a2d09b5203b1a1a1731a8b17cde918a5446911de07236b199c",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2025-11-25",
+       "first_collected_at": "2026-12-14T01:02:40+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=824&CATEGORY_NO=2&INDEX=3&FLAG=use"
+       ],
+       "sha256": "6a6b3d2521e7a4aafbaba84546aac3cf554c75308ee9aa0c8e10359d7d6397ae",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2026-07-23",
+       "first_collected_at": "2026-12-14T01:02:43+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=844&CATEGORY_NO=2&INDEX=2&FLAG=use"
+       ],
+       "sha256": "d74fc37f88ac8965eacf1410335c69847d7f119224c6bac9870189e62bcf38a1",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2026-09-08",
+       "first_collected_at": "2026-12-14T01:02:47+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=864&CATEGORY_NO=2&INDEX=1&FLAG=use"
+       ],
+       "sha256": "1693a1096b939dc9e09844307e8a8133750666fc2e2faab9ae8e1be84c774ec1",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "effective_at": "2026-11-03",
+       "first_collected_at": "2026-12-14T01:02:50+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=884&CATEGORY_NO=2&INDEX=0&FLAG=use"
+       ],
+       "sha256": "4338a33cd7d217dc8fc704833e4322c75217b8c976850dbe605c1fad29bc3427",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      }
+     ],
+     "first_seen": "2018-12-22",
+     "last_seen": "2023-03-20",
+     "earliest_version": "2018-12-22",
+     "in_latest_version": false,
+     "dated_versions": 13,
+     "gaps": [],
+     "named_without_claim": []
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "service": "행복충전 / 행복1톤",
+   "kind": "operation",
+   "relation": "앱 및 고객 DB 운영, 프로모션·이벤트 운영",
+   "direction": "counterparty_to_skp",
+   "counterparties": [
+    {
+     "counterparty": "SK가스",
+     "versions": [
+      {
+       "effective_at": null,
+       "first_collected_at": "2026-12-13T22:46:39+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://www.happylpg.com/etc/privacy.aspx"
+       ],
+       "sha256": "12d9c3dede424c80eedee7f14719bf4f68615b9478f71e91bdaaee011d40b29c",
+       "names_subject": true,
+       "claims": 10,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "third_party_provision",
+         "task": "· OK 캐쉬백 서비스 가입 및 서비스 제공 · OK 캐쉬백 제휴 가맹점과의 각종 포인트 정산 · OK 캐쉬백 서비스 제공 관련 고지사항 전달, 본인의사 확인, 서비스 관련 상담,",
+         "claim_id": "clm_a210fc285cc4c2dd"
+        },
+        {
+         "kind": "outsourcing",
+         "task": "· 모바일 어플리케이션 및 고객 DB운영 · 프로모션 및 이벤트 기획/운영",
+         "claim_id": "clm_fd6899d2637ea208"
+        }
+       ]
+      }
+     ],
+     "first_seen": "2026-12-13",
+     "last_seen": "2026-12-13",
+     "earliest_version": null,
+     "in_latest_version": true,
+     "dated_versions": 0,
+     "gaps": [],
+     "named_without_claim": []
+    }
+   ]
+  }
+ ],
+ "internal_checks": [
+  {
+   "id": "S01",
+   "service": "행복커뮤니티 / 인공지능 돌봄",
+   "verdict": "db_confirmed",
+   "items": [
+    "현재 유효한 위탁·운영 계약서와 계약 기간",
+    "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
+    "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
+    "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
+    "SK텔레콤: 수집한 가장 이른 버전(2025-09-24)부터 기재됨. 실제 시작 시점은 계약서로 확인",
+    "행복커넥트: 방침에 SK플래닛 기재 없음. 이 기관과의 직접 계약이 있는지"
+   ]
+  },
+  {
+   "id": "S02",
+   "service": "해피해빗 / 에코시스템",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "S03",
+   "service": "해피해빗 에코얼라이언스",
+   "verdict": "collection_gap",
+   "items": [
+    "상대 방침 미확보(솔레오). 방침 URL 또는 계약 관계를 내부 자료로 확인"
+   ]
+  },
+  {
+   "id": "S04",
+   "service": "실버프렌드 / 시니어 AI 메모리 케어",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "S05",
+   "service": "스마트 병실 / 동탄성심병원",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "S06",
+   "service": "대안신용평가 공동사업",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "S07",
+   "service": "행복두끼 기부",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "S08",
+   "service": "행복얼라이언스 서포터즈",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "S09",
+   "service": "OK캐쉬백 기부금 처리 (밀알복지재단)",
+   "verdict": "db_confirmed",
+   "items": [
+    "현재 유효한 위탁·운영 계약서와 계약 기간",
+    "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
+    "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
+    "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
+    "밀알복지재단: 수집한 가장 이른 버전(2018-06-11)부터 기재됨. 실제 시작 시점은 계약서로 확인"
+   ]
+  },
+  {
+   "id": "S10",
+   "service": "OK캐쉬백 기부금 처리 (플랜코리아·세이브더칠드런)",
+   "verdict": "db_confirmed",
+   "items": [
+    "현재 유효한 위탁·운영 계약서와 계약 기간",
+    "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
+    "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
+    "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
+    "세이브더칠드런: 현재 방침에서 빠짐(마지막 기재 2023-03-20). 관계 종료 시점과 보유 개인정보의 반환·파기 기록",
+    "플랜코리아: 시행일이 표시된 과거 버전이 없어 시작 시점을 공개 자료로 알 수 없음",
+    "세이브더칠드런: 수집한 가장 이른 버전(2018-12-22)부터 기재됨. 실제 시작 시점은 계약서로 확인"
+   ]
+  },
+  {
+   "id": "S11",
+   "service": "행복충전 / 행복1톤",
+   "verdict": "db_confirmed",
+   "items": [
+    "현재 유효한 위탁·운영 계약서와 계약 기간",
+    "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
+    "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
+    "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
+    "SK가스: 시행일이 표시된 과거 버전이 없어 시작 시점을 공개 자료로 알 수 없음"
+   ]
+  },
+  {
+   "id": "S12",
+   "service": "SK플래닛 공식 웹사이트",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C01",
+   "service": "착한셔틀",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C02",
+   "service": "AI 안부든든",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C03",
+   "service": "AI 콜 케어 / AI 콜",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C04",
+   "service": "도란도란 / 기존 실버프렌드",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C05",
+   "service": "스마트 병실 확대 / HICU",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C06",
+   "service": "SCM·사회적 가치 플랫폼",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C07",
+   "service": "T-together / GiveU / WithU",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C08",
+   "service": "포용적 금융 플랫폼 / 청년5.5",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  },
+  {
+   "id": "C09",
+   "service": "행복그린넷·장애인표준사업장 IT 서비스",
+   "verdict": "collection_gap",
+   "items": [
+    "상대 방침 미확보(행복그린넷). 방침 URL 또는 계약 관계를 내부 자료로 확인"
+   ]
+  },
+  {
+   "id": "C10",
+   "service": "기타 NGO 기부 연계(굿네이버스 등)",
+   "verdict": "business_only",
+   "items": [
+    "구축 이후 운영·유지보수 계약이 남아 있는지",
+    "SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지"
+   ]
+  }
+ ]
+}

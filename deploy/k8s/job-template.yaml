@@ -17,7 +17,7 @@ spec:
         env:
         - {name: PPDB_REF, value: "__REF__"}
         - {name: PPDB_CMD, value: "__CMD__"}
-        resources: {requests: {cpu: 500m, memory: 1Gi}, limits: {memory: 3Gi}}
+        resources: {requests: {cpu: 500m, memory: 1Gi, ephemeral-storage: 1Gi}, limits: {memory: 3Gi, ephemeral-storage: 4Gi}}
         volumeMounts: [{name: data, mountPath: /data}, {name: shm, mountPath: /dev/shm}]
       volumes:
       - {name: data, persistentVolumeClaim: {claimName: ppdb-data}}

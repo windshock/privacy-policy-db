@@ -172,6 +172,17 @@ def cmd_case_report(args):
     print(dict(Counter(r["verdict"] for r in result["rows"])), f"-> {stem}.{{md,json}}")
 
 
+def cmd_case_timeline(args):
+    conn = db.connect(args.db)
+    tl = casestudy.timeline(conn, args.case, ROOT)
+    checks = casestudy.internal_checks(casestudy.verdicts(conn, args.case, ROOT)["rows"], tl["rows"])
+    stem = ROOT / "reports" / f"{args.case}-case-timeline-{args.date.replace('-', '')}"
+    stem.with_suffix(".json").write_text(json.dumps({**tl, "internal_checks": checks}, ensure_ascii=False, indent=1) + "\n",
+                                         encoding="utf-8")
+    stem.with_suffix(".md").write_text(casestudy.render_timeline(tl, checks, args.date), encoding="utf-8")
+    print(len(tl["rows"]), "processing rows,", sum(len(c["items"]) for c in checks), "internal check items", f"-> {stem}.{{md,json}}")
+
+
 def cmd_pilot(args):
     conn = db.connect(args.db)
     path = ROOT / "data/discovery" / f"pilot-{args.name}.json"
@@ -353,6 +364,10 @@ def main(argv=None):
     cr.add_argument("case", nargs="?", default="skplanet")
     cr.add_argument("--date", default=date.today().isoformat())
     cr.set_defaults(func=cmd_case_report)
+    ct = sub.add_parser("case-timeline", help="처리 관계 사례의 버전별 기재 이력과 내부 확인 항목")
+    ct.add_argument("case", nargs="?", default="skplanet")
+    ct.add_argument("--date", default=date.today().isoformat())
+    ct.set_defaults(func=cmd_case_timeline)
     pi = sub.add_parser("pilot", help="시범 수집: select(대상 선정) → collect → report")
     pi.add_argument("action", choices=["select", "collect", "report"])
     pi.add_argument("--name", default=date.today().strftime("%Y%m%d"))

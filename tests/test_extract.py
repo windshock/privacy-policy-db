@@ -254,6 +254,17 @@ class CaseVerdictTest(unittest.TestCase):
             self.assertEqual(got, {"R1": "db_confirmed", "R2": "business_only", "R3": "collection_gap",
                                    "R4": "needs_internal_check", "R5": "business_only",
                                    "R6": "collection_gap"})  # 상대 방침 없음, 반대 방향 주장만 있음
+            tl = casestudy.timeline(conn, "test", fx.root)
+            by = {r["id"]: r["counterparties"][0] for r in tl["rows"]}
+            self.assertEqual(set(by), {"R1", "R3", "R4"})  # 처리 관계 행만
+            self.assertTrue(by["R1"]["versions"][0]["matched"] and by["R1"]["in_latest_version"])
+            self.assertEqual((by["R3"]["versions"], by["R4"]["first_seen"]), ([], None))
+            check_rows = casestudy.internal_checks(casestudy.verdicts(conn, "test", fx.root)["rows"], tl["rows"])
+            checks = {c["id"]: c["items"] for c in check_rows}
+            self.assertTrue(any("계약" in i for i in checks["R1"]))
+            self.assertTrue(any("없는기관" in i for i in checks["R3"]))
+            self.assertTrue(any("보류" in i for i in checks["R4"]))
+            self.assertIn("# 가상플래닛", casestudy.render_timeline(tl, check_rows, "2026-01-01"))
             self.assertEqual(check.run_checks(conn, fx.root), [])
             conn.close()
         finally:

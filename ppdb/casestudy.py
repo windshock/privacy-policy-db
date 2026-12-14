@@ -180,3 +180,162 @@ def render(result, date: str) -> str:
     c = Counter(r["verdict"] for r in result["rows"])
     lines += ["", "## 요약", "", ", ".join(f"`{v}` {c.get(v, 0)}" for v in VERDICTS), ""]
     return "\n".join(lines)
+
+
+PROCESSING_KINDS = ("outsourcing", "operation", "sub_outsourcing", "third_party_provision")
+
+
+def timeline(conn, name: str, root: Path = ROOT):
+    """처리 관계 사례 행마다 상대 기관 방침의 버전별 SK플래닛 기재 여부를 시행일 순으로 모은다.
+
+    버전 = 방침 품질 문서의 sha256. 같은 내용을 여러 번 수집했으면 한 버전으로 묶는다.
+    서비스별 수탁자 표를 쓰는 방침은 사례 서비스명이 맞는 주장만 센다(verdicts와 같은 규칙).
+    """
+    case = json.loads(case_path(name, root).read_text(encoding="utf-8"))
+    subject = f"org:{canonical_name(case['subject'])}"
+    subject_names = name_variants(case["subject"])
+    out = []
+    for row in case["rows"]:
+        if row["kind"] not in PROCESSING_KINDS:
+            continue
+        keys = [k.split(" (")[0].strip() for k in row["service"].split(" / ")]
+        per_cp = []
+        for cp in row["counterparties"]:
+            org = f"org:{canonical_name(cp)}"
+            forward = (subject, org) if row["direction"] == "skp_to_counterparty" else (org, subject)
+            caps = conn.execute(
+                "SELECT c.capture_id, c.method, c.effective_at, c.collected_at, c.source_url, c.sha256, d.raw_path "
+                "FROM capture c JOIN document d ON d.sha256 = c.sha256 WHERE c.org_id = ? AND c.status = 'ok' "
+                "AND d.doc_quality = 'policy' ORDER BY c.collected_at", (org,)).fetchall()
+            versions = {}
+            for c in caps:
+                v = versions.setdefault(c["sha256"], {"sha256": c["sha256"], "effective_at": c["effective_at"],
+                                                      "collected_at": c["collected_at"], "methods": set(), "urls": set(),
+                                                      "capture_ids": [], "raw_path": c["raw_path"]})
+                v["methods"].add(c["method"])
+                v["urls"].add(c["source_url"])
+                v["capture_ids"].append(c["capture_id"])
+                v["effective_at"] = v["effective_at"] or c["effective_at"]
+            rows_out = []
+            for v in versions.values():
+                path = root / v["raw_path"]
+                text = path.read_text(encoding="utf-8") if path.exists() else ""
+                claims = conn.execute(
+                    "SELECT claim_id, kind, task, purpose, origin_detail FROM claim WHERE capture_id IN (%s) "
+                    "AND from_org_id = ? AND to_org_id = ?" % ",".join("?" * len(v["capture_ids"])),
+                    (*v["capture_ids"], *forward)).fetchall()
+                svc = lambda c: (json.loads(c["origin_detail"]).get("service") if (c["origin_detail"] or "").startswith("{") else None)
+                scoped = any(svc(c) for c in claims)
+                matched = [c for c in claims if not scoped or any(k and k in (svc(c) or "") for k in keys)]
+                seen = {}
+                for c in matched:
+                    seen.setdefault((c["kind"], (c["task"] or c["purpose"] or "")[:100]), c["claim_id"])
+                rows_out.append({
+                    "effective_at": v["effective_at"], "first_collected_at": v["collected_at"],
+                    "methods": sorted(v["methods"]), "urls": sorted(v["urls"]), "sha256": v["sha256"],
+                    "names_subject": any(n in text for n in subject_names), "claims": len(claims),
+                    "service_scoped": scoped, "matched": [{"kind": k, "task": t, "claim_id": i} for (k, t), i in seen.items()]})
+            rows_out.sort(key=lambda r: (r["effective_at"] or r["first_collected_at"][:10], r["first_collected_at"]))
+            hits = [r for r in rows_out if r["matched"]]
+            dated = [r for r in rows_out if r["effective_at"]]
+            latest = rows_out[-1] if rows_out else None
+            per_cp.append({
+                "counterparty": cp, "versions": rows_out,
+                "first_seen": (hits[0]["effective_at"] or hits[0]["first_collected_at"][:10]) if hits else None,
+                "last_seen": (hits[-1]["effective_at"] or hits[-1]["first_collected_at"][:10]) if hits else None,
+                "earliest_version": dated[0]["effective_at"] if dated else None,
+                "in_latest_version": bool(latest and latest["matched"]),
+                "dated_versions": len(dated),
+                "gaps": [r["effective_at"] for r in rows_out if hits and r["effective_at"] and not r["matched"]
+                         and hits[0]["effective_at"] and hits[-1]["effective_at"]
+                         and hits[0]["effective_at"] < r["effective_at"] < hits[-1]["effective_at"]],
+                "named_without_claim": [r["effective_at"] or r["first_collected_at"][:10] for r in rows_out
+                                        if r["names_subject"] and not r["claims"]],
+            })
+        out.append({"id": row["id"], "service": row["service"], "kind": row["kind"], "relation": row["relation"],
+                    "direction": row["direction"], "counterparties": per_cp})
+    return {"subject": case["subject"], "rows": out}
+
+
+def internal_checks(verdict_rows, timeline_rows):
+    """공개 방침으로 확인할 수 없는 항목을 사례 행마다 정리한다. 판정을 바꾸지 않는다."""
+    tl = {r["id"]: r for r in timeline_rows}
+    out = []
+    for r in verdict_rows:
+        items = []
+        processing = r["kind"] in PROCESSING_KINDS
+        cps = {p["counterparty"]: p for p in r["counterparties"]}
+        if r["verdict"] == "db_confirmed":
+            items.append("현재 유효한 위탁·운영 계약서와 계약 기간")
+            items.append("SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치")
+            items.append("내부 자산대장·개인정보 처리 시스템 목록 등록 여부")
+            items.append("위탁자의 수탁자 교육·점검 기록, 재위탁 여부")
+            for p in r["counterparties"]:
+                if p["verdict"] == "db_confirmed" and p.get("in_current_version") is False:
+                    items.append(f"{p['counterparty']}: 현재 방침에서 빠짐(마지막 기재 {p.get('last_seen_effective') or '미상'}). "
+                                 "관계 종료 시점과 보유 개인정보의 반환·파기 기록")
+            for p in (tl.get(r["id"]) or {}).get("counterparties", []):
+                if p["first_seen"] and p["earliest_version"] and p["first_seen"] == p["earliest_version"]:
+                    items.append(f"{p['counterparty']}: 수집한 가장 이른 버전({p['earliest_version']})부터 기재됨. 실제 시작 시점은 계약서로 확인")
+                elif p["first_seen"] and not p["earliest_version"]:
+                    items.append(f"{p['counterparty']}: 시행일이 표시된 과거 버전이 없어 시작 시점을 공개 자료로 알 수 없음")
+        elif r["verdict"] == "business_only":
+            items.append("구축 이후 운영·유지보수 계약이 남아 있는지")
+            items.append("SK플래닛 인력·시스템이 상대 기관 이용자 개인정보에 접근하는지. 접근한다면 상대 방침에 위탁 기재가 없는 것이 맞는지")
+        elif r["verdict"] == "needs_internal_check":
+            items.append("처리 관계로 조사됐으나 상대 방침에 SK플래닛 기재가 없음. 계약 유무와 개인정보 접근 여부")
+        elif r["verdict"] == "collection_gap":
+            missing = [p["counterparty"] for p in r["counterparties"] if p["verdict"] == "collection_gap"]
+            items.append(f"상대 방침 미확보({', '.join(missing)}). 방침 URL 또는 계약 관계를 내부 자료로 확인")
+        if processing and r["verdict"] != "db_confirmed":
+            items.append("처리 관계(위탁·운영)로 조사된 행이다. 공개 근거가 없으므로 내부 확인 전에는 판단을 보류한다")
+        for name, p in cps.items():
+            if p["verdict"] == "needs_internal_check" and r["verdict"] == "db_confirmed":
+                items.append(f"{name}: 방침에 SK플래닛 기재 없음. 이 기관과의 직접 계약이 있는지")
+        out.append({"id": r["id"], "service": r["service"], "verdict": r["verdict"], "items": items})
+    return out
+
+
+def render_timeline(tl, checks, date: str) -> str:
+    esc = lambda v: str(v or "").replace("|", "/").replace("\n", " ")
+    lines = [f"# {tl['subject']} 처리 관계 사례의 원문·시점 검증과 내부 확인 항목 ({date})", "",
+             "생성: `python3 -m ppdb case-timeline skplanet`. 위탁·운영처럼 개인정보 처리가 걸린 사례 행마다, "
+             "상대 기관이 공개한 방침의 모든 수집 버전에서 SK플래닛 기재를 시행일 순으로 확인했다.", "",
+             "- 버전은 방침 문서의 내용 해시 하나다. 같은 내용을 여러 번 수집했으면 한 줄로 묶었다.",
+             "- 시행일이 없는 버전은 최초 수집일로 정렬했다.",
+             "- 서비스별로 수탁자를 적는 방침은 사례 서비스명이 맞는 주장만 셌다.",
+             "- 방침 기재는 그 시점에 공개된 사실일 뿐이다. 계약·운영 책임은 내부 확인 항목으로 남겼다.", "",
+             "## 요약", "",
+             "| ID | 서비스 | 상대 기관 | 시행일 있는 버전 | 첫 기재 | 마지막 기재 | 최신 버전 기재 |",
+             "|---|---|---|---|---|---|---|"]
+    for r in tl["rows"]:
+        for p in r["counterparties"]:
+            lines.append(f"| {r['id']} | {esc(r['service'])} | {p['counterparty']} | {p['dated_versions']}/{len(p['versions'])} | "
+                         f"{p['first_seen'] or '-'} | {p['last_seen'] or '-'} | {'예' if p['in_latest_version'] else '**아니오**'} |")
+    lines += ["", "## 버전별 기록", ""]
+    for r in tl["rows"]:
+        lines += [f"### {r['id']} {r['service']} ({r['kind']}: {r['relation']})", ""]
+        for p in r["counterparties"]:
+            lines += [f"**{p['counterparty']}**", ""]
+            if not p["versions"]:
+                lines += ["- 수집된 방침 버전 없음", ""]
+                continue
+            lines += ["| 시행일 | 최초 수집 | 수집 방법 | SK플래닛 이름 | 맞는 주장 | URL |", "|---|---|---|---|---|---|"]
+            for v in p["versions"]:
+                tasks = "; ".join(f"{m['kind']}: {m['task']} (`{m['claim_id']}`)" for m in v["matched"]) or "-"
+                lines.append(f"| {v['effective_at'] or '미상'} | {v['first_collected_at'][:10]} | {', '.join(v['methods'])} | "
+                             f"{'있음' if v['names_subject'] else '없음'} | {esc(tasks)} | {esc(v['urls'][0])} |")
+            notes = []
+            if p["gaps"]:
+                notes.append(f"첫 기재와 마지막 기재 사이에 기재가 없는 버전: {', '.join(p['gaps'])}")
+            if p["named_without_claim"]:
+                notes.append(f"이름은 있으나 주장이 없는 버전(추출 누락 후보): {', '.join(p['named_without_claim'])}")
+            if p["first_seen"] and p["first_seen"] == p["earliest_version"]:
+                notes.append("수집한 가장 이른 버전부터 기재돼 있다. 실제 시작은 더 이를 수 있다")
+            lines += [""] + [f"- {n}" for n in notes] + ([""] if notes else [])
+    lines += ["## 내부 확인 항목", "",
+              "공개 방침으로 확인할 수 없는 항목이다. 사례 판정은 바꾸지 않았다. 내부 자료(계약서, 자산대장, 개인정보 처리 시스템 목록)로 확인한다.", ""]
+    for c in checks:
+        lines.append(f"- **{c['id']} {esc(c['service'])}** (`{c['verdict']}`)")
+        lines += [f"  - {i}" for i in c["items"]]
+    return "\n".join(lines) + "\n"
