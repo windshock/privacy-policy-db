@@ -1,0 +1,70 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "Name and category",
+    "Privacy and security policy link",
+    "The types of data disclosed to each sub-processor",
+    "Location of processing and storage"
+   ],
+   [
+    "Google Analytics Web Analytics",
+    "https://policies.google.com/technologies/partner-sites https://safety.google/security/",
+    "Page views, session duration, on-site events, device and browser type; approximate location (city/country level, derived from IP address), referral source, randomly generated Client ID. Overall website traffic and user behaviour.",
+    "Australia, US"
+   ],
+   [
+    "Govzone Hosting provider",
+    "https://www.esa.edu.au/privacy",
+    "Hosting data.",
+    "Australia"
+   ],
+   [
+    "Azure DevOps End-to-end software development lifecycle (ALM) platform",
+    "https://privacy.microsoft.com/en-us/privacystatement https://learn.microsoft.com/en-us/azure/devops/organizations/security/data-protection",
+    "Source code repository and Azure Devops Tickets",
+    "Australia"
+   ],
+   [
+    "Vision6 Email management platform",
+    "https://www.vision6.com.au/privacy-policy/ https://support.vision6.com.au/hc/en-us/articles/360042653411-Guide-for-IT-Security-Administrators",
+    "First name, email, contact number, role",
+    "Australia"
+   ],
+   [
+    "jQuery CDN (OpenJS Foundation, served via Fastly)",
+    "https://images.prismic.io/openjsf/ba00b254-685f-4e54-b1ca-17984b0f3e55_OpenJS-Foundation-Privacy-Policy-2019-11-15.pdf https://github.com/jquery/jquery/security/policy https://github.com/jquery/jquery/security/policy",
+    "Visitor IP address, user-agent Simplifies client side JavaScript development and storing within CDN's to increase load times.",
+    "USA"
+   ],
+   [
+    "Font Awesome (Fonticons, Inc.) Web font delivery",
+    "https://fontawesome.com/privacy https://docs.fontawesome.com/web/dig-deeper/security https://docs.fontawesome.com/web/dig-deeper/security",
+    "Visitor IP address and user-agent.",
+    "USA"
+   ],
+   [
+    "Google Fonts (Google LLC) Web font delivery",
+    "https://developers.google.com/fonts/faq/privacy https://safety.google/security/",
+    "Visitor IP address and user-agent.",
+    "USA"
+   ],
+   [
+    "Viostream (Viostream Pty Ltd) Video hosting and streaming.",
+    "https://www.viostream.com/privacy-policy https://www.viostream.com/product/video-security",
+    "Viewer IP address and playback/session telemetry.",
+    "Australia"
+   ],
+   [
+    "Power automate (Microsoft Power Platform) SaaS workflow automation / integration platform",
+    "https://privacy.microsoft.com/en-us/privacystatement https://learn.microsoft.com/en-us/power-platform/admin/wp-compliance-data-privacy",
+    "Application information, primary and secondary contact details, first name, last name, phone, email address, role and school information.",
+    "Australia"
+   ]
+  ]
+ }
+]

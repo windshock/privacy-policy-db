@@ -1,0 +1,10 @@
+Web firewall security policies have been blocked.
+
+Detect time
+2026-12-14 11:41:24
+
+Detect client IP
+211.188.214.200
+
+Detect URL
+https://www.meritzfire.com/certification-center/privacy-agreement/handling2.do

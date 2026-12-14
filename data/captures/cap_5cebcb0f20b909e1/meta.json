@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5cebcb0f20b909e1",
+ "org_id": "org:11번가",
+ "source_id": "src_0e8f87ac5069d978",
+ "requested_url": "https://www.sk-pay.co.kr/m/legals/privacy-policy/lastest.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:40:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.11pay.co.kr/m/legals/privacy-policy/lastest.html",
+ "http_status": 200,
+ "title": "11pay - 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.11pay.co.kr/m/legals/privacy-policy/lastest.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b17a669fd0948b2fdb02905f5097ccac8394ffed16e483cc66780664a3d90ea4",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "b17a669fd0948b2fdb02905f5097ccac8394ffed16e483cc66780664a3d90ea4",
+   "bytes": 41218,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4a171aaa4ca3105f7ad3765a2a5fed2b353b84b99abc940d720a38b1cda5a400",
+   "bytes": 34690,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "945f91adea3fe33d088d98f374526e7ee15a5fbb3664489ae9d1cb2955b4e9f7",
+   "bytes": 313606,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "51b81b6f2ce4949f5fcb206f3861ac9da94dc88555d0192da095b625db453fe6",
+   "bytes": 24028,
+   "committed": false
+  }
+ }
+}

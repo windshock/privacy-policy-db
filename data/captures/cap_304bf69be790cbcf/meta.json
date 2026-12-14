@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_304bf69be790cbcf",
+ "org_id": "org:큐에셋",
+ "source_id": "src_3609b66aff8e8643",
+ "requested_url": "https://www.ellic.edu.au/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:20:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ellic.edu.au/privacy-policy/",
+ "http_status": 200,
+ "title": "Privacy Policy | English Language Learning for Indigenous Children",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ellic.edu.au/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b9710bdfbf144d426beb74f1b6d90c7dffd5c2e3d2e9a652b84a58fede97889d",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "b9710bdfbf144d426beb74f1b6d90c7dffd5c2e3d2e9a652b84a58fede97889d",
+   "bytes": 20088,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "182ea72b969266398d02240feb8768abcbbc9cd4c3cba6cbef9c27b591c585b4",
+   "bytes": 2911,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "514cb1261a4c9191053c40133c05d2b6f0813bc62a6043810a595cc5244070b9",
+   "bytes": 45227,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "df78f075eaa415a1ac162a47e1a0f2872f6606960d76dfa1a5028c77fc31d539",
+   "bytes": 14280,
+   "committed": false
+  }
+ }
+}

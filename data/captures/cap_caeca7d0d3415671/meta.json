@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_caeca7d0d3415671",
+ "org_id": "org:트레져러",
+ "source_id": "src_8333f0cf180df1a6",
+ "requested_url": "https://treasurer.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:43:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.treasurer.co.kr/privacy",
+ "http_status": 200,
+ "title": "Treasurer",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.treasurer.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "847885adf18843a821760d4dd8d4228ee292049f51bce35f99545e3b61ea4c1f",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "847885adf18843a821760d4dd8d4228ee292049f51bce35f99545e3b61ea4c1f",
+   "bytes": 20614,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3842e15e290d4948d2af0de27decb97d4253563cbb7f3eca0189a6dbc1e9e234",
+   "bytes": 35478,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4be8697c4186b9a17373a7a8d8200bad008409717d5ae6c75911bd8429593110",
+   "bytes": 28544,
+   "committed": false
+  }
+ }
+}

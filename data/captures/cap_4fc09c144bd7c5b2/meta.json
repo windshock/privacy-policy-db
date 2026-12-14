@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_4fc09c144bd7c5b2",
+ "org_id": "org:코리아센터닷컴",
+ "source_id": "src_89ed22c7525c3951",
+ "requested_url": "https://wwn.korea.com/intro/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:20:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://wwn.korea.com/intro/privacy/privacy_v2_4.asp",
+ "http_status": 200,
+ "title": "코리아닷컴 약관 및 정책",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://wwn.korea.com/intro/privacy/privacy_v2_4.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "712f44e19728f83211361958983d601d8ff8becf6e9b6c7b9196c7844b31ef37",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "712f44e19728f83211361958983d601d8ff8becf6e9b6c7b9196c7844b31ef37",
+   "bytes": 9906,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "848d53544e7f1386482c8db7780fb6f1796f9390773140338c246148c821790d",
+   "bytes": 1940,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ffb0f0b75a53550988624c9fb1dd646688238747a9bdb8ae3e1ad6f5491e9da5",
+   "bytes": 17201,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5430c40728aceded685246bd47514c04c0a97d9976681dd1120b5a6fd7f49e5e",
+   "bytes": 6030,
+   "committed": false
+  }
+ }
+}

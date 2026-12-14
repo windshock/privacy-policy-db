@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5e079a043e0d7191",
+ "org_id": "org:라이나금융서비스",
+ "source_id": "src_89c1cc9fe75cd6eb",
+ "requested_url": "https://www.lina.co.kr/privacy/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:18:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lina.co.kr/privacy/policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 개인정보보호 - 개인정보보호/상품관련안내 - 라이나생명",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lina.co.kr/privacy/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "681c6299205833d82faa32343475acd9db27dc862993bc516a32272db416349a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 14,
+ "files": {
+  "text.txt": {
+   "sha256": "681c6299205833d82faa32343475acd9db27dc862993bc516a32272db416349a",
+   "bytes": 55959,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "09389545cd24ca884a396aef18e1fcebf69b7bc5487dbffa3b0b8651b90a1f70",
+   "bytes": 16179,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6bdf3985d47c31fcbe71d85dfc2e9d395b1abb82201c3ab037d9296721446adc",
+   "bytes": 184204,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "259c290f0d4a6401da312c030daa11e252a4aa70373804e1cc547a57d35842bd",
+   "bytes": 58379,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3d5c965ff2958376",
+ "org_id": "org:수집하는행태정보항목",
+ "source_id": "src_bbed4f385fcae568",
+ "requested_url": "https://pipc.go.kr/np/default/page.do?mCode=H010000000",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:18:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://pipc.go.kr/np/default/page.do?mCode=H010000000",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 개인정보보호위원회 > > 정보관리",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://pipc.go.kr/np/default/page.do?mCode=H010000000"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8afc092a911dfb5461cccbd143f8d51119eac4239f9359669c1a2ec2326ec47c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 20,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "8afc092a911dfb5461cccbd143f8d51119eac4239f9359669c1a2ec2326ec47c",
+   "bytes": 62806,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "38f3f3e46fe0523973e2e81ed380feaa3e0cd6139297e08942db85ea361d8025",
+   "bytes": 45637,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7ce9149ae3bd2dab3e31d90bae973012e2442496bc7f98e2a362e2708540b102",
+   "bytes": 317955,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5cdcf19bc214ae68fd755e703cfbb097b008db477623776270dd25b27eba002f",
+   "bytes": 58579,
+   "committed": false
+  }
+ }
+}

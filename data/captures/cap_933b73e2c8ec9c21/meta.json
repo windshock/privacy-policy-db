@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_933b73e2c8ec9c21",
+ "org_id": "org:KB증권",
+ "source_id": "src_259c3c285933a89d",
+ "requested_url": "https://www.kbsec.com/go.able?linkcd=m50040000",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:17:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.kbsec.com/go.able?linkcd=m50040000",
+ "http_status": 200,
+ "title": "KB증권 | 개인정보처리방침 > 개인정보처리방침 > 개인정보 처리방침선택됨[L1]",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kbsec.com/go.able?linkcd=m50040000"
+  },
+  {
+   "index": 1,
+   "url": "https://www.kbsec.com/common/agree/private03.html?v=20261214111731"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "26c8942e5ef5374441ca75ff83258374238bdde4f624d3a37aebac556cc77be8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 36,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "26c8942e5ef5374441ca75ff83258374238bdde4f624d3a37aebac556cc77be8",
+   "bytes": 93138,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "afc0a9ebd316fde8e8ec146919b922862d8f4c40c768e4dcc59ddfc62bfdcca3",
+   "bytes": 53682,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8a6ddd06385037f62b0cf94ab78979201ebd53636fcd09b593e89667e2aaf62a",
+   "bytes": 528984,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bb4ab184a169f0b9553a25930aa1925dcba94f2e4a443123cd5a3a0634283356",
+   "bytes": 126983,
+   "committed": false
+  }
+ }
+}

@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions, wayback
+from . import appstore, audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions, wayback
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS, VERSION_LINKS
 
 
@@ -56,6 +56,7 @@ def cmd_build(args):
     sources = discover.load(conn, DISCOVERY)
     sources += discover.load_seeds(conn, SEEDS)
     sources += versions.load(conn, VERSION_LINKS)
+    sources += appstore.load(conn, ROOT / "data/discovery/appstore.jsonl")
     bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
     versions.apply_label_dates(conn, VERSION_LINKS)
     extracted = extract.run(conn, ROOT)
@@ -104,7 +105,7 @@ def cmd_review(args):
 def cmd_discover(args):
     conn = db.connect(args.db)
     items, rows = discover.run(conn, DISCOVERY, args.limit, args.company, args.workers, not args.offline, ROOT,
-                               render=args.render, missing_only=args.missing_only)
+                               render=args.render, missing_only=args.missing_only, unchecked=args.unchecked)
     stats = discover.summarize(items, rows)
     n = discover.load(conn, DISCOVERY)
     print(json.dumps(stats, ensure_ascii=False), f"-> {DISCOVERY} ({len(rows)} rows; {n} sources in DB)")
@@ -260,6 +261,30 @@ def cmd_wayback(args):
     print(f"{collect.load_bundles(conn, collect.CAPTURES, ROOT)} bundle(s); run build to extract")
 
 
+def cmd_appstore(args):
+    """방침을 못 찾은 조직(또는 지정 조직)을 Google Play에서 찾는다."""
+    from .names import canonical_name
+    conn = db.connect(args.db)
+    if args.company:
+        orgs = [(f"org:{canonical_name(c)}", c) for c in args.company]
+    else:  # 시드 대상 중 수집 성공 원문이 없는 조직
+        have = {r[0] for r in conn.execute("SELECT DISTINCT org_id FROM capture WHERE status = 'ok'")}
+        seen, orgs = set(), []
+        for line in SEEDS.read_text(encoding="utf-8").splitlines():
+            r = json.loads(line) if line.strip() else {}
+            org = f"org:{canonical_name(r.get('org_name', ''))}"
+            if r.get("seed_for") == args.seed_for and org not in have and org not in seen:
+                seen.add(org)
+                orgs.append((org, r["org_name"]))
+    if args.limit:
+        orgs = orgs[:args.limit]
+    print(f"app store lookup for {len(orgs)} org(s)", flush=True)
+    with discover.RenderFetcher() as rf:
+        rows = appstore.run(rf, orgs, ROOT / "data/discovery/appstore.jsonl")
+    n = appstore.load(conn, ROOT / "data/discovery/appstore.jsonl")
+    print(f"{len(rows)} app(s) checked, {sum(1 for r in rows if r['developer_match'] and r['policy_url'])} policy URL(s) matched; {n} in DB")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -282,10 +307,11 @@ def main(argv=None):
     d.add_argument("--offline", action="store_true", help="네트워크 없이 레거시 헤더 URL만 기록")
     d.add_argument("--render", action="store_true", help="Playwright로 렌더링한 HTML에서 링크를 찾는다(JS 푸터용, 순차 실행)")
     d.add_argument("--missing-only", action="store_true", help="이전 탐색에서 링크를 못 찾은 조직만")
+    d.add_argument("--unchecked", action="store_true", help="도메인은 있으나 아직 한 번도 탐색하지 않은 조직만(새 시드 등)")
     d.set_defaults(func=cmd_discover)
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
-    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link"])
+    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link", "app_store"])
     co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
     co.add_argument("--limit", type=int)
     co.add_argument("--status", action="append", choices=["active", "candidate"])
@@ -323,6 +349,11 @@ def main(argv=None):
     wb.add_argument("--per", choices=["year", "month"], default="year")
     wb.add_argument("--limit", type=int, help="URL 묶음 전체에서 최근 보관본 N개만")
     wb.set_defaults(func=cmd_wayback)
+    ap = sub.add_parser("appstore", help="Google Play 앱 상세의 개인정보처리방침 링크로 방침 URL을 찾는다")
+    ap.add_argument("--company", action="append")
+    ap.add_argument("--seed-for", default="SK플래닛", help="--company가 없으면 이 시드 대상 중 원문이 없는 조직")
+    ap.add_argument("--limit", type=int)
+    ap.set_defaults(func=cmd_appstore)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

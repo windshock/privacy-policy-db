@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_40a0a5acf12c0a19",
+ "org_id": "org:참여적립광고주",
+ "source_id": "src_a266414d5049c769",
+ "requested_url": "https://m.okcashbag.com/agreement/personalInfo.mocb?compact=Y",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:19:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://m.okcashbag.com/agreement/personalInfo.mocb?compact=Y",
+ "http_status": 200,
+ "title": "개인정보처리방침 | OK캐쉬백",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://m.okcashbag.com/agreement/personalInfo.mocb?compact=Y"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "46ca3f196f6493cad97d00659ec4f74e3f0a4ef1427e708e8c1b0801ec21f437",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 17,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "46ca3f196f6493cad97d00659ec4f74e3f0a4ef1427e708e8c1b0801ec21f437",
+   "bytes": 122177,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "60f33c2eb8ee9a70323682f15e1eee787148003109b53c077c2dfdda064e0118",
+   "bytes": 97977,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "594d6c3241e09d47f608f2fae8697cc9b6e121923ddf7793ded68468ef7ee871",
+   "bytes": 260026,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ec28300a45977ee756fa159f7087c588421e344d23fe0697c5630959df13509a",
+   "bytes": 52267,
+   "committed": false
+  }
+ }
+}

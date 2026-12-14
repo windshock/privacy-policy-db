@@ -1,0 +1,29 @@
+# 정기 수집: 매주 월요일 03:00 KST(일요일 18:00 UTC). 수집 대상 전체를 다시 캡처해 새 버전을 쌓고, 이전 방침 링크도 갱신한다.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: ppdb-weekly
+  namespace: ppdb-collect
+spec:
+  schedule: "0 18 * * 0"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 4
+  failedJobsHistoryLimit: 4
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+          - name: ppdb
+            image: mcr.microsoft.com/playwright/python:v1.58.0-noble
+            command: ["bash", "-c", "curl -fsSL https://raw.githubusercontent.com/windshock/privacy-policy-db/main/deploy/k8s/run.sh | bash"]
+            env:
+            - {name: PPDB_REF, value: "main"}
+            - {name: PPDB_CMD, value: "collect --via footer_link --via known_path --via manual --status active --status candidate --no-screenshot"}
+            resources: {requests: {cpu: 500m, memory: 1Gi}, limits: {memory: 3Gi}}
+            volumeMounts: [{name: data, mountPath: /data}, {name: shm, mountPath: /dev/shm}]
+          volumes:
+          - {name: data, persistentVolumeClaim: {claimName: ppdb-data}}
+          - {name: shm, emptyDir: {medium: Memory, sizeLimit: 1Gi}}

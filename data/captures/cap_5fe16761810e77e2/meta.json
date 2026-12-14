@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5fe16761810e77e2",
+ "org_id": "org:하나손해보험",
+ "source_id": "src_dd48fc4b78b134d9",
+ "requested_url": "https://www.hanainsure.co.kr/w/terms/personalInfProcess",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:43:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanainsure.co.kr/w/terms/personalInfProcess",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 하나손해보험",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanainsure.co.kr/w/terms/personalInfProcess"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d2677eb51f3417f93f76b83cdb9714661a1bc790bd9d54c9119af3e189f7d2a9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "d2677eb51f3417f93f76b83cdb9714661a1bc790bd9d54c9119af3e189f7d2a9",
+   "bytes": 101214,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3b33957b41ab8dd3aa63e5b80e2b73a8c8f78c8b2471dc6c45d4b337cbe58122",
+   "bytes": 35627,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9fa4666b13a9031e33c82f18f084ffc15054955ae031816d35a385397d963f8b",
+   "bytes": 318444,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7a2ec7280d2baf5f06457818686b8bd2765e6208b1a797777e054c2310196d83",
+   "bytes": 79137,
+   "committed": false
+  }
+ }
+}

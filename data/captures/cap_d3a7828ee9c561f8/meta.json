@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_d3a7828ee9c561f8",
+ "org_id": "org:에이닉",
+ "source_id": "src_af0e48fecd6536ef",
+ "requested_url": "https://www.anick.io/policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:41:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.anick.io/policy/",
+ "http_status": 200,
+ "title": "에이닉 | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.anick.io/policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "12d76ce0479e722cc07de010cf6a66d61433cc2dd93eeebdab31891b0b25ff19",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "12d76ce0479e722cc07de010cf6a66d61433cc2dd93eeebdab31891b0b25ff19",
+   "bytes": 11310,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2dfc2112b4e8c4df33096a018f4d258583df27b1b85ea5341a93ef4a85c3aebe",
+   "bytes": 735,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1d0969c0ba9fd04043ce8d090ddd68aa29197a2f27b11114fbea6fecf65c4f0f",
+   "bytes": 28888,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a5e8e29461fc9d63aff0bb21f098d4d2d1154375a9200867c115cd7ffa7015d2",
+   "bytes": 6450,
+   "committed": false
+  }
+ }
+}

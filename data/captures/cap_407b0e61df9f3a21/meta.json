@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_407b0e61df9f3a21",
+ "org_id": "org:메리츠화재해상보험",
+ "source_id": "src_606b546d2852254f",
+ "requested_url": "https://www.meritzfire.com/certification-center/privacy-agreement/handling2.do#!/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:41:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.meritzfire.com/certification-center/privacy-agreement/handling2.do#!/",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.meritzfire.com/certification-center/privacy-agreement/handling2.do#!/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0db9d13bfd4a9c4fcfda746afaf28f2ebea32fe4e859441b8fcd40c4df904992",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0db9d13bfd4a9c4fcfda746afaf28f2ebea32fe4e859441b8fcd40c4df904992",
+   "bytes": 208,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "edb21eb85153ab9cca136fd40e8e39cc66b03ba04984e3333064621fdd088665",
+   "bytes": 319,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "619cd9f5ee12f07f840bee4a243f7fe2cbf99b09baf505c9fd49b0f797f20d93",
+   "bytes": 513,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3a67252911268b67c21b99e9534495d66f82744db29fd336d551255521afe374",
+   "bytes": 847,
+   "committed": false
+  }
+ }
+}

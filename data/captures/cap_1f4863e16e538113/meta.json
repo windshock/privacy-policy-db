@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_1f4863e16e538113",
+ "org_id": "org:ATON",
+ "source_id": "src_9c7d963acd8fe244",
+ "requested_url": "http://www.atonstorage.com/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:40:41+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.atonstorage.com/privacy.html",
+ "http_status": 200,
+ "title": "Privacy Policy",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.atonstorage.com/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "615a25486f9255ef11cb0787aaa47cfd1319451f133df31d460d94dcfe3d8c18",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "615a25486f9255ef11cb0787aaa47cfd1319451f133df31d460d94dcfe3d8c18",
+   "bytes": 11708,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4e2d208ea1651edaacafeeb45292898d87c37f71dbf5d25f17082bc0168ab45f",
+   "bytes": 159994,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1832705e43bd4ccc85231eede7fcf9cda2b8964baeac507455c728df6ab1ece7",
+   "bytes": 29643,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_fb19aaa856c9f95c",
+ "org_id": "org:애큐온캐피탈",
+ "source_id": "src_6fdcc33a5774bf0b",
+ "requested_url": "https://www.acuoncapital.com/info/privateList.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:41:38+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.acuoncapital.com/info/privateList.do",
+ "http_status": 200,
+ "title": "Request Rejected",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.acuoncapital.com/info/privateList.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "40590c10717cbded8a81772c5b7fe2b787dd7488940f1e64f42c1293c6feba08",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "40590c10717cbded8a81772c5b7fe2b787dd7488940f1e64f42c1293c6feba08",
+   "bytes": 124,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e437fe0959c0932cbe1cfc3bdd7a013e27b964083dbc589e1f27e8c06eb296b1",
+   "bytes": 319,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c92605e24f5fdcb5b2052f2b8136340a2f68b14311caa750de23fdb54e14cf56",
+   "bytes": 886,
+   "committed": false
+  }
+ }
+}

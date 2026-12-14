@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_3d0230c04a2f6f86",
+ "org_id": "org:삼성카드",
+ "source_id": "src_1786225ff546e272",
+ "requested_url": "https://www.samsungcard.com/personal/customer-service/privacy/UHPPCC0378M0.jsp?click=main_footer_privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:18:41+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.samsungcard.com/personal/customer-service/privacy/UHPPCC0378M0.jsp?click=main_footer_privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - 삼성카드",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.samsungcard.com/personal/customer-service/privacy/UHPPCC0378M0.jsp?click=main_footer_privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "92aba563bf5ee70d65e76f667a671993609580ffa44d9e6170f0667770e63c9a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 118,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "92aba563bf5ee70d65e76f667a671993609580ffa44d9e6170f0667770e63c9a",
+   "bytes": 1187513,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6a644144bea7fcfab79ca077ef45e3c507769c8551107c79485a419b9420d31b",
+   "bytes": 334129,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "254da0d94411a020ef6e351c60ba090950887d5423de83ece1b7131228e24263",
+   "bytes": 2018462,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f164d9d27577508ca9bf22d92340e2f8d3c6e7f8e0ca2f0d84ea4ea557fe2c15",
+   "bytes": 478389,
+   "committed": false
+  }
+ }
+}

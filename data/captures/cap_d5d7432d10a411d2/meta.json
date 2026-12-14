@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d5d7432d10a411d2",
+ "org_id": "org:애큐온캐피탈",
+ "source_id": "src_8543a2473901f053",
+ "requested_url": "https://m.acuonsb.co.kr/tdr0107sr001r01?pvs_id=7019",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:41:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://m.acuonsb.co.kr/tdr0107sr001r01?pvs_id=7019",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://m.acuonsb.co.kr/tdr0107sr001r01?pvs_id=7019"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9007d3e38c15bbc30170b7a2b1f07cd7ec233f24504aaf3b56c64a79a98f9ff5",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "9007d3e38c15bbc30170b7a2b1f07cd7ec233f24504aaf3b56c64a79a98f9ff5",
+   "bytes": 585,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9fc697dc991a013f9bfcc68b2e431c7b9dc6f5c774fd1f8e00e0431483989a88",
+   "bytes": 171293,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7d67849b218a10bd1577ece0d2c5f0ce4feb5f46735e331e1f984a7da3f932f9",
+   "bytes": 32176,
+   "committed": false
+  }
+ }
+}

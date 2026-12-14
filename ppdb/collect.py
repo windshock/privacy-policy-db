@@ -128,12 +128,16 @@ def _write(path: Path, data: bytes, committed: bool, files: dict, bundle: Path):
 
 
 class Collector:
-    def __init__(self, out_dir: Path = CAPTURES, min_interval=1.0, nav_timeout=30000, screenshot=True):
+    def __init__(self, out_dir: Path = CAPTURES, min_interval=1.0, nav_timeout=30000, screenshot=True, isolated=True,
+                 hard_limit=180):
         self.out_dir, self.min_interval, self.nav_timeout, self.screenshot = out_dir, min_interval, nav_timeout, screenshot
+        self.isolated, self.hard_limit = isolated, hard_limit
         self._last = {}
         self._pw = self._browser = None
 
     def __enter__(self):
+        if self.isolated:
+            return self
         from playwright.sync_api import sync_playwright
         self._pw = sync_playwright().start()
         self._browser = self._pw.chromium.launch(headless=True)
@@ -143,6 +147,8 @@ class Collector:
         return self
 
     def __exit__(self, *exc):
+        if self.isolated:
+            return
         if self._browser:
             self._browser.close()
         if self._pw:
@@ -188,6 +194,28 @@ class Collector:
         _write(bundle / "tables.json", b"[]\n", True, files, bundle)
 
     def capture(self, org_id: str, url: str, source_id: str = None, url_basis: str = "discovered", archive=None):
+        """격리 모드(기본)에서는 캡처마다 작업 프로세스를 띄우고, 제한 시간을 넘기면 프로세스째 끊고 실패로 기록한다."""
+        if not self.isolated:
+            return self._capture(org_id, url, source_id, url_basis, archive)
+        from .worker import run_isolated
+        self._pace(archive["url"] if archive else url)
+        job = {"org_id": org_id, "url": url, "source_id": source_id, "url_basis": url_basis, "archive": archive,
+               "out_dir": str(self.out_dir), "screenshot": self.screenshot}
+        ok, result = run_isolated(["capture", json.dumps(job, ensure_ascii=False)], self.hard_limit)
+        if ok:
+            return result
+        collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        method = "wayback" if archive else "playwright"
+        capture_id = stable_id("cap", method, org_id, url, collected_at)
+        bundle = self.out_dir / capture_id
+        bundle.mkdir(parents=True, exist_ok=True)
+        meta = {"capture_id": capture_id, "org_id": org_id, "source_id": source_id, "requested_url": url,
+                "url_basis": url_basis, "collected_at": collected_at, "collector_version": COLLECTOR_VERSION,
+                "method": method, "status": "failed", "failure_reason": result, "files": {}}
+        (bundle / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return meta
+
+    def _capture(self, org_id: str, url: str, source_id: str = None, url_basis: str = "discovered", archive=None):
         """archive: {"url": 보관본 주소, "timestamp": YYYYMMDDhhmmss}이면 보관본을 열고 url은 원래 주소로 기록한다."""
         nav_url = archive["url"] if archive else url
         self._pace(nav_url)
@@ -321,7 +349,10 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
                 conn.execute("INSERT OR IGNORE INTO document (sha256, raw_path, bytes, doc_quality, quality_basis) "
                              "VALUES (?, ?, ?, ?, ?)",
                              (sha, rel(text_path, root), len(data), meta["doc_quality"], meta["quality_basis"]))
-            canon = meta["org_id"][4:]
+            # 수집 당시의 org_id를 현재 별칭 사전으로 다시 정규화한다(별칭이 나중에 추가돼도 합쳐지게).
+            from .names import canonical_name
+            canon = canonical_name(meta["org_id"][4:]) or meta["org_id"][4:]
+            meta["org_id"] = f"org:{canon}"
             conn.execute("INSERT OR IGNORE INTO organization (org_id, canonical_name) VALUES (?, ?)", (meta["org_id"], canon))
             conn.execute(
                 "INSERT OR IGNORE INTO capture (capture_id, sha256, org_id, method, collector_version, status, "

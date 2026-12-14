@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_1c7c73defdac9dae",
+ "org_id": "org:AIG손해보험",
+ "source_id": "src_c0a7cca53a8af898",
+ "requested_url": "https://m.aig.co.kr/wm/content.html?contentId=DPWMS810",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:17:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://m.aig.co.kr/wm/content.html?contentId=DPWMS810",
+ "http_status": 200,
+ "title": "개인정보처리방침|개인정보처리방침|안내/약관|회원 | 개인보험",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://m.aig.co.kr/wm/content.html?contentId=DPWMS810"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ff2da0530d19da5405b1320ae834584090bc9e3c00eff344483f9b9fa3e55d5b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 20,
+ "files": {
+  "text.txt": {
+   "sha256": "ff2da0530d19da5405b1320ae834584090bc9e3c00eff344483f9b9fa3e55d5b",
+   "bytes": 72428,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b59f17b6eef2ae677a17d789b5581b975874f7552853c389466c7d4638af783b",
+   "bytes": 25466,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e9c217e1e764fa33f38928fc205cbb2be9ae8b11ac4935711e4a2a8b02b424f2",
+   "bytes": 223757,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b02b9d346ec45ad9a7098a861d661c25406b44f90c2dbcce41a6cfe94b5e4bff",
+   "bytes": 117266,
+   "committed": false
+  }
+ }
+}

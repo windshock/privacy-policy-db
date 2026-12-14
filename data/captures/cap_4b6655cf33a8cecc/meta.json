@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_4b6655cf33a8cecc",
+ "org_id": "org:지메이트",
+ "source_id": "src_8bfbea96879fecce",
+ "requested_url": "https://gmate.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:19:51+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://gmate.co.kr/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 지메이트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://gmate.co.kr/privacy"
+  },
+  {
+   "index": 1,
+   "url": "https://kn.acrosspf.com/ads_3.0.1.ad?ad_ids=rb-adn-1-3ae32e1968d215946fb91bc7c1c74dd5&u=109259&t=home&ts=32952085399"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bc246aa00c7c11ba1d40c5c6f4efe651d1de28b0c57af2081d97fea521813f7b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 2,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "bc246aa00c7c11ba1d40c5c6f4efe651d1de28b0c57af2081d97fea521813f7b",
+   "bytes": 20271,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9f1364d7899320567acd1dce13de5b9348332ca4e67690478f5cdb1302898b39",
+   "bytes": 441,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6effb29112791cd63e97931282fd53e72d090e0524ef6a48ffcd5c8dd570f254",
+   "bytes": 76397,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f1303b1db71c14105508d93caf45f3fd0d3517ec2731f360ed21f26e35565fc7",
+   "bytes": 20542,
+   "committed": false
+  }
+ }
+}
