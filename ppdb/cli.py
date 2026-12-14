@@ -246,6 +246,16 @@ def cmd_export_legacy(args):
           "node scripts/analyze_depth_weighted_risk.js && (같은 환경변수로) node scripts/build_sector_map_html.js")
 
 
+def cmd_assets(args):
+    from . import assets
+    conn = db.connect(args.db)
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    res = assets.run(conn, ROOT, args.subject, out, args.date, play=not args.no_play)
+    hosts = res["hosts"]
+    print(len(res["services"]), "services,", len(hosts), "hosts,", sum(bool(h["dns"]["ips"]) for h in hosts.values()), "resolving,",
+          sum(h["owner_is_subject"] for h in hosts.values()), "owned by subject", f"-> {out}/assets.md (비공개, 커밋 안 함)")
+
+
 def cmd_attachments(args):
     from .names import canonical_name
     conn = db.connect(args.db)
@@ -400,6 +410,12 @@ def main(argv=None):
     ve.add_argument("--company", action="append", required=True)
     ve.add_argument("--max", type=int, default=12, help="방침 페이지당 최대 버전 수(최근 순)")
     ve.set_defaults(func=cmd_versions)
+    asg = sub.add_parser("assets", help="서비스의 도메인·서버 후보(공개 자료만, 결과는 비공개 폴더)")
+    asg.add_argument("--subject", default="SK플래닛")
+    asg.add_argument("--out", help="출력 폴더(기본 data/assets-private, gitignore)")
+    asg.add_argument("--date", default=date.today().isoformat())
+    asg.add_argument("--no-play", action="store_true")
+    asg.set_defaults(func=cmd_assets)
     at = sub.add_parser("attachments", help="수집한 방침 본문이 넘긴 위탁·제공 목록 첨부(PDF·현황 페이지) 링크를 찾는다")
     at.add_argument("--company", action="append", required=True)
     at.set_defaults(func=cmd_attachments)

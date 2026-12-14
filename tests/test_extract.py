@@ -326,5 +326,16 @@ class CaseVerdictTest(unittest.TestCase):
             fx.close()
 
 
+class AssetsTest(unittest.TestCase):
+    def test_domains_near_service_and_registered_domain(self):
+        from ppdb import assets
+        text = "가상돌봄\t가상망㈜\t서버운용 (https://care.example-a.co.kr/app)\n...\n다른서비스 other.example.com\n" + "\n" * 10 + "x.test.com"
+        self.assertEqual(assets.text_domains(text, ["가상돌봄"], window=2), {"care.example-a.co.kr"})
+        self.assertEqual(assets.registered_domain("a.b.example-a.co.kr"), "example-a.co.kr")
+        self.assertEqual(assets.registered_domain("*.api.example.com"), "example.com")
+        self.assertEqual(assets.service_keys("휴대폰 보험 (T 올케어플러스/분실파손)"), ["휴대폰 보험", "T 올케어플러스", "분실파손"])
+        self.assertEqual(assets.service_keys("(서비스 열 없음)"), [])
+
+
 if __name__ == "__main__":
     unittest.main()
