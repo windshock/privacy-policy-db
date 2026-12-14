@@ -12,6 +12,1493 @@
      "counterparty": "SK텔레콤",
      "versions": [
       {
+       "relation_list_found": false,
+       "effective_at": "2018-09-01",
+       "first_collected_at": "2026-12-14T04:27:05+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=5"
+       ],
+       "sha256": "59955457d6bb00a24da51ccab9d1e93a279e81062c49bf2d0eec196389f31db1",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2018-10-05",
+       "first_collected_at": "2026-12-14T04:27:22+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=6"
+       ],
+       "sha256": "d14fff2383fc9eda33f986b07ec31f1f9717363928d7fdc51c19b3c6da74e4b4",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2018-10-12",
+       "first_collected_at": "2026-12-14T04:27:39+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=7"
+       ],
+       "sha256": "d69bbf31db238f5450c1faeff0615317de52b909cafcd1e5bb0cc323c2b84cdc",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2018-10-26",
+       "first_collected_at": "2026-12-14T04:28:11+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=8"
+       ],
+       "sha256": "fee673cefc1a7d8aee7accdb490255d5f773efaed9b41b8db6b44affd03fbba9",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2018-11-23",
+       "first_collected_at": "2026-12-14T04:28:38+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=9"
+       ],
+       "sha256": "7f12055b5bcc6778f419b99a4ae3dd00416753efdaa51f88826a6530e1c2fc21",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2018-12-14",
+       "first_collected_at": "2026-12-14T04:26:03+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=10"
+       ],
+       "sha256": "3a1bb985a05535b836d9114b6768a3a7b84c50e93255ba22d27d16fd0b8a241c",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-01-30",
+       "first_collected_at": "2026-12-14T04:26:05+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=11"
+       ],
+       "sha256": "66c68af52a0238c80670f1b7813a73c6c1d59ed5977d78dfdd58cfbe095a6d7e",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-02-22",
+       "first_collected_at": "2026-12-14T04:26:06+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=12"
+       ],
+       "sha256": "d270f723db81fc324e6d8f45290b647639a81def094bf4cf62830c824f151daf",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-03-28",
+       "first_collected_at": "2026-12-14T04:26:08+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=13"
+       ],
+       "sha256": "f279cdb733152ac4ebbe75e711266eab23683b5f821423512fcaf09212573bec",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-05-02",
+       "first_collected_at": "2026-12-14T04:26:10+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=14"
+       ],
+       "sha256": "4bf18b3ad1da751a39fc6f26b9aa786c24adb6bf5bb7d78337026ad6e46a03f1",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-06-25",
+       "first_collected_at": "2026-12-14T04:26:11+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=15"
+       ],
+       "sha256": "2e4ddb0cc034da0c652abba093059760dcfb1a88484e3a92b949a2fa270672d2",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-08-29",
+       "first_collected_at": "2026-12-14T04:26:13+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=16"
+       ],
+       "sha256": "51759ea3fd76a24510e6c245df47b32b409c02a6a3c51aa876dc51035ca1dd7d",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2019-12-05",
+       "first_collected_at": "2026-12-14T04:26:16+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=18"
+       ],
+       "sha256": "2c88d25ee04493b5449a311b739de854aad2bd0fd3c1e8eb1f07dfc7f323a6a7",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-01-10",
+       "first_collected_at": "2026-12-14T04:26:17+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=19"
+       ],
+       "sha256": "4f329ec731f70ff96a0b27886286a87ee7855f710d698b8e075b2f1493f7ecfd",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-02-27",
+       "first_collected_at": "2026-12-14T04:26:19+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=20"
+       ],
+       "sha256": "23e891897f20c657b9319fab7cc1983c7e24ede3b459e391552666b52cd0df4d",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-03-26",
+       "first_collected_at": "2026-12-14T04:26:20+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=21"
+       ],
+       "sha256": "c3a8b4a90bc193fbc1b3f8e75d17faefa38899b04fc3ea2555cde47fdfdd7dec",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-04-23",
+       "first_collected_at": "2026-12-14T04:26:22+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=22"
+       ],
+       "sha256": "c9ed1dfdaf999823be5b55ba0e59b5161b260df272aea1f2239fbabaf47ca891",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-05-28",
+       "first_collected_at": "2026-12-14T04:26:23+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=23"
+       ],
+       "sha256": "1b906f4281775ef5e4d2dd849b6ed7e4b4043ddd4375afc1c9365b60a5b849fe",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-07-02",
+       "first_collected_at": "2026-12-14T04:26:25+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=24"
+       ],
+       "sha256": "3b01adbad3083188402a4c1e5b5df7ca652d671239b8f46923b03a23e8c376a7",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-08-05",
+       "first_collected_at": "2026-12-14T04:26:26+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=25"
+       ],
+       "sha256": "4306bdc82c45035799b29a83d46e111f693ac888ea9177457f918c84d85fe48f",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-09-10",
+       "first_collected_at": "2026-12-14T04:26:28+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=26"
+       ],
+       "sha256": "27ac88ff125ba30ce2933b2e619a20f981900922bca46c2ab0ed1991cdede994",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-10-15",
+       "first_collected_at": "2026-12-14T04:26:29+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=27"
+       ],
+       "sha256": "97259a6371aaf7709447a88cd1eef15f862e8a728ec04906e66996a9a2ff7ad1",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-11-26",
+       "first_collected_at": "2026-12-14T04:26:31+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=28"
+       ],
+       "sha256": "cff89a8e42f5206a21f52fa8a0ed304392ae35bbd2567ada7834e07d6b82af2b",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2020-12-29",
+       "first_collected_at": "2026-12-14T04:26:32+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=29"
+       ],
+       "sha256": "265b7b27bca47b8bfcd85a8ca4384ac1f515ce8e9a2fb69a0fd3394bf4ec1c0b",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-01-28",
+       "first_collected_at": "2026-12-14T04:26:34+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=30"
+       ],
+       "sha256": "690b8de19f31aa710dd5dcdee6ac79eaf4079a31710866b69e24909e20c48a21",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-02-18",
+       "first_collected_at": "2026-12-14T04:26:35+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=31"
+       ],
+       "sha256": "a11d5e40a4521a979c96f4cb3ed014988b6f0c51de0af004ee0f03160a602930",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-03-04",
+       "first_collected_at": "2026-12-14T04:26:37+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=32"
+       ],
+       "sha256": "3e65cf74499e64490b1b176f175ff702f40c21037dc50d7e86d02b064160694a",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-04-01",
+       "first_collected_at": "2026-12-14T04:26:38+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=33"
+       ],
+       "sha256": "0936bd3637f3fa383c78967b03172e1c43a2adf5326c5b2bb897aa95b8c41b90",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-05-13",
+       "first_collected_at": "2026-12-14T04:26:39+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=34"
+       ],
+       "sha256": "d4b93dfd7f4775ee22e241a5b071ae2b26240eabb2b5dcd8d3a04aacf506584a",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-06-17",
+       "first_collected_at": "2026-12-14T04:26:41+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=35"
+       ],
+       "sha256": "edb8e8b527211a4548105c359ee9a5ac1c4a233adc36e7250f58c25e79e53030",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-07-15",
+       "first_collected_at": "2026-12-14T04:26:43+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=36"
+       ],
+       "sha256": "e9ad5bef5243d79dcb91b0e1d4d64e86dc37fd91256e2eb261bab0bf4d6af914",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-08-12",
+       "first_collected_at": "2026-12-14T04:26:44+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=37"
+       ],
+       "sha256": "ee6075be695a070990a49e30a39fbe2aad7428f48627e999639f316bb3a2ca13",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-09-16",
+       "first_collected_at": "2026-12-14T04:26:46+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=38"
+       ],
+       "sha256": "3202455dfce786a4e94e9911c6b4be3e89c9dbee0da44bf96352d91d8f4b8cfe",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-10-21",
+       "first_collected_at": "2026-12-14T04:26:47+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=39"
+       ],
+       "sha256": "e87b18c8ede60c28369af0645c99dbfc02114347cb1d5b367bb6428b0e22edfd",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-11-18",
+       "first_collected_at": "2026-12-14T04:26:49+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=40"
+       ],
+       "sha256": "ef81ce6bc205c7b4cde91fa3add1970cdf1f41c1f44e7fd84b1965229835bcbd",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2021-12-16",
+       "first_collected_at": "2026-12-14T04:26:50+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=41"
+       ],
+       "sha256": "a9aef46ce897d7fa57d15abf73bb2eb5944a47eda48af3bc793816e7a5a5c951",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-01-20",
+       "first_collected_at": "2026-12-14T04:26:52+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=42"
+       ],
+       "sha256": "0485aeee02e34dcceabd419ade9765c40ab61bcfcbf55e2aa037ce732e2f1e52",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-02-17",
+       "first_collected_at": "2026-12-14T04:26:54+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=43"
+       ],
+       "sha256": "7c91be7aedb0c8bd8761c78805319f342de8f59e5436663d3ef66604cfbcc7e0",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-03-17",
+       "first_collected_at": "2026-12-14T04:26:55+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=44"
+       ],
+       "sha256": "e3038e880f33ab3b4d0675fbebd4e080108c559e2b243c8c13ea2e12c45dd32f",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-04-21",
+       "first_collected_at": "2026-12-14T04:26:57+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=45"
+       ],
+       "sha256": "f497154eb624c1d583a29f308a9dae6896e226d17d82aa8e184c59fa4b22bd40",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-04-29",
+       "first_collected_at": "2026-12-14T04:26:58+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=46"
+       ],
+       "sha256": "1f70f59a622be5a80cea1ad6a1f81826d96ff31fca6df159783d1a7ea5954903",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-05-19",
+       "first_collected_at": "2026-12-14T04:27:00+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=47"
+       ],
+       "sha256": "3366a86dbde8713571703d2df73f25d4bfe30c276400ac7f0dacaaa287af185d",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-06-23",
+       "first_collected_at": "2026-12-14T04:27:02+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=48"
+       ],
+       "sha256": "2bf010de0c00aeb0fe07c58e6dc8813a7ca01e68ba7ae372c68cadcd8fabd323",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-07-21",
+       "first_collected_at": "2026-12-14T04:27:03+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=49"
+       ],
+       "sha256": "7bb0244cbcd2d376e6b6778fb97b59bb86026bcd01863476d40f499e12f41ee6",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-08-18",
+       "first_collected_at": "2026-12-14T04:27:06+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=50"
+       ],
+       "sha256": "e1e8e8275dea29c69172c9379024eb8fd2392f74486cf292ff524297000b2543",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-09-22",
+       "first_collected_at": "2026-12-14T04:27:08+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=51"
+       ],
+       "sha256": "d27a55fc2213faf65835eef77934555e1cfa9fc1d5a9abdf9d6f05b4ea28b88c",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-10-20",
+       "first_collected_at": "2026-12-14T04:27:10+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=52"
+       ],
+       "sha256": "6cd1144f9072f7f5105cc837220a06951c30729e07357854ed5e568246523451",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-11-17",
+       "first_collected_at": "2026-12-14T04:27:11+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=53"
+       ],
+       "sha256": "8d8ae9d3e033d21a10bbb65dec682c0aab18fb97a357db2ea77cd836950189e6",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2022-12-15",
+       "first_collected_at": "2026-12-14T04:27:13+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=54"
+       ],
+       "sha256": "52d705cda1daf8a3c098cf7e6065979d28cc3c2f1f0ad3408d0a3e131e71facb",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-01-18",
+       "first_collected_at": "2026-12-14T04:27:14+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=55"
+       ],
+       "sha256": "eeff5f181923be004803c3edb8cd797472e543cf16176b06b3c92c8f70c2f0ca",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-02-15",
+       "first_collected_at": "2026-12-14T04:27:16+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=56"
+       ],
+       "sha256": "a8d10743122e1f61f3009c4d47877287b26999da1efcfb717cee832b5b5cbe6a",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-03-15",
+       "first_collected_at": "2026-12-14T04:27:17+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=57"
+       ],
+       "sha256": "6e5d442a3a015670e64284bd366f5cf1f2be63a10481a62abd43f155282c952b",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-03-29",
+       "first_collected_at": "2026-12-14T04:27:19+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=58"
+       ],
+       "sha256": "a85a346cab534f119619e289c587b17c7800ee2035f1a69d230a1382c1e3a060",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-04-19",
+       "first_collected_at": "2026-12-14T04:27:21+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=59"
+       ],
+       "sha256": "feccd45a61ca056f318ab74109c8b278e01673940eb555efc414774bd38739c6",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-05-17",
+       "first_collected_at": "2026-12-14T04:27:24+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=60"
+       ],
+       "sha256": "cd41ebada59c579da258d5285b776700c8bffa51bf8446af4466e48498b0ad76",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-06-21",
+       "first_collected_at": "2026-12-14T04:27:25+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=61"
+       ],
+       "sha256": "399309b168fb310a477eff25ede07ddbfa0ab514d0dc69dfa1628c1386df2821",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-07-26",
+       "first_collected_at": "2026-12-14T04:27:27+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=62"
+       ],
+       "sha256": "a676e17731e3b6ac979f716c10ba93aeb2d99d9efeceb2ffaddb3fa75d0e4072",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-08-23",
+       "first_collected_at": "2026-12-14T04:27:28+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=63"
+       ],
+       "sha256": "e42003a35b2847c8a20f658e7995087d426e3c5f0e18ca79866f3d6efbc0d7b0",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-09-20",
+       "first_collected_at": "2026-12-14T04:27:30+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=64"
+       ],
+       "sha256": "f2fbaceaf031e2fbd952372acfc75be38c696431a6bac0c10f53526acc5c977f",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-10-25",
+       "first_collected_at": "2026-12-14T04:27:32+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=65"
+       ],
+       "sha256": "69fb01c6949eaeb841d01f25391c4dc72ec9dd7048e8aa7f33d7868a4cebb0a7",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-11-15",
+       "first_collected_at": "2026-12-14T04:27:33+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=66"
+       ],
+       "sha256": "e31bdda24ba26601708aaca3ec9041a4b68b102c6c2d3de9208792cc0ac054e1",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2023-12-20",
+       "first_collected_at": "2026-12-14T04:27:35+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=67"
+       ],
+       "sha256": "2c0ea0eac4b0ca524d136636263872f996288f03a8fa53de760b7d50effe702e",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2024-01-24",
+       "first_collected_at": "2026-12-14T04:27:36+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=68"
+       ],
+       "sha256": "487a4cd0cae40715fa30e41248ef2db88a48e6f9d86445c98ae034fc5a2d1067",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2024-01-29",
+       "first_collected_at": "2026-12-14T04:27:38+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=69"
+       ],
+       "sha256": "e9a263ba7d20dd0c967860dc55349da067f89865a7155f920cae72cb55b68b34",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-02-28",
+       "first_collected_at": "2026-12-14T04:27:41+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=70"
+       ],
+       "sha256": "7dbfca67923f7408635f1ce27de322d47ae61f8060df063a52ec1cb2d7bf838e",
+       "names_subject": true,
+       "claims": 50,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_190eb646c907355d"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-03-20",
+       "first_collected_at": "2026-12-14T04:27:44+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=71"
+       ],
+       "sha256": "96265fc412e9f261a77b219e9370ff66c972e4e654cb46b4426bbd4112d690ed",
+       "names_subject": true,
+       "claims": 50,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_aa87479f92148eba"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-04-24",
+       "first_collected_at": "2026-12-14T04:27:47+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=72"
+       ],
+       "sha256": "3791bf47394bc37799d29f4a08dbb0588c4bcef1129172bfeefbd713c7107fba",
+       "names_subject": true,
+       "claims": 51,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_20360720740fde94"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-05-22",
+       "first_collected_at": "2026-12-14T04:27:50+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=73"
+       ],
+       "sha256": "22b65ec5ade34273e445e408c0234e84f7c845edd79184e13a88482ea1c5717c",
+       "names_subject": true,
+       "claims": 49,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_96cba51e660d9e5c"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-06-26",
+       "first_collected_at": "2026-12-14T04:27:53+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=74"
+       ],
+       "sha256": "b8dec50e7e7c5caa770a29f9974d8fcb51f8aa0e7e32bcf219248c4d71467443",
+       "names_subject": true,
+       "claims": 48,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_1ecf58fe833444bc"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-07-17",
+       "first_collected_at": "2026-12-14T04:27:56+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=75"
+       ],
+       "sha256": "6203d33483c4531e6417505ad4fdf210fa927465cd732005cdc052ffdfef0d2e",
+       "names_subject": true,
+       "claims": 48,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_d18d933f8a9bd98c"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-08-28",
+       "first_collected_at": "2026-12-14T04:27:59+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=76"
+       ],
+       "sha256": "a2bd135cf3edf0407e1550e6f6ab89486dbea5ff0fa7a85cfbca50e1002be67a",
+       "names_subject": true,
+       "claims": 49,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_d635b7314e76fa1e"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-09-25",
+       "first_collected_at": "2026-12-14T04:28:01+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=77"
+       ],
+       "sha256": "e3a286bd3b2b5e8468936142c2ae4ab218a8ac5be47e2e91d38bc8d807619464",
+       "names_subject": true,
+       "claims": 48,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_dfb2788f6dbf99c6"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-10-23",
+       "first_collected_at": "2026-12-14T04:28:05+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=78"
+       ],
+       "sha256": "4e4555fb9d9ea4f59137d93b85a7a78254b2930977f050d86ad0d48ad7ff6ba6",
+       "names_subject": true,
+       "claims": 48,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_5e611114257b9487"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-11-20",
+       "first_collected_at": "2026-12-14T04:28:09+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=79"
+       ],
+       "sha256": "bf69520e96fcb5cfe76a532ff6b6450954c4033a3ab51f1a25986427263645be",
+       "names_subject": true,
+       "claims": 40,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_f638298f337045f8"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2024-12-18",
+       "first_collected_at": "2026-12-14T04:28:13+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=80"
+       ],
+       "sha256": "9bdf4d60b2b19953935f1adfe8f76751aab14c10f9c01f2eb7f9e3bb324cdaf3",
+       "names_subject": true,
+       "claims": 40,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_cf8edb07eb56af3b"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-01-22",
+       "first_collected_at": "2026-12-14T04:28:15+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=81"
+       ],
+       "sha256": "f5d2226c646a28111ea5525674b7c614ca7fe4c7cbf999a5d0ddf100cb6ee013",
+       "names_subject": true,
+       "claims": 40,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_7cfa24493a47491b"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-02-26",
+       "first_collected_at": "2026-12-14T04:28:18+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=82"
+       ],
+       "sha256": "def64500993b41d4384ad93672a03f9071ce2486f78871a306fa3cc9f63bb1c1",
+       "names_subject": true,
+       "claims": 39,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_f549d68e1496c121"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-03-26",
+       "first_collected_at": "2026-12-14T04:28:20+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=83"
+       ],
+       "sha256": "1c1444527f554ed52bbe2dd9b41ac8197da12228797e6289db5fc585bff27c0f",
+       "names_subject": true,
+       "claims": 38,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_0e9a8fa244b72c83"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-04-23",
+       "first_collected_at": "2026-12-14T04:28:23+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=84"
+       ],
+       "sha256": "c953573a2abaad44c1983ff981126d5bcc51c43903b8f8b22685e7d438f92002",
+       "names_subject": true,
+       "claims": 36,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_d8b7731e4b6e86cf"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-05-28",
+       "first_collected_at": "2026-12-14T04:28:25+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=85"
+       ],
+       "sha256": "572cb778b5272a4a7b98f11cb4f0eebc32e1b49ec38aa7d78451dd012d34d0cb",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_790189cc750b33bf"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-06-25",
+       "first_collected_at": "2026-12-14T04:28:28+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=86"
+       ],
+       "sha256": "b5188942962fc747d6f072339bffc429000b27f5887f144ad1fb2ced2d9de764",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_d3dabe664706f68c"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-07-11",
+       "first_collected_at": "2026-12-14T04:28:30+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=87"
+       ],
+       "sha256": "f53a03e7f5b86bef7260c1a10526928eb0c12711fea3d3437b47587ecb61ee85",
+       "names_subject": true,
+       "claims": 35,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_3246ebd07347618c"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-07-23",
+       "first_collected_at": "2026-12-14T04:28:33+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=88"
+       ],
+       "sha256": "21e3aa7f1ddd981d190342a4ba8348501c38998961a69b272871998cbf8267a4",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_2bd32ad946286e4f"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-08-07",
+       "first_collected_at": "2026-12-14T04:28:35+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=89"
+       ],
+       "sha256": "15ce4b7a04bf79cba3c245cb2bbc27314f174281986edf322c05bb2fe70fed7e",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_579dc9955b0082ff"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-08-27",
+       "first_collected_at": "2026-12-14T04:28:39+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=90"
+       ],
+       "sha256": "067d72abe3a91e9acabe2dd42158f62fa36445107fcba691157136270861de3c",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_e804c12ef69d49d4"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
        "effective_at": "2025-09-24",
        "first_collected_at": "2026-12-13T22:46:42+00:00",
        "methods": [
@@ -33,6 +1520,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2025-09-24",
        "first_collected_at": "2026-12-14T02:53:51+00:00",
        "methods": [
@@ -54,6 +1542,117 @@
        ]
       },
       {
+       "relation_list_found": true,
+       "effective_at": "2025-10-13",
+       "first_collected_at": "2026-12-14T04:28:42+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=92"
+       ],
+       "sha256": "fb39b436088fc5963d1d2fb18550ecabbdb27c6222810c93e92652a9a479616c",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_002edb2be687847b"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-10-29",
+       "first_collected_at": "2026-12-14T04:28:44+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=93"
+       ],
+       "sha256": "5702df44d61fda1353a314ce75bc3e7e6013b62d93ce0d929a123e602c75bf3f",
+       "names_subject": true,
+       "claims": 33,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_1bb4b69571c5845f"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-11-26",
+       "first_collected_at": "2026-12-14T04:28:47+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=94"
+       ],
+       "sha256": "e40fbd9ffc1c6c3b495e448434ac55ae39b86177507cff088913749884d050d7",
+       "names_subject": true,
+       "claims": 33,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_60e57b953044d0e7"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2025-12-24",
+       "first_collected_at": "2026-12-14T04:28:49+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=95"
+       ],
+       "sha256": "7cf518c7521b240316b7d76845705c458bad4271d0e771099d9fd89952477662",
+       "names_subject": true,
+       "claims": 35,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_66093a65c72c566c"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2026-01-28",
+       "first_collected_at": "2026-12-14T04:28:52+00:00",
+       "methods": [
+        "playwright"
+       ],
+       "urls": [
+        "https://privacy.sktelecom.com/view.do?ctg=policy&name=policy&seqNo=96"
+       ],
+       "sha256": "014573fadb22de1617301b27752a4c704cddba3de3822e76106d094972075b97",
+       "names_subject": true,
+       "claims": 34,
+       "service_scoped": true,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "서비스에 필요한 서버 운용",
+         "claim_id": "clm_43ad71402058e475"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
        "effective_at": "2026-02-25",
        "first_collected_at": "2026-12-14T01:01:43+00:00",
        "methods": [
@@ -75,6 +1674,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-03-25",
        "first_collected_at": "2026-12-14T01:01:46+00:00",
        "methods": [
@@ -96,6 +1696,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-04-29",
        "first_collected_at": "2026-12-14T01:01:47+00:00",
        "methods": [
@@ -117,6 +1718,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-05-27",
        "first_collected_at": "2026-12-14T01:01:24+00:00",
        "methods": [
@@ -138,6 +1740,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-06-24",
        "first_collected_at": "2026-12-14T01:01:26+00:00",
        "methods": [
@@ -159,6 +1762,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-07-01",
        "first_collected_at": "2026-12-14T01:01:28+00:00",
        "methods": [
@@ -180,6 +1784,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-07-29",
        "first_collected_at": "2026-12-14T01:01:30+00:00",
        "methods": [
@@ -201,6 +1806,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-08-19",
        "first_collected_at": "2026-12-14T01:01:34+00:00",
        "methods": [
@@ -222,6 +1828,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-09-02",
        "first_collected_at": "2026-12-14T01:01:36+00:00",
        "methods": [
@@ -243,6 +1850,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-09-30",
        "first_collected_at": "2026-12-14T01:01:38+00:00",
        "methods": [
@@ -264,6 +1872,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-10-28",
        "first_collected_at": "2026-12-14T01:01:40+00:00",
        "methods": [
@@ -285,6 +1894,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-11-25",
        "first_collected_at": "2026-12-13T22:46:40+00:00",
        "methods": [
@@ -307,6 +1917,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-11-25",
        "first_collected_at": "2026-12-14T02:53:48+00:00",
        "methods": [
@@ -328,11 +1939,78 @@
        ]
       }
      ],
-     "first_seen": "2025-09-24",
+     "first_seen": "2024-02-28",
      "last_seen": "2026-11-25",
-     "earliest_version": "2025-09-24",
+     "earliest_version": "2018-09-01",
+     "list_missing_before_first_seen": [
+      "2018-09-01",
+      "2018-10-05",
+      "2018-10-12",
+      "2018-10-26",
+      "2018-11-23",
+      "2018-12-14",
+      "2019-01-30",
+      "2019-02-22",
+      "2019-03-28",
+      "2019-05-02",
+      "2019-06-25",
+      "2019-08-29",
+      "2019-12-05",
+      "2020-01-10",
+      "2020-02-27",
+      "2020-03-26",
+      "2020-04-23",
+      "2020-05-28",
+      "2020-07-02",
+      "2020-08-05",
+      "2020-09-10",
+      "2020-10-15",
+      "2020-11-26",
+      "2020-12-29",
+      "2021-01-28",
+      "2021-02-18",
+      "2021-03-04",
+      "2021-04-01",
+      "2021-05-13",
+      "2021-06-17",
+      "2021-07-15",
+      "2021-08-12",
+      "2021-09-16",
+      "2021-10-21",
+      "2021-11-18",
+      "2021-12-16",
+      "2022-01-20",
+      "2022-02-17",
+      "2022-03-17",
+      "2022-04-21",
+      "2022-04-29",
+      "2022-05-19",
+      "2022-06-23",
+      "2022-07-21",
+      "2022-08-18",
+      "2022-09-22",
+      "2022-10-20",
+      "2022-11-17",
+      "2022-12-15",
+      "2023-01-18",
+      "2023-02-15",
+      "2023-03-15",
+      "2023-03-29",
+      "2023-04-19",
+      "2023-05-17",
+      "2023-06-21",
+      "2023-07-26",
+      "2023-08-23",
+      "2023-09-20",
+      "2023-10-25",
+      "2023-11-15",
+      "2023-12-20",
+      "2024-01-24",
+      "2024-01-29"
+     ],
+     "absent_with_list": [],
      "in_latest_version": true,
-     "dated_versions": 15,
+     "dated_versions": 105,
      "gaps": [],
      "named_without_claim": []
     },
@@ -340,6 +2018,39 @@
      "counterparty": "행복커넥트",
      "versions": [
       {
+       "relation_list_found": false,
+       "effective_at": "2017-11-10",
+       "first_collected_at": "2021-03-02T17:37:44+00:00",
+       "methods": [
+        "wayback"
+       ],
+       "urls": [
+        "http://happyconnect.co.kr/html/sub5_1.php"
+       ],
+       "sha256": "dc193bbe85ef2217e98a9b2b484e0391fdfbfe973d2e76c854e9a2686f171e13",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
+       "effective_at": "2017-11-10",
+       "first_collected_at": "2022-01-24T15:12:42+00:00",
+       "methods": [
+        "wayback"
+       ],
+       "urls": [
+        "http://happyconnect.co.kr/html/sub5_1.php"
+       ],
+       "sha256": "77cd311753cfabe87aeb8a553ea75a273c9595180b63898bca80ad4d344e9839",
+       "names_subject": false,
+       "claims": 0,
+       "service_scoped": false,
+       "matched": []
+      },
+      {
+       "relation_list_found": false,
        "effective_at": "2017-11-10",
        "first_collected_at": "2026-12-13T22:55:23+00:00",
        "methods": [
@@ -358,8 +2069,10 @@
      "first_seen": null,
      "last_seen": null,
      "earliest_version": "2017-11-10",
+     "list_missing_before_first_seen": [],
+     "absent_with_list": [],
      "in_latest_version": false,
-     "dated_versions": 1,
+     "dated_versions": 3,
      "gaps": [],
      "named_without_claim": []
     }
@@ -376,6 +2089,7 @@
      "counterparty": "밀알복지재단",
      "versions": [
       {
+       "relation_list_found": true,
        "effective_at": "2018-06-11",
        "first_collected_at": "2026-12-14T01:01:54+00:00",
        "methods": [
@@ -397,6 +2111,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2018-12-06",
        "first_collected_at": "2026-12-14T01:01:56+00:00",
        "methods": [
@@ -418,6 +2133,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2019-03-11",
        "first_collected_at": "2026-12-14T01:01:58+00:00",
        "methods": [
@@ -439,6 +2155,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2019-07-17",
        "first_collected_at": "2026-12-14T01:02:01+00:00",
        "methods": [
@@ -460,6 +2177,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2021-08-18",
        "first_collected_at": "2026-12-14T01:02:03+00:00",
        "methods": [
@@ -481,6 +2199,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2022-10-06",
        "first_collected_at": "2026-12-14T01:02:06+00:00",
        "methods": [
@@ -502,6 +2221,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2023-05-29",
        "first_collected_at": "2026-12-13T22:46:46+00:00",
        "methods": [
@@ -523,6 +2243,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2023-10-04",
        "first_collected_at": "2026-12-14T01:02:08+00:00",
        "methods": [
@@ -544,6 +2265,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2024-06-19",
        "first_collected_at": "2026-12-14T01:02:10+00:00",
        "methods": [
@@ -565,6 +2287,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2025-03-31",
        "first_collected_at": "2026-12-13T22:46:49+00:00",
        "methods": [
@@ -586,6 +2309,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2025-07-29",
        "first_collected_at": "2026-12-14T01:02:13+00:00",
        "methods": [
@@ -607,6 +2331,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-09-03",
        "first_collected_at": "2026-12-14T01:02:15+00:00",
        "methods": [
@@ -628,6 +2353,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2026-12-01",
        "first_collected_at": "2026-12-13T22:46:44+00:00",
        "methods": [
@@ -652,6 +2378,8 @@
      "first_seen": "2018-06-11",
      "last_seen": "2026-12-01",
      "earliest_version": "2018-06-11",
+     "list_missing_before_first_seen": [],
+     "absent_with_list": [],
      "in_latest_version": true,
      "dated_versions": 13,
      "gaps": [],
@@ -670,6 +2398,7 @@
      "counterparty": "플랜코리아",
      "versions": [
       {
+       "relation_list_found": true,
        "effective_at": null,
        "first_collected_at": "2026-12-13T22:46:56+00:00",
        "methods": [
@@ -694,6 +2423,8 @@
      "first_seen": "2026-12-13",
      "last_seen": "2026-12-13",
      "earliest_version": null,
+     "list_missing_before_first_seen": [],
+     "absent_with_list": [],
      "in_latest_version": true,
      "dated_versions": 0,
      "gaps": [],
@@ -703,6 +2434,7 @@
      "counterparty": "세이브더칠드런",
      "versions": [
       {
+       "relation_list_found": true,
        "effective_at": "2018-12-22",
        "first_collected_at": "2026-12-13T22:46:51+00:00",
        "methods": [
@@ -724,6 +2456,7 @@
        ]
       },
       {
+       "relation_list_found": true,
        "effective_at": "2023-03-20",
        "first_collected_at": "2026-12-14T01:02:17+00:00",
        "methods": [
@@ -745,6 +2478,7 @@
        ]
       },
       {
+       "relation_list_found": false,
        "effective_at": "2023-05-17",
        "first_collected_at": "2026-12-14T01:02:20+00:00",
        "methods": [
@@ -760,6 +2494,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2023-07-27",
        "first_collected_at": "2026-12-14T01:02:23+00:00",
        "methods": [
@@ -775,6 +2510,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2023-11-03",
        "first_collected_at": "2026-12-14T01:02:25+00:00",
        "methods": [
@@ -790,6 +2526,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2024-05-30",
        "first_collected_at": "2026-12-14T01:02:28+00:00",
        "methods": [
@@ -805,6 +2542,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2024-09-10",
        "first_collected_at": "2026-12-14T01:02:32+00:00",
        "methods": [
@@ -820,6 +2558,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2025-02-13",
        "first_collected_at": "2026-12-14T01:02:35+00:00",
        "methods": [
@@ -835,6 +2574,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2025-03-11",
        "first_collected_at": "2026-12-14T01:02:37+00:00",
        "methods": [
@@ -850,6 +2590,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2025-11-25",
        "first_collected_at": "2026-12-14T01:02:40+00:00",
        "methods": [
@@ -865,6 +2606,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2026-07-23",
        "first_collected_at": "2026-12-14T01:02:43+00:00",
        "methods": [
@@ -880,6 +2622,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2026-09-08",
        "first_collected_at": "2026-12-14T01:02:47+00:00",
        "methods": [
@@ -895,6 +2638,7 @@
        "matched": []
       },
       {
+       "relation_list_found": false,
        "effective_at": "2026-11-03",
        "first_collected_at": "2026-12-14T01:02:50+00:00",
        "methods": [
@@ -913,6 +2657,8 @@
      "first_seen": "2018-12-22",
      "last_seen": "2023-03-20",
      "earliest_version": "2018-12-22",
+     "list_missing_before_first_seen": [],
+     "absent_with_list": [],
      "in_latest_version": false,
      "dated_versions": 13,
      "gaps": [],
@@ -931,17 +2677,117 @@
      "counterparty": "SK가스",
      "versions": [
       {
-       "effective_at": null,
-       "first_collected_at": "2026-12-13T22:46:39+00:00",
+       "relation_list_found": true,
+       "effective_at": "2020-01-30",
+       "first_collected_at": "2021-01-17T02:08:37+00:00",
        "methods": [
-        "playwright"
+        "wayback"
+       ],
+       "urls": [
+        "https://www.happylpg.com/etc/privacy.aspx"
+       ],
+       "sha256": "ec543955302456d244dc0dfcec257c71b839bf22fa1c4e71ba620e3e5ad8821e",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "third_party_provision",
+         "task": "맞춤형 고객 혜택(맞춤형 정보, 쿠폰 등 제공)",
+         "claim_id": "clm_836c049d83bdc1a8"
+        },
+        {
+         "kind": "outsourcing",
+         "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
+         "claim_id": "clm_a42d2389571dfc63"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2022-05-17",
+       "first_collected_at": "2022-07-17T10:26:15+00:00",
+       "methods": [
+        "wayback"
+       ],
+       "urls": [
+        "https://www.happylpg.com/etc/privacy.aspx"
+       ],
+       "sha256": "df80a6dfc4764209e66615928fa4f70d0544b6d4d8e3d791e20d2f7dfda96336",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "third_party_provision",
+         "task": "맞춤형 고객 혜택 (맞춤형 정보, 쿠폰 등 제공)",
+         "claim_id": "clm_552de2df2b34159f"
+        },
+        {
+         "kind": "outsourcing",
+         "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
+         "claim_id": "clm_58ddb4e097bd9f4d"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": "2023-07-19",
+       "first_collected_at": "2023-09-24T00:17:09+00:00",
+       "methods": [
+        "wayback"
+       ],
+       "urls": [
+        "https://www.happylpg.com/etc/privacy.aspx"
+       ],
+       "sha256": "fd480f89370ad439213d15081224376781f27f62e601b5a4f4abe4af3b2f57e4",
+       "names_subject": true,
+       "claims": 2,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
+         "claim_id": "clm_990d9df4659a5a5b"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": null,
+       "first_collected_at": "2025-01-22T21:22:48+00:00",
+       "methods": [
+        "wayback"
+       ],
+       "urls": [
+        "https://www.happylpg.com/etc/privacy.aspx"
+       ],
+       "sha256": "b19f6c096364222bed9703e52176287849c60ee92739095d8c34ff259e3ee393",
+       "names_subject": true,
+       "claims": 1,
+       "service_scoped": false,
+       "matched": [
+        {
+         "kind": "outsourcing",
+         "task": "모바일 어플리케이션 및 고객 DB운영, 프로모션 및 이벤트 기획/운영",
+         "claim_id": "clm_c2ac7809f903ab9a"
+        }
+       ]
+      },
+      {
+       "relation_list_found": true,
+       "effective_at": null,
+       "first_collected_at": "2026-08-15T09:09:19+00:00",
+       "methods": [
+        "playwright",
+        "wayback"
        ],
        "urls": [
         "https://www.happylpg.com/etc/privacy.aspx"
        ],
        "sha256": "12d9c3dede424c80eedee7f14719bf4f68615b9478f71e91bdaaee011d40b29c",
        "names_subject": true,
-       "claims": 10,
+       "claims": 15,
        "service_scoped": false,
        "matched": [
         {
@@ -957,11 +2803,13 @@
        ]
       }
      ],
-     "first_seen": "2026-12-13",
-     "last_seen": "2026-12-13",
-     "earliest_version": null,
+     "first_seen": "2020-01-30",
+     "last_seen": "2026-08-15",
+     "earliest_version": "2020-01-30",
+     "list_missing_before_first_seen": [],
+     "absent_with_list": [],
      "in_latest_version": true,
-     "dated_versions": 0,
+     "dated_versions": 3,
      "gaps": [],
      "named_without_claim": []
     }
@@ -978,7 +2826,7 @@
     "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
     "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
     "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
-    "SK텔레콤: 수집한 가장 이른 버전(2025-09-24)부터 기재됨. 실제 시작 시점은 계약서로 확인",
+    "SK텔레콤: 공개 원문상 첫 기재는 2024-02-28이지만, 그 이전 버전은 위탁 목록이 본문에 없다. 실제 시작 시점은 계약서로 확인",
     "행복커넥트: 방침에 SK플래닛 기재 없음. 이 기관과의 직접 계약이 있는지"
    ]
   },
@@ -1079,7 +2927,7 @@
     "SK플래닛이 맡은 시스템·데이터 범위와 개인정보 처리 항목, 보관 위치",
     "내부 자산대장·개인정보 처리 시스템 목록 등록 여부",
     "위탁자의 수탁자 교육·점검 기록, 재위탁 여부",
-    "SK가스: 시행일이 표시된 과거 버전이 없어 시작 시점을 공개 자료로 알 수 없음"
+    "SK가스: 수집한 가장 이른 버전(2020-01-30)부터 기재됨. 실제 시작 시점은 계약서로 확인"
    ]
   },
   {

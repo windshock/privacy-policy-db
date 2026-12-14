@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_3d00bbb4333d55bf",
+ "org_id": "org:행복커넥트",
+ "source_id": null,
+ "requested_url": "http://happyconnect.co.kr/html/sub5_1.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-04-22T21:24:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20260422212432id_/http://happyconnect.co.kr/html/sub5_1.php",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T04:53:53+00:00",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://web.archive.org/web/20260422212432id_/http://happyconnect.co.kr/html/sub5_1.php",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://web.archive.org/web/20260422212432id_/http://happyconnect.co.kr/html/sub5_1.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6293676c2a218f91e14dcf1674437c885ae91edfb43c637365254a8375cdbdb0",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "6293676c2a218f91e14dcf1674437c885ae91edfb43c637365254a8375cdbdb0",
+   "bytes": 103,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "43169dbf5fc7492d6e207e10586700168aab259b5fe60da555dc91a9e81ee00c",
+   "bytes": 1706,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5f35f0e90fb6ed4a8c1d751f24ea560cd96be371a0dc0a1bdbf3cf2edaa9158c",
+   "bytes": 2514,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6a678bf23ab34629"
+}

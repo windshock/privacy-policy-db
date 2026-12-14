@@ -3,6 +3,7 @@
 판정은 DB 상태에서 계산하는 파생물이다. 공개 근거만으로 보안관리 누락을 확정하지 않는다.
 """
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -54,12 +55,18 @@ def load(conn, name: str, root: Path = ROOT):
     return n
 
 
+def names_in(text, names):
+    """'SK 플래닛㈜'처럼 띄어 쓴 표기도 찾도록 공백을 지우고 비교한다."""
+    squeezed = re.sub(r"\s+", "", text)
+    return any(re.sub(r"\s+", "", n) in squeezed for n in names)
+
+
 def _policy_mentions(conn, org_id, subject_names, root):
     """조직의 수집된 방침 원문(품질 미달 제외)에 대상 이름이 나오는지. (원문 수, 언급 원문 수)"""
     docs = conn.execute("SELECT DISTINCT d.raw_path FROM capture c JOIN document d ON d.sha256 = c.sha256 "
                         "WHERE c.org_id = ? AND c.status = 'ok' AND d.doc_quality NOT IN "
                         "('not_policy', 'error_page', 'wrong_company')", (org_id,)).fetchall()
-    hits = sum(1 for d in docs if any(v in (root / d["raw_path"]).read_text(encoding="utf-8") for v in subject_names))
+    hits = sum(1 for d in docs if names_in((root / d["raw_path"]).read_text(encoding="utf-8"), subject_names))
     return len(docs), hits
 
 
@@ -191,9 +198,22 @@ def timeline(conn, name: str, root: Path = ROOT):
     버전 = 방침 품질 문서의 sha256. 같은 내용을 여러 번 수집했으면 한 버전으로 묶는다.
     서비스별 수탁자 표를 쓰는 방침은 사례 서비스명이 맞는 주장만 센다(verdicts와 같은 규칙).
     """
+    from .versions import attachment_parents
     case = json.loads(case_path(name, root).read_text(encoding="utf-8"))
     subject = f"org:{canonical_name(case['subject'])}"
     subject_names = name_variants(case["subject"])
+    parents = attachment_parents(root / "data/discovery/version_links.jsonl")
+    children = {}
+    for url, caps in parents.items():
+        if not url.lower().split("?")[0].endswith(".pdf") and len(caps) > 1:
+            # 계속 바뀌는 HTML 현황 페이지는 오늘 내용이므로, 링크한 버전 중 가장 최신 버전에만 붙인다.
+            dated = conn.execute("SELECT capture_id, COALESCE(effective_at, substr(collected_at, 1, 10)) AS d FROM capture "
+                                 "WHERE capture_id IN (%s)" % ",".join("?" * len(caps)), sorted(caps)).fetchall()
+            if dated:
+                top = max(r["d"] or "" for r in dated)
+                caps = {r["capture_id"] for r in dated if (r["d"] or "") == top}
+        for cap in caps:
+            children.setdefault(cap, set()).add(url)
     out = []
     for row in case["rows"]:
         if row["kind"] not in PROCESSING_KINDS:
@@ -209,6 +229,8 @@ def timeline(conn, name: str, root: Path = ROOT):
                 "AND d.doc_quality = 'policy' ORDER BY c.collected_at", (org,)).fetchall()
             versions = {}
             for c in caps:
+                if c["source_url"] in parents:
+                    continue  # 첨부는 부모 버전 행에 합친다
                 v = versions.setdefault(c["sha256"], {"sha256": c["sha256"], "effective_at": c["effective_at"],
                                                       "collected_at": c["collected_at"], "methods": set(), "urls": set(),
                                                       "capture_ids": [], "raw_path": c["raw_path"]})
@@ -220,6 +242,17 @@ def timeline(conn, name: str, root: Path = ROOT):
             for v in versions.values():
                 path = root / v["raw_path"]
                 text = path.read_text(encoding="utf-8") if path.exists() else ""
+                attach_urls = sorted({u for cid in v["capture_ids"] for u in children.get(cid, ())})
+                attach_caps = []
+                for u in attach_urls:  # 첨부 URL마다 가장 최근 성공 캡처
+                    a = conn.execute("SELECT c.capture_id, d.raw_path FROM capture c JOIN document d ON d.sha256 = c.sha256 "
+                                     "WHERE c.org_id = ? AND c.source_url = ? AND c.status = 'ok' "
+                                     "ORDER BY c.collected_at DESC LIMIT 1", (org, u)).fetchone()
+                    if a:
+                        attach_caps.append(a["capture_id"])
+                        apath = root / a["raw_path"]
+                        text += "\n" + (apath.read_text(encoding="utf-8") if apath.exists() else "")
+                v["capture_ids"] = v["capture_ids"] + attach_caps
                 claims = conn.execute(
                     "SELECT claim_id, kind, task, purpose, origin_detail FROM claim WHERE capture_id IN (%s) "
                     "AND from_org_id = ? AND to_org_id = ?" % ",".join("?" * len(v["capture_ids"])),
@@ -230,10 +263,16 @@ def timeline(conn, name: str, root: Path = ROOT):
                 seen = {}
                 for c in matched:
                     seen.setdefault((c["kind"], (c["task"] or c["purpose"] or "")[:100]), c["claim_id"])
+                kind = "third_party_provision" if row["kind"] == "third_party_provision" else "outsourcing"
+                listed = conn.execute(
+                    "SELECT COUNT(*) FROM claim WHERE capture_id IN (%s) AND kind = ?" % ",".join("?" * len(v["capture_ids"])),
+                    (*v["capture_ids"], kind)).fetchone()[0]
                 rows_out.append({
+                    "relation_list_found": bool(listed), "attachments": attach_urls,
+                    "attachments_captured": len(attach_caps),
                     "effective_at": v["effective_at"], "first_collected_at": v["collected_at"],
                     "methods": sorted(v["methods"]), "urls": sorted(v["urls"]), "sha256": v["sha256"],
-                    "names_subject": any(n in text for n in subject_names), "claims": len(claims),
+                    "names_subject": names_in(text, subject_names), "claims": len(claims),
                     "service_scoped": scoped, "matched": [{"kind": k, "task": t, "claim_id": i} for (k, t), i in seen.items()]})
             rows_out.sort(key=lambda r: (r["effective_at"] or r["first_collected_at"][:10], r["first_collected_at"]))
             hits = [r for r in rows_out if r["matched"]]
@@ -244,6 +283,10 @@ def timeline(conn, name: str, root: Path = ROOT):
                 "first_seen": (hits[0]["effective_at"] or hits[0]["first_collected_at"][:10]) if hits else None,
                 "last_seen": (hits[-1]["effective_at"] or hits[-1]["first_collected_at"][:10]) if hits else None,
                 "earliest_version": dated[0]["effective_at"] if dated else None,
+                "list_missing_before_first_seen": [r["effective_at"] or r["first_collected_at"][:10] for r in rows_out
+                                                   if hits and not r["relation_list_found"] and rows_out.index(r) < rows_out.index(hits[0])],
+                "absent_with_list": [r["effective_at"] or r["first_collected_at"][:10] for r in rows_out
+                                     if r["relation_list_found"] and not r["matched"]],
                 "in_latest_version": bool(latest and latest["matched"]),
                 "dated_versions": len(dated),
                 "gaps": [r["effective_at"] for r in rows_out if hits and r["effective_at"] and not r["matched"]
@@ -275,7 +318,10 @@ def internal_checks(verdict_rows, timeline_rows):
                     items.append(f"{p['counterparty']}: 현재 방침에서 빠짐(마지막 기재 {p.get('last_seen_effective') or '미상'}). "
                                  "관계 종료 시점과 보유 개인정보의 반환·파기 기록")
             for p in (tl.get(r["id"]) or {}).get("counterparties", []):
-                if p["first_seen"] and p["earliest_version"] and p["first_seen"] == p["earliest_version"]:
+                if p.get("list_missing_before_first_seen"):
+                    items.append(f"{p['counterparty']}: 공개 원문상 첫 기재는 {p['first_seen']}이지만, 그 이전 버전은 위탁 목록이 본문에 없다. "
+                                 "실제 시작 시점은 계약서로 확인")
+                elif p["first_seen"] and p["earliest_version"] and p["first_seen"] == p["earliest_version"]:
                     items.append(f"{p['counterparty']}: 수집한 가장 이른 버전({p['earliest_version']})부터 기재됨. 실제 시작 시점은 계약서로 확인")
                 elif p["first_seen"] and not p["earliest_version"]:
                     items.append(f"{p['counterparty']}: 시행일이 표시된 과거 버전이 없어 시작 시점을 공개 자료로 알 수 없음")
@@ -320,16 +366,25 @@ def render_timeline(tl, checks, date: str) -> str:
             if not p["versions"]:
                 lines += ["- 수집된 방침 버전 없음", ""]
                 continue
-            lines += ["| 시행일 | 최초 수집 | 수집 방법 | SK플래닛 이름 | 맞는 주장 | URL |", "|---|---|---|---|---|---|"]
+            lines += ["| 시행일 | 최초 수집 | 수집 방법 | 관계 목록 | SK플래닛 이름 | 맞는 주장 | URL |", "|---|---|---|---|---|---|---|"]
             for v in p["versions"]:
                 tasks = "; ".join(f"{m['kind']}: {m['task']} (`{m['claim_id']}`)" for m in v["matched"]) or "-"
                 lines.append(f"| {v['effective_at'] or '미상'} | {v['first_collected_at'][:10]} | {', '.join(v['methods'])} | "
+                             f"{'있음' if v['relation_list_found'] else '**없음**'}"
+                             f"{' (첨부 ' + str(v['attachments_captured']) + '/' + str(len(v['attachments'])) + ')' if v['attachments'] else ''} | "
                              f"{'있음' if v['names_subject'] else '없음'} | {esc(tasks)} | {esc(v['urls'][0])} |")
             notes = []
             if p["gaps"]:
                 notes.append(f"첫 기재와 마지막 기재 사이에 기재가 없는 버전: {', '.join(p['gaps'])}")
             if p["named_without_claim"]:
                 notes.append(f"이름은 있으나 주장이 없는 버전(추출 누락 후보): {', '.join(p['named_without_claim'])}")
+            if p["list_missing_before_first_seen"]:
+                lost = p["list_missing_before_first_seen"]
+                notes.append(f"첫 기재 이전 버전 {len(lost)}개({lost[0]}~{lost[-1]})는 본문에 위탁·제공 목록이 없다(팝업·첨부로 추정). "
+                             "이 기간의 관계 유무는 공개 원문으로 판단할 수 없다")
+            if p["absent_with_list"] and p["first_seen"]:
+                notes.append(f"목록은 있으나 SK플래닛이 없는 버전: {', '.join(p['absent_with_list'][:12])}"
+                             + (" 외" if len(p["absent_with_list"]) > 12 else ""))
             if p["first_seen"] and p["first_seen"] == p["earliest_version"]:
                 notes.append("수집한 가장 이른 버전부터 기재돼 있다. 실제 시작은 더 이를 수 있다")
             lines += [""] + [f"- {n}" for n in notes] + ([""] if notes else [])

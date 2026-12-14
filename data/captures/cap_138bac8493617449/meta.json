@@ -1,0 +1,58 @@
+{
+ "capture_id": "cap_138bac8493617449",
+ "org_id": "org:SK가스",
+ "source_id": null,
+ "requested_url": "https://www.happylpg.com/etc/privacy.aspx",
+ "url_basis": "discovered",
+ "collected_at": "2023-09-24T00:17:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "wayback",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "archive_url": "https://web.archive.org/web/20230924001709id_/https://happylpg.com/etc/privacy.aspx",
+ "collected_at_basis": "Wayback Machine 보관 시각(UTC)",
+ "fetched_at": "2026-12-14T04:48:10+00:00",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://web.archive.org/web/20230924001709id_/https://happylpg.com/etc/privacy.aspx",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://web.archive.org/web/20230924001709id_/https://happylpg.com/etc/privacy.aspx"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fd480f89370ad439213d15081224376781f27f62e601b5a4f4abe4af3b2f57e4",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fd480f89370ad439213d15081224376781f27f62e601b5a4f4abe4af3b2f57e4",
+   "bytes": 20290,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4267ef0b806ab0147e4bf439b440ff8c1ffc0071a1d56474839b43d704bd9560",
+   "bytes": 4226,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "864ef19b6bea046c4da951cc7383d38bdc82dbcd42a0532be3c5a1c4c777f301",
+   "bytes": 56143,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dc845eb316fc5f9cc700b38661df3389888c7cc2ecbb4ed5615065d293b5b48e",
+   "bytes": 15899,
+   "committed": false
+  }
+ }
+}

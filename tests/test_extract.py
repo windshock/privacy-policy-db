@@ -159,6 +159,16 @@ class NameFilterTest(unittest.TestCase):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])
         self.assertEqual(extract.classify_table(["쿠키명", "제공받는 자", "목적"]), [])
 
+    def test_attachment_links(self):
+        from ppdb import versions
+        dom = ('<a href="/download/20240129/Attachment_4.Consignment.pdf">[개인정보 처리 위탁]</a>'
+               '<a href="/help/page08.do">개인정보 처리 위탁현황 자세히보기</a>'
+               '<a href="/privacy?v=3">이전 개인정보 처리방침 (2023.01.01)</a>'
+               '<a href="/notice">공지사항</a><a href="mailto:a@b.test">위탁 문의</a>')
+        got = versions.find_attachments("https://example.test/privacy", dom)
+        self.assertEqual([u for u, _ in got], ["https://example.test/download/20240129/Attachment_4.Consignment.pdf",
+                                               "https://example.test/help/page08.do"])
+
     def test_bulk_list_and_merged_cells_stay_small(self):
         import sqlite3
         from collections import Counter

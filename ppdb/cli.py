@@ -246,6 +246,15 @@ def cmd_export_legacy(args):
           "node scripts/analyze_depth_weighted_risk.js && (같은 환경변수로) node scripts/build_sector_map_html.js")
 
 
+def cmd_attachments(args):
+    from .names import canonical_name
+    conn = db.connect(args.db)
+    orgs = [f"org:{canonical_name(c)}" for c in args.company]
+    rows = versions.run_attachments(conn, ROOT, orgs, VERSION_LINKS)
+    versions.load(conn, VERSION_LINKS)
+    print(len(rows), "attachment links,", len({r["url"] for r in rows}), "distinct URLs", f"-> {VERSION_LINKS}")
+
+
 def cmd_versions(args):
     from .names import canonical_name
     conn = db.connect(args.db)
@@ -352,7 +361,8 @@ def main(argv=None):
     d.set_defaults(func=cmd_discover)
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
-    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link", "app_store"])
+    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link", "app_store",
+                                                     "attachment"])
     co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
     co.add_argument("--limit", type=int)
     co.add_argument("--status", action="append", choices=["active", "candidate"])
@@ -390,6 +400,9 @@ def main(argv=None):
     ve.add_argument("--company", action="append", required=True)
     ve.add_argument("--max", type=int, default=12, help="방침 페이지당 최대 버전 수(최근 순)")
     ve.set_defaults(func=cmd_versions)
+    at = sub.add_parser("attachments", help="수집한 방침 본문이 넘긴 위탁·제공 목록 첨부(PDF·현황 페이지) 링크를 찾는다")
+    at.add_argument("--company", action="append", required=True)
+    at.set_defaults(func=cmd_attachments)
     wb = sub.add_parser("wayback", help="Wayback Machine 보관본으로 과거 버전을 캡처한다")
     wb.add_argument("--company", action="append", required=True)
     wb.add_argument("--per", choices=["year", "month"], default="year")
