@@ -128,6 +128,9 @@ def cmd_collect(args):
         params = list(statuses)
         if args.skip_collected:
             sql += " AND NOT EXISTS (SELECT 1 FROM capture c WHERE c.method = 'playwright' AND c.source_url = p.url)"
+        if args.retry_failed:  # 실패만 있고 성공한 적 없는 URL만 다시 시도한다
+            sql += (" AND EXISTS (SELECT 1 FROM capture c WHERE c.source_url = p.url AND c.status = 'failed')"
+                    " AND NOT EXISTS (SELECT 1 FROM capture c WHERE c.source_url = p.url AND c.status = 'ok')")
         if args.via:
             sql += f" AND discovered_via IN ({','.join('?' * len(args.via))})"
             params += args.via
@@ -343,6 +346,7 @@ def main(argv=None):
     co.add_argument("--limit", type=int)
     co.add_argument("--status", action="append", choices=["active", "candidate"])
     co.add_argument("--skip-collected", action="store_true", help="이미 캡처한 URL은 건너뛴다")
+    co.add_argument("--retry-failed", action="store_true", help="실패만 있고 성공한 적 없는 URL만 다시 시도한다")
     co.add_argument("--no-screenshot", action="store_true")
     co.set_defaults(func=cmd_collect)
     cr = sub.add_parser("case-report", help="수동 조사 사례별 판정 보고서")

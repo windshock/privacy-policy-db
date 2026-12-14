@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_e969e437b750fcdf",
+ "org_id": "org:이동의즐거움",
+ "source_id": "src_8951baa4742c4f44",
+ "requested_url": "https://mob.cashbee.co.kr:60010/0001/0/01/1/1/2/1/initialCustcntrUsGudBasCusVer3.do?pdpmDvCd=1&srchPdpmDvCd=1&etrChnlMchtNo=1022300602&cshbDvMobCd=00&cshbDvMobCd=03&usStplDvMobCd=02&usStplVerVl=2",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:43:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "81bdd4ae589c6365a0737e70f0843fdd1ecb7614cef5e657dd634055628ecabe",
+   "bytes": 303,
+   "committed": false
+  }
+ }
+}

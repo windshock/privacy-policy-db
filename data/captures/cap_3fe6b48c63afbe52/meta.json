@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_3fe6b48c63afbe52",
+ "org_id": "org:네이버제트",
+ "source_id": "src_2f7c8456f778a15b",
+ "requested_url": "https://support.zepeto.me/hc/articles/360050411493",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:41:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://support.zepeto.me/hc/articles/360050411493",
+ "http_status": 403,
+ "title": "잠시만 기다리십시오…",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://support.zepeto.me/hc/articles/360050411493"
+  },
+  {
+   "index": 1,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/vioce/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "d42fa93731d5625d9814557131a990f38168eda1e45cbd1981a5628172130e2c",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "d42fa93731d5625d9814557131a990f38168eda1e45cbd1981a5628172130e2c",
+   "bytes": 431,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bd4b21f15e54d7d9b36860f55fc0721206e729d57afcedf82ba0b0afd6def84f",
+   "bytes": 698873,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "375058b401de391b642974d839b2178a4140bc20ccc045ed9efb8dd4a85a222b",
+   "bytes": 2254371,
+   "committed": false
+  }
+ }
+}

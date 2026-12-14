@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ddab3ee0690cf873",
+ "org_id": "org:원일특강",
+ "source_id": "src_06d7027e9aceacd3",
+ "requested_url": "https://wonilsteel.co.kr/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:42:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://wonilsteel.co.kr/policy/privacy",
+ "http_status": 403,
+ "title": "403 Forbidden",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://wonilsteel.co.kr/policy/privacy"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "64feda6d0c6571c02b5180b17b008eaaa15c50418369f194f38f7be2fe10429a",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "64feda6d0c6571c02b5180b17b008eaaa15c50418369f194f38f7be2fe10429a",
+   "bytes": 62,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "47b595e4e6182c8f02a128db9ac308e09f19df399fc6f58bac53236e3c1a9160",
+   "bytes": 302,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2939b849421bc042958addf1600b6708149fa1d6940c9755bbd707839ac0a03a",
+   "bytes": 842,
+   "committed": false
+  }
+ }
+}

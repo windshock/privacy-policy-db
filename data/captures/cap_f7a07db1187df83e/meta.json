@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_f7a07db1187df83e",
+ "org_id": "org:대교",
+ "source_id": "src_a333ebc38e782b97",
+ "requested_url": "https://www.macadamia.kr/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:41:46+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: net::ERR_EMPTY_RESPONSE at https://www.macadamia.kr/policy/privacy",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "c69fbd7ebf3bd4a5a03662c6408a6e93c647c99e895fc44628514a75b795db71",
+   "bytes": 301,
+   "committed": false
+  }
+ }
+}

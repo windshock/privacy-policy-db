@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b97d8e27ec3957ee",
+ "org_id": "org:하나금융티아이",
+ "source_id": "src_5c3a0fd563bb68f8",
+ "requested_url": "https://hanati.co.kr/kor/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:44:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hanati.co.kr/kor/etc/privacy.do",
+ "http_status": 417,
+ "title": "417 Expectation Failed",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hanati.co.kr/kor/etc/privacy.do"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 417",
+ "text_sha256": "e3f16623a8d0f671bc54cc87ed78458b4804c00aba4c6c7a422861fe5aac9703",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e3f16623a8d0f671bc54cc87ed78458b4804c00aba4c6c7a422861fe5aac9703",
+   "bytes": 231,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3e38588c916ad4593bd89cdf49fef595dc2348c715f541d6c709df9b3b90645d",
+   "bytes": 1387,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "72b14da6b2d309c144cfc7de3fbe725fb81f9d53bca2d7e22e188a03ecf0f2fc",
+   "bytes": 1258,
+   "committed": false
+  }
+ }
+}

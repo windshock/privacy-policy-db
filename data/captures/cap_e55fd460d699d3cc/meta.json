@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e55fd460d699d3cc",
+ "org_id": "org:SKStoa",
+ "source_id": "src_aeddfb9550763ab5",
+ "requested_url": "http://m.skstoa.com/common/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:41:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://m.skstoa.com/common/policy",
+ "http_status": 403,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://m.skstoa.com/common/policy"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "fc29aa6bc73058e18aafc951dea3551538e53fcb7fbbbf3f77959a01f04506f7",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fc29aa6bc73058e18aafc951dea3551538e53fcb7fbbbf3f77959a01f04506f7",
+   "bytes": 83,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "577774bc4d2b7ba320c377a75121504261cfd36cc54a196cb0f083c969128f19",
+   "bytes": 185,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2c638457eb20a73196aee0e326bc08dc8474f9155c8503d11b15c697373ed07d",
+   "bytes": 802,
+   "committed": false
+  }
+ }
+}

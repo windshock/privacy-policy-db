@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b2696b31c7ab1f54",
+ "org_id": "org:엔비티",
+ "source_id": "src_faa46bb11544ace2",
+ "requested_url": "https://nbt.com/privacy_policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:42:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nbt.com/privacy_policy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - NBT",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nbt.com/privacy_policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4b992b5f54f44280a672eb98f38267757f6e88224b0a3f548390feec709eb15a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4b992b5f54f44280a672eb98f38267757f6e88224b0a3f548390feec709eb15a",
+   "bytes": 14846,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "db5c2a070b1947fe697f2513a711170951443f40bdf3281e6c2f29aa270e435a",
+   "bytes": 1016,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "23f4d3d96676c71de71dcfde28109ed3150e75f064371c315a0dcbd2d8bf4ce5",
+   "bytes": 77141,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2f9594e0f5134e941870251a5723f6a1929e6aaef0de57c301a155406fcd3af0",
+   "bytes": 20749,
+   "committed": false
+  }
+ }
+}

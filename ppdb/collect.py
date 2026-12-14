@@ -285,8 +285,10 @@ class Collector:
             meta["title"] = frames[0].get("title") if frames else None
             meta["frames"] = [{"index": f["index"], "url": f["url"], **({"error": f["error"]} if "error" in f else {})}
                               for f in frames]
-            if status is None or status >= 400:
+            if status is None or (status >= 400 and classify(text)[0] != "policy"):
                 meta.update(status="failed", failure_reason=f"HTTP {status}")
+            elif status >= 400:  # 서버가 오류 코드를 주면서도 방침 본문을 보내는 경우(예: 406)
+                meta.update(status="ok", http_status_note=f"HTTP {status}이지만 본문이 방침으로 판정됨")
             elif not text.strip():
                 meta.update(status="failed", failure_reason="빈 본문")
             else:
@@ -341,6 +343,11 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
             bundle = meta_path.parent
             text_path = bundle_file(captures_dir, meta, "text.txt")
             sha, effective, effective_basis = None, None, "not_extracted"
+            if (meta.get("status") == "failed" and str(meta.get("failure_reason", "")).startswith("HTTP 4")
+                    and meta.get("doc_quality") == "policy" and text_path.exists()):
+                # 예전 번들: 오류 코드와 함께 방침 본문이 온 경우를 성공으로 본다(수집기와 같은 규칙)
+                meta["status"] = "ok"
+                meta["http_status_note"] = f"{meta.pop('failure_reason')}이지만 본문이 방침으로 판정됨"
             if meta.get("status") == "ok" and text_path.exists():
                 data = text_path.read_bytes()
                 effective, basis = effective_date(data.decode("utf-8"), meta["collected_at"])

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_76fab94643bc31b2",
+ "org_id": "org:SK브로드밴드",
+ "source_id": "src_645174fafda5b818",
+ "requested_url": "https://www.bworld.co.kr/policy/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T03:41:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.bworld.co.kr/policy/privacy/",
+ "http_status": 404,
+ "title": "페이지를 찾을 수 없습니다",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.bworld.co.kr/policy/privacy/"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 404",
+ "text_sha256": "5c904b27917d7556d4dd8b284d558e7b51c146350e24dac27a5549a2b7d6d3dd",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='페이지를 찾을 수 없'",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5c904b27917d7556d4dd8b284d558e7b51c146350e24dac27a5549a2b7d6d3dd",
+   "bytes": 186,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f82e55cdf23b170d4d35dbec373543aa5fc56763d4c4287e66ca1e2ee6bc4422",
+   "bytes": 4791,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ff8d2cc8ddbee106d9095b55405fcd0d6fead1e95ba8304dbbf4617465961a84",
+   "bytes": 2283,
+   "committed": false
+  }
+ }
+}
