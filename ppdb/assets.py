@@ -169,7 +169,9 @@ def ct_hosts(net: Net, query: str, org=False, limit=3000):
     rows = net.get(f"https://crt.sh/?{param}={urllib.parse.quote(value)}&output=json", timeout=180) or []
     hosts = {}
     for r in rows[:20000]:
-        for name in (r.get("name_value") or "").split("\n"):
+        # 조직명(O=) 검색에서는 name_value에 조직명이 오므로 common_name을 쓴다(SAN은 인증서별 조회가 필요해 생략).
+        names = r.get("common_name") if org else r.get("name_value")
+        for name in (names or "").split("\n"):
             name = name.strip().lower().lstrip("*.")
             if name and "." in name and " " not in name:
                 h = hosts.setdefault(name, {"first": r.get("not_before"), "last": r.get("not_before"), "issuer": r.get("issuer_name")})
