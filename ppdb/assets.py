@@ -1,0 +1,329 @@
+"""서비스에서 도메인·서버를 찾는다: 서비스 → 도메인 후보 → IP → 소유자.
+
+공개 자료만 쓴다(방침 원문, Google Play, 인증서 투명성 로그 crt.sh, 공개 DNS(DoH), RIPEstat, RDAP).
+능동 스캔은 하지 않는다. 결과는 공격 표면 지도가 되므로 공개 저장소에 커밋하지 않는다(기본 출력 data/assets-private/,
+.gitignore). 클러스터에서 돌리면 NAS에만 남는다.
+
+판정은 후보다. 도메인 명의·IP 소유자는 운영 주체와 다를 수 있다(예: SKT 명의 서비스를 SK플래닛이 운영).
+"""
+import json
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+from .names import canonical_name
+
+UA = "ppdb-assets/1 (+https://github.com/windshock/privacy-policy-db)"
+SECOND_LEVEL = {"co.kr", "or.kr", "ne.kr", "go.kr", "ac.kr", "re.kr", "pe.kr", "kr.co", "co.jp", "com.cn", "com.au", "co.uk"}
+DOMAIN_RE = re.compile(r"(?<![\w@.-])((?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+(?:com|net|org|kr|biz|io|co|info|me|kr\.co))(?![\w-])",
+                       re.I)
+SKIP_DOMAINS = re.compile(r"(^|\.)(google\.com|gstatic\.com|googleapis\.com|w3\.org|apple\.com|youtube\.com|naver\.com|kakao\.com|"
+                          r"daum\.net|privacy\.go\.kr|kisa\.or\.kr|ftc\.go\.kr|spo\.go\.kr|police\.go\.kr|ecrm\.police\.go\.kr|"
+                          r"kopico\.go\.kr|cyberbureau\.police\.go\.kr|1336|schema\.org|facebook\.com|instagram\.com)$", re.I)
+
+
+def registered_domain(host: str) -> str:
+    labels = host.lower().strip(".").lstrip("*.").split(".")
+    if len(labels) >= 3 and ".".join(labels[-2:]) in SECOND_LEVEL:
+        return ".".join(labels[-3:])
+    return ".".join(labels[-2:])
+
+
+class Net:
+    """재시도·속도 제한·캐시가 있는 GET. 캐시는 jsonl(같은 URL은 다시 묻지 않는다)."""
+
+    def __init__(self, cache_path: Path, delay=0.3):
+        self.cache_path, self.delay, self.cache = cache_path, delay, {}
+        if cache_path.exists():
+            for line in cache_path.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    r = json.loads(line)
+                    self.cache[r["url"]] = r
+        self._last = 0.0
+
+    def get(self, url, as_json=True, retries=4, timeout=60):
+        if url in self.cache and self.cache[url].get("ok"):
+            body = self.cache[url]["body"]
+            return json.loads(body) if as_json else body
+        err = None
+        for attempt in range(retries):
+            wait = self.delay - (time.time() - self._last)
+            if wait > 0:
+                time.sleep(wait)
+            self._last = time.time()
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko"})
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    body = resp.read().decode("utf-8", "replace")
+                value = json.loads(body) if as_json else body
+                self._store(url, True, body)
+                return value
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ConnectionError) as exc:
+                err = exc
+                if isinstance(exc, urllib.error.HTTPError) and exc.code == 404 and "rdap" in url:
+                    break
+                time.sleep(2 * (attempt + 1))
+        self._store(url, False, str(err)[:200])
+        return None
+
+    def _store(self, url, ok, body):
+        r = {"url": url, "ok": ok, "body": body if ok else None, "error": None if ok else body,
+             "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+        self.cache[url] = r
+        with self.cache_path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+# 1. 서비스 목록 ------------------------------------------------------------------------------------------------
+
+def services(conn, subject: str, root: Path, as_of: str):
+    """대상 회사가 걸린 주장(최신 버전)의 서비스명과 사례 자산. [{service, counterparty, kind, tasks, capture_ids, case_assets}]"""
+    from .query import latest_captures
+    from .versions import attachment_parents
+    subj = f"org:{canonical_name(subject)}"
+    latest = latest_captures(conn, as_of)
+    # 첨부(PDF·현황 페이지)는 최신 버전이 연결한 것만 현재로 본다. 옛 버전의 첨부 PDF는 계열이 달라 '최신'으로 잡힌다.
+    parents = attachment_parents(root / "data/discovery/version_links.jsonl")
+    stale = {r["capture_id"] for r in conn.execute("SELECT capture_id, source_url FROM capture")
+             if r["source_url"] in parents and not (parents[r["source_url"]] & latest)}
+    latest -= stale
+    out = {}
+    for r in conn.execute("SELECT c.claim_id, c.from_org_id, c.to_org_id, c.kind, c.task, c.purpose, c.origin_detail, c.capture_id "
+                          "FROM claim c WHERE c.origin = 'extractor' AND (c.to_org_id = ? OR c.from_org_id = ?)", (subj, subj)):
+        if r["capture_id"] not in latest:
+            continue
+        detail = json.loads(r["origin_detail"]) if (r["origin_detail"] or "").startswith("{") else {}
+        other = r["from_org_id"] if r["to_org_id"] == subj else r["to_org_id"]
+        direction = "incoming" if r["to_org_id"] == subj else "outgoing"
+        if direction == "outgoing":
+            continue  # 대상이 남에게 맡긴 관계는 대상의 서버가 아니다
+        svc = (detail.get("service") or "").strip(" ,")
+        if detail.get("service_carried") and len(svc) < 3:
+            svc = ""
+        key = (other, svc or "(서비스 열 없음)")
+        e = out.setdefault(key, {"service": key[1], "counterparty": other[4:], "kinds": set(), "tasks": set(),
+                                 "capture_ids": set(), "case_assets": []})
+        e["kinds"].add(r["kind"])
+        e["tasks"].add((r["task"] or r["purpose"] or "")[:80])
+        e["capture_ids"].add(r["capture_id"])
+    case_path = root / "case-studies" / "skplanet" / "case_claims.json"
+    if case_path.exists() and canonical_name(subject) == "SK플래닛":
+        for row in json.loads(case_path.read_text(encoding="utf-8"))["rows"]:
+            for cp in row["counterparties"]:
+                key = (f"org:{canonical_name(cp)}", row["service"])
+                e = out.setdefault(key, {"service": row["service"], "counterparty": canonical_name(cp), "kinds": set(),
+                                         "tasks": set(), "capture_ids": set(), "case_assets": []})
+                e["kinds"].add(row["kind"] or "후보")
+                e["tasks"].add(row["relation"][:80])
+                e["case_assets"] += row.get("assets", [])
+    rows = []
+    for e in out.values():
+        rows.append({**e, "kinds": sorted(e["kinds"]), "tasks": sorted(e["tasks"])[:5], "capture_ids": sorted(e["capture_ids"])})
+    return sorted(rows, key=lambda r: (r["counterparty"], r["service"]))
+
+
+# 2. 도메인 후보 ------------------------------------------------------------------------------------------------
+
+def text_domains(text: str, keys, window=6):
+    """서비스명이 나온 줄 앞뒤 window줄에서 도메인·URL을 뽑는다."""
+    lines = text.split("\n")
+    found = set()
+    for i, line in enumerate(lines):
+        if any(k and k in line for k in keys):
+            for chunk in lines[max(0, i - 1): i + window]:
+                for m in DOMAIN_RE.finditer(chunk.lower()):
+                    host = m.group(1).strip(".")
+                    if not SKIP_DOMAINS.search(host) and "." in host and not re.fullmatch(r"[\d.]+", host):
+                        found.add(host)
+    return found
+
+
+def service_keys(service: str):
+    if service == "(서비스 열 없음)":
+        return []
+    keys = [k.strip() for k in re.split(r"[/,()]| - ", service) if len(k.strip()) >= 2]
+    return [k for k in keys if not re.fullmatch(r"(서비스|이동전화|WCDMA|LPWA|모바일|후보)", k, re.I)][:4]
+
+
+def play_lookup(net: Net, query: str, per=3):
+    from .appstore import app_details, app_ids
+    html = net.get(f"https://play.google.com/store/search?q={urllib.parse.quote(query)}&c=apps&hl=ko&gl=KR", as_json=False)
+    out = []
+    for app_id in app_ids(html or "")[:per]:
+        url = f"https://play.google.com/store/apps/details?id={app_id}&hl=ko&gl=KR"
+        det = app_details(net.get(url, as_json=False) or "", url)
+        title = re.search(r"<title[^>]*>([^<]+)</title>", net.get(url, as_json=False) or "")
+        out.append({"app_id": app_id, "title": title.group(1).replace(" - Google Play 앱", "").strip() if title else None, **det})
+    return out
+
+
+def ct_hosts(net: Net, query: str, org=False, limit=3000):
+    """crt.sh로 인증서의 이름 목록. org=True면 발급 대상 조직명(O=)으로 찾는다."""
+    param = "O" if org else "q"
+    value = query if org else f"%.{query}"
+    rows = net.get(f"https://crt.sh/?{param}={urllib.parse.quote(value)}&output=json", timeout=180) or []
+    hosts = {}
+    for r in rows[:20000]:
+        for name in (r.get("name_value") or "").split("\n"):
+            name = name.strip().lower().lstrip("*.")
+            if name and "." in name and " " not in name:
+                h = hosts.setdefault(name, {"first": r.get("not_before"), "last": r.get("not_before"), "issuer": r.get("issuer_name")})
+                h["first"] = min(h["first"] or "", r.get("not_before") or "") or h["first"]
+                h["last"] = max(h["last"] or "", r.get("not_before") or "")
+    return dict(list(hosts.items())[:limit])
+
+
+# 3. DNS와 소유자 ------------------------------------------------------------------------------------------------
+
+def resolve(net: Net, host: str):
+    """공개 DNS(dns.google)로 CNAME 연결과 A 레코드."""
+    d = net.get(f"https://dns.google/resolve?name={urllib.parse.quote(host)}&type=A") or {}
+    cnames = [a["data"].rstrip(".") for a in d.get("Answer", []) if a.get("type") == 5]
+    ips = [a["data"] for a in d.get("Answer", []) if a.get("type") == 1]
+    return {"status": d.get("Status"), "cnames": cnames, "ips": ips}
+
+
+def ip_owner(net: Net, ip: str):
+    """RIPEstat(ASN·보유자)와 RDAP(망 이름·조직)."""
+    po = (net.get(f"https://stat.ripe.net/data/prefix-overview/data.json?resource={ip}") or {}).get("data", {})
+    asns = [f"AS{a['asn']} {a.get('holder', '')}".strip() for a in po.get("asns", [])]
+    rd = net.get(f"https://rdap.apnic.net/ip/{ip}") or {}
+    names = set()
+
+    def walk(ents):
+        for e in ents or []:
+            for item in (e.get("vcardArray") or [None, []])[1]:
+                if item[0] in ("fn", "org") and isinstance(item[3], str):
+                    names.add(item[3])
+            walk(e.get("entities"))
+    walk(rd.get("entities"))
+    remarks = " ".join(" ".join(r.get("description", [])) for r in rd.get("remarks", []) or [])
+    return {"prefix": po.get("resource"), "asns": asns, "netname": rd.get("name"), "country": rd.get("country"),
+            "rdap_names": sorted(names)[:8], "remarks": remarks[:200]}
+
+
+OWNER_SKP = re.compile(r"sk\s*planet|skplanet|에스케이\s*플래닛|sk플래닛", re.I)
+
+
+def run(conn, root: Path, subject: str, out_dir: Path, as_of: str, play=True, ct_org_names=("SK Planet", "SK planet Co., Ltd.")):
+    out_dir.mkdir(parents=True, exist_ok=True)
+    net = Net(out_dir / "http-cache.jsonl")
+    svcs = services(conn, subject, root, as_of)
+    texts = {}
+    hosts = defaultdict(lambda: {"sources": set(), "services": set()})
+
+    def add(host, source, svc_label=None):
+        host = host.lower().strip(".")
+        if not host or SKIP_DOMAINS.search(host):
+            return
+        hosts[host]["sources"].add(source)
+        if svc_label:
+            hosts[host]["services"].add(svc_label)
+
+    for s in svcs:
+        label = f"{s['counterparty']} / {s['service']}"
+        keys = service_keys(s["service"]) if s["service"] != "(서비스 열 없음)" else []
+        s["domains"] = {}
+        for a in s["case_assets"]:
+            if a["type"] in ("domain", "web_url"):
+                host = urllib.parse.urlsplit(a["value"] if "://" in a["value"] else "http://" + a["value"]).hostname
+                if host:
+                    add(host, "case_asset", label)
+                    s["domains"][host] = "case_asset"
+        for cid in s["capture_ids"]:
+            if cid not in texts:
+                r = conn.execute("SELECT d.raw_path FROM capture c JOIN document d ON d.sha256 = c.sha256 WHERE c.capture_id = ?",
+                                 (cid,)).fetchone()
+                p = root / r["raw_path"] if r else None
+                texts[cid] = p.read_text(encoding="utf-8") if p and p.exists() else ""
+            for host in text_domains(texts[cid], keys) if keys else ():
+                add(host, "policy_text", label)
+                s["domains"].setdefault(host, "policy_text")
+        if play and keys:
+            apps = play_lookup(net, keys[0])
+            s["apps"] = apps
+            for app in apps:
+                for field in ("website", "policy_url"):
+                    host = urllib.parse.urlsplit(app.get(field) or "").hostname
+                    if host:
+                        add(host, f"play:{app['app_id']}", label)
+                        s["domains"].setdefault(host, f"play:{app['app_id']}")
+    # SK플래닛 명의로 발급된 인증서의 이름: 서비스와 무관하게 대상이 운영하는 호스트 후보(역방향)
+    ct_org = {}
+    for org in ct_org_names:
+        ct_org.update(ct_hosts(net, org, org=True))
+    for host in ct_org:
+        add(host, "ct_org")
+    # 서비스 전용 도메인은 인증서 로그로 하위 호스트를 넓힌다(큰 회사 대표 도메인은 수천 개라 건너뛴다)
+    big = {registered_domain(h) for h, v in hosts.items() if v["sources"] == {"ct_org"}}
+    reg_services = defaultdict(set)
+    for h, v in list(hosts.items()):
+        if v["sources"] & {"case_asset", "policy_text"}:
+            reg_services[registered_domain(h)] |= v["services"]
+    for reg in sorted(set(reg_services) - big):
+        sub = ct_hosts(net, reg, limit=300)
+        if len(sub) < 300:  # 300개 이상이면 큰 회사 도메인으로 보고 넓히지 않는다
+            for host in sub:
+                for svc in reg_services[reg] or [None]:
+                    add(host, "ct_domain", svc)
+    # DNS와 소유자
+    owners = {}
+    for host, h in hosts.items():
+        h["dns"] = resolve(net, host)
+        for ip in h["dns"]["ips"][:3]:
+            if ip not in owners:
+                owners[ip] = ip_owner(net, ip)
+    for h in hosts.values():
+        h["owners"] = [owners[ip] for ip in h["dns"]["ips"][:3] if ip in owners]
+        blob = json.dumps(h["owners"], ensure_ascii=False)
+        h["owner_is_subject"] = bool(OWNER_SKP.search(blob))
+    result = {"subject": subject, "as_of": as_of, "services": svcs,
+              "hosts": {k: {**v, "sources": sorted(v["sources"]), "services": sorted(v["services"]),
+                            "ct_org": ct_org.get(k)} for k, v in hosts.items()}}
+    (out_dir / "assets.json").write_text(json.dumps(result, ensure_ascii=False, indent=1, default=list), encoding="utf-8")
+    (out_dir / "assets.md").write_text(render(result), encoding="utf-8")
+    return result
+
+
+def render(res) -> str:
+    hosts = res["hosts"]
+    esc = lambda v: str(v or "").replace("|", "/").replace("\n", " ")
+    owner = lambda h: "; ".join(sorted({(o["asns"][0] if o["asns"] else "?") + (f" / {o['netname']}" if o.get("netname") else "")
+                                        for o in h.get("owners", [])})) or ("응답 없음" if not h["dns"]["ips"] else "?")
+    lines = [f"# {res['subject']} 서비스의 도메인·서버 후보 ({res['as_of']})", "",
+             "비공개 결과다. 공개 저장소에 커밋하지 않는다. 공개 자료(방침 원문, Google Play, crt.sh, 공개 DNS, RIPEstat, RDAP)만 썼고 "
+             "능동 스캔은 하지 않았다. 도메인 명의와 IP 소유자는 운영 주체와 다를 수 있다.", "",
+             f"- 서비스 {len(res['services'])}개, 호스트 후보 {len(hosts)}개, 해석되는 호스트 {sum(bool(h['dns']['ips']) for h in hosts.values())}개",
+             f"- IP 소유자에 대상 이름이 나오는 호스트 {sum(h['owner_is_subject'] for h in hosts.values())}개", "",
+             "## 서비스별", ""]
+    for s in res["services"]:
+        lines += [f"### {s['counterparty']} / {s['service']}", "",
+                  f"- 관계: {', '.join(s['kinds'])}. 업무: {esc('; '.join(s['tasks'])[:200])}"]
+        if s.get("apps"):
+            lines.append("- Play 검색 상위 앱: " + "; ".join(f"{a.get('title') or a['app_id']} ({a.get('developer') or '?'})" for a in s["apps"]))
+        rel = sorted(h for h, v in hosts.items() if f"{s['counterparty']} / {s['service']}" in v["services"])
+        if rel:
+            lines += ["", "| 호스트 | 출처 | IP | 소유자(ASN / 망 이름) | 대상 소유 |", "|---|---|---|---|---|"]
+            for h in rel[:40]:
+                v = hosts[h]
+                lines.append(f"| {h} | {', '.join(v['sources'])} | {', '.join(v['dns']['ips'][:2]) or '-'} | {esc(owner(v))} | "
+                             f"{'**예**' if v['owner_is_subject'] else ''} |")
+        else:
+            lines.append("- 도메인 후보 없음")
+        lines.append("")
+    lines += ["## 대상 명의 인증서의 호스트(역방향)", "",
+              "SK플래닛 명의로 발급된 인증서의 이름을 등록 도메인별로 묶었다. 대상 브랜드가 아닌 도메인이 있으면 남의 서비스를 운영하는 서버 후보다.", "",
+              "| 등록 도메인 | 호스트 수 | 해석됨 | IP 소유자가 대상 | 예시 |", "|---|---|---|---|---|"]
+    by_reg = defaultdict(list)
+    for h, v in hosts.items():
+        if "ct_org" in v["sources"]:
+            by_reg[registered_domain(h)].append(h)
+    for reg, hs in sorted(by_reg.items(), key=lambda x: -len(x[1])):
+        lines.append(f"| {reg} | {len(hs)} | {sum(bool(hosts[h]['dns']['ips']) for h in hs)} | "
+                     f"{sum(hosts[h]['owner_is_subject'] for h in hs)} | {esc(', '.join(sorted(hs)[:3]))} |")
+    return "\n".join(lines) + "\n"
