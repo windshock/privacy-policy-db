@@ -25,15 +25,18 @@ kubectl apply -f deploy/k8s/00-namespace.yaml -f deploy/k8s/10-storage.yaml -f d
 sed "s/__NAME__/seeds/; s|__CMD__|discover --render --unchecked \&\& collect --via footer_link --status active --skip-collected --no-screenshot|; s|__REF__|main|g" \
   deploy/k8s/job-template.yaml | kubectl apply -f -
 kubectl -n ppdb-collect logs -f job/ppdb-seeds
-# 결과를 맥으로 가져오기(커밋 대상만, raw/는 NAS에 남음) → 빌드 → 커밋
-deploy/k8s/sync.sh && python3 -m ppdb build
+# 작업이 끝나면 클러스터가 수집 기록을 그 브랜치(__REF__)에 직접 커밋·푸시한다. 맥에서는 받기만 한다.
+git pull && python3 -m ppdb build
+# (예전 방식) 푸시 없이 NAS에서 맥으로 가져오기: deploy/k8s/sync.sh
 # 정기 수집
 kubectl apply -f deploy/k8s/30-cronjob.yaml
 ```
 
 ## 운영 원칙
 
-- 수집 기록(`data/captures`, `data/discovery/*.jsonl`)의 작성자는 클러스터다. 맥에서 같은 파일에 손으로 덧붙이지 않는다. 클러스터 작업 → `sync.sh` → 맥에서 커밋·푸시 순서를 지킨다.
+- 수집 기록(`data/captures`, `data/discovery/*.jsonl`)의 작성자는 클러스터다. 맥에서 같은 파일에 손으로 덧붙이지 않는다.
+- 클러스터 작업은 끝에 `data/captures`·`data/discovery` 변경을 커밋해 `__REF__` 브랜치로 푸시한다(작성자 `ppdb-collect`). 쓰기 권한은 이 저장소 전용 배포 키(GitHub Deploy key "ppdb-collect cluster", read-write)이고, 비공개 키는 클러스터 Secret `ppdb-git-deploy-key`에만 있다. 키를 회수하려면 GitHub 저장소 설정의 Deploy keys에서 지우고 Secret을 삭제한다. 푸시를 끄려면 Job의 `PPDB_PUSH`를 `0`으로 둔다.
+- 푸시는 443번 포트(`ssh.github.com`)로 하고, GitHub 호스트 키를 `run.sh`에 고정했다. 푸시가 세 번 실패하면 커밋을 풀고 파일은 NAS에 남긴 채 작업을 실패로 끝낸다.
 - 페이지마다 별도 작업 프로세스(`ppdb.worker`)에서 브라우저를 띄우고, 제한 시간(렌더링 90초, 캡처 180초)을 넘기면 프로세스 그룹째 끊는다. 스크립트가 무한 루프를 도는 페이지 때문에 전체 작업이 멈추는 일을 막는다.
 - 차단(403)·캡차·로그인 요구는 우회하지 않고 실패로 기록한다.
 - dev06의 메모리 요청이 85% 수준이라 작업 파드는 노드를 고정하지 않는다(요청 1GiB, 한도 3GiB).
