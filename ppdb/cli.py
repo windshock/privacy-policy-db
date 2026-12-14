@@ -5,7 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions
+from . import audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions, wayback
 from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS, VERSION_LINKS
 
 
@@ -239,6 +239,27 @@ def cmd_versions(args):
     print(len(rows), dict(Counter(r["how"] for r in rows)), dict(Counter(r["org_id"] for r in rows)), f"-> {VERSION_LINKS}")
 
 
+def cmd_wayback(args):
+    from .names import canonical_name
+    conn = db.connect(args.db)
+    orgs = [f"org:{canonical_name(c)}" for c in args.company]
+    path = ROOT / "data/discovery/wayback.jsonl"
+    rows = [r for r in wayback.plan(conn, orgs, path, args.per) if "error" not in r]
+    done = {r["source_url"] for r in conn.execute("SELECT source_url FROM capture WHERE method = 'wayback'")}
+    have = {(r["source_url"], r["collected_at"]) for r in conn.execute("SELECT source_url, collected_at FROM capture WHERE method = 'wayback'")}
+    todo = [r for r in rows if (r["source_url"], f"{r['timestamp'][:4]}-{r['timestamp'][4:6]}-{r['timestamp'][6:8]}T"
+                                f"{r['timestamp'][8:10]}:{r['timestamp'][10:12]}:{r['timestamp'][12:14]}+00:00") not in have]
+    if args.limit:
+        todo = todo[-args.limit:]  # 최근 보관본부터
+    print(f"{len(rows)} snapshot(s), collecting {len(todo)}", flush=True)
+    with collect.Collector(screenshot=False) as collector:
+        for r in todo:
+            meta = collector.capture(r["org_id"], r["source_url"], None, "discovered", archive=r)
+            print(f"{meta['status']:6} {meta.get('doc_quality', '-'):12} {r['timestamp']} {r['source_url']} "
+                  f"{meta.get('failure_reason') or ''}", flush=True)
+    print(f"{collect.load_bundles(conn, collect.CAPTURES, ROOT)} bundle(s); run build to extract")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -297,6 +318,11 @@ def main(argv=None):
     ve.add_argument("--company", action="append", required=True)
     ve.add_argument("--max", type=int, default=12, help="방침 페이지당 최대 버전 수(최근 순)")
     ve.set_defaults(func=cmd_versions)
+    wb = sub.add_parser("wayback", help="Wayback Machine 보관본으로 과거 버전을 캡처한다")
+    wb.add_argument("--company", action="append", required=True)
+    wb.add_argument("--per", choices=["year", "month"], default="year")
+    wb.add_argument("--limit", type=int, help="URL 묶음 전체에서 최근 보관본 N개만")
+    wb.set_defaults(func=cmd_wayback)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

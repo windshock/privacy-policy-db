@@ -93,6 +93,8 @@ class CollectTest(unittest.TestCase):
             cls.ok = c.capture("org:가상상사", cls.base + "/policy", None, "manual")
             cls.bad = c.capture("org:가상상사", cls.base + "/missing", None, "manual")
             cls.pdf = c.capture("org:가상상사", cls.base + "/old.pdf", None, "manual")
+            cls.wb = c.capture("org:가상상사", "https://orig.test/privacy", None, "discovered",
+                               archive={"url": cls.base + "/policy", "timestamp": "20200105063000"})
 
     @classmethod
     def tearDownClass(cls):
@@ -134,6 +136,11 @@ class CollectTest(unittest.TestCase):
         self.assertIn("Trustee Alpha\tDelivery", text)  # 공백 2칸 이상 → 탭
         self.assertFalse(self.pdf["files"]["raw/document.pdf"]["committed"])
 
+    def test_wayback_capture_keeps_original_url(self):
+        self.assertEqual((self.wb["method"], self.wb["status"]), ("wayback", "ok"))
+        self.assertEqual((self.wb["requested_url"], self.wb["collected_at"]), ("https://orig.test/privacy", "2020-01-05T06:30:00+00:00"))
+        self.assertTrue(self.wb["archive_url"].endswith("/policy"))
+
     def test_warc_and_hashes(self):
         bundle = self.out / self.ok["capture_id"]
         warc = gzip.decompress((bundle / "raw/capture.warc.gz").read_bytes())
@@ -149,14 +156,17 @@ class CollectTest(unittest.TestCase):
     def test_failure_and_load(self):
         self.assertEqual((self.bad["status"], self.bad["failure_reason"]), ("failed", "HTTP 404"))
         conn = self.fx.connect("collect.sqlite")
-        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 3)
+        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 4)
         rows = {r["capture_id"]: r for r in conn.execute("SELECT * FROM capture")}
         ok, bad = rows[self.ok["capture_id"]], rows[self.bad["capture_id"]]
         self.assertEqual((ok["status"], ok["collected_at_kind"], ok["url_basis"]), ("ok", "exact", "manual"))
         self.assertEqual((bad["status"], bad["sha256"]), ("failed", None))
         self.assertEqual(check.run_checks(conn, self.fx.root), [])
-        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 3)  # 재적재해도 행이 늘지 않는다
-        self.assertEqual(conn.execute("SELECT COUNT(*) FROM capture").fetchone()[0], 3)
+        self.assertEqual(collect.load_bundles(conn, self.out, self.fx.root), 4)  # 재적재해도 행이 늘지 않는다
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM capture").fetchone()[0], 4)
+        wb = conn.execute("SELECT method, source_url, collected_at_basis FROM capture WHERE capture_id = ?",
+                          (self.wb["capture_id"],)).fetchone()
+        self.assertEqual(tuple(wb), ("wayback", "https://orig.test/privacy", "Wayback Machine 보관 시각(UTC)"))
         conn.close()
 
 

@@ -187,16 +187,26 @@ class Collector:
         _write(bundle / "text.txt", data, True, files, bundle)
         _write(bundle / "tables.json", b"[]\n", True, files, bundle)
 
-    def capture(self, org_id: str, url: str, source_id: str = None, url_basis: str = "discovered"):
-        self._pace(url)
-        collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        capture_id = stable_id("cap", "playwright", org_id, url, collected_at)
+    def capture(self, org_id: str, url: str, source_id: str = None, url_basis: str = "discovered", archive=None):
+        """archive: {"url": 보관본 주소, "timestamp": YYYYMMDDhhmmss}이면 보관본을 열고 url은 원래 주소로 기록한다."""
+        nav_url = archive["url"] if archive else url
+        self._pace(nav_url)
+        if archive:
+            ts = archive["timestamp"]
+            collected_at = f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}T{ts[8:10]}:{ts[10:12]}:{ts[12:14]}+00:00"
+        else:
+            collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        method = "wayback" if archive else "playwright"
+        capture_id = stable_id("cap", method, org_id, url, collected_at)
         bundle = self.out_dir / capture_id
         files, meta = {}, {
             "capture_id": capture_id, "org_id": org_id, "source_id": source_id, "requested_url": url,
             "url_basis": url_basis, "collected_at": collected_at, "collector_version": COLLECTOR_VERSION,
-            "browser": self._browser.version, "method": "playwright", "warc_scope": sorted(BODY_TYPES | {"pdf"}),
+            "browser": self._browser.version, "method": method, "warc_scope": sorted(BODY_TYPES | {"pdf"}),
         }
+        if archive:
+            meta.update(archive_url=nav_url, collected_at_basis="Wayback Machine 보관 시각(UTC)",
+                        fetched_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         context = self._browser.new_context(locale="ko-KR", viewport={"width": 1280, "height": 900},
                                             user_agent=self.user_agent)
         meta["user_agent"] = self.user_agent
@@ -215,7 +225,7 @@ class Collector:
         responses = []
         page.on("response", lambda r: responses.append((r, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))))
         try:
-            main = page.goto(url, wait_until="domcontentloaded", timeout=self.nav_timeout)
+            main = page.goto(nav_url, wait_until="domcontentloaded", timeout=self.nav_timeout)
             try:
                 page.wait_for_load_state("networkidle", timeout=10000)
             except Exception:
@@ -316,12 +326,13 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
             conn.execute(
                 "INSERT OR IGNORE INTO capture (capture_id, sha256, org_id, method, collector_version, status, "
                 "failure_reason, source_url, url_basis, final_url, http_status, collected_at, collected_at_kind, "
-                "collected_at_basis, effective_at, effective_at_basis, bundle_path) VALUES (?, ?, ?, 'playwright', ?, ?, ?, ?, "
-                "?, ?, ?, ?, 'exact', 'collector clock (UTC)', ?, ?, ?)",
-                (meta["capture_id"], sha, meta["org_id"], meta["collector_version"],
+                "collected_at_basis, effective_at, effective_at_basis, bundle_path) VALUES (?, ?, ?, ?, ?, ?, ?, ?, "
+                "?, ?, ?, ?, 'exact', ?, ?, ?, ?)",
+                (meta["capture_id"], sha, meta["org_id"], meta.get("method", "playwright"), meta["collector_version"],
                  "ok" if sha else "failed", meta.get("failure_reason") if not sha else None,
                  meta["requested_url"], meta.get("url_basis", "discovered"), meta.get("final_url"), meta.get("http_status"),
-                 meta["collected_at"], effective, effective_basis, rel(bundle, root)))
+                 meta["collected_at"], meta.get("collected_at_basis", "collector clock (UTC)"), effective, effective_basis,
+                 rel(bundle, root)))
             kinds = {"text.txt": "text", "tables.json": "tables_json", "raw/dom.html": "dom_html", "raw/document.pdf": "pdf",
                      "raw/screenshot.jpg": "screenshot", "raw/capture.warc.gz": "warc"}
             for name, info in meta.get("files", {}).items():

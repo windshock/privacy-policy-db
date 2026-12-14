@@ -23,6 +23,7 @@ python3 -m ppdb case-report skplanet          # 수동 조사 사례별 판정 �
 python3 -m ppdb pilot select|collect|report   # 시범 수집
 python3 -m ppdb diff 밀알복지재단               # 같은 방침의 버전 간 변경 후보(시행일 순)
 python3 -m ppdb versions --company 세이브더칠드런  # 수집한 방침 페이지의 '이전 방침' 링크를 찾는다 → collect --via version_link
+python3 -m ppdb wayback --company SK플래닛      # Wayback Machine 보관본(연 1회)으로 과거 버전 캡처
 python3 -m ppdb retable --reason '<사유>'      # 표 추출 JS를 고친 뒤 raw/dom.html에서 tables.json 재생성
 python3 -m ppdb stats                         # DB 현황 보고서 reports/db-status-YYYYMMDD.md
 python3 -m ppdb export-legacy                 # DB → 그래프 생성기 입력. 이어서 PPDB_POLICIES_JSON=docs/flow-map/db_export_policies.json PPDB_OUT_SUFFIX=_db node scripts/analyze_depth_weighted_risk.js

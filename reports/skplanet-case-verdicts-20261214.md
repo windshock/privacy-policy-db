@@ -8,24 +8,24 @@
 
 | ID | 서비스 | 유형 | 판정 | 기관별 근거 |
 |---|---|---|---|---|
-| S01 | 행복커뮤니티 / 인공지능 돌봄 | operation | **db_confirmed** | SK텔레콤: db_confirmed (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 14, 반대 방향 주장 40); 행복커넥트: needs_internal_check (원문 1, 이름 언급 0, 주장 0) |
-| S02 | 해피해빗 / 에코시스템 | construction | **business_only** | 행복커넥트: business_only (원문 1, 이름 언급 0, 주장 0); SK텔레콤: business_only (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 0, 반대 방향 주장 40) |
+| S01 | 행복커뮤니티 / 인공지능 돌봄 | operation | **db_confirmed** | SK텔레콤: db_confirmed (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 14, 반대 방향 주장 62); 행복커넥트: needs_internal_check (원문 1, 이름 언급 0, 주장 0) |
+| S02 | 해피해빗 / 에코시스템 | construction | **business_only** | 행복커넥트: business_only (원문 1, 이름 언급 0, 주장 0); SK텔레콤: business_only (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 0, 반대 방향 주장 62) |
 | S03 | 해피해빗 에코얼라이언스 | construction | **collection_gap** | 솔레오: collection_gap (원문 0, 이름 언급 0, 주장 0) |
 | S04 | 실버프렌드 / 시니어 AI 메모리 케어 | construction | **business_only** | SK하이닉스: business_only (원문 1, 이름 언급 0, 주장 0) |
 | S05 | 스마트 병실 / 동탄성심병원 | construction | **business_only** | 한림대학교의료원: business_only (원문 2, 이름 언급 0, 주장 0) |
 | S06 | 대안신용평가 공동사업 | partnership | **business_only** | 크레파스솔루션: business_only (원문 1, 이름 언급 0, 주장 0) |
-| S07 | 행복두끼 기부 | partnership | **business_only** | 행복나래: business_only (원문 13, 이름 언급 0, 주장 0, 반대 방향 주장 2) |
-| S08 | 행복얼라이언스 서포터즈 | partnership | **business_only** | 행복나래: business_only (원문 13, 이름 언급 0, 주장 0, 반대 방향 주장 2) |
+| S07 | 행복두끼 기부 | partnership | **business_only** | 행복나래: business_only (원문 13, 이름 언급 0, 주장 0, 반대 방향 주장 3) |
+| S08 | 행복얼라이언스 서포터즈 | partnership | **business_only** | 행복나래: business_only (원문 13, 이름 언급 0, 주장 0, 반대 방향 주장 3) |
 | S09 | OK캐쉬백 기부금 처리 (밀알복지재단) | outsourcing | **db_confirmed** | 밀알복지재단: db_confirmed (원문 13, 이름 언급 13, 주장 13) |
 | S10 | OK캐쉬백 기부금 처리 (플랜코리아·세이브더칠드런) | outsourcing | **db_confirmed** | 플랜코리아: db_confirmed (원문 1, 이름 언급 1, 주장 1); 세이브더칠드런: db_confirmed (원문 13, 이름 언급 2, 주장 2, **현재 버전에는 없음**(마지막 확인 시행일 2023-03-20)) |
-| S11 | 행복충전 / 행복1톤 | operation | **db_confirmed** | SK가스: db_confirmed (원문 1, 이름 언급 1, 주장 9, 반대 방향 주장 19) |
+| S11 | 행복충전 / 행복1톤 | operation | **db_confirmed** | SK가스: db_confirmed (원문 1, 이름 언급 1, 주장 9, 반대 방향 주장 31) |
 | S12 | SK플래닛 공식 웹사이트 | construction | **business_only** | 행복ICT: business_only (원문 1, 이름 언급 0, 주장 0) |
 | C01 | 착한셔틀 | 후보 | **business_only** | 행복커넥트: business_only (원문 1, 이름 언급 0, 주장 0) |
-| C02 | AI 안부든든 | 후보 | **business_only** | 행복커넥트: business_only (원문 1, 이름 언급 0, 주장 0); SK텔레콤: business_only (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 0, 반대 방향 주장 40) |
-| C03 | AI 콜 케어 / AI 콜 | 후보 | **business_only** | SK텔레콤: business_only (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 0, 반대 방향 주장 40) |
+| C02 | AI 안부든든 | 후보 | **business_only** | 행복커넥트: business_only (원문 1, 이름 언급 0, 주장 0); SK텔레콤: business_only (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 0, 반대 방향 주장 62) |
+| C03 | AI 콜 케어 / AI 콜 | 후보 | **business_only** | SK텔레콤: business_only (원문 13, 이름 언급 13, 주장 800, 서비스명 일치 0, 반대 방향 주장 62) |
 | C04 | 도란도란 / 기존 실버프렌드 | 후보 | **business_only** | SK하이닉스: business_only (원문 1, 이름 언급 0, 주장 0) |
 | C05 | 스마트 병실 확대 / HICU | 후보 | **business_only** | 한림대학교의료원: business_only (원문 2, 이름 언급 0, 주장 0) |
-| C06 | SCM·사회적 가치 플랫폼 | 후보 | **business_only** | 행복나래: business_only (원문 13, 이름 언급 0, 주장 0, 반대 방향 주장 2) |
+| C06 | SCM·사회적 가치 플랫폼 | 후보 | **business_only** | 행복나래: business_only (원문 13, 이름 언급 0, 주장 0, 반대 방향 주장 3) |
 | C07 | T-together / GiveU / WithU | 후보 | **business_only** | 행복ICT: business_only (원문 1, 이름 언급 0, 주장 0) |
 | C08 | 포용적 금융 플랫폼 / 청년5.5 | 후보 | **business_only** | 행복나눔재단: business_only (원문 2, 이름 언급 0, 주장 0); 크레파스솔루션: business_only (원문 1, 이름 언급 0, 주장 0) |
 | C09 | 행복그린넷·장애인표준사업장 IT 서비스 | 후보 | **collection_gap** | 행복그린넷: collection_gap (원문 0, 이름 언급 0, 주장 0) |
