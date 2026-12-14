@@ -13,6 +13,7 @@
 | `data/discovery/policy_sources.jsonl` | 원본(관측 기록) | URL 탐색 결과. 추가만 한다. `ppdb discover`가 쓴다 |
 | `scripts/lib/company_aliases.json` | 원본(규칙) | 회사명 별칭과 무효 토큰. JS `companyName.js`와 Python `ppdb.names`가 함께 쓴다 |
 | `data/discovery/seeds.jsonl` | 원본(사람 기록) | 역방향 시드. `url`이 있으면 방침 URL(`discovered_via=manual`), `domain`만 있으면 `discover` 대상 도메인 |
+| `data/discovery/version_links.jsonl` | 원본(관측 기록) | 방침 페이지에서 찾은 이전 버전 URL(`discovered_via=version_link`). 링크 문구의 첫 날짜를 그 캡처의 시행일로 쓴다(`effective_at_basis=version label: ...`) |
 | `data/discovery/pilot-*.json` | 원본(기록) | 시범 수집 대상과 선정 이유(`ppdb pilot select`) |
 | `data/legacy/quality_overrides.jsonl` | 원본(사람 기록) | 레거시 원문의 수동 품질 판정. SHA-256이 같을 때만 적용 |
 | `data/captures/<capture_id>/` | 원본(관측 기록) | 캡처 번들. `meta.json`·`text.txt`·`tables.json`은 커밋하고 `raw/`(WARC·DOM·스크린샷)는 git에서 뺀다 |

@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_29993aae7fcb25bf",
+ "org_id": "org:세이브더칠드런",
+ "source_id": "src_bb809af63dfce736",
+ "requested_url": "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=784&CATEGORY_NO=2&INDEX=4&FLAG=use",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T01:02:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=784&CATEGORY_NO=2&INDEX=4&FLAG=use",
+ "http_status": 200,
+ "title": "세이브더칠드런",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sc.or.kr/help/page02.do?pageIndex=1&ID=784&CATEGORY_NO=2&INDEX=4&FLAG=use"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://adlc-exchange.toast.com/log"
+  },
+  {
+   "index": 3,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.sc.or.kr&origin=onetag&ceid=129ce689-cba8-4244-bc1b-97e203314e81#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22sc.or.kr%22,%22topUrl%22:%22www.sc.or.kr%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22cba289fc-c6de-4826-9ad4-c7a4aaa2e4b0%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "553196d9f42397a2d09b5203b1a1a1731a8b17cde918a5446911de07236b199c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "553196d9f42397a2d09b5203b1a1a1731a8b17cde918a5446911de07236b199c",
+   "bytes": 29411,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ce79c796120a877cd90790f8e4b7e16792041e7560f77e7b4ef06f7258fe4190",
+   "bytes": 15443,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "18fe7addc164148031125a3d8f3ae77cf2017f3f56e66674b1deec1d6c1f3615",
+   "bytes": 198995,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "003d9312da5f9470288880da944344c3b2d127830dd3ef9c4f56d48d44fc9500",
+   "bytes": 51704,
+   "committed": false
+  }
+ }
+}

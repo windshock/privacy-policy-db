@@ -63,7 +63,11 @@ def _policy_mentions(conn, org_id, subject_names, root):
     return len(docs), hits
 
 
-def verdicts(conn, name: str, root: Path = ROOT):
+def verdicts(conn, name: str, root: Path = ROOT, today: str = None):
+    from datetime import date as _date
+    from .query import effective_captures, latest_captures
+    today = today or _date.today().isoformat()
+    in_force = effective_captures(conn, today) | latest_captures(conn, today)
     case = json.loads(case_path(name, root).read_text(encoding="utf-8"))
     subject = f"org:{canonical_name(case['subject'])}"
     subject_names = name_variants(case["subject"])
@@ -74,12 +78,12 @@ def verdicts(conn, name: str, root: Path = ROOT):
             org = f"org:{canonical_name(cp)}"
             evidence = conn.execute(
                 "SELECT d.claim_id, d.kind, d.status, d.origin, d.task, d.purpose, d.collected_at, d.source_url, "
-                "d.origin_detail, d.from_org_id FROM claim_detail d WHERE d.origin != 'manual_research' AND "
+                "d.origin_detail, d.from_org_id, d.capture_id, d.effective_at FROM claim_detail d WHERE d.origin != 'manual_research' AND "
                 "((d.from_org_id = ? AND d.to_org_id = ?) OR (d.from_org_id = ? AND d.to_org_id = ?))",
                 (org, subject, subject, org)).fetchall()
             via = [r for r in conn.execute(
                 "SELECT d.claim_id, d.kind, d.status, d.origin, d.task, d.purpose, d.collected_at, d.source_url, "
-                "d.origin_detail, d.from_org_id FROM claim_detail d WHERE d.kind = 'sub_outsourcing' AND d.from_org_id = ? "
+                "d.origin_detail, d.from_org_id, d.capture_id, d.effective_at FROM claim_detail d WHERE d.kind = 'sub_outsourcing' AND d.from_org_id = ? "
                 "AND json_extract(d.origin_detail, '$.parent') IS NOT NULL", (org,))
                    if canonical_name(json.loads(r["origin_detail"]).get("parent")) == canonical_name(case["subject"])]
             docs, mentions = _policy_mentions(conn, org, subject_names, root)
@@ -107,6 +111,8 @@ def verdicts(conn, name: str, root: Path = ROOT):
             per_cp.append({
                 "counterparty": cp, "org_id": org, "verdict": verdict, "policy_docs": docs, "docs_naming_subject": mentions,
                 "claims": len(claims), "reverse_claims": len(reverse), "service_scoped": service_scoped,
+                "in_current_version": any(c["capture_id"] in in_force for c in (service_hits or claims)) if claims else None,
+                "last_seen_effective": max((c["effective_at"] or "" for c in (service_hits or claims)), default="") or None,
                 "verified": sum(c["status"] == "verified" for c in claims),
                 "service_matched_claims": len(service_hits),
                 "latest_collected_at": max((c["collected_at"] or "" for c in claims), default=None) or None,
@@ -153,6 +159,8 @@ def render(result, date: str) -> str:
                 s += f", 서비스명 일치 {p['service_matched_claims']}"
             if p["verified"]:
                 s += f", verified {p['verified']}"
+            if p["in_current_version"] is False:
+                s += f", **현재 버전에는 없음**(마지막 확인 시행일 {p['last_seen_effective'] or '미상'})"
             if p["reverse_claims"]:
                 s += f", 반대 방향 주장 {p['reverse_claims']}"
             parts.append(s + ")")

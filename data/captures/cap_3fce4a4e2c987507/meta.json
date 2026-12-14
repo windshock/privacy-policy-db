@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3fce4a4e2c987507",
+ "org_id": "org:행복커넥트",
+ "source_id": "src_35b68787c15704d9",
+ "requested_url": "http://happyconnect.co.kr/bbs/board.php?bo_table=news&wr_id=92",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T01:02:59+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://happyconnect.co.kr/bbs/board.php?bo_table=news&wr_id=92",
+ "http_status": 200,
+ "title": "인공지능 돌봄서비스 개인정보처리방침('22.12.01.~) > 보도자료 | 재단법인 행복커넥트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://happyconnect.co.kr/bbs/board.php?bo_table=news&wr_id=92"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "50ba407c7a69f85307886435976d9aaebd4752fc1f9a3476394386dec85f74a2",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "50ba407c7a69f85307886435976d9aaebd4752fc1f9a3476394386dec85f74a2",
+   "bytes": 1760,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0dadd22180649b4999b6089b7c6c6ffb3b632ee009dd09116512f89a78c5e1e7",
+   "bytes": 20839,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e6d3750d693a3b58ca38286f8e4c693df64c01d11bb0091de200cd3313d6081e",
+   "bytes": 5895,
+   "committed": false
+  }
+ }
+}

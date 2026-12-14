@@ -5,8 +5,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from . import audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats
-from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS
+from . import audit, casestudy, changes, check, collect, db, discover, exporter, extract, legacy, pilot, query, reviews, stats, versions
+from .util import DEFAULT_DB, DISCOVERY, LEGACY_JSON, POLICIES_DIR, PROVENANCE, QUALITY_OVERRIDES, REVIEWS, ROOT, SEEDS, VERSION_LINKS
 
 
 def cmd_init(args):
@@ -55,7 +55,9 @@ def cmd_build(args):
     run_id, counts = legacy.import_legacy(conn, Path(args.json), POLICIES_DIR, PROVENANCE, ROOT, QUALITY_OVERRIDES)
     sources = discover.load(conn, DISCOVERY)
     sources += discover.load_seeds(conn, SEEDS)
+    sources += versions.load(conn, VERSION_LINKS)
     bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
+    versions.apply_label_dates(conn, VERSION_LINKS)
     extracted = extract.run(conn, ROOT)
     case_claims = casestudy.load(conn, "skplanet", ROOT)
     change_count = changes.run(conn)
@@ -227,6 +229,16 @@ def cmd_export_legacy(args):
           "node scripts/analyze_depth_weighted_risk.js && (같은 환경변수로) node scripts/build_sector_map_html.js")
 
 
+def cmd_versions(args):
+    from .names import canonical_name
+    conn = db.connect(args.db)
+    orgs = [f"org:{canonical_name(c)}" for c in args.company]
+    rows = versions.run(conn, ROOT, orgs, VERSION_LINKS, args.max)
+    versions.load(conn, VERSION_LINKS)
+    from collections import Counter
+    print(len(rows), dict(Counter(r["how"] for r in rows)), dict(Counter(r["org_id"] for r in rows)), f"-> {VERSION_LINKS}")
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ppdb", description="개인정보처리방침 관계 DB")
     p.add_argument("--db", default=str(DEFAULT_DB))
@@ -252,7 +264,7 @@ def main(argv=None):
     d.set_defaults(func=cmd_discover)
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
-    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual"])
+    co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link"])
     co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
     co.add_argument("--limit", type=int)
     co.add_argument("--status", action="append", choices=["active", "candidate"])
@@ -281,6 +293,10 @@ def main(argv=None):
     ex = sub.add_parser("export-legacy", help="DB를 레거시 그래프 생성기 입력 형식으로 내보낸다")
     ex.add_argument("--as-of", default=date.today().isoformat())
     ex.set_defaults(func=cmd_export_legacy)
+    ve = sub.add_parser("versions", help="수집한 방침 페이지에서 이전 버전 링크를 찾는다")
+    ve.add_argument("--company", action="append", required=True)
+    ve.add_argument("--max", type=int, default=12, help="방침 페이지당 최대 버전 수(최근 순)")
+    ve.set_defaults(func=cmd_versions)
     sub.add_parser("import-reviews", help="reviews.jsonl을 재적용").set_defaults(func=cmd_import_reviews)
     sub.add_parser("check", help="무결성 검사").set_defaults(func=cmd_check)
     q = sub.add_parser("query", help="기업 기준 유입·유출 조회")

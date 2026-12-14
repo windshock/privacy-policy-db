@@ -107,6 +107,20 @@ class TextTablesTest(unittest.TestCase):
         self.assertEqual(tables[0]["rows"][1:], [["(주)가상A", "결제", "탈퇴 시"], ["(주)가상B", "포인트", "탈퇴 시"]])
 
 
+class VersionLinkTest(unittest.TestCase):
+    def test_links_options_and_label_dates(self):
+        from ppdb import versions
+        dom = ('<a href="/etc/privacy_230529.do">2023년 05월 29일 개인정보처리방침</a><a href="/about">회사소개</a>'
+               '<a href="/files/old.pdf">이전 방침(PDF)</a><a href="https://other.test/p">이전 방침</a>'
+               '<select><option value="91">2025-09-24 ~ 2025-10-27 적용</option><option value="x y">기타</option></select>')
+        found = versions.find_versions("https://a.test/etc/privacy.do", dom, ["https://a.test/etc/privacy.do?seqNo=5"])
+        self.assertEqual([(u, h) for u, _, h in found], [
+            ("https://a.test/etc/privacy_230529.do", "link"), ("https://a.test/files/old.pdf", "skipped_pdf"),
+            ("https://a.test/etc/privacy.do?seqNo=91", "option_param")])
+        m = versions.LABEL_DATE.search("이전 개인정보처리방침 (2026년 9월 8일~2026년 11월 2일)")
+        self.assertEqual(m.groups(), ("2026", "9", "8"))
+
+
 class NameFilterTest(unittest.TestCase):
     def test_rejects_durations_cookies_and_trailing_etc(self):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])

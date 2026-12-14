@@ -11,6 +11,7 @@ QUALITY_OVERRIDES = ROOT / "data/legacy/quality_overrides.jsonl"
 REVIEWS = ROOT / "data/reviews/reviews.jsonl"
 DISCOVERY = ROOT / "data/discovery/policy_sources.jsonl"
 SEEDS = ROOT / "data/discovery/seeds.jsonl"
+VERSION_LINKS = ROOT / "data/discovery/version_links.jsonl"
 MIGRATIONS = ROOT / "database/migrations"
 
 
