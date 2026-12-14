@@ -54,7 +54,7 @@
 - `capture`: 어떤 URL을 언제 수집했다는 사건 하나.
   - `collected_at_kind`: `exact`, `upper_bound`(이 시각 이전 수집), `unknown`. 레거시 원문은 모두 원본 레포 최초 커밋 시각(2026-06-30T13:14:22+09:00)을 `upper_bound`로 가진다.
   - `url_basis`: `header`, `header_redirect`(검색 그라운딩 리디렉트만 있어 URL을 비움), `discovered`, `manual`, `unknown`.
-  - `effective_at`: 시행일. 레거시 이관에서는 추출하지 않는다(`effective_at_basis=not_extracted`).
+  - `effective_at`: 시행일 후보. 원문의 '시행일자' 표현을 '공고일자'보다 우선하고, 수집일 이후 날짜는 쓰지 않는다. `effective_at_basis`에 근거 문구(`text: '...'`)를 남기며, 표현이 없으면 `no_date_phrase`다. 확정값이 아니다.
 - `capture_artifact`: 캡처 번들 파일(WARC, DOM, 표 JSON 등). 레거시는 `raw_text` 하나다.
 - `policy_source`: 방침 URL 후보와 탐색 경로(`discovered_via`), 상태(`active`, `candidate`, `rejected`, `gone`).
 - `legacy_record`: 레거시 JSON 레코드 하나. `record_id`는 `<입력 sha256 앞 12자>:<배열 인덱스>`다. `source_kind`는 `raw_file`, `manual_entry`(`ground_truth*`), `missing_file`이다.
@@ -81,6 +81,7 @@
 | `claim_grade` | `primary_located`(자동 위치나 검토 인용이 원문 한 곳에 일치, `exact`), `primary_unlocated`(원문은 있으나 위치 미확정), `no_primary`(원문 없음), `secondary`(2차 자료) |
 | `claim_detail` | 주장 + 상태 + 등급 + 캡처 시점 + 원문 품질 |
 | `edge` | `(from, to, kind)`별 주장 수, 상태별 수, 최초·최종 수집일 |
+| `change_candidate`(테이블) | 같은 방침 계열(호스트 + 날짜 접미사·쿼리를 뺀 경로)의 연속 버전에서 상대 조직별로 `added`/`removed`/`changed`. 유형이 바뀌면 `kind`에 `이전→다음`을 적는다. 빌드 때 다시 계산한다 |
 | `org_relations` | 조직 기준 `incoming`/`outgoing`. 두 방향 모두 같은 `claim_id`를 가리킨다 |
 
 `ppdb query`는 여기에 `via`(경유)를 더한다. 다른 기업 방침에서 이 조직이 `parent`(상위 수탁자)로 적힌 재위탁 주장이다. 예: SKT 방침의 "SK플래닛 → 아슈리온코리아" 재위탁.

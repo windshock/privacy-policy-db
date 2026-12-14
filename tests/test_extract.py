@@ -99,6 +99,14 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(len(incoming["rows"]), 2)
 
 
+class TextTablesTest(unittest.TestCase):
+    def test_tab_blocks_become_tables(self):
+        text = "제4조(개인정보의 처리 위탁)\n안내 문장\n수탁업체\t위탁업무 내용\t보유기간\n\n(주)가상A\t결제\t탈퇴 시\n\n(주)가상B\t포인트\t탈퇴 시\n제5조\n"
+        tables = extract.text_tables(text)
+        self.assertEqual(len(tables), 1)
+        self.assertEqual(tables[0]["rows"][1:], [["(주)가상A", "결제", "탈퇴 시"], ["(주)가상B", "포인트", "탈퇴 시"]])
+
+
 class NameFilterTest(unittest.TestCase):
     def test_rejects_durations_cookies_and_trailing_etc(self):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])

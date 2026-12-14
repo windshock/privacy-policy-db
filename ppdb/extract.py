@@ -137,7 +137,7 @@ def row_claims(specs, sub_spec, row):
     return out
 
 
-def extract_capture(conn, capture, text: str, tables: list, counts: Counter):
+def extract_capture(conn, capture, text: str, tables: list, counts: Counter, version: str = VERSION):
     from_org = capture["org_id"]
     previous = None  # 머리글만 있는 표 다음에 본문 표가 오는 경우를 잇는다
     for t_index, table in enumerate(tables):
@@ -195,7 +195,7 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter):
             cell = lambda i: row[i].strip() if i is not None and i < len(row) else ""
             for kind, name_cell, task_value, parent in row_claims(specs, sub_spec, row):
                 for p_index, name in enumerate(split_names(name_cell)):
-                    to_org = ensure_org(conn, name, VERSION)
+                    to_org = ensure_org(conn, name, version)
                     if not to_org or to_org == from_org:
                         counts["rows_skipped_name"] += 1
                         continue
@@ -208,30 +208,59 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter):
                         detail["service"] = cell(service_col)
                     if parent:
                         detail["parent"] = parent
-                    claim_id = stable_id("clm", capture["capture_id"], VERSION, t_index, kind, r_index, p_index, name)
+                    claim_id = stable_id("clm", capture["capture_id"], version, t_index, kind, r_index, p_index, name)
                     is_tp = kind == "third_party_provision"
                     conn.execute(
                         "INSERT OR IGNORE INTO claim (claim_id, run_id, from_org_id, to_org_id, to_name_raw, kind, task, "
                         "task_status, purpose, data_categories, origin, origin_detail, extractor_version, capture_id, "
                         "item_index) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'extractor', ?, ?, ?, ?)",
-                        (claim_id, RUN_ID, from_org, to_org, name, kind, None if is_tp else task_value,
+                        (claim_id, f"extract:{version}", from_org, to_org, name, kind, None if is_tp else task_value,
                          "present" if task_value else "missing", task_value if is_tp else None,
-                         cell(items_col) or None, dumps(detail), VERSION, capture["capture_id"], r_index))
+                         cell(items_col) or None, dumps(detail), version, capture["capture_id"], r_index))
                     status, start_pos, end_pos, quote = locate_row(text, name, kind, task_value)
                     conn.execute("INSERT OR IGNORE INTO evidence (evidence_id, claim_id, capture_id, quote, char_start, "
                                  "char_end, locator_status, method) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-                                 (stable_id("ev", claim_id, VERSION), claim_id, capture["capture_id"], quote, start_pos,
-                                  end_pos, status, f"{VERSION}-locator"))
+                                 (stable_id("ev", claim_id, version), claim_id, capture["capture_id"], quote, start_pos,
+                                  end_pos, status, f"{version}-locator"))
                     counts[f"claims_{kind}"] += 1
                     counts[f"evidence_{status}"] += 1
+
+
+TEXT_VERSION = "text-v1"
+
+
+def text_tables(text: str):
+    """본문의 탭 구분 블록을 표처럼 만든다. 머리글 줄 다음에 같은 열 수의 행이 이어진다(빈 줄 허용)."""
+    lines = text.split("\n")
+    out, i = [], 0
+    while i < len(lines):
+        cells = lines[i].split("\t")
+        if len(cells) >= 2 and header_index([cells]) == 0 and classify_table(cells):
+            rows, j = [cells], i + 1
+            while j < len(lines):
+                if not lines[j].strip():
+                    j += 1
+                    continue
+                row = lines[j].split("\t")
+                if len(row) < 2 or len(row) > len(cells) + 1:
+                    break
+                rows.append(row + [""] * (len(cells) - len(row)))
+                j += 1
+            if len(rows) > 1:
+                out.append({"frame": 0, "index": len(out), "header_row": 0, "rows": rows, "text_line": i + 1})
+            i = j
+        else:
+            i += 1
+    return out
 
 
 def run(conn, root: Path = ROOT):
     counts = Counter()
     with conn:
-        conn.execute("INSERT OR IGNORE INTO import_run (run_id, kind, input_path, input_sha256, tool_version, started_at) "
-                     "VALUES (?, 'extract', 'data/captures', NULL, ?, ?)",
-                     (RUN_ID, VERSION, datetime.now(timezone.utc).isoformat(timespec="seconds")))
+        for version in (VERSION, TEXT_VERSION):
+            conn.execute("INSERT OR IGNORE INTO import_run (run_id, kind, input_path, input_sha256, tool_version, started_at) "
+                         "VALUES (?, 'extract', 'data/captures', NULL, ?, ?)",
+                         (f"extract:{version}", version, datetime.now(timezone.utc).isoformat(timespec="seconds")))
         for cap in conn.execute("SELECT c.capture_id, c.org_id, c.bundle_path, d.raw_path FROM capture c "
                                 "JOIN document d ON d.sha256 = c.sha256 WHERE c.method != 'legacy' AND c.status = 'ok' "
                                 "ORDER BY c.capture_id").fetchall():
@@ -239,7 +268,15 @@ def run(conn, root: Path = ROOT):
             if not tables_path.exists():
                 continue
             text = (root / cap["raw_path"]).read_text(encoding="utf-8")
+            before = counts["claims_total"] = sum(v for k, v in counts.items() if k.startswith("claims_") and k != "claims_total")
             extract_capture(conn, cap, text, json.loads(tables_path.read_text(encoding="utf-8")), counts)
+            after = sum(v for k, v in counts.items() if k.startswith("claims_") and k != "claims_total")
+            if after == before:  # <table>이 없거나 관계 표를 못 찾으면 탭 구분 본문을 표로 본다
+                fallback = Counter()
+                extract_capture(conn, cap, text, text_tables(text), fallback, TEXT_VERSION)
+                for k, v in fallback.items():
+                    counts[f"text_{k}"] += v
             counts["captures"] += 1
+        counts.pop("claims_total", None)
         conn.execute("UPDATE import_run SET counts_json = ? WHERE run_id = ?", (dumps(dict(counts)), RUN_ID))
     return dict(counts)
