@@ -160,6 +160,27 @@ class DedupeTest(unittest.TestCase):
         finally:
             fx.close()
 
+    def test_dedup_chain_resolves_to_original(self):
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            caps = Path(tmp)
+            for cid, dedup in (("cap_a", None), ("cap_b", "cap_a"), ("cap_c", "cap_b")):
+                (caps / cid).mkdir()
+                meta = {"capture_id": cid, "status": "ok", "collected_at": cid, "requested_url": "u", "files": {}}
+                if dedup:
+                    meta["dedup_of"] = dedup
+                (caps / cid / "meta.json").write_text(json.dumps(meta), encoding="utf-8")
+            (caps / "cap_a/tables.json").write_text("[]", encoding="utf-8")
+            (caps / "cap_b/tables.json").write_text("[]", encoding="utf-8")  # 되살아난 파일
+            self.assertEqual(collect.bundle_file(caps, {"capture_id": "cap_c", "dedup_of": "cap_b"}, "tables.json"),
+                             caps / "cap_b/tables.json")
+            collect.dedupe_bundles(caps)
+            self.assertFalse((caps / "cap_b/tables.json").exists())
+            self.assertEqual(json.loads((caps / "cap_c/meta.json").read_text())["dedup_of"], "cap_a")
+            self.assertEqual(collect.bundle_file(caps, {"capture_id": "cap_c", "dedup_of": "cap_b"}, "tables.json"),
+                             caps / "cap_a/tables.json")
+
 
 class NameFilterTest(unittest.TestCase):
     def test_rejects_durations_cookies_and_trailing_etc(self):

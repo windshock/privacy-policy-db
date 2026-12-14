@@ -484,7 +484,15 @@ def dedupe_bundles(captures_dir: Path = CAPTURES):
     for _, meta_path, meta in sorted(metas, key=lambda x: x[0]):
         files = meta.get("files", {})
         key = (meta.get("requested_url"), files.get("text.txt", {}).get("sha256"), files.get("tables.json", {}).get("sha256"))
-        if None in key[1:] or meta.get("dedup_of"):
+        if meta.get("dedup_of"):
+            # 이미 원본을 가리키는 번들에 파일이 되살아났으면(checkout·동기화) 다시 지운다.
+            for name in ("text.txt", "tables.json"):
+                path = meta_path.parent / name
+                if path.exists():
+                    path.unlink()
+                    removed += 1
+            continue
+        if None in key[1:]:
             continue
         if key not in first:
             first[key] = meta["capture_id"]
@@ -495,12 +503,27 @@ def dedupe_bundles(captures_dir: Path = CAPTURES):
         meta["dedup_of"] = first[key]
         meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         removed += 1
+    # 연결이 두 단계 이상이면(A→B→원본) 원본을 바로 가리키게 다시 쓴다.
+    target = {m["capture_id"]: m.get("dedup_of") for _, _, m in metas}
+    for _, meta_path, meta in metas:
+        root = meta.get("dedup_of")
+        seen = set()
+        while root and target.get(root) and root not in seen:
+            seen.add(root)
+            root = target[root]
+        if root and root != meta.get("dedup_of"):
+            meta["dedup_of"] = root
+            meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return removed
 
 
 def bundle_file(captures_dir: Path, meta: dict, name: str) -> Path:
     """dedup_of를 따라가 실제 파일 경로를 돌려준다."""
     path = captures_dir / meta["capture_id"] / name
-    if path.exists() or not meta.get("dedup_of"):
-        return path
-    return captures_dir / meta["dedup_of"] / name
+    seen = set()
+    while not path.exists() and meta.get("dedup_of") and meta["dedup_of"] not in seen:
+        seen.add(meta["dedup_of"])
+        path = captures_dir / meta["dedup_of"] / name
+        parent = captures_dir / meta["dedup_of"] / "meta.json"
+        meta = json.loads(parent.read_text(encoding="utf-8")) if parent.exists() else {}
+    return path

@@ -391,8 +391,10 @@ def run(conn, root: Path = ROOT):
             tables_path = root / cap["bundle_path"] / "tables.json"
             if not tables_path.exists():
                 meta_path = root / cap["bundle_path"] / "meta.json"
-                dedup = json.loads(meta_path.read_text(encoding="utf-8")).get("dedup_of") if meta_path.exists() else None
-                tables_path = (root / cap["bundle_path"]).parent / dedup / "tables.json" if dedup else tables_path
+                if meta_path.exists():
+                    from .collect import bundle_file
+                    tables_path = bundle_file((root / cap["bundle_path"]).parent,
+                                              json.loads(meta_path.read_text(encoding="utf-8")), "tables.json")
             if not tables_path.exists():
                 continue
             text = (root / cap["raw_path"]).read_text(encoding="utf-8")
