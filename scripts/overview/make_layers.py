@@ -23,6 +23,7 @@ OWN_BRANDS = {"skplanet.com", "skplanet.co.kr", "skplanet.ai", "okcashbag.com", 
 CASE_ROW_SERVICE = {"S01": "행복커뮤니티", "S02": "해피해빗", "S07": "행복두끼 기부", "S08": "행복얼라이언스",
                     "S11": "행복충전", "doc": "AIR (사례 문서)"}
 MAX_HOSTS_PER_SERVICE = 6
+SUBJECT_BANDS = {}  # ppdb assets-bands 결과(대상이 쓰는 /24)
 
 PAL = {"policy": "#8a8880", "play": "#2a78d6", "ct_org": "#eb6834", "guess": "#c98500", "dns": "#b9b7b0",
        "out_subject": "#2a78d6", "out_skt": "#1baf7a", "out_cloud": "#9a988f", "out_other": "#6250d6"}
@@ -51,6 +52,9 @@ def build():
     svcs = assets.services(conn, SUBJECT, ROOT, AS_OF)
     A = json.loads((ROOT / "data/assets-private/assets.json").read_text(encoding="utf-8"))
     G = json.loads((ROOT / "data/assets-private/guess.json").read_text(encoding="utf-8"))
+    bp = ROOT / "data/assets-private/bands.json"
+    global SUBJECT_BANDS
+    SUBJECT_BANDS = json.loads(bp.read_text(encoding="utf-8"))["bands"] if bp.exists() else {}
     H = A["hosts"]
 
     principals = {}          # org -> {kinds, n}
@@ -247,7 +251,8 @@ def render(principals, services, hosts, bands, edges, cols):
         elif n.startswith("host:"):
             h = n[5:]
             hv = hosts[h]
-            mark = "found" if h == "rbt.nate.com" else ""
+            inb = any(ip.rsplit(".", 1)[0] + ".0/24" in SUBJECT_BANDS for ip in hv["ips"])
+            mark = ("found " if h == "rbt.nate.com" else "") + ("inband" if inb else "")
             divs.append(f'<div class="nd host {mark}" style="left:{x}px;top:{y}px;width:{Wd[3]}px">{e(h)}'
                         f'{"" if hv["ips"] else "<span>해석 안 됨</span>"}</div>')
         elif n.startswith("band:"):
@@ -255,7 +260,9 @@ def render(principals, services, hosts, bands, edges, cols):
             # 서로 다른 서비스의 서로 다른 호스트가 같은 대역에 있을 때만 강조(호스트 하나가 여러 서비스에 걸린 것은 제외)
             svc_of = {h: frozenset(a for a, bb, st, _ in edges if bb == f"host:{h}" and a.startswith("svc:")) for h in b["hosts"]}
             shared = len(b["hosts"]) > 1 and len(set().union(*svc_of.values())) > 1 and len(set(svc_of.values())) > 1
-            divs.append(f'<div class="nd band {b["kind"]} {"shared" if shared else ""}" style="left:{x}px;top:{y}px;width:{Wd[4]}px">'
+            subj = n[5:] in SUBJECT_BANDS
+            kind = "out_subject" if subj else b["kind"]
+            divs.append(f'<div class="nd band {kind} {"shared" if shared else ""}" style="left:{x}px;top:{y}px;width:{Wd[4]}px">'
                         f'{e(n[5:])}<span>{e(b["owner"])} · {len(b["hosts"])}</span></div>')
     heads = [(0, "① 방침 관계층: 원청", "남의 방침에서 SK플래닛을 적은 곳(역방향 조회)"),
              (2, "② 서비스층", "방침의 서비스 열·업무"),
@@ -268,8 +275,9 @@ def render(principals, services, hosts, bands, edges, cols):
  <div><b>원청 → SK플래닛</b><i style="border-color:#2a78d6"></i>위탁 <i style="border-color:#eb6834"></i>제3자 제공 <i style="border-color:#6250d6"></i>둘 다</div>
  <div><b>서비스 → 호스트 근거</b><i style="border-color:#2a78d6"></i>앱스토어(개발사 일치) <i style="border-color:#8a8880"></i>방침 원문·사례 문서 URL
    <i class="d" style="border-color:#c98500"></i>사업 단어 이름 추측 <i class="d2" style="border-color:#eb6834"></i>SK플래닛 명의 인증서</div>
- <div><b>IP 대역 소유</b><s style="background:#2a78d6"></s>SK플래닛 <s style="background:#1baf7a"></s>SKT·SKB·SK㈜ <s style="background:#9a988f"></s>클라우드·CDN <s style="background:#6250d6"></s>기타
-   · <u>굵은 테두리</u> = 서로 다른 서비스가 같은 대역을 씀</div>
+ <div><b>IP 대역 소유</b><s style="background:#2a78d6"></s>SK플래닛(인증서·도메인 등록인·IP 등록 정보 근거) <s style="background:#1baf7a"></s>SKT·SKB·SK㈜ <s style="background:#9a988f"></s>클라우드·CDN <s style="background:#6250d6"></s>기타
+   · <u>주황 테두리</u> = 서로 다른 서비스가 같은 대역을 씀
+   · 호스트 <u>파랑 테두리</u> = 그 대역 안</div>
 </div>"""
     W_px = 1990
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>층별 관계 상세 — SK플래닛 사례</title>
@@ -297,7 +305,8 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:8px;a
 .band{{font-family:"SF Mono",Menlo,monospace;font-size:12.5px;border-left:5px solid}}
 .band span{{font-family:"Apple SD Gothic Neo",sans-serif}}
 .band.out_subject{{border-left-color:#2a78d6}}.band.out_skt{{border-left-color:#1baf7a}}.band.out_cloud{{border-left-color:#9a988f}}.band.out_other{{border-left-color:#6250d6}}
-.band.shared{{border:2px solid #eb6834;border-left-width:5px;background:#fdf6f1}}
+.band.shared{{border-top:2px solid #eb6834;border-right:2px solid #eb6834;border-bottom:2px solid #eb6834;background:#fdf6f1}}
+.host.inband{{border:2px solid #2a78d6}}
 .hub{{position:absolute;background:#0b2a4f;color:#fff;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:22px;font-weight:800}}
 .hub small{{font-size:13px;font-weight:600;color:#cfe0f5;margin-top:6px}}
 .foot{{position:absolute;left:40px;bottom:24px;font-size:13px;color:#7a7873;width:1900px;line-height:1.6}}

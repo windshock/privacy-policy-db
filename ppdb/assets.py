@@ -225,6 +225,15 @@ def ip_owner(net: Net, ip: str):
 OWNER_SKP = re.compile(r"sk\s*planet|skplanet|에스케이\s*플래닛|sk플래닛", re.I)
 
 
+CLOUD_RE = re.compile(r"amazon|cloudflare|akamai|google|fastly|microsoft|wix|ntruss|naver cloud|alibaba|vercel|github|"
+                      r"xserver|gabia|team internet|hivelocity|railway|digitalocean|ovh|hetzner", re.I)
+PRIVATE_RE = re.compile(r"^(10\.|172\.(1[6-9]|2\d|3[01])\.|192\.168\.|127\.|169\.254\.)")
+
+
+def band24(ip: str) -> str:
+    return ip.rsplit(".", 1)[0] + ".0/24"
+
+
 def run(conn, root: Path, subject: str, out_dir: Path, as_of: str, play=True, ct_org_names=("SK Planet", "SK planet Co., Ltd.")):
     out_dir.mkdir(parents=True, exist_ok=True)
     net = Net(out_dir / "http-cache.jsonl")
@@ -318,8 +327,9 @@ def render(res) -> str:
              "공개 자료(방침 원문, Google Play, crt.sh, 공개 DNS, RIPEstat, RDAP)만 썼고 "
              "능동 스캔은 하지 않았다. 도메인 명의와 IP 소유자는 운영 주체와 다를 수 있다.", "",
              f"- 서비스 {len(res['services'])}개, 호스트 후보 {len(hosts)}개, 해석되는 호스트 {sum(bool(h['dns']['ips']) for h in hosts.values())}개",
-             f"- IP 소유자에 대상 이름이 나오는 호스트 {sum(h['owner_is_subject'] for h in hosts.values())}개", "",
-             "## 서비스별", ""]
+             f"- IP 소유자에 대상 이름이 나오는 호스트 {sum(h['owner_is_subject'] for h in hosts.values())}개",
+             ""]
+    lines += ["## 서비스별", ""]
     for s in res["services"]:
         lines += [f"### {s['counterparty']} / {s['service']}", "",
                   f"- 관계: {', '.join(s['kinds'])}. 업무: {esc('; '.join(s['tasks'])[:200])}"]
@@ -431,9 +441,145 @@ def render_guess(res) -> str:
              f"- 시도한 이름 {res['tried']}개, 기반 도메인 {len(res['bases'])}개. 공개 DNS(dns.google)만 물었고 서버에는 접속하지 않았다.",
              f"- 와일드카드 DNS인 기반 도메인: {', '.join(f'{b} → {v}' for b, v in res['wildcard_bases'].items()) or '없음'}",
              f"- 해석된 이름 {len(res['found'])}개 중 와일드카드 기준선이 아닌 것 {len(real)}개", "",
+             "",
              "| 호스트 | 사례 행 | IP / CNAME | 소유자(ASN) | 같은 IP의 아는 호스트 | 같은 /24의 아는 호스트 |", "|---|---|---|---|---|---|"]
     for f in sorted(real, key=lambda f: (f["base"], f["host"])):
         owner = "; ".join(sorted({o["asns"][0] if o["asns"] else "?" for o in f.get("owners", [])}))
         lines.append(f"| {f['host']} | {f['row']} | {esc(', '.join(f['ips'][:2]) or ', '.join(f['cnames'][:1]))} | {esc(owner)} | "
                      f"{esc(', '.join(f['same_ip_as']))} | {esc(', '.join(f['same_24_as'][:3]))} |")
+    return "\n".join(lines) + "\n"
+
+
+# 5. 대상이 쓰는 IP 대역(/24)과 그 안의 호스트 -------------------------------------------------------------------------
+
+SUBJECT_NAME_RE = re.compile(r"sk\s*planet|skplanet|에스케이\s*플래닛|sk\s*플래닛", re.I)
+
+
+def whois_query(server: str, query: str, timeout=12):
+    """43번 포트 WHOIS(IPv4). 클러스터에서는 막혀 있어 맥 등 열린 곳에서 돌린다."""
+    import socket
+    ip = socket.getaddrinfo(server, 43, socket.AF_INET)[0][4][0]
+    with socket.create_connection((ip, 43), timeout=timeout) as sock:
+        sock.sendall((query + "\r\n").encode())
+        chunks = []
+        while True:
+            data = sock.recv(4096)
+            if not data:
+                break
+            chunks.append(data)
+    return b"".join(chunks).decode("utf-8", "replace")
+
+
+def domain_registrant(cache: dict, domain: str):
+    """등록 도메인의 등록인. .kr은 KISA, .com/.net은 등록기관 WHOIS(가려져 있거나 응답이 없으면 None)."""
+    if domain in cache:
+        return cache[domain]
+    value = None
+    try:
+        if domain.endswith(".kr"):
+            m = re.search(r"^등록인\s*:\s*(.+)$", whois_query("whois.kr", domain), re.M)
+            value = m.group(1).strip() if m else None
+        elif domain.endswith((".com", ".net")):
+            m = re.search(r"Registrar WHOIS Server:\s*(\S+)", whois_query("whois.verisign-grs.com", domain))
+            if m:
+                text = whois_query(m.group(1), domain, timeout=8)
+                m2 = re.search(r"^Registrant (?:Organization|Name)\s*:\s*(.+)$", text, re.M | re.I)
+                value = m2.group(1).strip() if m2 else None
+    except OSError:
+        value = None
+    cache[domain] = value
+    return value
+
+
+def build_bands(hosts: dict, registrants: dict, since: str):
+    """세 가지 공개 근거로 대상이 쓰는 /24를 만든다.
+
+    - cert: 대상 명의(O=) 인증서, since 이후 갱신(분사·종료 사업의 옛 인증서 제외)
+    - registrant: 도메인 등록인이 대상
+    - ip_owner: IP 등록 정보(RDAP)에 대상 이름
+    클라우드·CDN(남과 같이 씀)과 사설 IP는 빼고, ASN 단위는 통신사 전체라 쓰지 않는다.
+    hosts: {host: {"ips": [...], "owners": [...], "sources": [...], "ct_org": {...}}}
+    """
+    bands = {}
+    for h, v in hosts.items():
+        seeds = []
+        if "ct_org" in v.get("sources", ()) and ((v.get("ct_org") or {}).get("last") or "") >= since:
+            seeds.append("cert")
+        reg = registrants.get(registered_domain(h))
+        if reg and SUBJECT_NAME_RE.search(reg):
+            seeds.append("registrant")
+        if SUBJECT_NAME_RE.search(json.dumps(v.get("owners", []), ensure_ascii=False)):
+            seeds.append("ip_owner")
+        v["seeds"] = seeds
+        if not seeds:
+            continue
+        owners = v.get("owners") or []
+        for i, ip in enumerate(v.get("ips", [])[:3]):
+            o = owners[i] if i < len(owners) else {}
+            if PRIVATE_RE.match(ip) or CLOUD_RE.search(json.dumps(o, ensure_ascii=False)):
+                continue
+            e = bands.setdefault(band24(ip), {"owner": (o.get("asns") or ["?"])[0], "seed_hosts": {}})
+            e["seed_hosts"].setdefault(h, seeds)
+    for v in hosts.values():
+        v["band"] = next((band24(ip) for ip in v.get("ips", []) if band24(ip) in bands), None)
+        v["private_ip"] = any(PRIVATE_RE.match(ip) for ip in v.get("ips", []))
+    return bands
+
+
+def bands_run(out_dir: Path, as_of: str, whois=True):
+    """assets.json·guess.json을 합쳐 대역을 만들고 bands.json·bands.md를 쓴다. WHOIS는 whois-cache.json에 쌓는다."""
+    A = json.loads((out_dir / "assets.json").read_text(encoding="utf-8"))
+    gpath = out_dir / "guess.json"
+    G = json.loads(gpath.read_text(encoding="utf-8")) if gpath.exists() else {"found": []}
+    hosts = {}
+    for h, v in A["hosts"].items():
+        hosts[h] = {"ips": v["dns"]["ips"], "owners": v.get("owners", []), "sources": v["sources"],
+                    "ct_org": v.get("ct_org"), "services": v.get("services", [])}
+    for f in G["found"]:
+        if f["wildcard_dns"]:
+            continue
+        e = hosts.setdefault(f["host"], {"ips": f["ips"], "owners": f.get("owners", []), "sources": [], "ct_org": None,
+                                         "services": []})
+        e["sources"] = sorted(set(e["sources"]) | {"guess"})
+        e.setdefault("rows", []).append(f["row"])
+    cache_path = out_dir / "whois-cache.json"
+    cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    if whois:
+        for d in sorted({registered_domain(h) for h in hosts}):
+            domain_registrant(cache, d)
+            cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    since = f"{int(as_of[:4]) - 2}{as_of[4:]}"
+    bands = build_bands(hosts, cache, since)
+    result = {"as_of": as_of, "since": since, "bands": bands, "hosts": hosts,
+              "subject_registered_domains": sorted(d for d, r in cache.items() if r and SUBJECT_NAME_RE.search(r))}
+    (out_dir / "bands.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out_dir / "bands.md").write_text(render_bands(result), encoding="utf-8")
+    return result
+
+
+def render_bands(res) -> str:
+    hosts, bands = res["hosts"], res["bands"]
+    esc = lambda v: str(v or "").replace("|", "/")
+    inband = sorted((h for h, v in hosts.items() if v["band"] and not v["seeds"]), key=lambda h: (hosts[h]["band"], h))
+    seed_n = {k: sum(k in v["seeds"] for v in hosts.values()) for k in ("cert", "registrant", "ip_owner")}
+    lines = [f"# 대상이 쓰는 IP 대역과 그 안의 호스트 ({res['as_of']})", "",
+             "세 가지 공개 근거(대상 명의 인증서 {since} 이후 갱신, 도메인 등록인, IP 등록 정보)로 대상이 쓰는 /24를 만들고, "
+             "다른 경로(방침·앱스토어·이름 추측)로 찾은 호스트 중 그 대역 안에 있는 것을 골랐다. 클라우드·CDN과 사설 IP는 대역에서 뺐다."
+             .format(since=res["since"]), "",
+             f"- 근거 호스트: 인증서 {seed_n['cert']}, 등록인 {seed_n['registrant']}, IP 등록 정보 {seed_n['ip_owner']}",
+             f"- 대상 등록 도메인 {len(res['subject_registered_domains'])}개, 대역 {len(bands)}개",
+             f"- 근거가 아닌 호스트 중 대역 안: {len(inband)}개", "",
+             "## 근거가 아닌 호스트 중 대상 대역 안", "",
+             "방침·앱스토어·이름 추측으로 찾았거나 옛 인증서만 있는 호스트다. 대상이 운영할 가능성이 높은 후보로 본다.", "",
+             "| 호스트 | 대역 | 그 대역의 근거 호스트(근거) | 찾은 경로 |", "|---|---|---|---|"]
+    for h in inband:
+        b = bands[hosts[h]["band"]]
+        seeds = "; ".join(f"{sh}({'+'.join(k)})" for sh, k in list(b["seed_hosts"].items())[:3])
+        lines.append(f"| {h} | {hosts[h]['band']} | {esc(seeds)} | {', '.join(hosts[h]['sources'])} |")
+    lines += ["", "## 대역", "", "| 대역 | 소유(ASN) | 근거 호스트 수 | 예 |", "|---|---|---|---|"]
+    for b, e in sorted(bands.items(), key=lambda x: -len(x[1]["seed_hosts"])):
+        lines.append(f"| {b} | {esc(e['owner'])} | {len(e['seed_hosts'])} | {esc(', '.join(list(e['seed_hosts'])[:3]))} |")
+    lines += ["", "## 대상이 등록인인 도메인", "", ", ".join(res["subject_registered_domains"]) or "없음",
+              "", "## 공개 DNS에서 사설 IP로 해석되는 호스트", ""]
+    lines += [f"- {h}: {', '.join(v['ips'][:2])}" for h, v in sorted(hosts.items()) if v["private_ip"]] or ["- 없음"]
     return "\n".join(lines) + "\n"

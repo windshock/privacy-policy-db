@@ -266,6 +266,15 @@ def cmd_assets_guess(args):
     print(res["tried"], "names tried,", len(res["found"]), "resolved,", len(real), "not wildcard", f"-> {out}/guess.md")
 
 
+def cmd_assets_bands(args):
+    from . import assets
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    res = assets.bands_run(out, args.date, whois=not args.no_whois)
+    inband = [h for h, v in res["hosts"].items() if v["band"] and not v["seeds"]]
+    print(len(res["bands"]), "bands,", len(res["subject_registered_domains"]), "subject-registered domains,",
+          len(inband), "other hosts inside", f"-> {out}/bands.md")
+
+
 def cmd_attachments(args):
     from .names import canonical_name
     conn = db.connect(args.db)
@@ -430,6 +439,11 @@ def main(argv=None):
     agu.add_argument("case", nargs="?", default="skplanet")
     agu.add_argument("--out")
     agu.set_defaults(func=cmd_assets_guess)
+    abd = sub.add_parser("assets-bands", help="대상이 쓰는 /24(인증서·도메인 등록인·IP 등록 정보)와 그 안의 호스트. WHOIS는 43번 포트라 맥에서 실행")
+    abd.add_argument("--out")
+    abd.add_argument("--date", default=date.today().isoformat())
+    abd.add_argument("--no-whois", action="store_true", help="WHOIS 캐시만 쓴다")
+    abd.set_defaults(func=cmd_assets_bands)
     at = sub.add_parser("attachments", help="수집한 방침 본문이 넘긴 위탁·제공 목록 첨부(PDF·현황 페이지) 링크를 찾는다")
     at.add_argument("--company", action="append", required=True)
     at.set_defaults(func=cmd_attachments)

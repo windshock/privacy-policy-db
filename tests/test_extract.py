@@ -339,6 +339,26 @@ class AssetsTest(unittest.TestCase):
         self.assertEqual(assets.service_keys("휴대폰 보험 (T 올케어플러스/분실파손)"), ["휴대폰 보험", "T 올케어플러스", "분실파손"])
         self.assertEqual(assets.service_keys("(서비스 열 없음)"), [])
 
+    def test_subject_bands_from_three_seeds(self):
+        from ppdb import assets
+        own = {"asns": ["AS9644 SKTELECOM-NET-AS-KR - SK Telecom"]}
+        hosts = {
+            "a.other.test": {"ips": ["203.0.113.5"], "owners": [own], "sources": ["ct_org"], "ct_org": {"last": "2026-01-01"}},
+            "old.other.test": {"ips": ["198.51.100.7"], "owners": [own], "sources": ["ct_org"], "ct_org": {"last": "2019-01-01"}},
+            "www.reg.co.kr": {"ips": ["192.0.2.9"], "owners": [own], "sources": ["play"], "ct_org": None},
+            "cdn.other.test": {"ips": ["203.0.114.1"], "owners": [{"asns": ["AS13335 CLOUDFLARENET"]}], "sources": ["ct_org"],
+                               "ct_org": {"last": "2026-01-01"}},
+            "inside.partner.test": {"ips": ["203.0.113.111"], "owners": [own], "sources": ["guess"], "ct_org": None},
+            "outside.partner.test": {"ips": ["198.51.100.8"], "owners": [own], "sources": ["guess"], "ct_org": None},
+            "leak.other.test": {"ips": ["10.1.2.3"], "owners": [], "sources": ["ct_org"], "ct_org": {"last": "2026-01-01"}},
+        }
+        bands = assets.build_bands(hosts, {"reg.co.kr": "에스케이 플래닛(주)"}, "2024-12-15")
+        self.assertEqual(set(bands), {"203.0.113.0/24", "192.0.2.0/24"})  # 옛 인증서·CDN·사설 IP 제외
+        self.assertEqual(hosts["www.reg.co.kr"]["seeds"], ["registrant"])
+        self.assertEqual(hosts["inside.partner.test"]["band"], "203.0.113.0/24")
+        self.assertIsNone(hosts["outside.partner.test"]["band"])
+        self.assertTrue(hosts["leak.other.test"]["private_ip"])
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],
