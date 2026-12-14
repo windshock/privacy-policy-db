@@ -13,3 +13,4 @@ data/captures/*/raw/
 
 # 자산 조회 원시 결과와 HTTP 캐시(크기·재생성 가능). 요약 그림은 docs/overview/에 둔다.
 data/assets-private/
+.DS_Store

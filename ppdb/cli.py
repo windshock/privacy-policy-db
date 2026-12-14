@@ -253,7 +253,7 @@ def cmd_assets(args):
     res = assets.run(conn, ROOT, args.subject, out, args.date, play=not args.no_play)
     hosts = res["hosts"]
     print(len(res["services"]), "services,", len(hosts), "hosts,", sum(bool(h["dns"]["ips"]) for h in hosts.values()), "resolving,",
-          sum(h["owner_is_subject"] for h in hosts.values()), "owned by subject", f"-> {out}/assets.md (비공개, 커밋 안 함)")
+          sum(h["owner_is_subject"] for h in hosts.values()), "owned by subject", f"-> {out}/assets.md")
 
 
 def cmd_assets_guess(args):
@@ -263,7 +263,7 @@ def cmd_assets_guess(args):
     out.mkdir(parents=True, exist_ok=True)
     res = assets.guess(conn, ROOT, out, ROOT / "case-studies" / args.case / "hostname_hints.json")
     real = [f for f in res["found"] if not f["wildcard_dns"]]
-    print(res["tried"], "names tried,", len(res["found"]), "resolved,", len(real), "not wildcard", f"-> {out}/guess.md (비공개)")
+    print(res["tried"], "names tried,", len(res["found"]), "resolved,", len(real), "not wildcard", f"-> {out}/guess.md")
 
 
 def cmd_attachments(args):
@@ -420,7 +420,7 @@ def main(argv=None):
     ve.add_argument("--company", action="append", required=True)
     ve.add_argument("--max", type=int, default=12, help="방침 페이지당 최대 버전 수(최근 순)")
     ve.set_defaults(func=cmd_versions)
-    asg = sub.add_parser("assets", help="서비스의 도메인·서버 후보(공개 자료만, 결과는 비공개 폴더)")
+    asg = sub.add_parser("assets", help="서비스의 도메인·서버 후보(공개 자료만)")
     asg.add_argument("--subject", default="SK플래닛")
     asg.add_argument("--out", help="출력 폴더(기본 data/assets-private, gitignore)")
     asg.add_argument("--date", default=date.today().isoformat())
