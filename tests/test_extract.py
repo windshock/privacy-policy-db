@@ -159,6 +159,23 @@ class NameFilterTest(unittest.TestCase):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])
         self.assertEqual(extract.classify_table(["쿠키명", "제공받는 자", "목적"]), [])
 
+    def test_bulk_list_and_merged_cells_stay_small(self):
+        import sqlite3
+        from collections import Counter
+        from ppdb import db
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        db.migrate(conn)
+        conn.execute("PRAGMA foreign_keys=OFF")
+        dealers = ", ".join(f"가상대리점{i:04d}" for i in range(500))
+        rows = [["수탁업체", "위탁업무"], ["가상물류", "배송"], ["가상콜", "가상콜"], [dealers, dealers]]
+        counts = Counter()
+        extract.extract_capture(conn, {"capture_id": "cap_x", "org_id": "org:가상상사", "bundle_path": "x"},
+                                "수탁업체 위탁업무 가상물류 배송 가상콜", [{"frame": 0, "header_row": 0, "rows": rows}], counts)
+        got = {r["to_name_raw"]: r["task"] for r in conn.execute("SELECT to_name_raw, task FROM claim")}
+        self.assertEqual(got, {"가상물류": "배송", "가상콜": None})
+        self.assertEqual(counts["rows_skipped_bulk_list"], 1)
+
 
 class EffectiveDateTest(unittest.TestCase):
     def test_prefers_enforcement_over_announcement(self):

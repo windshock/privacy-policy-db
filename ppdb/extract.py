@@ -13,6 +13,9 @@ from .names import canonical_name
 from .util import ROOT, dumps, stable_id
 
 VERSION = "table-v3"
+# 한 셀에 판매 대리점 수천 곳을 나열한 표(옛 SK텔레콤 방침)가 있다. 이름마다 주장을 만들면 DB가 GB 단위로 커진다.
+MAX_NAMES_PER_CELL = 200
+MAX_CELL_CHARS = 2000
 RUN_ID = f"extract:{VERSION}"
 
 SUB_COL = re.compile(r"재\s*위탁(?!\s*(업무|내용|하는))|재\s*수탁")
@@ -209,18 +212,25 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter, ver
                 counts["rows_skipped_guide"] += 1
                 continue
             for kind, name_cell, task_value, parent in row_claims(specs, sub_spec, row):
-                for p_index, name in enumerate(split_names(name_cell)):
+                names = split_names(name_cell)
+                if len(names) > MAX_NAMES_PER_CELL:
+                    counts["rows_skipped_bulk_list"] += 1
+                    continue
+                if task_value and task_value == name_cell:
+                    task_value = None  # 이름 셀이 업무 열까지 병합된 행
+                task_value = task_value[:MAX_CELL_CHARS] if task_value else task_value
+                for p_index, name in enumerate(names):
                     to_org = ensure_org(conn, name, version)
                     if not to_org or to_org == from_org:
                         counts["rows_skipped_name"] += 1
                         continue
-                    detail = {"table": t_index, "frame": table.get("frame"), "row": r_index, "header": header}
+                    detail = {"table": t_index, "frame": table.get("frame"), "row": r_index, "header": [h[:200] for h in header]}
                     if kind_basis != "header":
                         detail["kind_basis"] = kind_basis
                     if start == 0:
                         detail["header_from_table"] = t_index - 1
                     if cell(service_col):
-                        detail["service"] = cell(service_col)
+                        detail["service"] = cell(service_col)[:MAX_CELL_CHARS]
                     if parent:
                         detail["parent"] = parent
                     claim_id = stable_id("clm", capture["capture_id"], version, t_index, kind, r_index, p_index, name)
@@ -231,7 +241,7 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter, ver
                         "item_index) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'extractor', ?, ?, ?, ?)",
                         (claim_id, f"extract:{version}", from_org, to_org, name, kind, None if is_tp else task_value,
                          "present" if task_value else "missing", task_value if is_tp else None,
-                         cell(items_col) or None, dumps(detail), version, capture["capture_id"], r_index))
+                         cell(items_col)[:MAX_CELL_CHARS] or None, dumps(detail), version, capture["capture_id"], r_index))
                     status, start_pos, end_pos, quote = locate_row(text, name, kind, task_value)
                     conn.execute("INSERT OR IGNORE INTO evidence (evidence_id, claim_id, capture_id, quote, char_start, "
                                  "char_end, locator_status, method) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
@@ -276,7 +286,12 @@ def inline_claims(text: str):
 
 def extract_inline(conn, capture, text, counts, existing):
     for kind, cell, task, line_no in inline_claims(text):
-        for p_index, name in enumerate(split_names(cell)):
+        names = split_names(cell)
+        if len(names) > MAX_NAMES_PER_CELL:
+            counts["inline_skipped_bulk_list"] += 1
+            continue
+        task = task[:MAX_CELL_CHARS] if task else task
+        for p_index, name in enumerate(names):
             to_org = ensure_org(conn, name, INLINE_VERSION)
             if not to_org or to_org == capture["org_id"] or (to_org, kind) in existing:
                 continue
