@@ -42,7 +42,10 @@ class Net:
         if cache_path.exists():
             for line in cache_path.read_text(encoding="utf-8").splitlines():
                 if line.strip():
-                    r = json.loads(line)
+                    try:
+                        r = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue  # 중단된 실행이 남긴 잘린 줄
                     self.cache[r["url"]] = r
         self._last = 0.0
 
