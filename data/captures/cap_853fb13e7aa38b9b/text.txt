@@ -1,0 +1,618 @@
+심벌 마크
+
+동의
+
+세부
+
+[#IABV2SETTINGS#]
+
+소개
+
+이 웹사이트 쿠키 사용
+
+콘텐츠와 광고를 맞춤설정하고 소셜 미디어 기능을 제공하며 트래픽을 분석하기 위해 쿠키를 사용합니다. 또한 사이트 사용에 대한 정보를 소셜 미디어, 광고, 분석 파트너와 공유합니다. 이러한 소셜 미디어, 광고, 분석 파트너는 귀하의 해당 서비스 이용을 통해 수집되었거나 귀하가 제공한 기타 정보와 Google이 공유한 사이트 사용 정보를 조합할 수 있습니다.
+더 보기
+
+[#GPC_BANNER_ICON#]
+
+[#GPC_TOAST_TEXT#]
+
+동의 선택
+
+필수
+
+기본 설정
+
+통계
+
+마케팅
+
+세부 정보 표시
+
+세부
+
+필수 5
+
+필요한 쿠키는 페이지 탐색과 같은 기본 기능을 활성화하여 사용할 수 있는 웹사이트를 만들고 해당 웹사이트 영역을 안전하게 액세스하도록 돕습니다. 이 웹사이트는 이러한 쿠키없이 적절하게 작동할 수 없습니다.
+
+Cookiebot
+1
+이 공급자에 대해 자세히 알아보기 새 창에서 열립니다
+
+CookieConsent현재 도메인에 대한 사용자의 쿠키 동의 상태를 저장합니다.
+최대 보관 기간: 1 년유형: HTTP 쿠키
+
+Google
+3
+이 공급자에 대해 자세히 알아보기 새 창에서 열립니다
+
+이 제공업체가 수집하는 데이터 중 일부는 개인화 및 광고 효과 측정 목적으로 사용됩니다. 제공업체는 광고 측정 및 광고 개인화를 위해 IP 주소를 사용할 수 있습니다.
+
+_GRECAPTCHA이 쿠키는 사람과 봇을 구분하는 데 사용됩니다. 이는 웹사이트가 이용 현황에 대한 정확한 보고서를 작성하는 데 유용합니다.
+최대 보관 기간: 180 일유형: HTTP 쿠키
+
+rc::a이 쿠키는 사람과 봇을 구분하는 데 사용됩니다. 이는 웹사이트가 이용 현황에 대한 정확한 보고서를 작성하는 데 유용합니다.
+최대 보관 기간: 영구유형: HTML 로컬 스토리지
+
+rc::c이 쿠키는 사람과 봇을 구분하는 데 사용됩니다.
+최대 보관 기간: 세션유형: HTML 로컬 스토리지
+
+www.solum-group.com
+1
+
+affinity방문자에게 서비스를 제공하는 서버 클러스터를 기록합니다. 이는 사용자 경험을 최적화하기 위한 로드 밸런싱 목적으로 사용됩니다.
+최대 보관 기간: 세션유형: HTTP 쿠키
+
+기본 설정 0
+
+선호하는 쿠키는 웹사이트가 귀하가 선호하는 언어나 귀하가 사는 지역과 같이, 행동하고 보이는 방법을 변경하는 정보를 기억하도록 웹사이트를 활성화합니다.
+
+이 유형의 쿠키를 사용하지 않음
+
+통계 2
+
+통계 쿠키는 익명으로 정보를 수집하고 보고하여 방문자가 웹사이트로 상호 작용하는 방법을 이해하도록 웹사이트 소유자를 돕습니다.
+
+Google
+2
+이 공급자에 대해 자세히 알아보기 새 창에서 열립니다
+
+이 제공업체가 수집하는 데이터 중 일부는 개인화 및 광고 효과 측정 목적으로 사용됩니다. 제공업체는 광고 측정 및 광고 개인화를 위해 IP 주소를 사용할 수 있습니다.
+
+_ga방문자의 기기 및 행동에 관한 데이터를 Google Analytics로 전송하는 데 사용됩니다. 여러 기기와 마케팅 채널에서 방문자를 추적합니다.
+최대 보관 기간: 2 년유형: HTTP 쿠키
+
+_ga_#방문자의 기기 및 행동에 관한 데이터를 Google Analytics로 전송하는 데 사용됩니다. 여러 기기와 마케팅 채널에서 방문자를 추적합니다.
+최대 보관 기간: 2 년유형: HTTP 쿠키
+
+마케팅 17
+
+마케팅 쿠키는 웹사이트에 걸쳐 방문자를 추적하기 위해 사용됩니다. 이 의도는 개인 사용자와 관련되어 있고 연계되어 있으며 게시자와 타사 업체 광고주를 위해 더 관심이 있는 광고를 표시하는 것입니다.
+
+YouTube
+17
+이 공급자에 대해 자세히 알아보기 새 창에서 열립니다
+
+LAST_RESULT_ENTRY_KEY [x2]삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 세션유형: HTTP 쿠키
+
+TESTCOOKIESENABLED [x2]삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 1 일유형: HTTP 쿠키
+
+yt-icons-last-purged [x2]웹사이트의 YouTube 동영상 콘텐츠 구현 및 기능에 필요합니다.
+최대 보관 기간: 영구유형: HTML 로컬 스토리지
+
+ytidb::LAST_RESULT_ENTRY_KEY [x2]삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 영구유형: HTML 로컬 스토리지
+
+YtIdbMeta#databases [x2]삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 영구유형: IndexedDB
+
+__Secure-ROLLOUT_TOKEN삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 180 일유형: HTTP 쿠키
+
+__Secure-YEC삽입된 YouTube 동영상을 이용할 때 사용자의 동영상 플레이어 환경설정을 저장합니다.
+최대 보관 기간: 세션유형: HTTP 쿠키
+
+__Secure-YNID삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 180 일유형: HTTP 쿠키
+
+LogsDatabaseV2:V#||LogsRequestsStore삽입된 콘텐츠와 사용자의 상호작용을 추적하는 데 사용됩니다.
+최대 보관 기간: 영구유형: IndexedDB
+
+ServiceWorkerLogsDatabase#SWHealthLog웹사이트의 YouTube 동영상 콘텐츠 구현 및 기능에 필요합니다.
+최대 보관 기간: 영구유형: IndexedDB
+
+VISITOR_INFO1_LIVEYouTube 동영상이 포함된 페이지에서 사용자의 대역폭을 추정하는 데 사용됩니다.
+최대 보관 기간: 180 일유형: HTTP 쿠키
+
+YSC사용자가 시청한 YouTube 동영상에 대한 통계를 유지하기 위해 고유 ID를 등록합니다.
+최대 보관 기간: 세션유형: HTTP 쿠키
+
+분류하지 않음 2
+분류되지 않은 쿠키는 개별 쿠키의 제공 업체와 함께 분류 중인 절차에 있는 쿠키들입니다.
+
+www.solum-group.com
+2
+
+caseStudiesListPageState미결
+최대 보관 기간: 세션유형: HTML 로컬 스토리지
+
+insightsListPageState미결
+최대 보관 기간: 세션유형: HTML 로컬 스토리지
+
+도메인 간 동의[#BULK_CONSENT_DOMAINS_COUNT#]
+[#BULK_CONSENT_TITLE#]
+
+동의가 적용되는 도메인 목록: [#BULK_CONSENT_DOMAINS#]
+
+쿠키 선언은 Cookiebot에 의해 26. 12. 8.에 마지막으로 업데이트했습니다.
+
+[#IABV2_TITLE#]
+[#IABV2_BODY_INTRO#]
+
+[#IABV2_BODY_LEGITIMATE_INTEREST_INTRO#]
+
+[#IABV2_BODY_PREFERENCE_INTRO#]
+
+[#IABV2_LABEL_PURPOSES#]
+[#IABV2_BODY_PURPOSES_INTRO#]
+
+[#IABV2_BODY_PURPOSES#]
+
+[#IABV2_LABEL_FEATURES#]
+[#IABV2_BODY_FEATURES_INTRO#]
+
+[#IABV2_BODY_FEATURES#]
+
+[#IABV2_LABEL_PARTNERS#]
+[#IABV2_BODY_PARTNERS_INTRO#]
+
+[#IABV2_BODY_PARTNERS#]
+
+소개
+
+쿠키는 사용자 경험을 더 효율적으로 하기 위해 웹사이트가 사용할 수 있는 작은 텍스트 파일입니다.
+
+이 사이트 작업에 대해 엄격하게 할 필요한 경우, 법으로 장치에 쿠키를 저장할 수 있도록 명시합니다. 모든 기타 유형의 쿠키의 경우, 귀하의 허가가 필요합니다.
+
+이 사이트는 다른 유형의 쿠키를 사용합니다. 일부 쿠키는 저희 페이지에 표시된 타사 업체 서비스에 의해 배치됩니다.
+
+언제든지 웹사이트의 쿠키 선언 란에서 동의 여부를 변경하거나 철회할 수 있습니다.
+
+어떤 회사이며 어떻게 연락해야 하는지, 개인정보보호방침에 따라 어떻게 개인 정보를 처리하는지에 대해 알아보세요. 동의 사항에 관해 문의하실 때 귀하의 동의 ID를 말씀해 주십시오.
+
+내 개인 정보를 판매하거나 공유하지 마십시오.
+
+거부 선택 허용 커스터마이즈
+
+모두 허용
+
+Worldwide
+
+Deutsch
+
+Eng(UK)
+
+Français
+
+Español
+
+日本語
+
+한국어
+
+Worldwide
+
+Worldwide
+
+Deutsch
+
+Eng(UK)
+
+Français
+
+Español
+
+日本語
+
+한국어
+
+Contact Us
+
+Keyword Search
+
+clear
+search
+
+menu
+
+close
+
+ESL & IoT
+
+ESL & IoT
+
+Overview
+
+Retail Solution
+
+AI Store Infrastructure
+
+Retail Media Network
+
+Picking & Navigation
+
+Price Accuracy & Operational Efficiency
+
+Shelf Monitoring
+
+Energy Saving
+
+Food & Beverage Solution
+
+Full Color E-paper POP
+
+Industrial Solution
+
+Digital Picking
+
+Workplace Solution
+
+Room & Desk Booking
+
+E-Paper Information Display
+
+Product Lineup
+
+Display
+
+Display
+
+Overview
+
+Use Case
+
+Signage Solution​
+
+Content Management System
+
+Remote Management System
+
+Digital Menu Board
+
+Digital Whiteboard
+
+Product Lineup
+
+Product Materials
+
+Automotive & Power
+
+Automotive & Power
+
+Overview
+
+AI Data Center Power Solution
+
+HUD Solution
+
+ESS Solution
+
+EV Charging Solution
+
+Lighting Solution
+
+Sensor
+
+Sensor
+
+Sensor Solution
+
+Product Lineup
+
+Lifestyle
+
+Lifestyle
+
+Lifestyle Solution
+
+Product Lineup
+
+Resources
+
+Resources
+
+Business Value
+
+Insight
+
+Case Study
+
+Downloads
+
+CI Resources
+
+SOLUM
+
+SOLUM
+
+The Company
+
+About Us
+
+Leadership
+
+Brand Identity
+
+Global Networks
+
+ESG
+
+Press Release
+
+Events
+
+Partner with Us
+
+Careers
+
+top
+
+Privacy Policy
+
+01
+
+Privacy Policy
+
+SOLUM Co., Ltd. (“we,” “us,” or “our”) is dedicated to safeguarding your privacy and reinforcing the trust you place in our products and services.
+
+This Privacy Policy (this “Privacy Policy”) applies solely to our website at https://www.solum-group.com (the “Site”), and explains our practices regarding the collection, use, and sharing of your personal information through the Site. Where applicable, this Privacy Policy also outlines your rights concerning access to, deletion of, and opting out of your personal information.
+
+Your Consent to This Privacy Policy
+
+By providing your personal information to us or by using the Site, you acknowledge and consent that we may collect, use, transfer, store and disclose your personal information as described in this Privacy Policy.
+
+IF YOU DO NOT ACCEPT THIS PRIVACY POLICY, PLEASE DO NOT USE THE SITE OR PROVIDE ANY PERSONAL INFORMATION TO US.
+
+Collection of Personal Data, Types and Sources
+
+We collect your personal information from multiple sources, including directly from you, from third parties, and automatically through your use of the Site and your interactions with us. Specifically, your personal information is collected when you provide it by completing forms on the Site or subscribing to our newsletter. In addition, we and our third-party service providers automatically collect certain usage data when you interact with the Site, including through cookies, web analytics, log files, and other tracking technologies. We may combine information collected through these various means. We do not use cookies for any purposes other than those outlined in this Privacy Policy and our Cookies Policy.
+
+For further details, please refer to our [Cookies Policy].
+
+Types of Personal Information We Collect
+
+The categories below broadly represent the types of personal information we collect:
+
+Basic Identifiers: This includes, for example, your company name, your personal name, email address, and telephone number. We obtain this information when you complete forms on the Site or otherwise engage with it.
+
+Online Activity Information: This category encompasses data such as browsing history, clickstream patterns, search queries, and details of your interactions with websites, applications, or advertisements. It also includes access logs and other technical data linked to your usage of the Site. We collect this information through cookies, analytics tools, and similar tracking technologies.
+
+Privacy of Children and Minors
+
+Our Site is not directed to individuals under the age of 18 and is not intended for their use. We do not knowingly collect personal information from children or offer products or services for purchase by minors.
+
+If you are under 18 (or the age of majority in your jurisdiction), please do not provide any personal information. If you are a parent or guardian and believe we have collected information from a child, please contact us via below contact email, so we can take appropriate action.
+
+How We Use Your Personal Information
+
+We use the personal information described above for a variety of purposes, both individually and in combination with other data, including for the generation of aggregate statistics. Our primary purposes include, but are not limited to, the following:
+
+Business Operations and Service Delivery: We use your personal information to operate, support, and enhance our products, services, and the Site. This includes carrying out technical functions, addressing inquiries, providing technical assistance, and ensuring the overall quality of customer support and service delivery.
+
+Service Analysis and Improvement: We use your information to gain insights into how users interact with our products, services, and Site. This helps us conduct research and perform analytics to evaluate and enhance our offerings, develop new features or services, and optimize user experience and business performance.
+
+Personalization and Targeting: We use your personal information to customize the content and experiences you encounter on our Site. This includes tailoring information based on your location, providing personalized guidance, delivering more relevant advertisements, and assessing the effectiveness of our marketing activities.
+
+Marketing and Promotions: We use your information to deliver newsletters, special offers, and other communications that may be of interest to you. This also includes contacting you about our products and services, managing promotional campaigns and contests, and marketing other offerings within our portfolio.
+
+Security and Legal Protection: We use your personal information to safeguard our operations, networks, systems, and assets. This includes preventing and detecting fraud, unauthorized access, and other misconduct. Where necessary, we may also use your information to investigate or address violations of our agreements, illegal activity, or potential threats to the rights, safety, or property of us, its users, or others.
+
+Compliance with Legal Obligations: We process your personal information as required to comply with applicable laws, regulations, and legal proceedings. This may include responding to subpoenas, court orders, or other lawful requests from regulatory authorities or law enforcement agencies, including matters involving national security or public interest disclosures.
+
+Anonymized and Aggregated Data: We may transform personal information into de-identified or anonymous formats and use it to create aggregated datasets and reports. These are utilized to evaluate, enhance, and develop our business strategies, offerings, and services, generate benchmarking insights, and support broader research and analytical activities.
+
+Sharing Your Personal Information
+
+We may disclose or share your personal information with third parties for various operational and business-related purposes. These include, but not limited to, improving our Site, products and services; delivering more relevant content and promotional offers; and providing you with third-party information you may find useful. In addition, we disclose personal information to the entities identified below, consistent with the purposes outlined in this Privacy Policy.
+
+Our Affiliates: We may share your personal information with our affiliates for operational, analytical, or compliance-related purposes. For instance, if you contact us for an inquiry, feedback, or concern, we may forward both your message and associated personal information to the appropriate our affiliate to ensure a timely and relevant response.
+
+Business Partners and Service Providers: We may share your personal information with trusted third parties—such as vendors, service providers, suppliers, contractors, and agents—who process data on our behalf to support the delivery, maintenance, and improvement of our services. These third parties are contractually bound to use the information solely for the purpose of providing their designated services and are prohibited from using it for their own independent purposes.
+
+Corporate Transactions and Restructuring: Your personal information may be disclosed or transferred as part of corporate transactions such as mergers, acquisitions, financings, asset sales, or other changes in control involving us or our affiliates. This includes circumstances involving insolvency, bankruptcy, or receivership, as well as the negotiation stages of such transactions. We will take reasonable steps to ensure that any recipient of your information in these contexts is bound to protect it in accordance with applicable data protection laws.
+
+Protection of Rights and Legal Enforcement: We may disclose your personal information when necessary to protect the rights, property, or safety of us, our users, third parties, or the public. This includes responding to security threats, fraud, technical vulnerabilities, or other unlawful or unauthorized activities, as determined in our sole discretion. Additionally, we may use or disclose personal information as evidence in legal proceedings, or to enforce this Privacy Policy, Terms of Use, or other applicable agreements.
+
+Legal and Regulatory Compliance: We may disclose your personal information as necessary to comply with applicable laws, regulations, or regulatory requirements. This includes responding to subpoenas, warrants, court orders, and other legal processes, as well as cooperating with law enforcement agencies and regulatory authorities in both formal and informal inquiries or investigations.
+
+Anonymized and Non-Identifiable Data Sharing: We may share de-identified or aggregated data with third parties for purposes such as research, statistical analysis, benchmarking, and product or service development. This information does not reasonably identify you and is not treated as personal information under applicable privacy laws.
+
+Consent to International Transfers of Personal Information
+
+Given the global nature of our operations, the personal information we collect may be transferred to, and processed in, countries outside of your jurisdiction—specifically, to our affiliates, business partners and service providers in worldwide. These countries may not offer the same level of data protection as your home country.
+
+To safeguard your personal information, we implement appropriate measures to ensure a level of protection that is adequate and consistent with the standards of your local jurisdiction.
+
+By using this Site or otherwise providing your personal information, you expressly consent to the transfer and processing of your personal information across international borders as described in this Privacy Policy.
+
+Types of Personal Information We Disclose
+
+Some Regulatory Frameworks governing privacy, obligate us to identify the categories of personal information that have been disclosed for business-related purposes or transferred in ways that may be considered a sale under applicable laws.
+
+Disclosed for Business Purposes: We may disclose the following categories of personal information for the business purposes;
+
+i) Categories of Personal Information: Identifiers;
+
+ii) Categories of Recipients: Our affiliates, service providers and suppliers, analytics providers, and government authorities.
+
+No Sale of Personal Information: We do not disclose personal information collected through the Site to third parties in exchange for direct monetary compensation. Additionally, we do not make certain personal information available to third parties for their own benefits.
+
+Your Rights and Choices
+
+Subject to applicable law, you may request access to, correction of, or deletion of certain personal information by contacting us via below contact email. We will respond within the timeframes required under applicable data protection laws. To process your request, we may need to verify your identity through reasonable means.
+
+Right to Opt Out (“Do Not Sell”): You have the right to opt out of the sale or sharing of your personal information. We do not sell personal information in exchange for monetary compensation, nor do we share certain personal information with third parties for their own benefits.
+
+Opting Out of Certain Communications: You may opt out of receiving marketing emails and certain disclosures of your personal information to third parties by using the unsubscribe link in our communications or by contacting us via below contact email. We will process your request within ten (10) business days, as required by applicable laws.
+
+Withdrawal of Newsletter: You may subscribe to our newsletter through the Site. We process your personal data for this purpose based on your consent. You may withdraw your consent at any time with future effect by contacting us via below contact email. Upon withdrawal of consent, we will promptly delete your personal data associated with the newsletter subscription.
+
+Security of Your Information
+
+We use policies, procedures, and technical measures designed to protect the personal information we collect. However, no method of Internet transmission is completely secure, and we cannot guarantee the absolute security of your data.
+
+You are responsible for maintaining the confidentiality of any password, user ID, or other authentication credentials used to access secure areas of the Site. We may suspend access without notice if a security concern is identified.
+
+Access to password-protected or secure areas is limited to authorized users. Unauthorized access is prohibited and may result in legal consequences.
+
+Information Retention
+
+We take reasonable steps to avoid collecting unnecessary personal information. We retain personal information only for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law.
+
+Notification of Data Security Incidents
+
+In the event of a personal data security incident, we will promptly inform you in accordance with applicable laws and regulations. This notice will include the nature and scope of the incident, its potential impact, the measures we have taken or plan to take in response, recommendations for your own protection and risk mitigation, and any remedies we will provide.
+
+We may notify you via email, telephone, push notification, or other appropriate means. Where individual notice is not feasible, we will issue a public announcement in a reasonable and effective manner.
+
+We will also report the incident to relevant regulatory authorities in accordance with applicable legal and regulatory requirements.
+
+Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page and will apply to personal information collected after the effective date of the revised policy.
+
+We encourage you to review this Privacy Policy periodically to stay informed about how we collect, use, and disclose personal information. Continued use of the Site after any changes constitutes your acceptance of the updated policy.
+
+How to Contact Us
+
+If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at privacy@solum-group.com.
+
+Updates to Our Privacy Policy
+
+We will update this Privacy Policy when we change the way we collect, use, disclose your personal information, or when we are required to do so under data protection laws. We will bring to your attention any material changes to our Privacy Policy in an appropriate manner (for example, by posting a notice on the webpages and apps through which we provide our Services and indicate at the top of the notice when it was most recently updated).
+
+We encourage you to review this Privacy Policy periodically to stay informed. Continued use of the Site after any changes constitutes your acceptance of the updated policy.
+
+Last Updated: 11/30 / 2026
+
+Images shown are for illustrative purposes only and may include conceptual renderings or generative AI content. They may differ from actual products.
+
+Specifications are subject to change without prior notice. Actual product performance may vary depending on installation conditions and usage environments.
+
+Product availability, features, and specifications may vary by country or region. Please contact local SOLUM representative for more information.
+
+Logos shown are examples of companies that have used SOLUM’s products or services. Their appearance does not imply formal endorsement or partnership.
+
+Home
+
+Utility
+
+Privacy Policy
+
+SOLUM
+
+SOLUM
+
+Privacy Policy
+
+Cookie Policy
+
+Contact Us
+
+ESL & IoT
+
+AI Store Infrastructure
+
+Retail Media Network
+
+Picking & Navigation
+
+Price Accuracy & Operational Efficiency
+
+Shelf Monitoring
+
+Energy Saving
+
+Full Color E-paper POP
+
+Digital Picking
+
+Room & Desk Booking
+
+E-Paper Information Display
+
+Display
+
+Content Management System
+
+Remote Management System
+
+Digital Menu Board
+
+Digital Whiteboard
+
+Automotive & Power
+
+AI Data Center Power Solution
+
+HUD Solution
+
+ESS Solution
+
+EV Charging Solution
+
+Lighting Solution
+
+Sensor
+
+Sensor Solution
+
+Lifestyle
+
+Lifestyle Solution
+
+Follow Us
+
+Linkedin icon
+
+Youtube icon
+
+Related Site
+
+Partner Portal(North America)
+
+Worldwide
+
+Deutsch
+
+Eng(UK)
+
+Français
+
+Español
+
+日本語
+
+Related Site
+
+Partner Portal(North America)
+
+Worldwide
+
+Deutsch
+
+Eng(UK)
+
+Français
+
+Español
+
+日本語
+
+Worldwide
+/
+EN
+
+Copyright © 2026 SOLUM, All Rights reserved.

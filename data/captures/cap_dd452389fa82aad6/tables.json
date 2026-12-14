@@ -1,0 +1,42 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "이름",
+    "탁성준"
+   ],
+   [
+    "소속",
+    "정보보안"
+   ],
+   [
+    "E-mail",
+    "cs@gmate.co.kr"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "이름",
+    "탁성준"
+   ],
+   [
+    "소속",
+    "정보보안"
+   ],
+   [
+    "E-mail",
+    "cs@gmate.co.kr"
+   ]
+  ]
+ }
+]
