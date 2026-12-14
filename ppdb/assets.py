@@ -250,7 +250,11 @@ def run(conn, root: Path, subject: str, out_dir: Path, as_of: str, play=True, ct
                 add(host, "policy_text", label)
                 s["domains"].setdefault(host, "policy_text")
         if play and keys:
-            apps = play_lookup(net, keys[0])
+            from .appstore import name_matches
+            # 개발사가 상대 기관이나 대상과 맞는 앱만 쓴다(검색 상위에는 이름만 비슷한 남의 앱이 섞인다)
+            apps = [a for a in play_lookup(net, keys[0])
+                    if name_matches(s["counterparty"], a.get("developer")) or name_matches(subject, a.get("developer"))
+                    or re.search(r"sk\s*telecom|에스케이텔레콤", a.get("developer") or "", re.I) and s["counterparty"] == "SK텔레콤"]
             s["apps"] = apps
             for app in apps:
                 for field in ("website", "policy_url"):
