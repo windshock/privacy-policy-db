@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_14b4de1230c421d2",
+ "org_id": "org:Finnq",
+ "source_id": "src_62e1e38b0dc5f92f",
+ "requested_url": "https://pop.finnq.com/finnq_terms/termsWithoutJS.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:41:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://pop.finnq.com/finnq_terms/termsWithoutJS.html",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://pop.finnq.com/finnq_terms/termsWithoutJS.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "af048bc5c081d8d72079eb9710ce0894b1d718ffc2844a35caf6f99e95b8f03f",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "af048bc5c081d8d72079eb9710ce0894b1d718ffc2844a35caf6f99e95b8f03f",
+   "bytes": 230,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4b67ffde8845c004e3230cdc6e81ed4749df5874657f5c5ab7ae4478447f8b19",
+   "bytes": 293,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "11c5b5c5ffe784f2438491d6a434cbff48857c6c9d83f585424939b95aad2f1e",
+   "bytes": 507,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "387cfa293a311aaa063065d53297b2ab7aeda841c0055b0251ec564b63c13e3e",
+   "bytes": 866,
+   "committed": false
+  }
+ }
+}

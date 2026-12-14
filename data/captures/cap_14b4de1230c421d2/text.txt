@@ -1,0 +1,10 @@
+The request / response that are contrary to the Web firewall security policies have been blocked.
+
+Detect time
+2026-12-14 11:41:12
+
+Detect client IP
+211.188.214.200
+
+Detect URL
+http://pop.finnq.com/finnq_terms/termswithoutjs.html

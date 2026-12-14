@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8de3a8c3f59f537f",
+ "org_id": "org:웰컴페이먼츠",
+ "source_id": "src_d7b0695b465eace3",
+ "requested_url": "https://welcomepayments.co.kr/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:19:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://welcomepayments.co.kr/error",
+ "http_status": 400,
+ "title": "웰컴페이먼츠",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://welcomepayments.co.kr/error"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 400",
+ "text_sha256": "38c3cc7bd9a644868216108e86e780df02bdea27034b975fa01ce2a37bbe4cf4",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "38c3cc7bd9a644868216108e86e780df02bdea27034b975fa01ce2a37bbe4cf4",
+   "bytes": 100,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cd1a310e2c50bfc7f56c8d4db902f55d480202042b5578e2261137c86c639008",
+   "bytes": 989,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "55fee4c0d84887c3bec2702b85e0bc5a612ccfb14f353abcf591e242c9522b95",
+   "bytes": 1259,
+   "committed": false
+  }
+ }
+}

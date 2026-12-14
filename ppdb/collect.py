@@ -349,7 +349,10 @@ def load_bundles(conn, captures_dir: Path = CAPTURES, root: Path = ROOT):
                 conn.execute("INSERT OR IGNORE INTO document (sha256, raw_path, bytes, doc_quality, quality_basis) "
                              "VALUES (?, ?, ?, ?, ?)",
                              (sha, rel(text_path, root), len(data), meta["doc_quality"], meta["quality_basis"]))
-            canon = meta["org_id"][4:]
+            # 수집 당시의 org_id를 현재 별칭 사전으로 다시 정규화한다(별칭이 나중에 추가돼도 합쳐지게).
+            from .names import canonical_name
+            canon = canonical_name(meta["org_id"][4:]) or meta["org_id"][4:]
+            meta["org_id"] = f"org:{canon}"
             conn.execute("INSERT OR IGNORE INTO organization (org_id, canonical_name) VALUES (?, ?)", (meta["org_id"], canon))
             conn.execute(
                 "INSERT OR IGNORE INTO capture (capture_id, sha256, org_id, method, collector_version, status, "

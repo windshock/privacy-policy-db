@@ -105,6 +105,7 @@ def load(conn, path: Path):
             r = json.loads(line) if line.strip() else {}
             if not r.get("policy_url") or not r.get("developer_match"):
                 continue
+            r["org_id"] = f"org:{canonical_name(r['org_id'][4:]) or r['org_id'][4:]}"
             conn.execute("INSERT OR IGNORE INTO organization (org_id, canonical_name) VALUES (?, ?)", (r["org_id"], r["org_id"][4:]))
             conn.execute("INSERT OR IGNORE INTO policy_source (source_id, org_id, url, discovered_via, domain_match, status, note) "
                          "VALUES (?, ?, ?, 'app_store', NULL, 'candidate', ?)",

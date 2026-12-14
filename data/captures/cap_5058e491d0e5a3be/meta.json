@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5058e491d0e5a3be",
+ "org_id": "org:링스테크",
+ "source_id": "src_4977745bc04e018a",
+ "requested_url": "https://llynx.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:18:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://llynx.co.kr/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 링스테크",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://llynx.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1833ae30875b557f9633805ecb7c4e17c468fbf769068884e1680562b2f97b01",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,title",
+ "tables": 0,
+ "warc_responses": 31,
+ "files": {
+  "text.txt": {
+   "sha256": "1833ae30875b557f9633805ecb7c4e17c468fbf769068884e1680562b2f97b01",
+   "bytes": 1668,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8475b75e0e55e2a7fd7d1dbec705bbab8e434444b7dcbad4d966fa0d4cc1df4c",
+   "bytes": 38196,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "14944f78385b89782fb8255a49b8e2b8c92a6d6e48dae8205b10d665a4e87cf2",
+   "bytes": 118537,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3c009c2fe187ebc3",
+ "org_id": "org:컴패니언스",
+ "source_id": "src_2b790efdec871847",
+ "requested_url": "https://www.cpgroupglobal.com/en/privacy-notice",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:20:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cpgroupglobal.com/en/privacy-notice",
+ "http_status": 200,
+ "title": "Privacy Notice | Charoen Pokphand Group",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cpgroupglobal.com/en/privacy-notice"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a358ec76f919f19b105091f3c5626451dd3037bdaa29b1d92fc41fd5c1ec89ca",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a358ec76f919f19b105091f3c5626451dd3037bdaa29b1d92fc41fd5c1ec89ca",
+   "bytes": 132173,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b9146ebf488b2f0674be63d330a2af2e6e9f63c5c3f784284fa000616e8ca24d",
+   "bytes": 58430,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "53bfb1beea658c7185af27f33a3a33eed968ad71b1f7aca754568d302ac47ba1",
+   "bytes": 476311,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b4f0ba64e339cb00249cb68fe31771a7039ccb11f577f158084f49d17a161242",
+   "bytes": 77336,
+   "committed": false
+  }
+ }
+}

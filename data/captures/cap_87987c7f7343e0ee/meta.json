@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_87987c7f7343e0ee",
+ "org_id": "org:웰컴페이먼츠",
+ "source_id": "src_23c9e6348c395d60",
+ "requested_url": "https://www.welcomepayments.co.kr/terms/privacy_mobile",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:41:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.welcomepayments.co.kr/terms/privacy_mobile",
+ "http_status": 200,
+ "title": "웰컴페이먼츠",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.welcomepayments.co.kr/terms/privacy_mobile"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "573f05666c381e912ad87d0fc8872ed8a6b62ffbea258d2706ca8da443c74eef",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "573f05666c381e912ad87d0fc8872ed8a6b62ffbea258d2706ca8da443c74eef",
+   "bytes": 20746,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "35d3c69a232848b9e5e5966558103a1cbe61f2bea380ef8bb896d2c6def49459",
+   "bytes": 5847,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ecd050ec4e46562c03d3447d0fb7fb53bbf144cdc5e1f4b702fef10b7a3b376f",
+   "bytes": 59795,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9550d89dee371d4703b9449d6351e9f50ad36df8c1b35fafc58dbfbde00bf327",
+   "bytes": 12779,
+   "committed": false
+  }
+ }
+}

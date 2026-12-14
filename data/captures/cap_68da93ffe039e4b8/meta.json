@@ -1,0 +1,72 @@
+{
+ "capture_id": "cap_68da93ffe039e4b8",
+ "org_id": "org:NBT",
+ "source_id": "src_a7c2b878c11d9585",
+ "requested_url": "https://www.nbkorea.com/support/terms.action?tabCode=PP",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:17:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.nbkorea.com/support/terms.action?tabCode=PP",
+ "http_status": 200,
+ "title": "뉴발란스 공식 온라인스토어",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.nbkorea.com/support/terms.action?tabCode=PP"
+  },
+  {
+   "index": 1,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.nbkorea.com&origin=onetag&ceid=e4126989-1152-435c-beab-f8f405574a6b#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22nbkorea.com%22,%22topUrl%22:%22www.nbkorea.com%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22269230c3-d616-4207-9971-94941dc3f356%22}"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "42a8530411187ae821f7fd15be62c08d0e96e7b0ee5908607f11e8575b0ffc44",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 14,
+ "files": {
+  "text.txt": {
+   "sha256": "42a8530411187ae821f7fd15be62c08d0e96e7b0ee5908607f11e8575b0ffc44",
+   "bytes": 51804,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "846f3b2e8db222b5e73b5458631e08db057f9e99bfce3f0f04b64c8677578813",
+   "bytes": 22697,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4bbfb39b2c6f5e50291da0fab26da963e6a1dc0149a177df2b4caac3784838bc",
+   "bytes": 391334,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6351c65b8c0b01d3e11d4cad940f78de2c51f047a858fbf23c7eff5249fc01c5",
+   "bytes": 370599,
+   "committed": false
+  }
+ }
+}

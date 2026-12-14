@@ -304,6 +304,7 @@ def load(conn, path: Path):
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.strip():
             row = json.loads(line)
+            row["org_id"] = f"org:{canonical_name(row['org_id'][4:]) or row['org_id'][4:]}"
             latest[(row["org_id"], row["url"])] = row
     with conn:
         for (org_id, url), row in latest.items():

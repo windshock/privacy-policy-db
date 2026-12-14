@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5d9e643c8c9301f9",
+ "org_id": "org:이베이코리아유한책임회사",
+ "source_id": "src_69fc0263201b2503",
+ "requested_url": "https://www.ebay.co.kr/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:19:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.ebay.co.kr/privacy-policy",
+ "http_status": 200,
+ "title": "이베이 한국 판매지원센터 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ebay.co.kr/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2fecd9e6be1db5455af88fd8cd9e4bd152aec8daa2e65bc31b3fd10a4d25ad72",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "2fecd9e6be1db5455af88fd8cd9e4bd152aec8daa2e65bc31b3fd10a4d25ad72",
+   "bytes": 20139,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f10bb72019964f43b7dc8ffac1c415a2368ecf1c4e8e0fe39108be2f980a54ef",
+   "bytes": 7036,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1d4930df746095aa7f58cb2a800400b51e9e1c6788935c632b76a77e81f0570b",
+   "bytes": 139465,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "75c46405786b7cab323990b6c89969ea4661c6160fbc3db213fd3ff2c5e02881",
+   "bytes": 25279,
+   "committed": false
+  }
+ }
+}

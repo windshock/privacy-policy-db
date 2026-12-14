@@ -109,6 +109,8 @@ def load(conn, path: Path):
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.strip():
             r = json.loads(line)
+            from .names import canonical_name
+            r["org_id"] = f"org:{canonical_name(r['org_id'][4:]) or r['org_id'][4:]}"
             latest[(r["org_id"], r["url"])] = r
     with conn:
         for (org, url), r in latest.items():

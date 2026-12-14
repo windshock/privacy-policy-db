@@ -1,0 +1,552 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "",
+    "Category",
+    "Details",
+    "Sources of Personal Data"
+   ],
+   [
+    "(a)",
+    "Customers",
+    "Persons who purchase products and/or use the services of the Company and/or those who are expected to purchase products and/or use the services of the Company (prospective customers), or any other persons having similar characteristics such as persons who participate in activities, seminars, or bids, website users, application users, persons who make contact to request to receive information or services from the Company, and persons who respond to surveys concerning products and/or services of the Company, etc. They shall also include persons related to or are representatives of customers, juristic persons, and persons whose personal data appears in the relevant documents and processes. Please see further details in the Privacy Notice for processes relating to customers of C.P. Group Company Limited.",
+    "When you engage in communications, make enquiries or complaints through the website or application, by phone, e-mail or by face-to-face interaction or by any other means. When you express an intention to purchase products or use services of the Company and enter into a contract with the Company When you participate in marketing activities, lucky draws, events, or any other activities. Collection of data from the service providers of the Company, such as application service providers and service providers for public relations and products/services recommendation. In some cases, the Company may collect your Personal Data from public sources, irrespective of whether you have disclosed the Personal Data by yourself or have provided consent to somebody else to disclose such Personal Data."
+   ],
+   [
+    "(b)",
+    "Vendors",
+    "Persons who provide quotations for products and/or services to be sold to the Company or have any other relationships of a similar nature with the Company, such as service providers, consultants, experts, academics, lecturers, participants in business projects, contracting parties or any other persons having similar characteristics, etc. They shall also include natural persons who are related to or act as representatives of the vendors who are juristic persons and persons whose Personal Data appear in the relevant documents and processes. Please see further details in the Privacy Notice for processes relating to C.P. Group Company Limited vendors.",
+    "When you fill in forms through the Company’s website or by any other means. When you enter into a contract with the Company and submit documents containing your Personal Data to the Company. When you make inquiries, provide comments or suggestions, or report complaints to the Company by phone, e-mail, or any other means. In some cases, the Company may collect your Personal Data from public data sources, sources containing information relating to your business or sources containing information relating to trades, irrespective of whether you have disclosed the Personal Data by yourself or have provided consent to somebody else to disclose such Personal Data."
+   ],
+   [
+    "(c)",
+    "Company’s employee",
+    "Persons who work or perform any duties for the Company and receive salary, wages, welfare benefits, or any other compensation from the Company, irrespective of what such compensation is called, such as directors, executives, managers, employees, staff, trainees or any other persons having similar characteristics. They shall include persons related to the directors and personnel of the Company and persons whose Personal Data appear in the relevant documents and processes, such as family members, reference persons, and persons who may be contacted in case of emergency, etc. Please see further details in the Privacy Notice for processes relating to the C.P. Group Company Limited employees.",
+    "When you enter into an employment contract or any other contract having similar characteristics to the Company. When you submit documents containing your Personal Data to the Company for use as supporting evidence for the execution of contracts or juristic acts with the Company. In some cases, the Company may collect your Personal Data due to your status as a family member, a person who may be contacted in case of emergency, a beneficiary or a guarantor by the Company’s personnel."
+   ],
+   [
+    "(d)",
+    "Job applicants",
+    "Persons who may be selected to be company emloyees. They shall include persons relating to the job applicants and persons whose Personal Data are contained in the documents relating to the job applications, such as family members, reference persons, and persons who may be contacted in case of emergency, etc. The Company may directly collect Personal Data of the job applicants by itself or obtain the Personal Data from a third party.",
+    "When you submit a job application and supporting documents to the Company on a walk-in basis, by submission at a booth for job applications, or through the Company’s website. When you have an interview with the Company. The Company may receive your Personal Data from a third party’s website, your reference person, recruitment companies, governmental authorities, educational institutions, or social media sources, irrespective of whether you have disclosed the Personal Data by yourself or have provided consent to somebody else to disclose such Personal Data."
+   ],
+   [
+    "(e)",
+    "General public",
+    "Any person who does not fall into the above categories of persons whose Personal Data is Processed by the Company, irrespective of whether such Personal Data is directly received by the Company, automatically collected through the use of Cookies or other technologies, or provided by a third party. An example of such person includes a person whose image is recorded by CCTV or who accesses the Company’s website, etc.",
+    "When your image or video is recorded by CCTV which is controlled by the Company When you intentionally or unintentionally access the Company’s website"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "No.",
+    "Purposes",
+    "Lawful basis of the Processing"
+   ],
+   [
+    "A. For a purpose relating to selling products and services to customers and other relevant transactions",
+    "A. For a purpose relating to selling products and services to customers and other relevant transactions",
+    "A. For a purpose relating to selling products and services to customers and other relevant transactions"
+   ],
+   [
+    "(1)",
+    "For membership registration or customer account opening",
+    "Contractual basis: The Processing of Personal Data of customers is necessary to act in accordance with the customer’s request in respect of the registration of new customers or customer account opening. Legitimate interest basis: Where the customers are juristic persons, the Processing of Personal Data of persons related to the customers is necessary for the legitimate interests of the Company in its business operations. Consent Basis: The Processing of sensitive Personal Data as presented on customers or any other persons having similar characteristics’ ID, such as religious and blood group, will be undertaken by relying on the consent received from the customers or any other persons having similar characteristics. In case that customers or any other persons having similar characteristics not desire to provide a consent, the Company reserves the right to take any necessary actions to erase or prevent sensitive Personal Data from being displayed before processing other Personal Data on customers or any other persons having similar characteristics’ ID."
+   ],
+   [
+    "(2)",
+    "For entering into agreements for sale and purchase of products and services",
+    "Contractual basis: The Processing of Personal Data of customers is necessary for the entry into agreements and other relevant processes. Legitimate interest basis: Where the customer is a juristic person, the Processing of Personal Data of persons related to the customers is necessary for the legitimate interests of the Company in its business operations, such as the management of contracts, verification of the identity of customers, and consideration of the qualifications of customers."
+   ],
+   [
+    "(3)",
+    "For management of customer orders, preparation of products and/or services, and other relevant transactions",
+    "Contractual basis: The Processing of Personal Data of customers is necessary for the performance of obligations in a sales and service agreement to which the customer is a party, such as arranging shipments of products, billing, confirmation of outstanding debt, and the delivery of receipts to the customers, etc. Legitimate interest basis: Where the customer is a juristic person, the Processing of Personal Data of persons related to the customer is necessary for the legitimate interests of the Company in its business operations."
+   ],
+   [
+    "(4)",
+    "For changing information relating to customers and receiving complaints",
+    "Legitimate interest basis: The Processing of the Personal Data of customers is necessary for the legitimate interests of the Company in facilitating customers to edit their information in order to make it accurate, up-to-date, and complete, so as not to cause any misunderstanding, and for the improvement of the Company’s services in the case of any complaints or suggestions from the customer."
+   ],
+   [
+    "B. For a purpose relating to procurement with vendors, using services of service providers and other relevant transactions",
+    "B. For a purpose relating to procurement with vendors, using services of service providers and other relevant transactions",
+    "B. For a purpose relating to procurement with vendors, using services of service providers and other relevant transactions"
+   ],
+   [
+    "(1)",
+    "For procurement and the selection of vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for carrying out requests for quotation by vendors, or any other persons having similar characteristics, before entering into a sales agreement, service agreement, or any other agreement relating to procurement by the Company. Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in its business operations and for compliance with the Company’s procurement policy."
+   ],
+   [
+    "(2)",
+    "For registering new vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for carrying out the request of prospective vendors or any other persons having similar characteristics for the new vendor registration, including any other relevant transactions. Legitimate interest basis: Where the vendor is a juristic person, the Processing of Personal Data of any person related to the vendor is necessary for the legitimate interests of the Company in its operations. Consent Basis: The Processing of sensitive Personal Data as presented on vendors or any other persons having similar characteristics’ ID, such as religious and blood group, will be undertaken by relying on the consent received from the vendors or any other persons having similar characteristics. In case that vendors or any other persons having similar characteristics not desire to provide a consent, the Company reserves the right to take any necessary actions to erase or prevent sensitive Personal Data from being displayed before processing other Personal Data on vendors or any other persons having similar characteristics’ ID."
+   ],
+   [
+    "(3)",
+    "For execution and management of agreements between the Company and any other contractual parties",
+    "Contractual basis: The Processing of Personal Data of the contractual party is necessary for carrying out the request of such party who has expressed the intention to enter into an agreement with the Company. Legitimate interest basis: The Processing of Personal Data of the contractual party (or any person related to the contractual party, in the event where the contractual party is a juristic person) is necessary for the legitimate interest of the Company in the execution and management of the Company’s agreements."
+   ],
+   [
+    "(4)",
+    "For performing obligations under agreements made with vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for performing obligations under agreements made with vendors or any other persons having similar characteristics, such as ordering products or services, settling debt, paying for products or services, and receiving products or services, etc."
+   ],
+   [
+    "C. For a purpose relating to the analysis of information and the improvement of the quality of the products and services of the Company",
+    "C. For a purpose relating to the analysis of information and the improvement of the quality of the products and services of the Company",
+    "C. For a purpose relating to the analysis of information and the improvement of the quality of the products and services of the Company"
+   ],
+   [
+    "(1)",
+    "For analyzing your use of websites, applications, or other media.",
+    "Legitimate interest basis: The Processing of your Personal Data from the use of websites, applications, or other media is necessary for the legitimate interests of the Company in its business operations and improvement of quality of services. Consent basis: Where the Company collects and Processes your Personal Data in order to analyze your behavior and specifically advertise according to your behavior, the Company will undertake such actions by relying on the consent received from you."
+   ],
+   [
+    "D. For a purpose relating to human resource management",
+    "D. For a purpose relating to human resource management",
+    "D. For a purpose relating to human resource management"
+   ],
+   [
+    "(1)",
+    "For recruitment, job applicant selection, interview, and any transactions in relation to the recruitment process.",
+    "Contractual basis: The Processing of the Personal Data of job applicants is necessary for consideration of their request to apply for a job and enter into the Company’s recruitment process. Legitimate interest basis: The Processing of Personal Data of the job applicants or persons related to the job applicants is necessary for the legitimate interests of the Company in its recruitment process and selection of employees. Consent basis: The Processing of your Personal Data as a reference person of the job applicants will be relying on the consent received from you. Consent basis: The Company collects Personal Data of prospective personnel by the Company’s own initiative, from third parties, such as recruiters via the website(s), whereby the prospective personnel have not expressed their intention to apply for a job with the Company."
+   ],
+   [
+    "(2)",
+    "For any other processes in relation to employment such as conducting medical check-ups before commencement of the job, criminal record checks, and entering into an employment contract, etc.",
+    "Contractual basis: The Processing of Personal Data of personnel is necessary for the entry into an employment contract and other relevant contracts, including undertaking any processes necessary before entering into such contracts. Legitimate interest basis: The Processing of the Personal Data of personnel is necessary for the Company in its human resources management, such as verifying and considering the personnel’s qualifications in order to identify the appropriate position for the personnel, etc. Consent basis: The Processing of sensitive Personal Data, such as criminal records, health information and biometric information will be based on the consent received from the personnel."
+   ],
+   [
+    "(3)",
+    "For management of welfare and benefit of directors and personnel, including but not limited to welfare money loan, medical expense reimbursement, discounts for directors and personnel, annual physical examination, insurance, and claims related to insurance",
+    "Contractual basis: The Processing of Personal Data of directors and personnel is necessary for the Company to perform its obligations according to the employment contracts and any other contracts to which the directors or personnel is a contracting party (as the case may be). Legitimate interest basis: The Processing of Personal Data of directors and personnel and persons related to the directors and personnel is necessary for the Company in its human resources management, such as the allocation of welfare and benefits for the directors and personnel and persons related to the directors and personnel. Consent basis: The Processing of Sensitive Personal Data of directors and personnel and persons related to the directors and personnel, such as health information, for the management of group insurance and other benefits, will be undertaken by relying on the consent received from the directors and personnel and persons related to the directors and personnel."
+   ],
+   [
+    "(4)",
+    "For the purpose of the performance of duty of employees according to the employment contract, appointment contract, or any other contracts entered into with the Company",
+    "Contractual basis: The Processing of Personal Data of relevant directors and personnel is necessary for the performance of duty or work according to the scope work specified in the employment contract, appointment contract, or any other contacts to which the directors or personnel and the Company are contracting parties (as the case may be). Legitimate interest basis: The Processing of Personal Data of directors and personnel is necessary for the legitimate interests of the Company in its business operation and compliance with the applicable laws of the Company."
+   ],
+   [
+    "(5)",
+    "For the purpose of salary payment, bonus, remuneration, or any other benefits",
+    "Contractual basis: The Processing of Personal Data of directors and personnel is necessary for the payment of wages, salary, bonus, remuneration and/or any other benefits according to the employment contracts and any other contracts to which the directors and personnel is a contracting party (as the case may be). Legal basis: In some cases, the Processing of Personal Data of the directors and personnel and persons related to the directors and personnel is the performance in compliance with the applicable laws of the Company, such as withholding tax according to the taxation laws, etc."
+   ],
+   [
+    "(6)",
+    "For the purpose of the management of training personnel",
+    "Legitimate interest basis: The Processing of Personal Data of personnel is necessary for the legitimate interests of the Company in its training management, such as training registration, preparation of an action plan, and allocation of appropriate facilities for the training, etc."
+   ],
+   [
+    "E. For the purpose of the Company’s internal audit",
+    "E. For the purpose of the Company’s internal audit",
+    "E. For the purpose of the Company’s internal audit"
+   ],
+   [
+    "(1)",
+    "For the purpose of the Company’s internal audit",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for monitoring operations in accordance with internal guidelines or the Company’s Policy"
+   ],
+   [
+    "F. For the purpose of compliance with relevant laws which are applicable to the Company and for the establishment of legal claims",
+    "F. For the purpose of compliance with relevant laws which are applicable to the Company and for the establishment of legal claims",
+    "F. For the purpose of compliance with relevant laws which are applicable to the Company and for the establishment of legal claims"
+   ],
+   [
+    "(1)",
+    "For compliance with relevant laws which are applicable to the Company.",
+    "Legal basis: The Processing of Personal Data is necessary for compliance with laws which are applicable to the Company such as, Laws on Personal Data Protection, taxation laws, labour laws, social security laws, civil and commercial laws, etc."
+   ],
+   [
+    "(2)",
+    "For the establishment of legal claims and any other relevant proceedings.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the establishment, compliance, exercise or defense of legal claims in various stages according to the law, such as, investigation and inquiry by government officials, case preparation, prosecution, and pursuit of the case in court, etc."
+   ],
+   [
+    "G. For the purpose relating to security",
+    "G. For the purpose relating to security",
+    "G. For the purpose relating to security"
+   ],
+   [
+    "(1)",
+    "For monitoring, protecting and ensuring the security of persons and properties of the Company and the general public.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in monitoring, protecting and ensuring the security of properties of the Company and the general public. For example, the CCTV footages can be used to prevent loss or damage to the Company’s properties and the general public. Preventing or suppressing danger to a person’s life, body, or health basis: The Processing of Personal Data is necessary for the benefit in monitoring, preventing, or suppressing any circumstances which may be dangerous to a person’s life, body, or health."
+   ],
+   [
+    "H. Any activities that are necessary and beneficial to you and any other purposes",
+    "H. Any activities that are necessary and beneficial to you and any other purposes",
+    "H. Any activities that are necessary and beneficial to you and any other purposes"
+   ],
+   [
+    "(1)",
+    "For the verification to exercise your rights regarding the Personal Data.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company to examine and verify your identity upon the request to exercise your rights regarding the Personal Data."
+   ],
+   [
+    "(2)",
+    "For any transaction that is necessary and beneficial to you or those which are directly related to the purposes set forth above.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in carrying out any transactions which are necessary for the Company and/or beneficial to you or directly related to the purposes set forth above. Where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ],
+   [
+    "(3)",
+    "For other purposes that the Company will notify you of.",
+    "The Company will notify you of any other purposes that cause the Company to Process your Personal Data other than the purposes set forth above or when the Company changes the original purposes that were set forth. Where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 2,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "E-mail:",
+    "cpgroup_compliance@cp.co.th"
+   ],
+   [
+    "Address:",
+    "Corporate Compliance Office, Charoen Pokphand Group Company Limited 18 True Tower, 27th Floor, Ratchadapisek Road, Huai Khwang, Huai Khwang, Bangkok 10310"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 3,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "No.",
+    "Purposes",
+    "Lawful basis of the Processing"
+   ],
+   [
+    "(a)",
+    "For the purpose of selection of bidders in the product selling of the Company and any management related to the auction",
+    "Legitimate interest basis: The Processing of Personal Data of bidders or persons related to the bidders (in case bidders are juristic persons) is necessary for the legitimate interests of the Company in its auction management and related process, such as bidder qualification considerations, communications, auction summary, and evidence collection in relation to the winning bidders, etc. Contractual basis: The Processing of Personal Data of bidder is necessary for the entering into a contract with bidder in case of winning, including buying and selling of products with the winning bidder, etc."
+   ],
+   [
+    "(b)",
+    "For the purpose of entering into agreements and providing collateral",
+    "Contractual basis: The Processing of Personal Data of customers or any other persons having similar characteristics is necessary for the entry into agreements and other relevant processes, such as checking of evidence for the entry into agreements, consideration of credit limit, and providing collateral, etc. Legitimate interest basis: Where the customers or any other persons having similar characteristics are juristic persons, the Processing of Personal Data of persons related to the customers or any other persons having similar characteristics is necessary for the legitimate interests of the Company in its business operations, such as the management of contracts, verification of the identity of customers, consideration of the qualifications of customers, etc."
+   ],
+   [
+    "(c)",
+    "For the purpose of management of customer orders or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data of customers or any other persons having similar characteristics is necessary for the performance of obligations in a sales and service agreement to which the customer or any other persons having similar characteristics is a party, such as purchase via any means whether directly by the Company’s method or third parties’ method, such as via website or other means, etc. Legitimate interest basis: Where the customer or any other persons having similar characteristics are juristic persons, the Processing of Personal Data of persons related to the customers or any other persons having similar characteristics is necessary for the legitimate interests of the Company in its business operations, such as management of customer’s order, and verification of the identity of customers, etc."
+   ],
+   [
+    "(d)",
+    "For the purpose of product and/or service preparation and other relevant transactions",
+    "Contractual basis: The Processing of Personal Data of customers or any other persons in similar manners is necessary for the performance of obligations in agreements to which the customer or any other persons having similar characteristics is a party, such as arranging shipments of products, billing, confirmation of outstanding debt, and delivery of receipts to the customers or any other persons in similar manners, etc. Legitimate interest basis: Where the customer or any other persons having similar characteristics are juristic persons, the Processing of Personal Data of persons related to the customers or any other persons having similar characteristics is necessary for the legitimate interests of the Company in its business operations, such as communicating with customers, etc."
+   ],
+   [
+    "(e)",
+    "For the purpose of changing information relating to customers in the Company’s system",
+    "Legitimate interest basis: The Processing of Personal Data of customers or persons related to the customers or any other persons having similar characteristics is necessary for the legitimate interests of the Company in facilitating customers, persons related to the customers, or any other persons having similar characteristics to edit their information in the Company’s system in order to make it accurate, up-to-date, complete, and not to cause any misunderstanding."
+   ],
+   [
+    "(f)",
+    "For the purpose of receiving complaints from customers, persons related to the customers, or any other persons having similar characteristics",
+    "Legitimate interest basis: The Processing of Personal Data of customers or any other persons having similar characteristics is necessary for the legitimate interests of the Company in facilitating customers, persons related to the customers, or any other persons having similar characteristics in complaining or providing comments in order to improve the quality of services provided by the Company."
+   ],
+   [
+    "(g)",
+    "For the purpose of public relations and marketing activities of the Company",
+    "Consent basis: Where the Company proceeds with any marketing activities, such as sending marketing messages to customers, taking photographs or recording videos of customers in order to process and publicize marketing activities through various channels, the Company will undertake the activities by relying on the consent received from you."
+   ],
+   [
+    "(h)",
+    "For the purpose of analyzing your use of websites, applications, or other media in order to improve the quality of services of the Company",
+    "Legitimate interest basis: The Processing of your Personal Data from the use of website, application, or other media is necessary for the legitimate interests of the Company in its business operations and improvement of quality of services, such as improvement of website, application, or other means, improvement of product and service quality, as well as improvement of defects and problems in relation to the products and services. Consent basis: In case where the Company collects and Processes your Personal Data in order to analyze and advertise products/services based on your behavior, or conduct direct marketing campaigns, or in the case where the Laws on Personal Data Protection require your consent, the Company will undertake such actions by relying on the consent received from you."
+   ],
+   [
+    "(i)",
+    "For the purpose of communicating with customers or any other persons having similar characteristics",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests in communicating with you regarding the provision of services of the Company, such as performing according to the service request, answering your questions or comments, etc."
+   ],
+   [
+    "(j)",
+    "For the purpose of complying with the laws relating to the Company’s business and legitimate orders of government agencies and relevant officers",
+    "Legal basis: To act in compliance with the applicable laws of the Company, such as taxation law, Laws on Personal Data Protection, and legitimate orders of government agencies and relevant officers, such as the Office of the Personal Data Protection Commission (PDPC Office), etc."
+   ],
+   [
+    "(k)",
+    "For the purpose of establishment, compliance, exercise or defense of legal claims of the Company",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the establishment, compliance, exercise or defense of legal claims in various stages according to the law, such as investigation and/or inquiry by government officials, case preparation, prosecution and/or pursuit of the case in court, etc."
+   ],
+   [
+    "(l)",
+    "For the purpose of monitoring, protecting, and ensuring the security of persons and properties of the Company",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in monitoring, protecting, and ensuring the security of the properties of the Company. For example, the CCTV footage can be used to prevent loss or damage to the Company’s properties or to track properties or claim damages in cases where the properties of the Company are lost or damaged, etc. Preventing or suppressing danger to a person’s life, body, or health basis: The Processing of Personal Data is necessary for the benefit in monitoring, preventing, or suppressing any circumstances which may be dangerous to a person’s life, body, or health."
+   ],
+   [
+    "(m)",
+    "For any transaction that is necessary and beneficial to you or those which are directly related to the purposes set forth above",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in carrying out any transactions which are necessary for the Company and/or beneficial to you or directly related to the purposes set forth above. In this regard, where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ],
+   [
+    "(n)",
+    "For the verification to exercise your rights regarding the Personal Data.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company to examine and verify your identity upon the request to exercise your rights regarding the Personal Data./li>"
+   ],
+   [
+    "(o)",
+    "For other purposes that the Company will notify you of",
+    "The Company will notify you of any other purposes that cause the Company to Process your Personal Data other than the purposes set forth above or when the Company changes the original purposes that were set forth. In this regard, where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 4,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "E-mail:",
+    "cpgroup_compliance@cp.co.th"
+   ],
+   [
+    "Address:",
+    "Corporate Compliance Office, Charoen Pokphand Group Company Limited 18 True Tower, 27th Floor, Ratchadapisek Road, Huai Khwang, Huai Khwang, Bangkok 10310"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 5,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "No.",
+    "Purposes",
+    "Lawful basis of the Processing"
+   ],
+   [
+    "(a)",
+    "For the purpose of collection of the list of names of prospective vendors or any other persons having similar characteristics for the procurement of the Company",
+    "Contractual basis: Where the prospective vendors wish to enter into a sales or service agreement with the Company by being the parties submitting request or providing Personal Data to the Company. Consent basis: Where prospective vendors do not submit request to the Company wishing to enter into a sales or service agreement with the Company but the Company collects Personal Data of prospective vendors by the Company’s own initiative."
+   ],
+   [
+    "(b)",
+    "For the purpose of registration of prospective vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for carrying out the request of prospective vendors or any other persons having similar characteristics in order to register as vendors or any other performances in similar means."
+   ],
+   [
+    "(c)",
+    "For the purpose of report preparation and analysis of information which are necessary for the business operation of the Company",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in its business operation, such as product/service purchase report for historical record, etc."
+   ],
+   [
+    "(d)",
+    "For the purpose of procurement and selection of vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for carrying out requests for quotation by vendors, or any other persons having similar characteristics, before entering into a sales agreement, service agreement, or any other agreement relating to procurement by the Company. Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in its business operations and for compliance with the Company’s procurement policy, such as the verification of information and qualifications of vendors, etc."
+   ],
+   [
+    "(e)",
+    "For the purpose of registration of new vendors or any other persons having similar characteristics, including carrying out requests of vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for the registration new vendors or any other persons having similar characteristics, including carrying out requests of vendors or any other persons having similar characteristics in the Company’s system, such as the changes of vendor’s information, etc. Consent Basis: The Processing of sensitive Personal Data as presented on vendors or any other persons having similar characteristics’ ID, such as religious and blood group, will be undertaken by relying on the consent received from the vendors or any other persons having similar characteristics. In case that vendors or any other persons having similar characteristics not desire to provide a consent, the Company reserves the right to take any necessary actions to erase or prevent sensitive Personal Data from being displayed before processing other Personal Data on vendors or any other persons having similar characteristics’ ID."
+   ],
+   [
+    "(f)",
+    "For the purpose of execution and management of agreements between the Company and any other contractual parties",
+    "Contractual basis: The Processing of Personal Data of the contractual party is necessary for carrying out the request of such party who has expressed the intention to enter into an agreement with the Company. Legitimate interest basis: The Processing of Personal Data of the contractual party (or any person related to the contractual party, in the event where the contractual party is a juristic person) is necessary for the legitimate interests of the Company in the execution and management of the Company’s agreements, such as the verification of identity and qualifications of contractual party, etc."
+   ],
+   [
+    "(g)",
+    "For the purpose of performing obligations under agreements made with vendors or any other persons having similar characteristics",
+    "Contractual basis: The Processing of Personal Data is necessary for performing obligations under agreements made with vendors or any other persons having similar characteristics, such as ordering of products or services, setting debt and paying for products or services, and receiving products or services, etc."
+   ],
+   [
+    "(h)",
+    "For the purpose of communicating with vendors or any other persons having similar characteristics",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in the business communication with vendors or any other persons having similar characteristics, such as contacting with vendors or vendor’s representatives in order to receive products or services, etc."
+   ],
+   [
+    "(i)",
+    "For the purpose of complying with relevant laws which are applicable to the Company’s business and legitimate orders of government agencies and relevant officials",
+    "Legal basis: To act in compliance with laws which are applicable to the Company, such as taxation laws, Laws on Personal Data Protection, and legitimate orders of government agencies and relevant officers, such as Office of the Personal Data Protection Commission (PDPC Office), etc."
+   ],
+   [
+    "(j)",
+    "For the purpose of establishment, compliance, exercise or defense of legal claims, in various stages according to the laws",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the establishment, compliance, exercise or defense of legal claims in various stages according to the law, such as, investigation and/or inquiry by government officials, case preparation, prosecution, and/or pursuit of the case in court, etc."
+   ],
+   [
+    "(k)",
+    "For the purpose of monitoring, protecting and ensuring the security of persons and properties of the Company",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in monitoring, protecting and ensuring the security of properties of the Company. For example, the CCTV footages can be used to prevent loss or damages to the Company’s properties or to track properties or claim damages in case where the properties of the Company are lost or damaged, etc. Preventing or suppressing danger to a person’s life, body, or health basis: The Processing of Personal Data is necessary for the benefit in monitoring, preventing, or suppressing any circumstances which may be dangerous to a person’s life, body, or health."
+   ],
+   [
+    "(l)",
+    "For any transaction that is necessary and beneficial to you or those which are directly related to the purposes set forth above.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in carrying out any transactions which are necessary for the Company and/or beneficial to you or directly related to the purposes set forth above. In this regard, where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ],
+   [
+    "(m)",
+    "For the verification to exercise your rights regarding the Personal Data.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company to examine and verify your identity upon the request to exercise your rights regarding the Personal Data."
+   ],
+   [
+    "(n)",
+    "For other purposes that the Company will notify you of",
+    "The Company will notify you of any other purposes that cause the Company to Process your Personal Data other than the purposes set forth above or when the Company changes the original purposes that were set forth. In this regard, where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 6,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "E-mail:",
+    "cpgroup_compliance@cp.co.th"
+   ],
+   [
+    "Address:",
+    "Corporate Compliance Office, Charoen Pokphand Group Company Limited 18 True Tower, 27th Floor, Ratchadapisek Road, Huai Khwang, Huai Khwang, Bangkok 10310"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 7,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "No.",
+    "Purposes",
+    "Lawful basis of the Processing"
+   ],
+   [
+    "(a)",
+    "For the purpose of recruitment, job applicant selection, interview, and any transactions in relation to the recruitment process",
+    "Contractual basis: The Processing of Personal Data of the job applicants is necessary for the consideration of their request to apply for a job and enter into the Company’s recruitment process. Legitimate interest basis: The Processing of Personal Data of the job applicants or persons related to the job applicants is necessary for the legitimate interests of the Company in its recruitment process or performance after recruitment, such as job applicant selection, and consideration of the qualification of job applicants, etc. Consent basis: The Company collects Personal Data of prospective employees by the Company’s own initiative, from third parties, such as recruiters via website(s), whereby the prospect employees have not expressed their intention to apply for a job with the Company. Consent basis: The Processing of your Personal Data as family members or reference persons of the job applicants will be relying on the consent received from you."
+   ],
+   [
+    "(b)",
+    "For the purpose of salary and benefit approval for the Company’s employees",
+    "Contractual basis: The Processing of Personal Data of the job applicants is necessary for the consideration of the job applicant’s request who has passed the interview process and has entered into salary and benefit approval of the employee before entering into an employment contract or other contracts in order to be placed as an employee of the Company. Legitimate interest basis: The Processing of Personal Data of the job applicants is necessary for the legitimate interests of the Company as the Processed Personal Data is necessary for the consideration of salary and benefit approval of the employees of the Company."
+   ],
+   [
+    "(c)",
+    "For the purpose of any other processes in relation to employment and placement of an employee into work, such as conducting medical check-ups before commencement of the job, beneficiary specification, social security registration, criminal record check, entering into an employment contract, and entering into a work guarantee contract, etc.",
+    "Contractual basis: The Processing of Personal Data of personnel is necessary for the entry into an employment contract and other relevant contracts, including undertaking any processes necessary before entering into such contract. As for the guarantor for performance of employment contract, the Processing of Personal Data of the guarantor for performance of employment contract is necessary for the entry into a guarantee contract which the guarantor for performance of employment contract is a party. Legitimate interest basis: The Processing of the Personal Data of personnel and persons related to the personnel is necessary for the Company in its human resources management, such as verifying and considering the personnel’s qualification in order to identify the appropriate position for the personnel, etc. Legal basis: For the directors and executives of the Company, the disclosure of Personal Data of directors and executives of the Company is necessary for the performance according to the Securities and Exchange Act B.E. 2535 (1992), such as preparation of forms and documents to be submitted to relevant entities. Consent basis: The Processing of sensitive Personal Data, such as criminal records, health information and biometric information will be based on the consent received from the personnel."
+   ],
+   [
+    "(d)",
+    "For the purpose of management of welfare and benefit of personnel, including but not limited to welfare money loan, medical expense reimbursement, discounts for personnel, annual physical examination, insurance, and claims related to insurance",
+    "Contractual basis: The Processing of Personal Data of personnel is necessary for the Company to perform its obligations according to the employment contracts and any other contracts to which the personnel is a contracting party. Legitimate interest basis: The Processing of Personal Data of personnel and persons related to the personnel is necessary for the Company in its human resources management, such as allocation of welfare and benefit for the personnel and persons related to the personnel. Compliance with the laws for labour protection and social security purpose basis: The Processing of Personal Data of employees is necessary for the compliance of laws to fulfil the purpose of labour protection and social security, benefits relating to medical treatment of legal right holder, road accident victim protection, or social protection. Consent basis: The Processing of sensitive Personal Data of personnel and persons related to the personnel, such as health information, for the management of group insurance and other benefits, will be undertaken by relying on the consent received from the personnel and persons related to the employees."
+   ],
+   [
+    "(e)",
+    "For the purpose of the performance of duty of personnel according to the employment contract, appointment contract, or any other contracts entered into with the Company",
+    "Contractual basis: The Processing of Personal Data of relevant personnel is necessary for the performance of duty or work according to the scope of work specified in the employment contract, appointment contract, or any other contracts to which the personnel have entered into with the Company, such as the use and disclosure of name, surname and Personal Data which appears in the employee’s national identification card to verify identity as an authorized person in contract signing or exercising any juristic acts on behalf of the Company, including the use and disclosure of the personnel’s name in the notification, approval letter, form, or other documents of the Company according to the scope and duty or work which such employees are responsible, etc. Legitimate interest basis: The Processing of Personal Data of employee is necessary for the legitimate interests of the Company in its business operation and compliance with the applicable laws of the Company."
+   ],
+   [
+    "(f)",
+    "For the purpose of record of working time, payment of salary, bonus, remuneration or any other benefits",
+    "Contractual basis: The Processing of Personal Data of employees is necessary for the payment of wages, salary, bonus, remuneration and/or any other benefits according to the employment contracts and any other contracts to which the personnel is a contracting party. Legal basis: In some cases, the Processing of Personal Data of personnel and persons related to the personnel is the performance in compliance with the applicable laws of the Company, such as withholding tax pursuant to the taxation laws, etc. Consent basis: The Processing of sensitive Personal Data, such as biometric information will be based on the consent received from the employees."
+   ],
+   [
+    "(g)",
+    "For the purpose of the Company’s internal audit",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for monitoring operations in accordance with internal guidelines or the Company’s Policy"
+   ],
+   [
+    "(h)",
+    "For the purpose of the compliance with the laws relating to human resource management and legitimate orders of government agencies and relevant officers",
+    "Legal basis: The Processing of Personal Data of employees and persons in relation to the employees is the performance in compliance with the applicable laws of the Company, including but not limited to labour law, social security law, taxation law, securities and exchanges law, Personal Data protection law, such as submission of annual registration statement (Form 56-1) to the Securities and Exchange Commission, submission of Personal Data of employee to relevant government agencies, such as Revenue Department, Social Security Office, and Department of Empowerment of Persons with Disabilities, and Department of Skill Development etc."
+   ],
+   [
+    "(i)",
+    "For the purpose of assessment of work or duty of the employees",
+    "Legitimate interest basis: The Processing of Personal Data of employees is necessary for the legitimate interests in the assessment of work of the employees, human resources management, or any other benefits in the business operation of the Company."
+   ],
+   [
+    "(j)",
+    "For the purpose of the management of training personnel, including but not limited to the collection of the names of persons who wish to attend the training, and the operation and management of registration and other facilities",
+    "Legitimate interest basis: The Processing of Personal Data of personnel is necessary for the legitimate interests of the Company in its training management, such as training registration, preparation of action plan and training form, including allocation of appropriate facilities for the training, etc."
+   ],
+   [
+    "(k)",
+    "For the purpose of personnel transfer and secondment",
+    "Legitimate interest basis: The Processing of your Personal Data of employee is necessary for the legitimate interests in the human resource management of the Company, such as personnel transfer or secondment, etc. Contractual basis: The Processing of Personal Data of employee is necessary for the performance of the employment contract, personnel transfer contract which the employee is a contracting party, or any other contracts in similar manners. Where the Company sends or transfers Personal Data of employees to other countries, the Company will ensure that the recipient country has sufficient standard for the protection of Personal Data. In some cases, the Company may require consent from the employees for the sending or transferring of Personal Data of employees to other countries, subject to the requirements under the Laws on Personal Data Protection."
+   ],
+   [
+    "(l)",
+    "For the purpose of human resources management in other aspects, such as disciplinary punishment, termination of employment, resignation, and retirement, etc.",
+    "Contractual basis: The Processing of Personal Data of personnel is necessary for the performance according to the employment contract and other contracts which the employees are contracting parties, such as termination of employment, where the employee resigns or retires, and disciplinary punishment record for the employee who violates working rules or regulations, etc. Legal basis: The Processing of Personal Data of employees is necessary for the performance in compliance with the applicable laws of the Company, such as the performance pursuant to the termination process, resignation or retirement of employees in accordance with the labour protection law and the law on provident funds, etc. Compliance with the laws for labour protection purpose basis: The Processing of Personal Data of employees is necessary for the compliance of applicable laws of the Company to fulfil the purpose of labour protection, such as disciplinary punishment and employment termination, etc. Legitimate interest basis: The Processing of Personal Data of employee is necessary for the legitimate interests of human resources management of the Company, such as disciplinary punishment and disciplinary punishment records of the employees and the termination of being employees of the Company, etc."
+   ],
+   [
+    "(m)",
+    "For the purpose of communications with the job applicants, personnel and persons related to the personnel",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in communicating with the job applicants, personnel, and persons related to the personnel. Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in the offering of the Company’s product and service through various internal channels such as the private network contained within the Company (Intranet) etc."
+   ],
+   [
+    "(n)",
+    "For the purpose of establishment, compliance, exercise or defense of legal claims of the Company",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the establishment, compliance, exercise or defense of legal claims in various stages according to the laws, such as investigation and/or inquiry by government officials, case preparation, prosecution and/or pursuit of the case in court, etc."
+   ],
+   [
+    "(o)",
+    "For the purpose of monitoring, protecting and ensuring the security of persons and properties of the Company.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in monitoring, protecting and ensuring the security of properties of the Company. For example, the CCTV footages can be used to prevent loss or damage to the Company’s properties or to track properties or claim damages in the case where the properties of the Company are lost or damaged, etc. Preventing or suppressing a danger of person’s life, body, or health basis: The Processing of Personal Data is necessary for the benefit in monitoring, preventing, or suppressing any circumstances which may be dangerous to person’s life, body, or health. Consent basis: The Processing of sensitive Personal Data, such as biometric information will be based on the consent received from the personnel."
+   ],
+   [
+    "(p)",
+    "For public relations and marketing activities of the Company.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in proceeds with marketing activities, such as sending marketing messages to you, taking photographs or recording video of you in order to process and publicize marketing activities through various internal channels such as the private network contained within the Company (Intranet) etc."
+   ],
+   [
+    "(q)",
+    "For any transaction that is necessary and beneficial to you or those which are directly related to the purposes set forth above.",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company in carrying out any transactions which are necessary for the Company and/or beneficial to you or directly related to the purposes set forth above. In this regard, where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will request for your explicit consent."
+   ],
+   [
+    "(r)",
+    "For the verification to exercise your rights regarding the Personal Data",
+    "Legitimate interest basis: The Processing of Personal Data is necessary for the legitimate interests of the Company to examine and verify your identity upon the request to exercise your rights regarding the Personal Data."
+   ],
+   [
+    "(s)",
+    "For other purposes that the Company will notify you of",
+    "The Company will notify you of any other purposes that cause the Company to Process your Personal Data other than the purposes set forth above or when the Company changes the original purposes that were set forth. In this regard, where the Laws on Personal Data Protection require your consent for any Processing of Personal Data, the Company will explicitly request the consent from you."
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 8,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "E-mail:",
+    "cpgroup_compliance@cp.co.th"
+   ],
+   [
+    "Address:",
+    "Corporate Compliance Office, Charoen Pokphand Group Company Limited 18 True Tower, 27th Floor, Ratchadapisek Road, Huai Khwang, Huai Khwang, Bangkok 10310"
+   ]
+  ]
+ }
+]

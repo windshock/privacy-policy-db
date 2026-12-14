@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_633ad9682174beeb",
+ "org_id": "org:ATON",
+ "source_id": "src_74ee18ccddedb4da",
+ "requested_url": "https://www.aton.ru/i/policy_protection/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T02:40:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.aton.ru/i/policy_protection/",
+ "http_status": 200,
+ "title": "Политика в области обработки и защиты персональных данных ООО «АТОН»",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.aton.ru/i/policy_protection/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1a85a497d0ce5c5173fb57f1205d00a64aa63728afa758b379dfd76c51200a01",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "1a85a497d0ce5c5173fb57f1205d00a64aa63728afa758b379dfd76c51200a01",
+   "bytes": 69076,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "dc8c7e69b2a909cd2cf3b2f160dfac06aa6f946510e60a68f05a8ed295eb393c",
+   "bytes": 254992,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b44de30ad4f0188ebb3acc667125af199b0eb93f004951abef86dc7f1c078484",
+   "bytes": 60375,
+   "committed": false
+  }
+ }
+}
