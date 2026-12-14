@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_b021f34f2fe25c58",
+ "org_id": "org:비에이치아이",
+ "source_id": null,
+ "requested_url": "https://www.bhi.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:50+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://www.bhi.co.kr/privacy",
+ "http_status": 200,
+ "title": "비에이치아이 - 개인정보처리방침",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "6eaa2c73c520c55fa03c7ac8996ace0ee65785f1422b605b12f3b406a04d050a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "6eaa2c73c520c55fa03c7ac8996ace0ee65785f1422b605b12f3b406a04d050a",
+   "bytes": 13805,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f87fcd8f3d4496eb5c3c476158b926488fbc0767265a40011849fee571fbdb27",
+   "bytes": 2715,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2a6023afa4b2d9f52941446b5e69f0b62cd1e2078226b9a003d37d27677d47db",
+   "bytes": 44545,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}

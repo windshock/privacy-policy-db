@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_131a8ca46e99a91f",
+ "org_id": "org:한솔케미칼",
+ "source_id": null,
+ "requested_url": "https://hansolchemical.com/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:57+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://hansolchemical.com/privacy-policy/",
+ "http_status": 200,
+ "title": "한솔케미칼 - Hansol Chemical",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "4e05eb1d67d40619bcdc02a23bf2c4281f4262e7e91a6416d39da20553faa7d0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 20,
+ "files": {
+  "text.txt": {
+   "sha256": "4e05eb1d67d40619bcdc02a23bf2c4281f4262e7e91a6416d39da20553faa7d0",
+   "bytes": 81656,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5526ce923f8a1bd152d378813769ee1bd54b57647b60be415c72ceead76d5082",
+   "bytes": 6952,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "164d5c1beec918ced06217ce367e082e9726ec7a9c030d621fff55769d879189",
+   "bytes": 285169,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}

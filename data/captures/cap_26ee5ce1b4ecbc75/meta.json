@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_26ee5ce1b4ecbc75",
+ "org_id": "org:자이에스앤디",
+ "source_id": null,
+ "requested_url": "https://xisnd.com/page/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:53+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://xisnd.com/page/privacy",
+ "http_status": 200,
+ "title": "자이S&D",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "6936b792395f7d6385724dab9eaca387d83426d7821ff3888c64d35b6aaa9e46",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "6936b792395f7d6385724dab9eaca387d83426d7821ff3888c64d35b6aaa9e46",
+   "bytes": 15028,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ec9df4c59f570fb02167b4ba87ce4df6cee8c0ea4d499d03715672f8da46f680",
+   "bytes": 2683,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a38b8b7d9df668cf1b68d6b9d44b30847ddfc7fb934e015dd395a9b83a70cc7b",
+   "bytes": 40754,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}

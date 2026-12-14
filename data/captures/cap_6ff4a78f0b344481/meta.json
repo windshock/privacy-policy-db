@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_6ff4a78f0b344481",
+ "org_id": "org:백패커",
+ "source_id": null,
+ "requested_url": "https://www.idus.com/v2/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:48+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://www.idus.com/v2/terms/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 아이디어스",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "08cda85acc9e59ef66449408f68f7a0eee94377fe6fc5c8893ec1d80c6c7ea95",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "files": {
+  "text.txt": {
+   "sha256": "08cda85acc9e59ef66449408f68f7a0eee94377fe6fc5c8893ec1d80c6c7ea95",
+   "bytes": 3248,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "28e5ca4cd125c0dbee4e87232bc9a06842a80e808dc38f67599f1c60e0d50401",
+   "bytes": 149299,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}

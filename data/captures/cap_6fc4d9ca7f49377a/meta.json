@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_6fc4d9ca7f49377a",
+ "org_id": "org:SKStoa",
+ "source_id": null,
+ "requested_url": "http://m.skstoa.com/common/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:21+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://m.skstoa.com/common/policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 행복한 쇼핑 SK스토아",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "ba79866a8e8db3acc0c1973439016348cf1ddd66838c9d5afd5dcaa88a915319",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "ba79866a8e8db3acc0c1973439016348cf1ddd66838c9d5afd5dcaa88a915319",
+   "bytes": 47350,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "820004354ef70f223fde3d2949e3debe33dad564a2e3402d67709fcf339993f0",
+   "bytes": 25408,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "72c4cd97bb7a5fd6c65139a510e4edfd2d0a9b5a47454d3ca8f25668c05b8be7",
+   "bytes": 502800,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}
