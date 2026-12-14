@@ -27,10 +27,14 @@ def run_isolated(args, timeout):
             pass
         proc.communicate()
         return False, f"HardTimeout: {timeout}s 제한 초과(작업 프로세스 종료)"
-    lines = [l for l in out.decode("utf-8", "replace").splitlines() if l.strip()]
+    # str.splitlines()는 U+2028 등에서도 줄을 나누므로 '\n'으로만 나눈다(출력은 ASCII로 이스케이프된다).
+    lines = [l for l in out.decode("utf-8", "replace").split("\n") if l.strip()]
     if proc.returncode != 0 or not lines:
         return False, f"worker exit {proc.returncode}: {err.decode('utf-8', 'replace').strip().splitlines()[-1:] or ''}"[:300]
-    return True, json.loads(lines[-1])
+    try:
+        return True, json.loads(lines[-1])
+    except json.JSONDecodeError as exc:
+        return False, f"worker output not JSON: {exc}"[:300]
 
 
 def _render(url):
@@ -50,7 +54,7 @@ def _capture(job):
 def main(argv):
     mode = argv[0]
     result = _render(argv[1]) if mode == "render" else _capture(json.loads(argv[1]))
-    sys.stdout.write(json.dumps(result, ensure_ascii=False) + "\n")
+    sys.stdout.write(json.dumps(result) + "\n")  # ASCII 이스케이프: 줄 구분 문자가 섞여도 한 줄로 유지
 
 
 if __name__ == "__main__":
