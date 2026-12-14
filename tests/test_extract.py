@@ -121,6 +121,15 @@ class VersionLinkTest(unittest.TestCase):
         self.assertEqual(m.groups(), ("2026", "9", "8"))
 
 
+class InlineClaimsTest(unittest.TestCase):
+    def test_label_value_lines(self):
+        text = ("5. 개인정보처리 위탁\n- 위탁받는 자 (수탁자) : (주)가상아이시티\n- 위탁하는 업무의 내용 : 홈페이지 운영\n"
+                "1) 위탁 대상자 : (주)가상시스\n2) 위탁업무 내용 : 웹사이트 관리\n수탁업체: 가상텍, 장점석 주임\n")
+        got = [(k, c, t) for k, c, t, _ in extract.inline_claims(text)]
+        self.assertEqual(got, [("outsourcing", "(주)가상아이시티", "홈페이지 운영"), ("outsourcing", "(주)가상시스", "웹사이트 관리"),
+                               ("outsourcing", "가상텍, 장점석 주임", None)])
+
+
 class NameFilterTest(unittest.TestCase):
     def test_rejects_durations_cookies_and_trailing_etc(self):
         self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])

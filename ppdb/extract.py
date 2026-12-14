@@ -242,6 +242,60 @@ def extract_capture(conn, capture, text: str, tables: list, counts: Counter, ver
 
 
 TEXT_VERSION = "text-v1"
+INLINE_VERSION = "inline-v1"
+# "위탁받는 자 (수탁자) : (주)A", "위탁 대상자 : B", "수탁업체: C", "제공받는 자 : D" 같은 한 줄 기재
+INLINE_LABEL = re.compile(r"^[\s\-•·*\d)①-⑳.]*(위탁\s*받는\s*자|수탁\s*(?:자|업체|사|기관)(?:명)?|위탁\s*대상자|재\s*수탁\s*자|"
+                          r"재\s*위탁\s*받는\s*자|제공\s*받는\s*자|이전\s*받는\s*자)\s*(?:\([^)]*\))?\s*[:：]\s*(.+)$")
+INLINE_TASK = re.compile(r"^[\s\-•·*\d)①-⑳.]*(위탁\s*(?:하는\s*)?업무(?:\s*(?:의\s*)?내용)?|업무\s*내용|제공\s*목적|이용\s*목적)\s*[:：]\s*(.+)$")
+
+
+def inline_claims(text: str):
+    """[(kind, 이름 칸, 업무·목적, 줄 번호)] — 표가 아니라 '라벨: 값' 한 줄로 적은 경우."""
+    lines = text.split("\n")
+    out = []
+    for n, line in enumerate(lines):
+        m = INLINE_LABEL.match(line.strip())
+        if not m:
+            continue
+        label, value = m.group(1), m.group(2).strip()
+        if re.search(r"재\s*(수탁|위탁)", label):
+            kind = "sub_outsourcing"
+        elif re.search(r"제공|이전", label):
+            kind = "third_party_provision"
+        else:
+            kind = "outsourcing"
+        task = None
+        for nxt in lines[n + 1:n + 4]:
+            t = INLINE_TASK.match(nxt.strip())
+            if t:
+                task = t.group(2).strip()
+                break
+        out.append((kind, value, task, n))
+    return out
+
+
+def extract_inline(conn, capture, text, counts, existing):
+    for kind, cell, task, line_no in inline_claims(text):
+        for p_index, name in enumerate(split_names(cell)):
+            to_org = ensure_org(conn, name, INLINE_VERSION)
+            if not to_org or to_org == capture["org_id"] or (to_org, kind) in existing:
+                continue
+            existing.add((to_org, kind))
+            claim_id = stable_id("clm", capture["capture_id"], INLINE_VERSION, line_no, p_index, name)
+            is_tp = kind == "third_party_provision"
+            conn.execute(
+                "INSERT OR IGNORE INTO claim (claim_id, run_id, from_org_id, to_org_id, to_name_raw, kind, task, task_status, "
+                "purpose, origin, origin_detail, extractor_version, capture_id, item_index) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'extractor', ?, ?, ?, ?)",
+                (claim_id, f"extract:{INLINE_VERSION}", capture["org_id"], to_org, name, kind, None if is_tp else task,
+                 "present" if task else "missing", task if is_tp else None, dumps({"line": line_no + 1}), INLINE_VERSION,
+                 capture["capture_id"], line_no))
+            status, start, end, quote = locate_row(text, name, kind, task)
+            conn.execute("INSERT OR IGNORE INTO evidence (evidence_id, claim_id, capture_id, quote, char_start, char_end, "
+                         "locator_status, method) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                         (stable_id("ev", claim_id, INLINE_VERSION), claim_id, capture["capture_id"], quote, start, end, status,
+                          f"{INLINE_VERSION}-locator"))
+            counts[f"inline_claims_{kind}"] += 1
 
 
 def text_tables(text: str):
@@ -272,7 +326,7 @@ def text_tables(text: str):
 def run(conn, root: Path = ROOT):
     counts = Counter()
     with conn:
-        for version in (VERSION, TEXT_VERSION):
+        for version in (VERSION, TEXT_VERSION, INLINE_VERSION):
             conn.execute("INSERT OR IGNORE INTO import_run (run_id, kind, input_path, input_sha256, tool_version, started_at) "
                          "VALUES (?, 'extract', 'data/captures', NULL, ?, ?)",
                          (f"extract:{version}", version, datetime.now(timezone.utc).isoformat(timespec="seconds")))
@@ -291,6 +345,9 @@ def run(conn, root: Path = ROOT):
                 extract_capture(conn, cap, text, text_tables(text), fallback, TEXT_VERSION)
                 for k, v in fallback.items():
                     counts[f"text_{k}"] += v
+            existing = {(r[0], r[1]) for r in conn.execute("SELECT to_org_id, kind FROM claim WHERE capture_id = ?",
+                                                            (cap["capture_id"],))}
+            extract_inline(conn, cap, text, counts, existing)
             counts["captures"] += 1
         counts.pop("claims_total", None)
         conn.execute("UPDATE import_run SET counts_json = ? WHERE run_id = ?", (dumps(dict(counts)), RUN_ID))
