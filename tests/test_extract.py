@@ -331,6 +331,9 @@ class AssetsTest(unittest.TestCase):
         from ppdb import assets
         text = "가상돌봄\t가상망㈜\t서버운용 (https://care.example-a.co.kr/app)\n...\n다른서비스 other.example.com\n" + "\n" * 10 + "x.test.com"
         self.assertEqual(assets.text_domains(text, ["가상돌봄"], window=2), {"care.example-a.co.kr"})
+        noisy = "가상돌봄\t가상콜\t상담\n사이버 상담: 홈페이지(www.counsel.test.com)\n"
+        self.assertEqual(assets.text_domains(noisy, ["가상돌봄"], window=2, near=["가상망"]), set())
+        self.assertEqual(assets.text_domains(text, ["가상돌봄"], window=2, near=["가상망"]), {"care.example-a.co.kr"})
         self.assertEqual(assets.registered_domain("a.b.example-a.co.kr"), "example-a.co.kr")
         self.assertEqual(assets.registered_domain("*.api.example.com"), "example.com")
         self.assertEqual(assets.service_keys("휴대폰 보험 (T 올케어플러스/분실파손)"), ["휴대폰 보험", "T 올케어플러스", "분실파손"])

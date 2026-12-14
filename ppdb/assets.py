@@ -16,6 +16,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .legacy import name_variants
 from .names import canonical_name
 
 UA = "ppdb-assets/1 (+https://github.com/windshock/privacy-policy-db)"
@@ -132,13 +133,22 @@ def services(conn, subject: str, root: Path, as_of: str):
 
 # 2. 도메인 후보 ------------------------------------------------------------------------------------------------
 
-def text_domains(text: str, keys, window=6):
-    """서비스명이 나온 줄 앞뒤 window줄에서 도메인·URL을 뽑는다."""
+def text_domains(text: str, keys, window=6, near=None):
+    """서비스명이 나온 줄 앞뒤 window줄에서 도메인·URL을 뽑는다.
+
+    near(대상 회사 이름들)를 주면 같은 구간에 그 이름이 있을 때만 뽑는다. 서비스명 근처의 상담 창구·다른 수탁자 행에서
+    도메인을 잘못 잡는 일을 막는다(예: SKT 방침의 비즈링 상담 창구 www.bizring.kr, 수탁자는 인크로스).
+    """
     lines = text.split("\n")
+    squeeze = lambda t: re.sub(r"\s+", "", t)
+    names = [squeeze(n) for n in near or []]
     found = set()
     for i, line in enumerate(lines):
         if any(k and k in line for k in keys):
-            for chunk in lines[max(0, i - 1): i + window]:
+            block = lines[max(0, i - 1): i + window]
+            if names and not any(n in squeeze("\n".join(block)) for n in names):
+                continue
+            for chunk in block:
                 for m in DOMAIN_RE.finditer(chunk.lower()):
                     host = m.group(1).strip(".")
                     if not SKIP_DOMAINS.search(host) and "." in host and not re.fullmatch(r"[\d.]+", host):
@@ -246,7 +256,7 @@ def run(conn, root: Path, subject: str, out_dir: Path, as_of: str, play=True, ct
                                  (cid,)).fetchone()
                 p = root / r["raw_path"] if r else None
                 texts[cid] = p.read_text(encoding="utf-8") if p and p.exists() else ""
-            for host in text_domains(texts[cid], keys) if keys else ():
+            for host in text_domains(texts[cid], keys, near=name_variants(subject)) if keys else ():
                 add(host, "policy_text", label)
                 s["domains"].setdefault(host, "policy_text")
         if play and keys:
