@@ -248,7 +248,7 @@ def orgs_without_link(path: Path):
 
 
 def run(conn, out_path: Path, limit=None, only=None, workers=8, network=True, root: Path = ROOT, fetcher=None,
-        render=False, missing_only=False):
+        render=False, missing_only=False, unchecked=False):
     all_targets = targets(root, conn)
     items = sorted(all_targets.items())
     if only:
@@ -256,6 +256,10 @@ def run(conn, out_path: Path, limit=None, only=None, workers=8, network=True, ro
         items = [i for i in items if i[0] in wanted]
     if missing_only:
         items = [i for i in items if i[0] in orgs_without_link(out_path)]
+    if unchecked:
+        checked = {json.loads(l)["org_id"] for l in out_path.read_text(encoding="utf-8").splitlines() if l.strip()} \
+            if out_path.exists() else set()
+        items = [i for i in items if i[0] not in checked and i[1]["domains"]]
     if limit:
         items = items[:limit]
     out_path.parent.mkdir(parents=True, exist_ok=True)

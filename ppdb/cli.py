@@ -104,7 +104,7 @@ def cmd_review(args):
 def cmd_discover(args):
     conn = db.connect(args.db)
     items, rows = discover.run(conn, DISCOVERY, args.limit, args.company, args.workers, not args.offline, ROOT,
-                               render=args.render, missing_only=args.missing_only)
+                               render=args.render, missing_only=args.missing_only, unchecked=args.unchecked)
     stats = discover.summarize(items, rows)
     n = discover.load(conn, DISCOVERY)
     print(json.dumps(stats, ensure_ascii=False), f"-> {DISCOVERY} ({len(rows)} rows; {n} sources in DB)")
@@ -282,6 +282,7 @@ def main(argv=None):
     d.add_argument("--offline", action="store_true", help="네트워크 없이 레거시 헤더 URL만 기록")
     d.add_argument("--render", action="store_true", help="Playwright로 렌더링한 HTML에서 링크를 찾는다(JS 푸터용, 순차 실행)")
     d.add_argument("--missing-only", action="store_true", help="이전 탐색에서 링크를 못 찾은 조직만")
+    d.add_argument("--unchecked", action="store_true", help="도메인은 있으나 아직 한 번도 탐색하지 않은 조직만(새 시드 등)")
     d.set_defaults(func=cmd_discover)
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
