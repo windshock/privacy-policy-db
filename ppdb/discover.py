@@ -189,7 +189,8 @@ def targets(root: Path = ROOT, conn=None):
     if seeds.exists():
         for line in seeds.read_text(encoding="utf-8").splitlines():
             row = json.loads(line) if line.strip() else {}
-            e = entry(row.get("org_name")) if row.get("domain") else None
+            from .resolve import plausible_org_name
+            e = entry(row.get("org_name")) if row.get("domain") and plausible_org_name(row.get("org_name")) else None
             if e is not None and row["domain"] not in e["domains"]:
                 e["domains"].append(row["domain"])
     if conn is not None:

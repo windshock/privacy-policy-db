@@ -20,13 +20,22 @@ SKIP_HOSTS = re.compile(r"(namu\.wiki|wikipedia\.org|saramin|jobkorea|jobplanet|
 GOVERNMENT = re.compile(r"(청|부|처|공단|공사|법원|위원회|기금|원|센터|재단|협회|본부|검찰|경찰|시청|구청|군청)$")
 
 
+SENTENCE_HINT = re.compile(r"[*:※]|제공받는\s*자|위하여|경우|합니다|입니다|하는\s|으로\s|에게\s")
+
+
+def plausible_org_name(name: str) -> bool:
+    """추출 잡음(문장 조각)이 기관명으로 들어온 경우를 거른다."""
+    clean = re.sub(r"\([^)]*\)", "", name or "").strip()
+    return 2 <= len(clean) <= 30 and not SENTENCE_HINT.search(clean)
+
+
 def candidate_names(names):
     """괄호 속 잡음을 빼고, 공공기관형 이름과 중복을 거른다."""
     out, seen = [], set()
     for raw in names:
         name = re.sub(r"\([^)]*\)", "", raw).strip(" ,")
         canon = canonical_name(name)
-        if not canon or canon in seen or len(canon) < 2 or GOVERNMENT.search(canon):
+        if not canon or canon in seen or not plausible_org_name(name) or GOVERNMENT.search(canon):
             continue
         seen.add(canon)
         out.append((raw, name))

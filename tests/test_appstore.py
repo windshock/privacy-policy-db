@@ -18,5 +18,14 @@ class AppStoreParseTest(unittest.TestCase):
         self.assertFalse(appstore.name_matches("가상상사", "다른회사"))
 
 
+class PlausibleNameTest(unittest.TestCase):
+    def test_sentence_fragments_rejected(self):
+        from ppdb.resolve import plausible_org_name
+        self.assertTrue(plausible_org_name("㈜넥서스커뮤니티"))
+        self.assertTrue(plausible_org_name("DB손해보험(1588-0100)"))
+        self.assertFalse(plausible_org_name("복지포인트서비스이용제휴사**제공받는자는임직원정보확인시본인이입력한회사"))
+        self.assertFalse(plausible_org_name("제공받는 자의 이용 목적"))
+
+
 if __name__ == "__main__":
     unittest.main()
