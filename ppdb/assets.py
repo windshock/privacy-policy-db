@@ -336,3 +336,94 @@ def render(res) -> str:
         lines.append(f"| {reg} | {len(hs)} | {sum(bool(hosts[h]['dns']['ips']) for h in hs)} | "
                      f"{sum(hosts[h]['owner_is_subject'] for h in hs)} | {esc(', '.join(sorted(hs)[:3]))} |")
     return "\n".join(lines) + "\n"
+
+
+# 4. 사업 맥락으로 이름 추측(와일드카드 인증서 뒤의 호스트) ------------------------------------------------------------
+
+def guess_names(hints: dict):
+    """[(이름, 사례 행, 기반 도메인)]. 대상 도메인에는 모든 사업 단어를, 상대 기관 도메인에는 그 행의 단어만 붙인다."""
+    affixes = hints["affixes"]
+    out = []
+
+    def forms(token):
+        yield token
+        for a in affixes:
+            yield f"{token}-{a}"
+            yield f"{a}-{token}"
+            yield f"{a}.{token}"
+            yield f"{token}{a}"
+
+    for row_id, row in hints["rows"].items():
+        for token in row["tokens"]:
+            for base in hints["subject_domains"]:
+                out += [(f"{name}.{base}", row_id, base) for name in forms(token)]
+        for base in row.get("partner_domains", []):
+            names = set(affixes) | {n for t in row["tokens"] for n in forms(t)}
+            out += [(f"{name}.{base}", row_id, base) for name in sorted(names)]
+    seen, uniq = set(), []
+    for name, row_id, base in out:
+        if name not in seen:
+            seen.add(name)
+            uniq.append((name, row_id, base))
+    return uniq
+
+
+def guess(conn, root: Path, out_dir: Path, hints_path: Path, delay=0.15):
+    """사업 단어로 만든 이름을 공개 DNS로 확인한다. 기반 도메인이 아무 이름이나 해석하면(와일드카드 DNS) 그 응답은 기준선으로 거른다.
+    해석된 이름은 소유자와, 이미 아는 호스트(assets.json)와 같은 IP·/24인지로 맥락을 붙인다."""
+    import random
+    import string
+    hints = json.loads(hints_path.read_text(encoding="utf-8"))
+    net = Net(out_dir / "http-cache.jsonl", delay=delay)
+    known = {}
+    assets_json = out_dir / "assets.json"
+    if assets_json.exists():
+        for host, v in json.loads(assets_json.read_text(encoding="utf-8"))["hosts"].items():
+            for ip in v["dns"]["ips"]:
+                known.setdefault(ip, set()).add(host)
+    names = guess_names(hints)
+    bases = sorted({b for _, _, b in names})
+    baseline = {}
+    for base in bases:
+        ips = set()
+        for _ in range(2):
+            label = "".join(random.choice(string.ascii_lowercase) for _ in range(12))
+            ips |= set(resolve(net, f"{label}.{base}")["ips"])
+        baseline[base] = ips
+    found = []
+    for name, row_id, base in names:
+        d = resolve(net, name)
+        if d["status"] != 0 or not (d["ips"] or d["cnames"]):
+            continue
+        wildcard = bool(baseline[base]) and set(d["ips"]) <= baseline[base]
+        found.append({"host": name, "row": row_id, "base": base, "ips": d["ips"], "cnames": d["cnames"], "wildcard_dns": wildcard})
+    owners = {}
+    for f in found:
+        if f["wildcard_dns"]:
+            continue
+        for ip in f["ips"][:2]:
+            if ip not in owners:
+                owners[ip] = ip_owner(net, ip)
+        f["owners"] = [owners[ip] for ip in f["ips"][:2] if ip in owners]
+        f["same_ip_as"] = sorted({h for ip in f["ips"] for h in known.get(ip, ()) if h != f["host"]})[:6]
+        nets = {ip.rsplit(".", 1)[0] for ip in f["ips"]}
+        f["same_24_as"] = sorted({h for ip, hs in known.items() if ip.rsplit(".", 1)[0] in nets for h in hs if h != f["host"]})[:6]
+    result = {"tried": len(names), "bases": bases, "wildcard_bases": {b: sorted(v) for b, v in baseline.items() if v}, "found": found}
+    (out_dir / "guess.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out_dir / "guess.md").write_text(render_guess(result), encoding="utf-8")
+    return result
+
+
+def render_guess(res) -> str:
+    esc = lambda v: str(v or "").replace("|", "/")
+    real = [f for f in res["found"] if not f["wildcard_dns"]]
+    lines = ["# 사업 맥락으로 추측한 호스트 이름 (비공개)", "",
+             f"- 시도한 이름 {res['tried']}개, 기반 도메인 {len(res['bases'])}개. 공개 DNS(dns.google)만 물었고 서버에는 접속하지 않았다.",
+             f"- 와일드카드 DNS인 기반 도메인: {', '.join(f'{b} → {v}' for b, v in res['wildcard_bases'].items()) or '없음'}",
+             f"- 해석된 이름 {len(res['found'])}개 중 와일드카드 기준선이 아닌 것 {len(real)}개", "",
+             "| 호스트 | 사례 행 | IP / CNAME | 소유자(ASN) | 같은 IP의 아는 호스트 | 같은 /24의 아는 호스트 |", "|---|---|---|---|---|---|"]
+    for f in sorted(real, key=lambda f: (f["base"], f["host"])):
+        owner = "; ".join(sorted({o["asns"][0] if o["asns"] else "?" for o in f.get("owners", [])}))
+        lines.append(f"| {f['host']} | {f['row']} | {esc(', '.join(f['ips'][:2]) or ', '.join(f['cnames'][:1]))} | {esc(owner)} | "
+                     f"{esc(', '.join(f['same_ip_as']))} | {esc(', '.join(f['same_24_as'][:3]))} |")
+    return "\n".join(lines) + "\n"

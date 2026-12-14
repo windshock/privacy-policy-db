@@ -336,6 +336,14 @@ class AssetsTest(unittest.TestCase):
         self.assertEqual(assets.service_keys("휴대폰 보험 (T 올케어플러스/분실파손)"), ["휴대폰 보험", "T 올케어플러스", "분실파손"])
         self.assertEqual(assets.service_keys("(서비스 열 없음)"), [])
 
+    def test_guess_names_from_business_words(self):
+        from ppdb import assets
+        hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],
+                 "rows": {"R1": {"tokens": ["happy"], "partner_domains": ["partner.test"]}}}
+        names = {n for n, _, _ in assets.guess_names(hints)}
+        self.assertTrue({"happy.example-p.test", "happy-admin.example-p.test", "admin.happy.example-p.test",
+                         "admin.partner.test", "happy.partner.test"} <= names)
+
 
 if __name__ == "__main__":
     unittest.main()

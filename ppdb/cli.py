@@ -256,6 +256,16 @@ def cmd_assets(args):
           sum(h["owner_is_subject"] for h in hosts.values()), "owned by subject", f"-> {out}/assets.md (비공개, 커밋 안 함)")
 
 
+def cmd_assets_guess(args):
+    from . import assets
+    conn = db.connect(args.db)
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    out.mkdir(parents=True, exist_ok=True)
+    res = assets.guess(conn, ROOT, out, ROOT / "case-studies" / args.case / "hostname_hints.json")
+    real = [f for f in res["found"] if not f["wildcard_dns"]]
+    print(res["tried"], "names tried,", len(res["found"]), "resolved,", len(real), "not wildcard", f"-> {out}/guess.md (비공개)")
+
+
 def cmd_attachments(args):
     from .names import canonical_name
     conn = db.connect(args.db)
@@ -416,6 +426,10 @@ def main(argv=None):
     asg.add_argument("--date", default=date.today().isoformat())
     asg.add_argument("--no-play", action="store_true")
     asg.set_defaults(func=cmd_assets)
+    agu = sub.add_parser("assets-guess", help="사업 맥락 단어로 호스트 이름을 추측해 공개 DNS로 확인(와일드카드 인증서 뒤 호스트)")
+    agu.add_argument("case", nargs="?", default="skplanet")
+    agu.add_argument("--out")
+    agu.set_defaults(func=cmd_assets_guess)
     at = sub.add_parser("attachments", help="수집한 방침 본문이 넘긴 위탁·제공 목록 첨부(PDF·현황 페이지) 링크를 찾는다")
     at.add_argument("--company", action="append", required=True)
     at.set_defaults(func=cmd_attachments)

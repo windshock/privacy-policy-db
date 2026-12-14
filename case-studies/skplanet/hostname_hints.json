@@ -1,0 +1,26 @@
+{
+  "note": "사업 맥락에서 호스트 이름 후보를 만드는 단어 사전(ppdb assets-guess). 사례 행의 사업명·앱 패키지·문서의 영문 표기에서 뽑았다. 공개 정보다.",
+  "subject_domains": ["skplanet.com", "skplanet.ai", "skplanet.co.kr"],
+  "affixes": ["admin", "api", "stg", "dev", "test", "m", "app", "web", "gw", "cms", "manager", "console", "portal", "static", "cdn", "download", "auth", "op", "bo"],
+  "rows": {
+    "S01": {"tokens": ["happy", "happycomm", "happy-community", "community", "aicare", "care", "nugu", "nuguadmin", "haengbok"], "partner_domains": ["happyconnect.co.kr", "aicare.biz"]},
+    "S02": {"tokens": ["happyhabit", "habit", "eco", "ecosystem"], "partner_domains": ["happyhabit.co.kr"]},
+    "S03": {"tokens": ["ecoalliance", "ecocup"], "partner_domains": []},
+    "S04": {"tokens": ["silver", "silverfriend", "memory", "memorycare", "senior"], "partner_domains": []},
+    "S05": {"tokens": ["smartroom", "smartward", "hospital", "ward"], "partner_domains": []},
+    "S06": {"tokens": ["credit", "crepass", "altcredit"], "partner_domains": []},
+    "S07": {"tokens": ["donation", "meal", "dukki"], "partner_domains": ["happyalliance.org"]},
+    "S08": {"tokens": ["alliance", "happyalliance", "supporters"], "partner_domains": []},
+    "S09": {"tokens": ["give", "donate", "ocbdonation"], "partner_domains": []},
+    "S11": {"tokens": ["happylpg", "charge", "lpg"], "partner_domains": ["happylpg.com"]},
+    "C01": {"tokens": ["shuttle", "goodshuttle"], "partner_domains": []},
+    "C02": {"tokens": ["anbu", "aicall", "carecall"], "partner_domains": []},
+    "C04": {"tokens": ["doran", "dorandoran"], "partner_domains": []},
+    "C05": {"tokens": ["hicu"], "partner_domains": []},
+    "C06": {"tokens": ["scm", "social", "socialvalue"], "partner_domains": []},
+    "C07": {"tokens": ["together", "giveu", "withu"], "partner_domains": []},
+    "C08": {"tokens": ["youth", "finance"], "partner_domains": []},
+    "C09": {"tokens": ["greennet"], "partner_domains": []},
+    "doc": {"tokens": ["air"], "partner_domains": [], "source": "SKP_external_service_inventory_2026-12-09.md 목적: '기존 AIR/HAPPY 점검에서 출발'"}
+  }
+}
