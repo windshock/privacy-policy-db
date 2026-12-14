@@ -116,13 +116,19 @@ class Fetcher:
 
 
 class RenderFetcher:
-    """Playwright로 렌더링한 HTML을 돌려준다. JS로 푸터를 그리는 사이트용. 스레드 하나에서만 쓴다."""
+    """Playwright로 렌더링한 HTML을 돌려준다. JS로 푸터를 그리는 사이트용.
+
+    isolated=True(기본)이면 URL마다 별도 작업 프로세스(ppdb.worker)에서 렌더링하고, 제한 시간을 넘기면 프로세스째 끊는다.
+    """
     label = "rendered"
 
-    def __init__(self, min_interval=1.0, timeout=20000):
-        self.min_interval, self.timeout, self._last = min_interval, timeout, {}
+    def __init__(self, min_interval=1.0, timeout=20000, isolated=True, hard_limit=90):
+        self.min_interval, self.timeout, self.isolated, self.hard_limit = min_interval, timeout, isolated, hard_limit
+        self._last = {}
 
     def __enter__(self):
+        if self.isolated:
+            return self
         from playwright.sync_api import sync_playwright
         from .collect import COLLECTOR_VERSION
         self._pw = sync_playwright().start()
@@ -134,8 +140,9 @@ class RenderFetcher:
         return self
 
     def __exit__(self, *exc):
-        self._browser.close()
-        self._pw.stop()
+        if not self.isolated:
+            self._browser.close()
+            self._pw.stop()
 
     def get(self, url):
         host = urlsplit(url).hostname or ""
@@ -143,6 +150,10 @@ class RenderFetcher:
         if wait > 0:
             time.sleep(wait)
         self._last[host] = time.monotonic()
+        if self.isolated:
+            from .worker import run_isolated
+            ok, result = run_isolated(["render", url], self.hard_limit)
+            return result if ok else {"status": None, "final_url": url, "text": "", "error": result}
         page = self._context.new_page()
         try:
             resp = page.goto(url, wait_until="domcontentloaded", timeout=self.timeout)
