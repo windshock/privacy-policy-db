@@ -263,7 +263,9 @@ class Collector:
             frames = []
             for i, frame in enumerate(page.frames):
                 try:
-                    data = frame.evaluate(EXTRACT_JS)
+                    data = frame.evaluate(EXTRACT_JS) or {}  # 이동 중인 frame은 None을 돌려줄 수 있다
+                    if "text" not in data:
+                        raise ValueError("frame 내용 없음")
                 except Exception as exc:  # 분리된 frame 등
                     frames.append({"index": i, "url": frame.url, "error": str(exc)[:200]})
                     continue

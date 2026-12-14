@@ -59,9 +59,11 @@ def footer_links(html: str, base_url: str):
         pass
     seen, out = set(), []
     for href, text in parser.links:
-        if not href or href.startswith(("javascript:", "mailto:", "tel:", "#")) or not LINK_TEXT.search(text):
+        if not href or href.strip().lower().startswith(("javascript", "mailto:", "tel:", "#")) or not LINK_TEXT.search(text):
             continue
         url = urljoin(base_url, href.strip())
+        if not url.startswith(("http://", "https://")) or "javascript" in url.lower():
+            continue
         if url not in seen:
             seen.add(url)
             out.append((url, text[:80]))

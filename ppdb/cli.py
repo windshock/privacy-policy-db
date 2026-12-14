@@ -139,6 +139,8 @@ def cmd_collect(args):
         rows = conn.execute(sql + " ORDER BY org_id, discovered_via, url", params).fetchall()
         seen, targets = set(), []
         for r in rows:
+            if not r["url"].startswith(("http://", "https://")) or "javascript" in r["url"]:
+                continue  # mailto:, javascript: 같은 링크는 방침 페이지가 아니다
             if r["url"] not in seen:
                 seen.add(r["url"])
                 via = r["discovered_via"]
