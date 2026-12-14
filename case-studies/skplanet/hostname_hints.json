@@ -3,7 +3,7 @@
   "subject_domains": ["skplanet.com", "skplanet.ai", "skplanet.co.kr"],
   "affixes": ["admin", "api", "stg", "dev", "test", "m", "app", "web", "gw", "cms", "manager", "console", "portal", "static", "cdn", "download", "auth", "op", "bo"],
   "rows": {
-    "S01": {"tokens": ["happy", "happycomm", "happy-community", "community", "aicare", "care", "nugu", "nuguadmin", "haengbok"], "partner_domains": ["happyconnect.co.kr", "aicare.biz"]},
+    "S01": {"tokens": ["happy", "happycomm", "happy-community", "community", "aicare", "care", "nugu", "haengbok"], "partner_domains": ["happyconnect.co.kr", "aicare.biz"]},
     "S02": {"tokens": ["happyhabit", "habit", "eco", "ecosystem"], "partner_domains": ["happyhabit.co.kr"]},
     "S03": {"tokens": ["ecoalliance", "ecocup"], "partner_domains": []},
     "S04": {"tokens": ["silver", "silverfriend", "memory", "memorycare", "senior"], "partner_domains": []},
