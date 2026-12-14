@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_cbb2f00db75ec526",
+ "org_id": "org:네이버제트",
+ "source_id": null,
+ "requested_url": "https://support.zepeto.me/hc/articles/360050411493",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:37+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://support.zepeto.me/hc/ko/articles/360050411493-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8",
+ "http_status": 200,
+ "title": "개인정보 처리방침 – ZEPETO",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "3454c23ebd0480db5e9b16dd81411b387eed528ec3e9ba869f8e67aa3323d388",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 15,
+ "files": {
+  "text.txt": {
+   "sha256": "3454c23ebd0480db5e9b16dd81411b387eed528ec3e9ba869f8e67aa3323d388",
+   "bytes": 29469,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "87dba03c1a77a27334d7da22fef706a363f08350c3a5be68817c75e4436276bb",
+   "bytes": 16311,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "17170a7370bccad5708d9dac17d9d66740b8ce20d9d8e57b9a701454a5a34912",
+   "bytes": 180018,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}

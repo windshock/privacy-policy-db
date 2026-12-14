@@ -1,0 +1,42 @@
+{
+ "capture_id": "cap_39c59b475a3b0a30",
+ "org_id": "org:NHN KCP",
+ "source_id": null,
+ "requested_url": "https://kcp.co.kr/renewPolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T04:17:19+00:00",
+ "collector_version": "ego-lite/ego-browser-cli",
+ "method": "ego_lite",
+ "final_url": "https://kcp.co.kr/renewPolicy?type=TV03",
+ "http_status": 200,
+ "title": "NHN KCP",
+ "warc_scope": [],
+ "note": "외부 브라우저 스냅샷: 응답 원본(WARC)은 없고 DOM과 실행 스크립트만 있다",
+ "status": "ok",
+ "text_sha256": "87c54e8937e92479111ee5a28662782eca6672d881fcf7f7e1990937cf926d21",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "87c54e8937e92479111ee5a28662782eca6672d881fcf7f7e1990937cf926d21",
+   "bytes": 24376,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "749c2475d5e657452cd490388f80a377c97300487eeddcccf97c88084540bdd8",
+   "bytes": 14205,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "84704dd3e4c538756b5870bc1722534e8ce659eb920a65b8427f30c5efeaa599",
+   "bytes": 972745,
+   "committed": false
+  },
+  "raw/action_log.txt": {
+   "sha256": "c8dc9c99343904d2d817783b771eaf93e224b5bbb215ebd05613822aae1cbe8a",
+   "bytes": 4943,
+   "committed": false
+  }
+ }
+}
