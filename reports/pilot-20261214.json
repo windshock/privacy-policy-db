@@ -1,0 +1,1018 @@
+{
+ "pilot": "20261214",
+ "summary": {
+  "selected": 55,
+  "captured_ok": 51,
+  "failures": {
+   "HTTP 403": 2,
+   "TimeoutError: Page.goto: Timeout 30000ms exceeded.": 1,
+   "HTTP 417": 1
+  },
+  "new_policy_ratio": "49/51",
+  "legacy_policy_ratio": "46/50",
+  "orgs_with_relation_table": "35/51",
+  "new_claims": 2579,
+  "new_claims_with_task": 2423,
+  "legacy_claims": 382,
+  "legacy_claims_with_task": 18
+ },
+ "rows": [
+  {
+   "org_id": "org:에이치씨엔",
+   "sector": "telecom",
+   "url": "https://www.hcn.co.kr/etc/BD_selectPrivcyPlicy.do",
+   "reason": "legacy_not_policy",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 9,
+   "claims": 107,
+   "claims_with_task": 107,
+   "legacy_doc_quality": [
+    "not_policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:카카오페이",
+   "sector": "finance",
+   "url": "https://kakaopay.com/terms/privacy",
+   "reason": "legacy_not_policy",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy",
+    "not_policy"
+   ],
+   "legacy_claims": 53,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:삼성바이오로직스",
+   "sector": "manufacturing",
+   "url": "https://samsungbiologics.com/privacy-policy",
+   "reason": "legacy_not_policy",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "not_policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy",
+    "policy",
+    "not_policy"
+   ],
+   "legacy_claims": 7,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:웹투어",
+   "sector": "manufacturing",
+   "url": "https://www2.webtour.com/GCustomer/agreement02.asp",
+   "reason": "legacy_not_policy",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 4,
+   "claims": 35,
+   "claims_with_task": 28,
+   "legacy_doc_quality": [
+    "not_policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:기아",
+   "sector": "manufacturing",
+   "url": "https://privacy.kia.com/overview/full-policy/",
+   "reason": "legacy_not_policy",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 8,
+   "claims": 926,
+   "claims_with_task": 926,
+   "legacy_doc_quality": [
+    "not_policy",
+    "not_policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한국아이비엠",
+   "sector": "technology",
+   "url": "https://www.ibm.com/kr-ko/privacy",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:원익홀딩스",
+   "sector": "manufacturing",
+   "url": "https://wonik.com/pages/info/privacy.html",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 2,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한독",
+   "sector": "manufacturing",
+   "url": "https://handok.co.kr/etc/privacy",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 4,
+   "claims": 80,
+   "claims_with_task": 80,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 11,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:무신사",
+   "sector": "technology",
+   "url": "https://www.musinsa.com/member/join/agreement/privacy-policy",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 10,
+   "claims": 71,
+   "claims_with_task": 71,
+   "legacy_doc_quality": [
+    "policy",
+    "policy"
+   ],
+   "legacy_claims": 3,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한솔테크닉스",
+   "sector": "manufacturing",
+   "url": "https://hansoltechnics.com/notice/privacy.jsp",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:고려대학교구로병원",
+   "sector": "public",
+   "url": "https://guro.kumc.or.kr/kr/service/privacy.do",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 38,
+   "claims_with_task": 38,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 6,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:DL건설",
+   "sector": "manufacturing",
+   "url": "https://dlconstruction.co.kr/zOthers/Protect_policy.asp",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 8,
+   "claims_with_task": 7,
+   "legacy_doc_quality": [],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:KT",
+   "sector": "telecom",
+   "url": "https://inside.kt.com/html/privacycenter/privacy101.html",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy",
+    "policy",
+    "policy"
+   ],
+   "legacy_claims": 5,
+   "legacy_claims_with_task": 1
+  },
+  {
+   "org_id": "org:율촌화학",
+   "sector": "manufacturing",
+   "url": "https://youlchon.com/perPage.do",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한진정보통신",
+   "sector": "technology",
+   "url": "https://www.hist.co.kr/terms/privacy-policy",
+   "reason": "rendered_discovery_only",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 5,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:우리은행",
+   "sector": "finance",
+   "url": "https://spot.wooribank.com/pot/Dream?withyou=CQSCT0048",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 12,
+   "claims": 55,
+   "claims_with_task": 20,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 9,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:나이스홀딩스",
+   "sector": "finance",
+   "url": "https://nice.co.kr/ko/privacy",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 8,
+   "claims": 12,
+   "claims_with_task": 12,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 3,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:NHN KCP",
+   "sector": "finance",
+   "url": "https://kcp.co.kr/renewPolicy",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "failed",
+   "failure_reason": "HTTP 403",
+   "doc_quality": null,
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 2,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:코나아이",
+   "sector": "finance",
+   "url": "https://konai.com/terms/privacy",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 3,
+   "claims_with_task": 3,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 1,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:인카금융서비스",
+   "sector": "finance",
+   "url": "https://incar.co.kr/privacy",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 31,
+   "claims_with_task": 31,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 5,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한국신용데이터",
+   "sector": "finance",
+   "url": "https://cashnote.kr/privacy",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 31,
+   "claims": 671,
+   "claims_with_task": 671,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 36,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한국전자금융",
+   "sector": "finance",
+   "url": "https://nicetcm.co.kr/pages/policy/policy.private20.jsp",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 19,
+   "claims_with_task": 15,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 3,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:토스페이먼츠",
+   "sector": "finance",
+   "url": "https://pages.tosspayments.com/terms/homepage/privacy/policy",
+   "reason": "sector:finance",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 16,
+   "legacy_claims_with_task": 16
+  },
+  {
+   "org_id": "org:사조동아원",
+   "sector": "manufacturing",
+   "url": "https://sajo.co.kr/2026/etc/personal_info.asp",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 1,
+   "claims_with_task": 1,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:서연이화",
+   "sector": "manufacturing",
+   "url": "https://seoyoneh.com/etc/privacy",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 6,
+   "claims_with_task": 6,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 2,
+   "legacy_claims_with_task": 1
+  },
+  {
+   "org_id": "org:영진약품",
+   "sector": "manufacturing",
+   "url": "https://yungjin.co.kr/kr/utility/site-privacy-policy/index",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 9,
+   "claims_with_task": 9,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:상신브레이크",
+   "sector": "manufacturing",
+   "url": "https://www.sangsin.com/kor/etc/privacy",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 2,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:비에이치아이",
+   "sector": "manufacturing",
+   "url": "https://www.bhi.co.kr/privacy",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "failed",
+   "failure_reason": "HTTP 403",
+   "doc_quality": null,
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy",
+    "policy"
+   ],
+   "legacy_claims": 12,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:엘에스일렉트릭",
+   "sector": "manufacturing",
+   "url": "https://ls-electric.com/etc/privacy-notice",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "not_policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 3,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:원익머트리얼즈",
+   "sector": "manufacturing",
+   "url": "https://wimco.co.kr/kr/document/privacy",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:효성첨단소재",
+   "sector": "manufacturing",
+   "url": "https://www.hshyosungadvancedmaterials.com/kr/customer/privacy-info",
+   "reason": "sector:manufacturing",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 1,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:(학)일송학원한림대성심병원",
+   "sector": "public",
+   "url": "https://www.hallym.or.kr/ptp901.jsp",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 10,
+   "claims_with_task": 10,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:대구가톨릭대학교의료원",
+   "sector": "public",
+   "url": "https://www.dcmc.co.kr/content/06customer/08_07.asp",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 56,
+   "claims_with_task": 56,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 19,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:분당서울대학교병원",
+   "sector": "public",
+   "url": "https://snubh.org/member/privacy.do",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "failed",
+   "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+   "doc_quality": null,
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy",
+    "policy",
+    "policy",
+    "policy"
+   ],
+   "legacy_claims": 20,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:(학)단국대학교",
+   "sector": "public",
+   "url": "https://dankook.ac.kr/privacy1",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 5,
+   "claims": 47,
+   "claims_with_task": 43,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 6,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:숭실대학교",
+   "sector": "public",
+   "url": "https://ssu.ac.kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8/",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 4,
+   "claims": 50,
+   "claims_with_task": 50,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 15,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:인천항만공사",
+   "sector": "public",
+   "url": "https://www.icpa.or.kr/content/view.do?menuKey=589&contentKey=133",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 19,
+   "claims_with_task": 19,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:원주세브란스기독병원",
+   "sector": "public",
+   "url": "https://www.ywmc.or.kr/web/www/individual_policy",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 26,
+   "claims_with_task": 26,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 5,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:길의료재단길병원",
+   "sector": "public",
+   "url": "https://gilhospital.com/web/www/-404",
+   "reason": "sector:public",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 49,
+   "claims_with_task": 35,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:하나금융티아이",
+   "sector": "technology",
+   "url": "https://hanati.co.kr/kor/etc/privacy.do",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "failed",
+   "failure_reason": "HTTP 417",
+   "doc_quality": null,
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 1,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:제일기획",
+   "sector": "technology",
+   "url": "https://cheil.com/kr/footer/privacy",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 9,
+   "claims_with_task": 5,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 3,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:삼성SDS",
+   "sector": "technology",
+   "url": "http://www.samsungsds.com/kr/etc/privacy_policy/foot_privacy.html",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy",
+    "policy",
+    "policy"
+   ],
+   "legacy_claims": 2,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:가비아",
+   "sector": "technology",
+   "url": "https://policy.gabia.com/policy_collect",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 31,
+   "claims_with_task": 31,
+   "legacy_doc_quality": [
+    "policy",
+    "policy",
+    "policy",
+    "policy",
+    "policy"
+   ],
+   "legacy_claims": 32,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:이노그리드",
+   "sector": "technology",
+   "url": "https://innogrid.com/privacy",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:티빙",
+   "sector": "technology",
+   "url": "https://www.tving.com/policy/privacy",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 17,
+   "claims_with_task": 11,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 11,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:에스케이스퀘어",
+   "sector": "technology",
+   "url": "https://www.sksquare.com/kor/footer/privacy.do",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 3,
+   "claims_with_task": 3,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 2,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:아토리서치",
+   "sector": "technology",
+   "url": "https://atto-research.com/policy/privacy.html",
+   "reason": "sector:technology",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:씨씨에스충북방송",
+   "sector": "telecom",
+   "url": "https://ccstv.co.kr/sMember/pTermsPrivate.php",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 17,
+   "claims_with_task": 17,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 8,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:데이콤크로싱",
+   "sector": "telecom",
+   "url": "https://dacomcrossing.co.kr/ajax/ajax.privacy_t1.php",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 0,
+   "claims": 0,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:케이티아이에스",
+   "sector": "telecom",
+   "url": "https://ktis.co.kr/privateInfoPolicyRevision11",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 2,
+   "claims_with_task": 0,
+   "legacy_doc_quality": [
+    "not_policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:CMB",
+   "sector": "telecom",
+   "url": "https://www.cmb.co.kr/privacy",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 25,
+   "claims_with_task": 25,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 23,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:한국케이블텔레콤",
+   "sector": "telecom",
+   "url": "https://kcttel.com/Policy/personal-new.do",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 2,
+   "claims": 30,
+   "claims_with_task": 30,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 5,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:딜라이브강남케이블티브이",
+   "sector": "telecom",
+   "url": "https://dlive.kr/front/footer/footer/PrivacyAction.do?method=view",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 10,
+   "claims_with_task": 10,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:LG헬로비전",
+   "sector": "telecom",
+   "url": "https://www.lghellovision.net/etcService/privateAdditionPromise.do",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 3,
+   "claims": 91,
+   "claims_with_task": 17,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 48,
+   "legacy_claims_with_task": 0
+  },
+  {
+   "org_id": "org:딜라이브",
+   "sector": "telecom",
+   "url": "https://dlive.kr/front/footer/footer/PrivacyAction.do?method=view",
+   "reason": "sector:telecom",
+   "captured": true,
+   "status": "ok",
+   "failure_reason": null,
+   "doc_quality": "policy",
+   "relation_tables": 1,
+   "claims": 10,
+   "claims_with_task": 10,
+   "legacy_doc_quality": [
+    "policy"
+   ],
+   "legacy_claims": 0,
+   "legacy_claims_with_task": 0
+  }
+ ]
+}

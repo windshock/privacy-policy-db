@@ -4,7 +4,7 @@
 
 ## 빠른 시작
 
-Python 3.11 이상의 표준 라이브러리만 쓴다. 저장소 루트에서 실행한다.
+Python 3.11 이상의 표준 라이브러리만 쓴다. 단 `collect`와 `discover --render`에는 Playwright(Python)와 Chromium이 필요하다. 저장소 루트에서 실행한다.
 
 ```sh
 python3 -m ppdb build                         # 빈 DB부터 적재 → 검토·탐색 기록 재적용 → 무결성 검사
@@ -15,6 +15,11 @@ python3 -m ppdb show <claim_id>               # 주장 하나의 근거 위치·
 python3 -m ppdb review <claim_id> --decision verified --reviewer <이름> --quote '<원문에서 복사한 문자열>'
 python3 -m ppdb audit                         # 기준선 실사 보고서 reports/baseline-YYYYMMDD.{md,json}
 python3 -m ppdb discover --company SK에너지    # 방침 URL 탐색. 외부 사이트에 요청한다
+python3 -m ppdb discover --render --missing-only  # JS로 그리는 푸터 사이트를 렌더링해 다시 탐색
+python3 -m ppdb collect --via manual          # 방침 페이지 캡처(Playwright 필요). data/captures/에 번들 생성
+python3 -m ppdb query SK플래닛 --direction via # SK플래닛이 다시 맡긴 곳(다른 기업 방침의 재위탁 표)
+python3 -m ppdb case-report skplanet          # 수동 조사 사례별 판정 보고서
+python3 -m ppdb pilot select|collect|report   # 시범 수집
 python3 -m unittest discover tests            # 테스트(합성 픽스처)
 ```
 
@@ -29,6 +34,8 @@ python3 -m unittest discover tests            # 테스트(합성 픽스처)
 - 레거시 입력 `docs/flow-map/parsed_all_policies_v3.json`: 레코드 687개(원문 있음 632, 수동 입력 `ground_truth*` 55), 위탁 후보 3,038건, 제3자 제공 후보 820건. 예전 README의 1,054개는 노이즈 퍼지 전 초기 수집 단계의 수이며, 레코드 단위 대응은 복원할 수 없다.
 - DB: 주장 3,838건(위탁 2,882, 재위탁 141, 제3자 제공 815). 자동 근거 위치 결과는 `exact` 2,321, `ambiguous` 1,160, `not_found` 63, 원문 없음 294이다. SK플래닛 유입 주장 10건은 시범 검토를 거쳐 모두 `verified`다.
 - 방침 URL 탐색: 924개 조직 중 444곳에서 URL 후보를 확보했다(정적 HTML 기준, `reports/discovery-20261210.md`).
+- 새 수집(2026-12-14): 캡처 74개(SK플래닛 관련 기관 19개, 시범 55개사). 표 기반 추출 주장 5,611건이 있고, 그중 대부분에 업무·목적이 채워져 있다. 레거시 주장은 업무가 거의 자리표시자다.
+- SK플래닛 사례 22행 판정: `db_confirmed` 4, `business_only` 16, `collection_gap` 2(`reports/skplanet-case-verdicts-20261214.md`).
 - 자세한 수치와 목록: `reports/baseline-20261210.md`.
 
 조회 결과는 공개 방침에 기재된 **후보**다. 실제 계약이나 현재 운영 여부의 확정값이 아니다. 한계는 `docs/known-limitations.md`, 테이블과 값의 의미는 `docs/data-dictionary.md`에 정리했다.

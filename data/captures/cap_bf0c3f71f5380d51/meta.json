@@ -1,0 +1,76 @@
+{
+ "capture_id": "cap_bf0c3f71f5380d51",
+ "org_id": "org:한진정보통신",
+ "source_id": null,
+ "requested_url": "https://www.hist.co.kr/terms/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hist.co.kr/terms/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 한진정보통신",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hist.co.kr/terms/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdVgUIrAAAAALKbV--9NxNLPXp83r6cFR9w1Mn3&co=aHR0cHM6Ly93d3cuaGlzdC5jby5rcjo0NDM.&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=q8vdw11ox4ke"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a671c53677866fce4163631c65cf0fdb4fa4391c5144bb8475534cd47a8b7aa7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "a671c53677866fce4163631c65cf0fdb4fa4391c5144bb8475534cd47a8b7aa7",
+   "bytes": 15402,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8d790f1afdddefaa747cb5589277ca1059091a0ad858a306f1b7daeb1dbb7d21",
+   "bytes": 5039,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "35b8bd951b193093b1ecb0e12cf8a909516abcd0cdf31e4d8a6178353406754b",
+   "bytes": 589524,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "a1213008af5069b082c23281ba4769190ebcbd6dbaac88477ec1735de595c123",
+   "bytes": 42099,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e46a6cb1d36e94dac45c68e02491632bae266b54a9edc0e8873c3aecbc8cddbd",
+   "bytes": 115375,
+   "committed": false
+  }
+ }
+}

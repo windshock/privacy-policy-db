@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_11abb41cebbc2e29",
+ "org_id": "org:우리은행",
+ "source_id": null,
+ "requested_url": "https://spot.wooribank.com/pot/Dream?withyou=CQSCT0048",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://spot.wooribank.com/pot/Dream?withyou=CQSCT0051",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - 우리은행",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://spot.wooribank.com/pot/Dream?withyou=CQSCT0051"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d6218b8e3cfd6e3a1b32685f3df8299e974ac490af605ebaa53c69e42ea369ce",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 81,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "d6218b8e3cfd6e3a1b32685f3df8299e974ac490af605ebaa53c69e42ea369ce",
+   "bytes": 645415,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a6e03d49f00303cbad3186cc0609517b48f07c4c93387ed0c86212dbc7626784",
+   "bytes": 86512,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e717da2163808de4ac1ce4779b04c62d22c2a6a256bf5c54ff521c34db94f430",
+   "bytes": 956785,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "79ca82521f72a8e47a02a9abf6ab93d1270303a597f0a78c08e252bdb2dbc509",
+   "bytes": 109591,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "201490134e909116097a8fc84f79f88fcb9a3391cb0016da45e1afcb73bd8f7c",
+   "bytes": 143991,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_c2407fcc0df9445a",
+ "org_id": "org:웹투어",
+ "source_id": null,
+ "requested_url": "https://www2.webtour.com/GCustomer/agreement02.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:10:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www2.webtour.com/GCustomer/agreement02.asp",
+ "http_status": 200,
+ "title": "웹투어 국내여행 대표 여행사",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www2.webtour.com/GCustomer/agreement02.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "598e5179eee711a3237b99a6fa3de70273d20d955c70baf55e51f617e90feae6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 16,
+ "warc_responses": 10,
+ "files": {
+  "text.txt": {
+   "sha256": "598e5179eee711a3237b99a6fa3de70273d20d955c70baf55e51f617e90feae6",
+   "bytes": 58620,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "35dc82aa8f1a4d80a14e8084f33944a6dcc4d2e9f0d0ab119e8868eb5a63c4f2",
+   "bytes": 22729,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eab165b46635c807855706a6fa6ff789ad60780d9cb2cf6ce46b4e25e45c17d6",
+   "bytes": 218786,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "5c6c32d64cac6e6940e8f5ea6ae8ffa561075a1fd61cb2d14df4ce73c5984e44",
+   "bytes": 84580,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a4268d5d66a0aee5fb5daa3f6992cce9c2a17cf8b165b4758a96f6c6ef250d1e",
+   "bytes": 56167,
+   "committed": false
+  }
+ }
+}

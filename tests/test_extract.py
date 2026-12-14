@@ -99,6 +99,12 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(len(incoming["rows"]), 2)
 
 
+class NameFilterTest(unittest.TestCase):
+    def test_rejects_durations_cookies_and_trailing_etc(self):
+        self.assertEqual(extract.split_names("LGU+ 등), 1년, ㈜가상, 사용자 행동을 추적"), ["LGU+", "㈜가상"])
+        self.assertEqual(extract.classify_table(["쿠키명", "제공받는 자", "목적"]), [])
+
+
 class CaseVerdictTest(unittest.TestCase):
     def test_verdict_order_and_service_scope(self):
         from ppdb import casestudy

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_b980e7caceadf77c",
+ "org_id": "org:코나아이",
+ "source_id": null,
+ "requested_url": "https://konai.com/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:12+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://konai.com/terms/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 코나아이(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://konai.com/terms/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "48794e70e35bd7e62ab6dc2c358527b094222b71ad148e0820368585e9897857",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "48794e70e35bd7e62ab6dc2c358527b094222b71ad148e0820368585e9897857",
+   "bytes": 16022,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6e866e85aedb32c214d51dff3a187f936cbd819d1b628e150e33e2416aa59808",
+   "bytes": 2506,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ff387a2a1842a66a4f54c6a28156baaec4d0ba5f532990497443056529bb0d87",
+   "bytes": 51303,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "cab3796c010556a19fa8ba95a95217d03ff4bbcc42c063e5975e62d2e5a48199",
+   "bytes": 44883,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b1f4c5f661130a2047fc32d670639d007ea40da46bda2b65f2e15acb57916a61",
+   "bytes": 10772,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_3c595604ebb3e182",
+ "org_id": "org:나이스홀딩스",
+ "source_id": null,
+ "requested_url": "https://nice.co.kr/ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nice.co.kr/ko/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | NICE 그룹",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nice.co.kr/ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "135885cb9c825a48e542474227c626a144911c9d79e0eff5df3c61be7ce2bc71",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 25,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "135885cb9c825a48e542474227c626a144911c9d79e0eff5df3c61be7ce2bc71",
+   "bytes": 84358,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e4d8800a133f64b01b3edf9ed75941f447e6afc51c9b21b8080ec5191955bca1",
+   "bytes": 22449,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e3de71fa9236de290ff3744189e3fcb8d50dfb04db1f63a94f9701ed90746094",
+   "bytes": 224916,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "52f5aa0a30602559093e47aede712d91806eabe8060d17869ee20d73841b9b65",
+   "bytes": 44760,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ae89ae124bba03e2e401f6a1625db49bf6878923fb2cb1e1f21201fb9e99696b",
+   "bytes": 23615,
+   "committed": false
+  }
+ }
+}

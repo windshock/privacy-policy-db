@@ -1,0 +1,72 @@
+{
+ "capture_id": "cap_206317ef3d9f22ea",
+ "org_id": "org:엘에스일렉트릭",
+ "source_id": null,
+ "requested_url": "https://ls-electric.com/etc/privacy-notice",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:11:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ls-electric.com/etc/privacy-notice",
+ "http_status": 200,
+ "title": "Privacy Notice",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ls-electric.com/etc/privacy-notice"
+  },
+  {
+   "index": 1,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LddoOMUAAAAAEXpvFSuvg3RJbLgX08TkGPthP3b&co=aHR0cHM6Ly9scy1lbGVjdHJpYy5jb206NDQz&hl=ko&v=iIMlVqyIGPIhVKfa-y7tyNNN&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=lj6q7fepwf6t"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0ef0377c74f7e3df99ed242888914c971a72392b20fc2461c5d67a1132adc9c9",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "0ef0377c74f7e3df99ed242888914c971a72392b20fc2461c5d67a1132adc9c9",
+   "bytes": 17432,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3b7d6a3ba2ecc3ffee86913802d16eb4ca9a36a020764a189a6342853b7fedd8",
+   "bytes": 123752,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "b2a72504f28164849ba4d74e560aea680486053f3aefb60975111421f4594d1d",
+   "bytes": 70877,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "19a2a0e86f39b3a95de143ac12194c7d66a0099fce6befdf80b091bcea544121",
+   "bytes": 87011,
+   "committed": false
+  }
+ }
+}

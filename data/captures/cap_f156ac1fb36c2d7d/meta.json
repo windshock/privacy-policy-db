@@ -1,0 +1,92 @@
+{
+ "capture_id": "cap_f156ac1fb36c2d7d",
+ "org_id": "org:LG헬로비전",
+ "source_id": null,
+ "requested_url": "https://www.lghellovision.net/etcService/privateAdditionPromise.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:12:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lghellovision.net/etcService/privateAdditionPromise.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 기타서비스 | LG헬로비전",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lghellovision.net/etcService/privateAdditionPromise.do"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "https://postcode.map.kakao.com/search?origin=https%3A%2F%2Fwww.lghellovision.net&inc=&inch=240&inct=&incf=18&indaum=off&banner=on&ubl=on&mode=transmit&vt=layer&amr=on&amj=on&ani=off&sd=on&fi=on&fc=on&plrg=&plrgt=1.5&hmb=off&heb=off&asea=off&smh=off&shg=off&shgd=on&zo=on&us=on&msi=5&ahs=off&whas=275&sm=on&a51=off&r1f=GG,JT,GW&zn=Y&fullpath=%2FetcService%2FprivateAdditionPromise.do"
+  },
+  {
+   "index": 4,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 5,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.lghellovision.net&origin=onetag&ceid=5e3f81f4-e53d-4167-8015-589d60e3819d#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22lghellovision.net%22,%22topUrl%22:%22www.lghellovision.net%22,%22version%22:%225_53_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22f44ea0d8-39ba-4910-9394-d9e7fceb965d%22}"
+  },
+  {
+   "index": 6,
+   "url": "https://13066015.fls.doubleclick.net/activityi;dc_pre=CJfom7rO0ZgDFRRYAAYdwhYBeQ;src=13066015;type=hello_r;cat=hello0;rcb=15;ord=5902658567517;npa=0;auiddc=891179138.1797207175;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=macOS;uapv=10_15_7;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6c91h1v9173069075z89119111002za20gzb9119111002zd9119111002xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938469~119404696~120213116~120385422~123322201~124706729~124706737~124896446~124932870;epver=2;dc_random=1797207175_jwIrp6CHKLizwhggXgWO9e6CivmN1ZkMIQ;_dc_test=1;~oref=https%3A%2F%2Fwww.lghellovision.net%2FetcService%2FprivateAdditionPromise.do?"
+  },
+  {
+   "index": 7,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-208dbd05365ed7b9d41dd594998b479a-s1797207175.289843%7Cmac_osx%7Cwebview-18tpbb4&qsc=1rv7v15"
+  },
+  {
+   "index": 8,
+   "url": "https://kn.acrosspf.com/ads_1.0.2.ad?ad_ids=rb-adn-1-a936ea9947afd52aa50af191a271692d&u=101474&t=Home&o=&p=&i=&r=60296164047"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2041acb0cdcb5056af063de8674b5d34a3237aff8005f8c879a5eb9f8dffdfea",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 25,
+ "warc_responses": 17,
+ "files": {
+  "text.txt": {
+   "sha256": "2041acb0cdcb5056af063de8674b5d34a3237aff8005f8c879a5eb9f8dffdfea",
+   "bytes": 105037,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0e955d6c02ab6c28952e45b3b6f3d22a03c1d376b056e48cb67a475519511e2f",
+   "bytes": 99002,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c0922434be3bb66004e9a0a0b29b032faee7c38da1d484c044424bc46c848115",
+   "bytes": 352668,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "37be5b2555c2f8035c9db4d9f34a71cb423bf4303fe0af6c3910cb372b5d22bf",
+   "bytes": 55705,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dac1b70d0991248da5f0e805425877312c0396a8fed16604130071ac47e4dd7b",
+   "bytes": 82561,
+   "committed": false
+  }
+ }
+}

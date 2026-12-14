@@ -24,7 +24,9 @@ SERVICE_COL = re.compile(r"구분|서비스")
 OUTSOURCING_HINT = re.compile(r"위탁|수탁")
 PROVISION_HINT = re.compile(r"제공|이전")
 SPLIT = re.compile(r"\s*(?:,|/|、|ㆍ|·|;|\s-\s)\s*")
-NOT_NAME = re.compile(r"^(해당\s*없음|없음|-|–|—|미정|기타|등)$|[.。]$|\d{4}\s*[.년]")
+NOT_NAME = re.compile(r"^(해당\s*없음|없음|-|–|—|미정|기타|등)$|[.。]$|\d{4}\s*[.년]|"
+                      r"^\d+\s*(년|개월|달|주|일|시간)|까지$|추적|쿠키|cookie", re.I)
+NON_RELATION_TABLE = re.compile(r"쿠키|cookie|보유\s*기간만|파기\s*방법", re.I)
 
 
 def header_index(rows):
@@ -48,6 +50,8 @@ def classify_table(header):
     own_tasks = [i for i in tasks if i not in sub_tasks]
     specs = []
     joined = " ".join(c for _, c in cols)
+    if NON_RELATION_TABLE.search(joined):
+        return []  # 쿠키·보유기간 표는 관계 표가 아니다
     if names:
         if OUTSOURCING_HINT.search(joined):
             kind = "outsourcing"
@@ -76,7 +80,7 @@ def pick(header, regex, exclude, prefer=None):
 def split_names(cell: str):
     out = []
     for part in SPLIT.split(cell):
-        part = part.strip(" -•∙*·\t")
+        part = re.sub(r"\s*등\s*\)?$", "", part.strip(" -•∙*·\t")).strip()
         if 2 <= len(part) <= 60 and not NOT_NAME.search(part):
             out.append(part)
     return out

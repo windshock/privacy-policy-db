@@ -1,0 +1,69 @@
+{
+ "capture_id": "cap_fc89dda0ab498411",
+ "org_id": "org:티빙",
+ "source_id": null,
+ "requested_url": "https://www.tving.com/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-14T00:12:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.tving.com/policy/privacy",
+ "http_status": 200,
+ "title": "약관 및 정책 | TVING",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.tving.com/policy/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://adlc-exchange.toast.com/log"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "dac9157fcdf8f310fe374047be4d812559546391902f32326a85a0f858604823",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 23,
+ "files": {
+  "text.txt": {
+   "sha256": "dac9157fcdf8f310fe374047be4d812559546391902f32326a85a0f858604823",
+   "bytes": 39461,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9d149facc0e24db003fb5a575aec0986a806edf2617adac127c6c00e96586e19",
+   "bytes": 13591,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f5f84880ff2706713307514d1105d906ae5657fb2acae15ba41349293d7e1d4d",
+   "bytes": 243051,
+   "committed": false
+  },
+  "raw/screenshot.jpg": {
+   "sha256": "fa52303609602cb013f8eabbfec9662284a13e0ccae32a4f93e6246d186c40d2",
+   "bytes": 61009,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4e1e61bc7e373651eaa8d14e69687aa0f0410d58936752c1cb44b6804799a655",
+   "bytes": 76898,
+   "committed": false
+  }
+ }
+}
