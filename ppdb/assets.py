@@ -823,6 +823,7 @@ def service_search(conn, root: Path, subject: str, out_dir: Path, as_of: str, pe
         reg = registered_domain(urllib.parse.urlsplit(u).hostname or "")
         svc = next((r["service"] for r in results if r["url"] == u), "")
         for href, txt in anchors(raw, u)[:300]:
+            href = href.split("#", 1)[0]  # 같은 페이지의 조각 주소(#...)는 하나로 본다
             hh = urllib.parse.urlsplit(href).hostname or ""
             if href in pages or not hh or registered_domain(hh) != reg or not POLICY_HINT.search(href + " " + txt):
                 continue
@@ -860,7 +861,7 @@ def service_search(conn, root: Path, subject: str, out_dir: Path, as_of: str, pe
         known = {json.loads(l)["url"] for l in seeds.read_text(encoding="utf-8").splitlines() if l.strip()}
     with seeds.open("a", encoding="utf-8") as f:
         for u, pg in pages.items():
-            if pg["operator_subject"] and u not in known:
+            if pg["operator_subject"] and u.split("#", 1)[0] not in known and "#" not in u:
                 f.write(json.dumps({"org_name": subject, "url": u, "title": pg["title"], "operators": pg["operators"],
                                     "found_at": now}, ensure_ascii=False) + "\n")
     return res
