@@ -86,8 +86,11 @@ def build():
     by_label = {sv["hostkey"]: k for k, sv in services.items() if sv.get("hostkey")}
     conf = ROOT / "case-studies/skplanet/service_aliases.json"
     cand = ROOT / "data/assets-private/service_alias_candidates.json"
-    groups = [(g["members"], "alias") for g in (json.loads(conf.read_text(encoding="utf-8"))["groups"] if conf.exists() else [])]
-    groups += [(g["members"], "alias_cand") for g in (json.loads(cand.read_text(encoding="utf-8")) if cand.exists() else [])]
+    cdoc = json.loads(conf.read_text(encoding="utf-8")) if conf.exists() else {}
+    rejected = {frozenset(g["members"]) for g in cdoc.get("rejected", [])}
+    groups = [(g["members"], "alias") for g in cdoc.get("groups", [])]
+    groups += [(g["members"], "alias_cand") for g in (json.loads(cand.read_text(encoding="utf-8")) if cand.exists() else [])
+               if frozenset(g["members"]) not in rejected]
     seen_pairs = set()
     for members, st in groups:
         keys = [by_label[m] for m in members if m in by_label]
