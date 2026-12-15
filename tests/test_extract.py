@@ -422,6 +422,17 @@ class AssetsTest(unittest.TestCase):
         self.assertEqual(app_priority({"installs": "500만+", "updated": "2026-11-01"}, "2026-12-15")[0], 3)
         self.assertEqual(app_priority({"installs": "500만+", "updated": "2022-01-01"}, "2026-12-15")[1], "방치")
 
+    def test_apk_hosts_skip_sdk_and_read_utf16(self):
+        import io, tempfile, zipfile
+        from pathlib import Path
+        from ppdb.apk import apk_hosts
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "t.apk"
+            with zipfile.ZipFile(p, "w") as z:
+                z.writestr("classes.dex", b"\x00https://api.happylpg.com/v1\x00 firebaseio.com x.y.kr app.googleapis.com")
+                z.writestr("resources.arsc", "stg.skplanet.co.kr".encode("utf-16-le"))
+            self.assertEqual(sorted(apk_hosts(p)), ["api.happylpg.com", "stg.skplanet.co.kr"])
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],

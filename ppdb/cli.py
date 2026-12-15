@@ -302,6 +302,16 @@ def cmd_assets_apps(args):
     print(len(res["apps"]), "apps ->", out / "app_targets.json")
 
 
+def cmd_assets_apk(args):
+    from . import apk
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    res = apk.run(args.app, out, Path(args.apk_dir), Path(args.tools_dir))
+    for app_id in args.app:
+        r = res["apps"][app_id]
+        print(app_id, "|", r["result"], "|", len(r["hosts"]), "hosts |", ", ".join(r["registered_domains"])[:400], "|", r["error"] or "")
+    print("->", out / "apk_hosts.json")
+
+
 def cmd_assets_bands(args):
     from . import assets
     out = Path(args.out) if args.out else ROOT / "data/assets-private"
@@ -491,6 +501,12 @@ def main(argv=None):
     aap.add_argument("--out")
     aap.add_argument("--date", default=date.today().isoformat())
     aap.set_defaults(func=cmd_assets_apps)
+    apk_p = sub.add_parser("assets-apk", help="공개 APK(APKPure)에서 호스트 이름만 뽑는다. 용량이 커서 클러스터에서만 실행")
+    apk_p.add_argument("--app", action="append", required=True, help="패키지 이름(여러 번)")
+    apk_p.add_argument("--out")
+    apk_p.add_argument("--apk-dir", default="/data/apks")
+    apk_p.add_argument("--tools-dir", default="/data/tools")
+    apk_p.set_defaults(func=cmd_assets_apk)
     abd = sub.add_parser("assets-bands", help="대상이 쓰는 /24(인증서·도메인 등록인·IP 등록 정보)와 그 안의 호스트. WHOIS는 43번 포트라 맥에서 실행")
     abd.add_argument("--out")
     abd.add_argument("--date", default=date.today().isoformat())
