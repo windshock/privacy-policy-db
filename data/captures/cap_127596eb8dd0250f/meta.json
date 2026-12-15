@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_127596eb8dd0250f",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_6fccd50913faf437",
+ "requested_url": "https://www.gifticon.com/privacyPolicy.do#terms5",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T02:04:50+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.gifticon.com/privacyPolicy.do#terms5",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 기프티콘",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.gifticon.com/privacyPolicy.do#terms5"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "52ab0d5ade5e6abdcd3ea9721fcda736e1216acc995fce30be30a732aaa25530",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "52ab0d5ade5e6abdcd3ea9721fcda736e1216acc995fce30be30a732aaa25530",
+   "bytes": 34848,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ae6409ff25a161babf7725d621bdd03fb29755e04172cd3bcb4f2b523caa839f",
+   "bytes": 13374,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "61ee949d44a9c4ba8ad499cae970c867bcb2cb5c479f508d7fa0dc627c608480",
+   "bytes": 79607,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bc4f6ba3121321efd26f67490d684f1c6e91615d29cb426685997d275e556567",
+   "bytes": 16293,
+   "committed": false
+  }
+ }
+}

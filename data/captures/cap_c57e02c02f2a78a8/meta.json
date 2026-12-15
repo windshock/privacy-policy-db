@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_c57e02c02f2a78a8",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_3727b1c57da8f8a1",
+ "requested_url": "https://www.tcoloring.com/terms_p/privacyPolicy_2015122101.jsp?pid=00000&ppid=00000&chid=01",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T02:05:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.tcoloring.com/terms_p/privacyPolicy_2015122101.jsp?pid=00000&ppid=00000&chid=01",
+ "http_status": 200,
+ "title": "T컬러링",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.tcoloring.com/terms_p/privacyPolicy_2015122101.jsp?pid=00000&ppid=00000&chid=01"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "41aff824909acc710b05d6641724d71d646415c45f5f9dfec70deb1cb05fec35",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,retention,third_party,title",
+ "tables": 6,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "41aff824909acc710b05d6641724d71d646415c45f5f9dfec70deb1cb05fec35",
+   "bytes": 16948,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ed43322527d2a5009f405acb8b94143f99d160294a79ff7c631311d1e7d2353f",
+   "bytes": 7008,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9aa1c4d79f0409e289e774bf76ee54681e2b11c9e00bd9439080db364a93dd98",
+   "bytes": 25003,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "59e496d7e5f0a4b6222210cd18058acb4538ee065533f4c5688afed3dedc0c6e",
+   "bytes": 8461,
+   "committed": false
+  }
+ }
+}

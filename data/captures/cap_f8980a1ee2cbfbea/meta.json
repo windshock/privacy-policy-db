@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_f8980a1ee2cbfbea",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_84add097eaa4770b",
+ "requested_url": "https://agree.mobile.nate.com:8800/agree/agree1",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T02:03:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "225f631249bd6208c5fe6d8e34407f3c141efb6a24333048e145c7c3813f6d3d",
+   "bytes": 300,
+   "committed": false
+  }
+ }
+}

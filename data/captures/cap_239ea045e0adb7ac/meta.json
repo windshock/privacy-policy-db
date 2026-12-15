@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_239ea045e0adb7ac",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_d3623a49a8aa500f",
+ "requested_url": "http://wappolicy.nate.com/privacy.html#ptV44-p1",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T02:03:12+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://wappolicy.nate.com/privacy.html#ptV44-p1",
+ "http_status": 200,
+ "title": "벨링 콘텐츠 이용 약관 및 정책",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://wappolicy.nate.com/privacy.html#ptV44-p1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6daef8183f66e668fda4365d5b9fe433706dacd450f9afe5ec0eb1e8e9bf3093",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 171,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "6daef8183f66e668fda4365d5b9fe433706dacd450f9afe5ec0eb1e8e9bf3093",
+   "bytes": 815627,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "07d23712c4d8627a9c0447eb73402598f3abf85297a8e00fdd8c780d22abb43c",
+   "bytes": 192074,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3379e3804fcd1ddb0c9b7c1e5f53ef9031f787aa51a81001e9653051985da21e",
+   "bytes": 1050872,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a75c7f1c914a3bb9ee0b9795f1e904c45b944fb8102e79f5db0868d373765bbd",
+   "bytes": 65980,
+   "committed": false
+  }
+ }
+}

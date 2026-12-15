@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_eb220d53536a751f",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_25ceef5be7e10588",
+ "requested_url": "http://www.skmnservice.com/resources/clause/privacy_rcmd-article.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T02:03:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://www.skmnservice.com/resources/clause/privacy_rcmd-article.html",
+ "http_status": 200,
+ "title": "이용약관 | SK m&service",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://www.skmnservice.com/resources/clause/privacy_rcmd-article.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5a01e5ed60bf265a9094edf5974ea376703a72d64bf177bb329a4c58fdaa406f",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5a01e5ed60bf265a9094edf5974ea376703a72d64bf177bb329a4c58fdaa406f",
+   "bytes": 8317,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "506397b4859315976857935e4abdec9a7db91bbead3b539551b83215f9149b48",
+   "bytes": 11674,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4e1194ac460285467393339666a8e0a49a4deece28e9c31cff2cb7d369b15942",
+   "bytes": 4470,
+   "committed": false
+  }
+ }
+}

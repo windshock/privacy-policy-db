@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b32b7aeb96ae4257",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_b7fe8ba31566041b",
+ "requested_url": "http://wappolicy.nate.com/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T02:02:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://wappolicy.nate.com/",
+ "http_status": 200,
+ "title": "벨링 콘텐츠 이용 약관 및 정책",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://wappolicy.nate.com/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "90930d297d34ebec3cea5e893a98a5e8c49b376f4c2396b82b67e6826b6f8390",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "90930d297d34ebec3cea5e893a98a5e8c49b376f4c2396b82b67e6826b6f8390",
+   "bytes": 16643,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6eb6b5e219ddc701474f2e81608385ef3d9115d2e5388380d394b375fc06719c",
+   "bytes": 21240,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0f037ecc650559b6289acbdc58dedd93dc70bc10ffd2471221e86e7d665981d5",
+   "bytes": 7360,
+   "committed": false
+  }
+ }
+}
