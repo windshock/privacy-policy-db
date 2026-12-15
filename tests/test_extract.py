@@ -432,6 +432,10 @@ class AssetsTest(unittest.TestCase):
                 z.writestr("classes.dex", b"\x00https://api.happylpg.com/v1\x00 firebaseio.com x.y.kr app.googleapis.com")
                 z.writestr("resources.arsc", "stg.skplanet.co.kr".encode("utf-16-le"))
             self.assertEqual(sorted(apk_hosts(p)), ["api.happylpg.com", "stg.skplanet.co.kr"])
+        from ppdb.apk import plausible_host
+        self.assertFalse(plausible_host("appcompat.app"))
+        self.assertFalse(plausible_host("com.skt.nn.com"))
+        self.assertTrue(plausible_host("vas.sktelecom.com"))
 
     def test_guess_names_from_business_words(self):
         from ppdb import assets

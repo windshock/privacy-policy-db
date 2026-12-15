@@ -193,6 +193,17 @@ def build():
                                         "hostkey": ""}
                     edges.append(("hub", op_key, "policy", ""))
                 edges.append((op_key, f"host:{h}", style, ""))
+    # 공개 APK 문자열(ppdb assets-apk)에서 나온 호스트: 등급(A·B·C)이 붙은 것만, 앱이 걸린 서비스에 잇는다
+    for h, g in BJ["hosts"].items():
+        apps = [x[4:] for x in g.get("sources", []) if x.startswith("apk:")]
+        if not apps or g.get("grade") not in ("A", "B", "C"):
+            continue
+        hosts.setdefault(h, {"ips": g.get("ips", []), "owners": g.get("owners", []), "styles": set()})
+        hosts[h]["styles"].add("apk")
+        for lab in g.get("services", []):
+            key = next((k for k, sv in services.items() if sv.get("hostkey") == lab), None)
+            if key:
+                edges.append((key, f"host:{h}", "apk", ""))
     # SK플래닛 대역의 근거 호스트(자사 브랜드 포함)를 대역마다 최대 3개 넣는다. 근거 종류별로 선 모양을 다르게 한다
     seed_key = "svc:seed"
     seed_style = {"cert": "ct_org", "registrant": "registrant", "ip_owner": "ipowner", "operator": "operator"}
@@ -284,7 +295,7 @@ def render(principals, services, hosts, bands, edges, cols):
         "entrust": ("#2a78d6", "", 2.2), "provide": ("#eb6834", "", 2.2), "both": ("#6250d6", "", 2.2),
         "policy": ("#8a8880", "", 1.4), "case": ("#8a8880", "4 4", 1.4), "play": ("#2a78d6", "", 1.6),
         "ct_org": ("#eb6834", "7 5", 1.6), "guess": ("#c98500", "2 4", 2.0), "dns": ("#c8c6bf", "", 1.2),
-        "dns_subj": ("#2a78d6", "", 2.4), "alias": ("#0f766e", "", 2.0), "alias_cand": ("#14b8a6", "2 3", 1.6), "operator": ("#16a34a", "", 2.2), "search": ("#86efac", "4 3", 1.4), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
+        "dns_subj": ("#2a78d6", "", 2.4), "alias": ("#0f766e", "", 2.0), "alias_cand": ("#14b8a6", "2 3", 1.6), "operator": ("#16a34a", "", 2.2), "search": ("#86efac", "4 3", 1.4), "apk": ("#f59e0b", "6 3", 1.8), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
     }
     for a, b, st, _ in edges:
         if a not in coords or b not in coords:

@@ -10,6 +10,7 @@
 | 저장소 | PV `ppdb-data-pv` → NFS `172.21.116.249:/DFIRtx_masterEtcd_dev01_n01_270828/ppdb`, PVC `ppdb-data`(RWX, Retain) |
 | NAS 구조 | `/data/repo`(공개 저장소 체크아웃, 번들 `raw/` 포함), `/data/db/policy.sqlite`(마지막 빌드), `/data/runs/history.log` |
 | 자산 찾기 결과 | NAS `/data/assets-private/`(클러스터 실행분: `app_targets.json`, Play 캐시 `play-cache.jsonl`). 맥 `data/assets-private/`에는 결과 JSON(`assets`·`guess`·`search`·`bands`·`whois-cache` 등, 수 MB)만 둔다. HTTP 캐시는 2026-12-15에 맥에서 지웠다(776MB, 다시 받을 수 있는 사본) |
+| 앱(APK) | NAS `/data/apks/<패키지>/`(받은 APK), `/data/tools/apkeep`. 결과 `/data/assets-private/apk_hosts.json`만 맥으로 가져온다 |
 | 동기화 파드 | Deployment `ppdb-shell`(python:3.12-slim, dev06). 맥 ↔ NAS 파일 이동용 |
 | 작업 | `job-template.yaml`로 일회성 Job, `30-cronjob.yaml`의 `ppdb-weekly`(매주 월 03:00 KST) |
 | 이미지 | `mcr.microsoft.com/playwright/python:v1.58.0-noble`. 시작할 때 `git`, `poppler-utils`, `playwright==1.58.0`, `duckduckgo_search`를 설치한다 |

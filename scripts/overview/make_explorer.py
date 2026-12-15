@@ -27,12 +27,12 @@ STYLE = {  # 근거 종류 → (표시 이름, 색, 점선)
     "registrant": ("도메인 등록인 SK플래닛", "#38bdf8", True), "ipowner": ("IP 등록 정보 SK플래닛", "#a78bfa", True),
     "dns": ("공개 DNS", "#4b5563", False), "dns_subj": ("SK플래닛 대역으로", "#3b82f6", False),
     "sibling": ("이름 형제(C등급)", "#3b82f6", True),
-    "operator": ("웹 검색 · 약관·방침상 운영자 SK플래닛", "#22c55e", False), "search": ("웹 검색 결과", "#86efac", True),
+    "operator": ("웹 검색 · 약관·방침상 운영자 SK플래닛", "#22c55e", False), "search": ("웹 검색 결과", "#86efac", True), "apk": ("공개 APK 문자열", "#f59e0b", True),
     "alias": ("같은 서비스(확정)", "#2dd4bf", False), "alias_cand": ("같은 서비스 후보(사람 확인 전)", "#2dd4bf", True),
 }
 FILTER_GROUPS = {  # 체크박스 묶음 → 근거 종류
     "방침·사례": ["policy", "case"], "앱스토어": ["play"], "인증서": ["ct_org"], "도메인 등록인": ["registrant"],
-    "IP 등록 정보": ["ipowner"], "이름 추측": ["guess", "sibling"], "웹 검색·운영자": ["operator", "search"], "같은 서비스 묶음": ["alias", "alias_cand"],
+    "IP 등록 정보": ["ipowner"], "이름 추측": ["guess", "sibling"], "웹 검색·운영자": ["operator", "search"], "앱(APK)": ["apk"], "같은 서비스 묶음": ["alias", "alias_cand"],
 }
 GRADE_COLOR = {"A": "#2563eb", "B": "#0891b2", "C": "#7c3aed", None: "#374151"}
 

@@ -634,6 +634,38 @@ def grade_hosts(hosts: dict, bands: dict):
             v["grade"], v["grade_reason"] = "note", f"인접 대역 {v['adjacent']}만"
 
 
+def merge_apk_hosts(out_dir: Path, hosts: dict):
+    """apk_hosts.json(클러스터 `ppdb assets-apk` 결과)의 호스트 중 공개 DNS에서 풀리는 것만 더한다.
+    APK 문자열에는 클래스 이름 조각 같은 잡음이 많아 DNS 응답을 거름으로 쓴다. 조회 결과는 apk-dns.json에 둔다."""
+    from .apk import SDK_DOMAINS, FALSE_HOSTS, plausible_host
+    apath = out_dir / "apk_hosts.json"
+    if not apath.exists():
+        return
+    A = json.loads(apath.read_text(encoding="utf-8"))
+    tpath = out_dir / "app_targets.json"
+    svc = {a["app_id"]: a.get("services", []) for a in json.loads(tpath.read_text(encoding="utf-8"))["apps"]} if tpath.exists() else {}
+    dpath = out_dir / "apk-dns.json"
+    dns = json.loads(dpath.read_text(encoding="utf-8")) if dpath.exists() else {}
+    net = Net(None, delay=0.2)
+    owners = {}
+    for app_id, rec in A["apps"].items():
+        for h in rec.get("hosts", {}):
+            if SDK_DOMAINS.search(h) or SKIP_DOMAINS.search(h) or FALSE_HOSTS.search(h) or not plausible_host(h):
+                continue
+            if h not in dns:
+                r = resolve(net, h)
+                dns[h] = {"ips": r["ips"], "cnames": r["cnames"]}
+                if r["ips"]:
+                    dns[h]["owners"] = [owners.setdefault(ip, ip_owner(net, ip)) for ip in r["ips"][:2]]
+                dpath.write_text(json.dumps(dns, ensure_ascii=False, indent=1), encoding="utf-8")
+            if not dns[h]["ips"]:
+                continue
+            e = hosts.setdefault(h, {"ips": dns[h]["ips"], "cnames": dns[h]["cnames"], "owners": dns[h].get("owners", []),
+                                     "sources": [], "ct_org": None, "services": []})
+            e["sources"] = sorted(set(e["sources"]) | {f"apk:{app_id}"})
+            e["services"] = sorted(set(e.get("services", [])) | set(svc.get(app_id, [])))
+
+
 def bands_run(out_dir: Path, as_of: str, whois=True):
     """assets.json·guess.json을 합쳐 대역을 만들고 bands.json·bands.md를 쓴다. WHOIS는 whois-cache.json에 쌓는다."""
     A = json.loads((out_dir / "assets.json").read_text(encoding="utf-8"))
@@ -660,6 +692,7 @@ def bands_run(out_dir: Path, as_of: str, whois=True):
             e["operator_subject"] = e.get("operator_subject") or v["operator_subject"]
             if not e.get("owners") and v.get("owners"):
                 e["owners"] = v["owners"]
+    merge_apk_hosts(out_dir, hosts)
     cache_path = out_dir / "whois-cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     if whois:

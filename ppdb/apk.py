@@ -32,7 +32,15 @@ SDK_DOMAINS = re.compile(
     r"bitly|youtube|ytimg|tiktok|line|linecorp|unity3d|applovin|mopub|inmobi|vungle|ironsrc|criteo|adfit|"
     r"onesignal|pushwoosh|paypal|stripe|iamport|tosspayments|inicis|kcp|nicepay|danal|kgmobilians|"
     r"exoplayer|bumptech|squareup|okhttp|realm|jakewharton|reactivex|airbnb|lottiefiles|"
-    r"gnu|opensource|creativecommons|wikipedia|openssl|bouncycastle|sun|oracle|java|eclipse)\.[a-z.]+$")
+    r"gnu|opensource|creativecommons|wikipedia|openssl|bouncycastle|sun|oracle|java|eclipse|"
+    # 광고 네트워크·분석·개발 도구(에어 앱 등에서 대량으로 나옴)
+    r"applvn|pubmatic|pubnative|chartboost|supersonicads|supersonic|sonicsads|ssacdn|fyber|fivecdm|vrvm|verve|vervegroupinc|"
+    r"moloco|adsmoloco|dsp-api|inmobicdn|unity3dusercontent|tiktokpangle-cdn-us|pangleglobal|byted|byteoversea|i18n-pglstatp|"
+    r"ogury|maxesads|adiscope|tnkfactory|tnkad|bigoad|adsbigo|mxpnl|posthog|datadog|ntp|aliyuncs|iabtechlab|iabtechnologylab|"
+    r"sourceforge|maven|jboss|hamcrest|slf4j|joda|unicode|ietf|iana|rfc-editor|python|npmjs|boost|sqlite|golang|googlesource|"
+    r"googleusercontent|gserviceaccount|recaptcha|googlapis|googleapi|adobe|att|ibm|vuejs|website-files|swmansion|angusj|"
+    r"unoosa|w3ctech|revopush|blueduckredapple|thecatmachine|tk0x1|baseflow|expo|evilmartians|crbug|dlib|arm|gmail|bar|"
+    r"123|click|hoolapp|doobalhero|tenqube|tnpick|thetem|oberthur|kakaopay)\.[a-z.]+$")
 
 # 파일 이름이 'a.b'처럼 도메인 모양인 흔한 거짓 양성(클래스·패키지 이름 조각)
 FALSE_HOSTS = re.compile(r"^(?:[a-z]{1,2}\.)+[a-z]{2,3}$|\.(?:png|jpg|xml|json|so|js|html|kt|java|io)\.")
@@ -82,6 +90,18 @@ def _walk(zf: zipfile.ZipFile, prefix=""):
         yield name, data
 
 
+PACKAGE_HEAD = {"com", "kr", "org", "net", "io", "androidx", "android", "java", "javax", "kotlin", "kotlinx", "dalvik", "lib"}
+CODE_TLDS = {"app", "io", "so", "me", "ai", "dev", "info", "co", "biz", "cloud", "asia"}
+
+
+def plausible_host(h: str) -> bool:
+    """클래스·패키지·라이브러리 이름 조각(appcompat.app, libc.so, com.skt.nn.com)을 거른다."""
+    labels = h.split(".")
+    if labels[0] in PACKAGE_HEAD or labels[0].isdigit():
+        return False
+    return not (labels[-1] in CODE_TLDS and len(labels) < 3)
+
+
 def hosts_in(data: bytes):
     found = set(m.group(1).decode().lower() for m in HOST_RE.finditer(data.lower()))
     # resources.arsc 등의 UTF-16 문자열: 0바이트를 빼고 한 번 더 찾는다
@@ -108,7 +128,8 @@ def apk_hosts(path: Path):
     with zipfile.ZipFile(path) as zf:
         for name, data in _walk(zf):
             for h in hosts_in(data):
-                if SDK_DOMAINS.search(h) or SKIP_DOMAINS.search(h) or FALSE_HOSTS.search(h) or len(h) > 80:
+                if (SDK_DOMAINS.search(h) or SKIP_DOMAINS.search(h) or FALSE_HOSTS.search(h) or len(h) > 80
+                        or not plausible_host(h)):
                     continue
                 out.setdefault(h, set()).add(name.rsplit("/", 1)[-1][:60])
     return {h: sorted(v)[:5] for h, v in sorted(out.items())}
