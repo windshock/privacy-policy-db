@@ -267,7 +267,7 @@ def ip_owner(net: Net, ip: str):
             "rdap_names": sorted(names)[:8], "remarks": remarks[:200]}
 
 
-OWNER_SKP = re.compile(r"sk\s*planet|skplanet|에스케이\s*플래닛|sk플래닛", re.I)
+OWNER_SKP = re.compile(r"sk\s*planet|skplanet|에스케이\s*플래닛|sk\s*플래닛", re.I)
 
 
 CLOUD_RE = re.compile(r"amazon|cloudflare|akamai|google|fastly|microsoft|wix|ntruss|naver cloud|alibaba|vercel|github|"
@@ -1033,6 +1033,13 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
                     apps[app_id] = a
                     if re.search(OWNER_SKP, a.get("developer") or "") and a.get("dev_page"):
                         dev_pages.add(a["dev_page"])
+    # 대상 이름으로도 검색한다(서비스 이름으로 안 걸리는 대상 명의 개발자 계정: 예 "SK 플래닛_컬러링")
+    for q in dict.fromkeys([*name_variants(subject), "SK planet"]):
+        html = net.get(f"https://play.google.com/store/search?q={urllib.parse.quote(q)}&c=apps&hl=ko&gl=KR", as_json=False)
+        for app_id in app_ids(html or "")[:20]:
+            a = apps.get(app_id) or detail(app_id)
+            if re.search(OWNER_SKP, a.get("developer") or "") and a.get("dev_page"):
+                dev_pages.add(a["dev_page"])
     for page in sorted(dev_pages):
         html = net.get("https://play.google.com" + page + "&hl=ko&gl=KR", as_json=False) or ""
         for app_id in app_ids(html):
