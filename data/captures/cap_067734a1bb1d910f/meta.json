@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_067734a1bb1d910f",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_c426ffdfe85976aa",
+ "requested_url": "http://wappolicy.nate.com/download/attach_20121227.doc",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T03:30:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: Download is starting",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "ccb5ffefd5023ccd568e2d0e4a72c28951333208518199cfd3aee146196ab76d",
+   "bytes": 302,
+   "committed": false
+  }
+ }
+}

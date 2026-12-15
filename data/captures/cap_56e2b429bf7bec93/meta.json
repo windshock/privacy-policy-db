@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_56e2b429bf7bec93",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_d70c227754560662",
+ "requested_url": "http://www.okcashbag.com/event/template/ocbContents.do?tplId=ba387576c8e71e461811707ee1d8038d",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T03:30:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://www.okcashbag.com/event/template/ocbContents.do?tplId=ba387576c8e71e461811707ee1d8038d",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "5fbd85fae8a9446ef69117f950b87fcf66d5d4e2206a1054fc11113a25dcf240",
+   "bytes": 302,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_da6525f60777807f",
+ "org_id": "org:SK플래닛",
+ "source_id": "src_448ca3eee5b10e49",
+ "requested_url": "http://wappolicy.nate.com/privacy_list.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-15T03:30:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://wappolicy.nate.com/privacy_list.html",
+ "http_status": 200,
+ "title": "무선 NATE 약관 및 정책",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://wappolicy.nate.com/privacy_list.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "08cf5367691949abd2342547e6ff59964682649819dfa911ca1ea837ef46f8ad",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "08cf5367691949abd2342547e6ff59964682649819dfa911ca1ea837ef46f8ad",
+   "bytes": 10039,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e49c7b1484bc28386cee7eb971c7a3dc74c4b6b37d2f209506ed68f608308838",
+   "bytes": 11251,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "23036268fac163e4e44cfd56d3a4dff279666fa0c8c58820f251c43940779bc4",
+   "bytes": 12480,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f8fc5025c237d363a9b174270eab9b8780965ab97b411c88791a89509d4ff419",
+   "bytes": 5047,
+   "committed": false
+  }
+ }
+}
