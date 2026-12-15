@@ -23,7 +23,7 @@ def P(layer, u, v):
 # 사슬 5개: 열 위치 u, 판정 색, 각 층의 라벨(실제, 가림)
 CHAINS = [
     {"u": 230, "vk": "known", "org": "밀알복지재단", "svc": "OK캐쉬백 기부", "dom": ("okcashbag.com", "okcashbag.com"),
-     "srv": ("SK플래닛 대역", "SK플래닛 대역"), "band": None},
+     "srv": ("203.235.201.0/24", "SK플래닛 대역"), "band": None},
     {"u": 430, "vk": "match", "org": "SK텔레콤", "svc": "문자매니저", "dom": ("msgmgr.tworld.co.kr", "SKT 도메인 호스트"),
      "srv": (".213.70", "대역 A"), "band": "A"},
     {"u": 620, "vk": "match", "org": "SK텔레콤", "svc": "V컬러링", "dom": ("vcoloring.com", "V컬러링 도메인"),
@@ -31,18 +31,37 @@ CHAINS = [
     {"u": 810, "vk": "candidate", "org": "SK텔레콤", "svc": "행복커뮤니티", "dom": ("nuguadmin.happyconnect.co.kr", "협력기관 관리 서버"),
      "srv": (".213.111", "대역 A"), "band": "A"},
     {"u": 1100, "vk": "found", "org": None, "svc": None, "dom": ("rbt.nate.com", "타사 도메인 호스트"),
-     "srv": ("211.234.244.0/23", "대역 B"), "band": None},
+     "srv": ("211.234.244.0/24", "대역 B"), "band": None},
 ]
+
+import json as _json
+
+_P = REPO / "data/assets-private"
+_A = _json.loads((_P / "assets.json").read_text(encoding="utf-8")) if (_P / "assets.json").exists() else {"hosts": {}, "services": []}
+_B = _json.loads((_P / "bands.json").read_text(encoding="utf-8")) if (_P / "bands.json").exists() else {"hosts": {}, "bands": {}}
+N_HOSTS = len(_A["hosts"]) + sum(1 for h in _B["hosts"] if h not in _A["hosts"])
+N_RESOLV = sum(bool(v.get("ips")) for v in _B["hosts"].values())
+GRADES = {g: sum(v.get("grade") == g for v in _B["hosts"].values()) for g in ("A", "B", "C")}
+SEED_KO = {"cert": "인증서", "registrant": "등록인", "ip_owner": "IP 등록"}
+
+
+def grade_tag(host):
+    v = _B["hosts"].get(host, {})
+    g = v.get("grade")
+    if g == "A":
+        return f"A·{'+'.join(SEED_KO.get(k, k) for k in v.get('seeds', []))}"
+    return {"B": "B·대역 안", "C": "C·이름 형제"}.get(g, "")
+
 
 LAYERS = [
     ("① 방침 관계층", "남의 방침 1,648개(534곳)에서 뽑은 위탁·제공 관계 약 11.3만 건",
      "역방향 조회: '수탁자 = SK플래닛'인 방침만 남긴다 → 원청 21곳"),
     ("② 서비스층", "그 관계의 서비스 열·업무에서 서비스 66개",
      "SK텔레콤 한 곳에서만 SK플래닛이 맡은 서비스 11개"),
-    ("③ 도메인층", "앱스토어 · 인증서 공개 기록 · 사업 단어 추측으로 호스트 후보 461개",
+    ("③ 도메인층", f"앱스토어 · 인증서 공개 기록 · 사업 단어 추측으로 호스트 후보 {N_HOSTS}개",
      "SK플래닛 명의 인증서는 방침 없이 이 층에 바로 닿는다(점선)"),
-    ("④ 서버층", "공개 DNS · KRNIC로 IP와 대역: 해석 231개",
-     "서로 다른 서비스가 같은 대역 A로 모인다 → SK플래닛 운영 구역 정황"),
+    ("④ 서버층", f"공개 DNS로 해석 {N_RESOLV}개 · 인증서·도메인 등록인·IP 등록 정보로 SK플래닛 대역 {len(_B['bands'])}개",
+     f"SK플래닛 대역 안의 것만 남긴다: A {GRADES['A']} · B {GRADES['B']} · C {GRADES['C']}(이름 형제)"),
 ]
 
 
@@ -63,8 +82,11 @@ def render(mask: bool) -> str:
     pts = [P(3, a0, 50), P(3, a1, 50), P(3, a1, 165), P(3, a0, 165)]
     svg.append(f'<polygon points="{" ".join(f"{x:.0f},{y:.0f}" for x, y in pts)}" fill="#eb6834" fill-opacity="0.08" '
                f'stroke="#eb6834" stroke-dasharray="7 5" stroke-width="2"/>')
-    bx, by = P(3, a0 + 8, 50)
-    band_label = "같은 /24 대역 A (SKT INFRA)" if mask else "같은 /24: 211.188.213.0/24 (SKT INFRA)"
+    bx, by = P(3, a0 + 8, 165)
+    by += 34  # 대역 영역 아래쪽에 적어 노드 글자와 겹치지 않게 한다
+    seeds = _B["bands"].get("211.188.213.0/24", {}).get("seed_hosts", {})
+    seed_txt = " · ".join(f"{h.split('.')[0]}({'+'.join(SEED_KO.get(k, k) for k in ks)})" for h, ks in list(seeds.items())[:3])
+    band_label = f"SK플래닛 대역 211.188.213.0/24 — 근거: {seed_txt}" if seeds else "같은 /24: 211.188.213.0/24 (SKT INFRA)"
     svg.append(f'<text x="{bx:.0f}" y="{by - 8:.0f}" font-size="14" font-weight="800" fill="#b84a1e">{e(band_label)}</text>')
     # 방침 관계층: 원청들 → SK플래닛(역방향)
     hub = P(0, 640, 150)
@@ -99,11 +121,16 @@ def render(mask: bool) -> str:
         pts.append(("dom", d, pick(c["dom"])))
         r = P(3, c["u"], 110)
         svg.append(f'<path d="M{d[0]:.0f},{d[1]:.0f} L{r[0]:.0f},{r[1]:.0f}" stroke="{col}" stroke-width="2.5" fill="none" marker-end="url(#a_{c["vk"]})"/>')
-        pts.append(("srv", r, pick(c["srv"])))
+        tag = grade_tag(c["dom"][0])
+        pts.append(("srv", r, pick(c["srv"]) + (f"  [{tag}]" if tag else "")))
         for kind, (x, y), label in pts:
             svg.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="8" fill="{col}" stroke="#fff" stroke-width="2"/>')
             fam = 'font-family="SF Mono, Menlo, monospace" font-size="13"' if kind != "svc" else 'font-size="14.5" font-weight="700"'
-            svg.append(f'<text x="{x + 13:.0f}" y="{y + 5:.0f}" {fam} fill="{C["ink"]}" paint-order="stroke" stroke="#fff" stroke-width="4">{e(label)}</text>')
+            main, _, tag = label.partition("  [")
+            svg.append(f'<text x="{x + 13:.0f}" y="{y + 5:.0f}" {fam} fill="{C["ink"]}" paint-order="stroke" stroke="#fff" stroke-width="4">{e(main)}</text>')
+            if tag:
+                svg.append(f'<text x="{x + 13:.0f}" y="{y + 24:.0f}" font-size="12.5" font-weight="800" fill="#1d5fae" '
+                           f'paint-order="stroke" stroke="#fff" stroke-width="4">{e(tag.rstrip("]"))}</text>')
     svg.append(f'<rect x="{cert[0] - 9:.0f}" y="{cert[1] - 9:.0f}" width="18" height="18" rx="3" fill="{C["found"]}"/>')
     svg.append(f'<text x="{cert[0] + 14:.0f}" y="{cert[1] + 5:.0f}" font-size="14" font-weight="800" fill="#b84a1e" paint-order="stroke" stroke="#fff" stroke-width="4">SK플래닛 명의 인증서 공개 기록</text>')
     # SK플래닛 허브(맨 위에)
@@ -150,7 +177,7 @@ svg{{position:absolute;left:0;top:0}}
 <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a3936"/></marker>
 {markers}</defs>{''.join(svg)}</svg>
 {''.join(side)}
-<div class="result">⑤ 결과: 몰랐던 자산 1건(사용자 확인), 내부 대조 대기 후보 여러 건</div>
+<div class="result">⑤ 결과: 몰랐던 자산 1건(rbt.nate.com, 사용자 확인). B {GRADES['B']}·C {GRADES['C']}는 내부 대조 대기. 예: nuguadmin-download(C·CDN 뒤)</div>
 <div class="legend">{leg}<span><b class="dash"></b>방침 없이 인증서로 바로 도메인층</span></div>
 <div class="foot">공개 자료만 사용(개인정보처리방침, 앱스토어, 인증서 공개 로그, 공개 DNS, KRNIC). 대상 서버에 스캔하지 않음. 판정은 공개 근거 기준이며 운영 주체 확정은 내부 자산대장 대조로 한다.</div>
 </div></body></html>"""
