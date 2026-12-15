@@ -56,7 +56,10 @@ def download(app_id: str, apk_dir: Path, tools_dir: Path):
         return have, None
     out.mkdir(parents=True, exist_ok=True)
     exe = ensure_apkeep(tools_dir)
-    proc = subprocess.run([str(exe), "-a", app_id, "-d", "apk-pure", str(out)], capture_output=True, text=True, timeout=900)
+    # APKPure는 변조 배포 이력이 있다. 연구 목적으로 문자열만 읽고 설치·실행하지 않으므로 위험을 인지하고 받는다.
+    # 변조 여부는 서명 인증서 해시(signer_sha256)를 같은 개발사의 다른 앱·다른 출처와 대조해 판단한다.
+    proc = subprocess.run([str(exe), "-a", app_id, "-d", "apk-pure", "-o", "acknowledge_dangers=true", str(out)],
+                          capture_output=True, text=True, timeout=900)
     have = [p for p in out.glob("*") if p.suffix in (".apk", ".xapk", ".apks")]
     return have, None if have else (proc.stderr or proc.stdout or "no file")[-300:]
 
@@ -87,6 +90,18 @@ def hosts_in(data: bytes):
     return found
 
 
+def signer_sha256(path: Path):
+    """v1 서명(META-INF/*.RSA|DSA|EC) 블록의 SHA-256. 블록 전체 해시라 같은 키면 버전마다 다를 수 있어 참고용이다.
+    v2 전용 앱은 None."""
+    import hashlib
+    out = set()
+    with zipfile.ZipFile(path) as zf:
+        for name, data in _walk(zf):
+            if re.search(r"META-INF/[^/]+\.(RSA|DSA|EC)$", name):
+                out.add(hashlib.sha256(data).hexdigest())
+    return sorted(out) or None
+
+
 def apk_hosts(path: Path):
     """APK 하나에서 호스트 → 발견된 파일 목록. SDK·흔한 외부 도메인은 뺀다."""
     out = {}
@@ -109,6 +124,7 @@ def run(app_ids, out_dir: Path, apk_dir: Path, tools_dir: Path):
                "error": err, "hosts": {}}
         for p in files:
             try:
+                rec.setdefault("signer_sha256", {})[p.name] = signer_sha256(p)
                 for h, where in apk_hosts(p).items():
                     rec["hosts"].setdefault(h, where)
             except zipfile.BadZipFile as exc:
