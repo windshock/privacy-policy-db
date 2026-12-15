@@ -437,6 +437,13 @@ class AssetsTest(unittest.TestCase):
         self.assertFalse(plausible_host("com.skt.nn.com"))
         self.assertTrue(plausible_host("vas.sktelecom.com"))
 
+    def test_package_prefixes_narrow_when_shared(self):
+        from ppdb.assets import package_prefixes
+        apps = {"a": {"app_id": "com.skplanet.ocb.locker", "developer": "에스케이플래닛(주)"},
+                "b": {"app_id": "com.skt.skaf.OA00026910", "developer": "에스케이플래닛 (주)"},
+                "c": {"app_id": "com.skt.sh", "developer": "SKTelecom"}}
+        self.assertEqual(package_prefixes(apps), ["com.skplanet.", "com.skt.skaf."])
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],

@@ -1021,6 +1021,8 @@ def installs_floor(s):
 
 def app_priority(app, as_of: str, small=100_000, big=1_000_000, stale_years=2):
     """사용자가 적거나 오래 방치된 앱을 먼저 본다. 크고 최근에 관리되는 앱은 이미 알려진 자산이라 뒤로 뺀다."""
+    if app.get("delisted"):
+        return 0, "Play에서 내려감(보관본)"
     n = installs_floor(app.get("installs"))
     upd = app.get("updated")
     stale = bool(upd and upd < f"{int(as_of[:4]) - stale_years}{as_of[4:]}")
@@ -1035,7 +1037,68 @@ def app_priority(app, as_of: str, small=100_000, big=1_000_000, stale_years=2):
     return 2, "중간"
 
 
-def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5):
+def package_prefixes(apps: dict):
+    """대상 명의 개발사 앱의 패키지 접두어. 두 단계(com.skplanet)를 쓰되, 다른 개발사 앱과 겹치면 세 단계(com.skt.skaf)로 좁힌다."""
+    subj = [a for a in apps.values() if OWNER_SKP.search(a.get("developer") or "")]
+    other = [a["app_id"].lower() for a in apps.values() if not OWNER_SKP.search(a.get("developer") or "")]
+    out = set()
+    for a in subj:
+        labels = a["app_id"].lower().split(".")
+        for n in (2, 3):
+            pre = ".".join(labels[:n]) + "."
+            if len(labels) > n and not any(o.startswith(pre) for o in other):
+                out.add(pre)
+                break
+    return sorted(out)
+
+
+def wayback_play_ids(net: Net, pc: dict, save, prefix: str, limit=400):
+    """Wayback에 보관된 Play 상세 페이지 중 패키지 이름이 prefix로 시작하는 것: {패키지: 첫 보관 시각}."""
+    key = f"cdx:{prefix}"
+    if key not in pc["lists"]:
+        url = ("http://web.archive.org/cdx/search/cdx?url=" + urllib.parse.quote(f"play.google.com/store/apps/details?id={prefix}")
+               + f"&matchType=prefix&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit={limit * 5}&output=json")
+        rows = net.get(url, timeout=180) or []
+        found = {}
+        for o, t, _ in rows[1:]:
+            m = re.search(r"[?&]id=([A-Za-z0-9_.]+)", o)
+            if m and m.group(1).lower().startswith(prefix):
+                found.setdefault(m.group(1), (t, o))
+        pc["lists"][key] = {k: list(v) for k, v in list(found.items())[:limit]}
+        save()
+    return pc["lists"][key]
+
+
+def archived_apps(net: Net, pc: dict, save, apps: dict, detail, as_of: str):
+    """Play에서 내려간 대상 앱을 Wayback 보관본으로 찾는다. 보관된 상세 페이지의 개발사가 대상일 때만 남긴다."""
+    from .appstore import app_details
+    for prefix in package_prefixes(apps):
+        for app_id, (ts, orig) in wayback_play_ids(net, pc, save, prefix).items():
+            if app_id in apps:
+                continue
+            live = detail(app_id)
+            if live.get("title") and live.get("developer"):
+                if OWNER_SKP.search(live["developer"]):
+                    apps[app_id] = {**live, "services": set(), "via": {"archive_prefix"}}
+                continue  # Play에 살아 있고 다른 개발사 앱이면 대상 아님
+            key = f"wb:{app_id}"
+            if key not in pc["details"]:
+                url = f"http://web.archive.org/web/{ts}id_/{orig}"
+                html = net.get(url, as_json=False, timeout=90) or ""
+                title = re.search(r"<title[^>]*>([^<]+)</title>", html)
+                dev = re.search(r'itemprop="author".*?itemprop="name"[^>]*>([^<]+)<', html, re.S)
+                det = app_details(html, orig)
+                pc["details"][key] = {"app_id": app_id, "title": title.group(1).split(" - ")[0].strip() if title else None,
+                                      "developer": det.get("developer") or (dev.group(1).strip() if dev else None),
+                                      "policy_url": det.get("policy_url"), "website": det.get("website"),
+                                      "archived_at": f"{ts[:4]}-{ts[4:6]}-{ts[6:8]}", "installs": None, "updated": None}
+                save()
+            a = dict(pc["details"][key])
+            if OWNER_SKP.search(a.get("developer") or "") or OWNER_SKP.search(a.get("title") or ""):
+                apps[app_id] = {**a, "services": set(), "via": {"archive"}, "delisted": True}
+
+
+def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5, archive=True):
     """서비스 목록에서 앱 분석 대상을 고른다. 개발사가 상대 기관이나 대상과 맞는 앱만 남기고,
     대상 명의 개발자 페이지의 앱 전체를 더한다(서비스명으로 안 걸리는 곁가지 앱)."""
     from .appstore import app_details, app_ids, name_matches
@@ -1099,6 +1162,8 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
             a.setdefault("services", set())
             a.setdefault("via", set()).add("developer_page")
             apps[app_id] = a
+    if archive:
+        archived_apps(net, pc, save, apps, detail, as_of)
     rows = []
     for a in apps.values():
         pr, why = app_priority(a, as_of)
