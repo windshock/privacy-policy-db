@@ -523,7 +523,65 @@ def build_bands(hosts: dict, registrants: dict, since: str):
     for v in hosts.values():
         v["band"] = next((band24(ip) for ip in v.get("ips", []) if band24(ip) in bands), None)
         v["private_ip"] = any(PRIVATE_RE.match(ip) for ip in v.get("ips", []))
+    grade_hosts(hosts, bands)
     return bands
+
+
+# 이름 형제 판정: 환경·역할 접사를 떼고 남은 핵심 이름
+NAME_AFFIXES = {"stg", "stage", "staging", "dev", "devel", "test", "tst", "qa", "alpha", "beta", "prd", "prod", "live",
+                "download", "dl", "api", "admin", "adm", "cdn", "static", "img", "image", "www", "m", "mobile", "web",
+                "app", "origin", "new", "old", "bo", "fo", "op"}
+GENERIC_CORES = {"www", "m", "api", "admin", "mail", "web", "app", "login", "auth", "home", "main", "service", "portal"}
+CDN_NAME_RE = re.compile(r"akamai|edgesuite|edgekey|cloudfront|fastly|cdn|cloudflare|azureedge|googleusercontent", re.I)
+
+
+def core_name(host: str):
+    """(등록 도메인, 핵심 이름). 예: stg-nuguadmin.happyconnect.co.kr → (happyconnect.co.kr, nuguadmin)."""
+    reg = registered_domain(host)
+    label = host[: -len(reg)].rstrip(".") if host.endswith(reg) else host
+    tokens = [t for t in re.split(r"[.\-_]", label.lower()) if t and t not in NAME_AFFIXES and not t.isdigit()]
+    core = "".join(tokens)
+    return reg, core
+
+
+def grade_hosts(hosts: dict, bands: dict):
+    """호스트마다 근거 등급을 붙인다(PLAN.md 네 번째 작업 묶음).
+
+    A: 호스트 자체가 근거(대상 명의 인증서·도메인 등록인·IP 등록 정보)
+    B: A와 같은 /24(클라우드·CDN 아님)
+    C: 이름 형제 — 같은 등록 도메인, 접사를 뗀 핵심 이름이 같고(흔한 이름·4글자 미만 제외), 형제 중 하나가 A나 B
+    note: 근거 대역 바로 옆 /24에만 있음(단독으로는 판정에 쓰지 않음)
+    CDN 뒤 호스트는 IP로 판정하지 않는다(B를 주지 않음). 인접 /24는 형제 조건과 함께일 때만 C의 보조 근거로 적는다.
+    """
+    def neighbors(band):
+        a, b, c = band.split(".")[:3]
+        return {f"{a}.{b}.{int(c) + d}.0/24" for d in (-1, 1) if 0 <= int(c) + d <= 255}
+    near = set().union(*(neighbors(b) for b in bands)) - set(bands) if bands else set()
+    for v in hosts.values():
+        owner_text = json.dumps(v.get("owners", []), ensure_ascii=False)
+        v["cdn"] = bool(CDN_NAME_RE.search(" ".join(v.get("cnames", [])))) or bool(CLOUD_RE.search(owner_text))
+        v["adjacent"] = next((band24(ip) for ip in v.get("ips", []) if band24(ip) in near), None)
+        if v.get("seeds"):
+            v["grade"], v["grade_reason"] = "A", "+".join(v["seeds"])
+        elif v.get("band") and not v["cdn"]:
+            v["grade"], v["grade_reason"] = "B", v["band"]
+        else:
+            v["grade"], v["grade_reason"] = None, ""
+    strong = defaultdict(list)
+    for h, v in hosts.items():
+        if v["grade"] in ("A", "B"):
+            strong[core_name(h)].append(h)
+    for h, v in hosts.items():
+        if v["grade"]:
+            continue
+        reg, core = core_name(h)
+        sibs = [x for x in strong.get((reg, core), []) if x != h]
+        if sibs and len(core) >= 4 and core not in GENERIC_CORES:
+            extra = [r for r, ok in (("CDN 뒤, 원본 미확인", v["cdn"]), (f"인접 대역 {v['adjacent']}", v["adjacent"])) if ok]
+            v["grade"], v["sibling_of"] = "C", sibs[0]
+            v["grade_reason"] = f"이름 형제 {sibs[0]}" + (f" ({', '.join(extra)})" if extra else "")
+        elif v["adjacent"] and not v["cdn"]:
+            v["grade"], v["grade_reason"] = "note", f"인접 대역 {v['adjacent']}만"
 
 
 def bands_run(out_dir: Path, as_of: str, whois=True):
@@ -533,13 +591,13 @@ def bands_run(out_dir: Path, as_of: str, whois=True):
     G = json.loads(gpath.read_text(encoding="utf-8")) if gpath.exists() else {"found": []}
     hosts = {}
     for h, v in A["hosts"].items():
-        hosts[h] = {"ips": v["dns"]["ips"], "owners": v.get("owners", []), "sources": v["sources"],
-                    "ct_org": v.get("ct_org"), "services": v.get("services", [])}
+        hosts[h] = {"ips": v["dns"]["ips"], "cnames": v["dns"].get("cnames", []), "owners": v.get("owners", []),
+                    "sources": v["sources"], "ct_org": v.get("ct_org"), "services": v.get("services", [])}
     for f in G["found"]:
         if f["wildcard_dns"]:
             continue
-        e = hosts.setdefault(f["host"], {"ips": f["ips"], "owners": f.get("owners", []), "sources": [], "ct_org": None,
-                                         "services": []})
+        e = hosts.setdefault(f["host"], {"ips": f["ips"], "cnames": f.get("cnames", []), "owners": f.get("owners", []),
+                                         "sources": [], "ct_org": None, "services": []})
         e["sources"] = sorted(set(e["sources"]) | {"guess"})
         e.setdefault("rows", []).append(f["row"])
     cache_path = out_dir / "whois-cache.json"
@@ -560,22 +618,24 @@ def bands_run(out_dir: Path, as_of: str, whois=True):
 def render_bands(res) -> str:
     hosts, bands = res["hosts"], res["bands"]
     esc = lambda v: str(v or "").replace("|", "/")
-    inband = sorted((h for h, v in hosts.items() if v["band"] and not v["seeds"]), key=lambda h: (hosts[h]["band"], h))
     seed_n = {k: sum(k in v["seeds"] for v in hosts.values()) for k in ("cert", "registrant", "ip_owner")}
-    lines = [f"# 대상이 쓰는 IP 대역과 그 안의 호스트 ({res['as_of']})", "",
+    by = {g: sorted(h for h, v in hosts.items() if v.get("grade") == g) for g in ("A", "B", "C", "note")}
+    lines = [f"# 대상이 쓰는 IP 대역과 근거 등급 ({res['as_of']})", "",
              "세 가지 공개 근거(대상 명의 인증서 {since} 이후 갱신, 도메인 등록인, IP 등록 정보)로 대상이 쓰는 /24를 만들고, "
-             "다른 경로(방침·앱스토어·이름 추측)로 찾은 호스트 중 그 대역 안에 있는 것을 골랐다. 클라우드·CDN과 사설 IP는 대역에서 뺐다."
-             .format(since=res["since"]), "",
-             f"- 근거 호스트: 인증서 {seed_n['cert']}, 등록인 {seed_n['registrant']}, IP 등록 정보 {seed_n['ip_owner']}",
-             f"- 대상 등록 도메인 {len(res['subject_registered_domains'])}개, 대역 {len(bands)}개",
-             f"- 근거가 아닌 호스트 중 대역 안: {len(inband)}개", "",
-             "## 근거가 아닌 호스트 중 대상 대역 안", "",
-             "방침·앱스토어·이름 추측으로 찾았거나 옛 인증서만 있는 호스트다. 대상이 운영할 가능성이 높은 후보로 본다.", "",
-             "| 호스트 | 대역 | 그 대역의 근거 호스트(근거) | 찾은 경로 |", "|---|---|---|---|"]
-    for h in inband:
-        b = bands[hosts[h]["band"]]
-        seeds = "; ".join(f"{sh}({'+'.join(k)})" for sh, k in list(b["seed_hosts"].items())[:3])
-        lines.append(f"| {h} | {hosts[h]['band']} | {esc(seeds)} | {', '.join(hosts[h]['sources'])} |")
+             "호스트마다 근거 등급을 붙였다. 클라우드·CDN과 사설 IP는 대역에서 뺐다.".format(since=res["since"]), "",
+             "| 등급 | 뜻 | 수 |", "|---|---|---|",
+             f"| A | 호스트 자체가 근거(인증서 {seed_n['cert']}, 등록인 {seed_n['registrant']}, IP 등록 정보 {seed_n['ip_owner']}) | {len(by['A'])} |",
+             f"| B | A와 같은 /24(클라우드·CDN 아님) | {len(by['B'])} |",
+             f"| C | 이름 형제(같은 등록 도메인·같은 핵심 이름, 형제가 A·B) | {len(by['C'])} |",
+             f"| 참고 | 근거 대역 바로 옆 /24에만 있음(판정에 쓰지 않음) | {len(by['note'])} |", "",
+             f"대상 등록 도메인 {len(res['subject_registered_domains'])}개, 대역 {len(bands)}개.", "",
+             "## B·C 등급(근거가 아닌 호스트 중 대상이 운영할 가능성이 있는 것)", "",
+             "| 등급 | 호스트 | 근거 | 찾은 경로 |", "|---|---|---|---|"]
+    for g in ("B", "C"):
+        for h in by[g]:
+            lines.append(f"| {g} | {h} | {esc(hosts[h]['grade_reason'])} | {', '.join(hosts[h]['sources'])} |")
+    lines += ["", "## 참고(인접 대역만)", ""]
+    lines += [f"- {h}: {hosts[h]['grade_reason']}" for h in by["note"]] or ["- 없음"]
     lines += ["", "## 대역", "", "| 대역 | 소유(ASN) | 근거 호스트 수 | 예 |", "|---|---|---|---|"]
     for b, e in sorted(bands.items(), key=lambda x: -len(x[1]["seed_hosts"])):
         lines.append(f"| {b} | {esc(e['owner'])} | {len(e['seed_hosts'])} | {esc(', '.join(list(e['seed_hosts'])[:3]))} |")

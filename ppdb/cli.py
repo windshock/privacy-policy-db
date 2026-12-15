@@ -270,9 +270,10 @@ def cmd_assets_bands(args):
     from . import assets
     out = Path(args.out) if args.out else ROOT / "data/assets-private"
     res = assets.bands_run(out, args.date, whois=not args.no_whois)
-    inband = [h for h, v in res["hosts"].items() if v["band"] and not v["seeds"]]
+    from collections import Counter
+    grades = Counter(v.get("grade") for v in res["hosts"].values() if v.get("grade"))
     print(len(res["bands"]), "bands,", len(res["subject_registered_domains"]), "subject-registered domains,",
-          len(inband), "other hosts inside", f"-> {out}/bands.md")
+          dict(sorted(grades.items())), f"-> {out}/bands.md")
 
 
 def cmd_attachments(args):

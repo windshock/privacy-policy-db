@@ -359,6 +359,32 @@ class AssetsTest(unittest.TestCase):
         self.assertIsNone(hosts["outside.partner.test"]["band"])
         self.assertTrue(hosts["leak.other.test"]["private_ip"])
 
+    def test_name_siblings_get_grade_c(self):
+        from ppdb import assets
+        self.assertEqual(assets.core_name("stg-nuguadmin.happyconnect.co.kr"), ("happyconnect.co.kr", "nuguadmin"))
+        self.assertEqual(assets.core_name("nuguadmin-download.happyconnect.co.kr"), ("happyconnect.co.kr", "nuguadmin"))
+        own = {"asns": ["AS9644 SKTELECOM-NET-AS-KR - SK Telecom"]}
+        cdn = {"asns": ["AS20940 AKAMAI-ASN1 Akamai International B.V."]}
+        hosts = {
+            "seed.partner.test": {"ips": ["203.0.113.5"], "owners": [own], "sources": ["ct_org"], "ct_org": {"last": "2026-01-01"}},
+            "toolbox.partner.test": {"ips": ["203.0.113.111"], "owners": [own], "sources": ["guess"]},
+            "toolbox-download.partner.test": {"ips": ["198.18.0.1"], "cnames": ["x.edgesuite.net"], "owners": [cdn], "sources": ["guess"]},
+            "stg-toolbox.partner.test": {"ips": ["203.0.114.7"], "owners": [own], "sources": ["guess"]},
+            "toolbox.other.test": {"ips": ["198.51.100.1"], "owners": [own], "sources": ["guess"]},
+            "www-dev.partner.test": {"ips": ["198.51.100.2"], "owners": [own], "sources": ["guess"]},
+            "lonely.partner.test": {"ips": ["203.0.112.9"], "owners": [own], "sources": ["guess"]},
+        }
+        assets.build_bands(hosts, {}, "2024-12-15")
+        g = {h: v["grade"] for h, v in hosts.items()}
+        self.assertEqual(g["seed.partner.test"], "A")
+        self.assertEqual(g["toolbox.partner.test"], "B")
+        self.assertEqual(g["toolbox-download.partner.test"], "C")      # CDN 뒤, 이름 형제
+        self.assertIn("CDN", hosts["toolbox-download.partner.test"]["grade_reason"])
+        self.assertEqual(g["stg-toolbox.partner.test"], "C")           # 이름 형제 + 인접 대역
+        self.assertIsNone(g["toolbox.other.test"])                     # 등록 도메인이 다름
+        self.assertIsNone(g["www-dev.partner.test"])                   # 흔한 이름
+        self.assertEqual(g["lonely.partner.test"], "note")             # 인접 대역만
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],

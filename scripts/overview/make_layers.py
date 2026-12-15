@@ -24,6 +24,7 @@ CASE_ROW_SERVICE = {"S01": "행복커뮤니티", "S02": "해피해빗", "S07": "
                     "S11": "행복충전", "doc": "AIR (사례 문서)"}
 MAX_HOSTS_PER_SERVICE = 6
 SUBJECT_BANDS = {}  # ppdb assets-bands 결과(대상이 쓰는 /24)
+BJ_HOSTS = {}       # ppdb assets-bands 결과의 호스트별 등급
 
 PAL = {"policy": "#8a8880", "play": "#2a78d6", "ct_org": "#eb6834", "guess": "#c98500", "dns": "#b9b7b0",
        "out_subject": "#2a78d6", "out_skt": "#1baf7a", "out_cloud": "#9a988f", "out_other": "#6250d6"}
@@ -53,9 +54,10 @@ def build():
     A = json.loads((ROOT / "data/assets-private/assets.json").read_text(encoding="utf-8"))
     G = json.loads((ROOT / "data/assets-private/guess.json").read_text(encoding="utf-8"))
     bp = ROOT / "data/assets-private/bands.json"
-    global SUBJECT_BANDS
+    global SUBJECT_BANDS, BJ_HOSTS
     BJ = json.loads(bp.read_text(encoding="utf-8")) if bp.exists() else {"bands": {}, "hosts": {}}
     SUBJECT_BANDS = BJ["bands"]
+    BJ_HOSTS = BJ["hosts"]
     H = A["hosts"]
 
     principals = {}          # org -> {kinds, n}
@@ -180,6 +182,15 @@ def build():
         b = bands.setdefault(band, {"owner": holder, "net": o.get("netname") or "", "kind": owner_kind(text), "hosts": set()})
         b["hosts"].add(h)
         edges.append((f"host:{h}", f"band:{band}", "dns_subj" if band in SUBJECT_BANDS else "dns", ""))
+    # C 등급(이름 형제): 형제가 있는 SK플래닛 대역으로 점선을 잇는다
+    for h in list(hosts):
+        g = BJ["hosts"].get(h, {})
+        sib = g.get("sibling_of")
+        if g.get("grade") == "C" and sib:
+            sb = BJ["hosts"].get(sib, {}).get("band")
+            if sb:
+                bands.setdefault(sb, {"owner": "", "net": "", "kind": "out_subject", "hosts": set()})
+                edges.append((f"host:{h}", f"band:{sb}", "sibling", ""))
     # 그림의 호스트와 이어지지 않아도 SK플래닛이 쓰는 대역(ppdb assets-bands)은 모두 서버층에 넣는다
     for band, sb in SUBJECT_BANDS.items():
         holder = re.sub(r"^AS\d+\s+", "", sb.get("owner") or "?").split(" - ")[-1][:28]
@@ -234,7 +245,7 @@ def render(principals, services, hosts, bands, edges, cols):
         "entrust": ("#2a78d6", "", 2.2), "provide": ("#eb6834", "", 2.2), "both": ("#6250d6", "", 2.2),
         "policy": ("#8a8880", "", 1.4), "case": ("#8a8880", "4 4", 1.4), "play": ("#2a78d6", "", 1.6),
         "ct_org": ("#eb6834", "7 5", 1.6), "guess": ("#c98500", "2 4", 2.0), "dns": ("#c8c6bf", "", 1.2),
-        "dns_subj": ("#2a78d6", "", 2.4), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
+        "dns_subj": ("#2a78d6", "", 2.4), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
     }
     for a, b, st, _ in edges:
         if a not in coords or b not in coords:
@@ -271,8 +282,9 @@ def render(principals, services, hosts, bands, edges, cols):
         elif n.startswith("host:"):
             h = n[5:]
             hv = hosts[h]
-            inb = any(ip.rsplit(".", 1)[0] + ".0/24" in SUBJECT_BANDS for ip in hv["ips"])
-            mark = ("found " if h == "rbt.nate.com" else "") + ("inband" if inb else "")
+            grade = BJ_HOSTS.get(h, {}).get("grade")
+            inb = grade in ("A", "B") or any(ip.rsplit(".", 1)[0] + ".0/24" in SUBJECT_BANDS for ip in hv["ips"])
+            mark = ("found " if h == "rbt.nate.com" else "") + ("inband" if inb else ("sib" if grade == "C" else ""))
             divs.append(f'<div class="nd host {mark}" style="left:{x}px;top:{y}px;width:{Wd[3]}px">{e(h)}'
                         f'{"" if hv["ips"] else "<span>해석 안 됨</span>"}</div>')
         elif n.startswith("band:"):
@@ -297,10 +309,10 @@ def render(principals, services, hosts, bands, edges, cols):
  <div><b>서비스 → 호스트 근거</b><i style="border-color:#2a78d6"></i>앱스토어(개발사 일치) <i style="border-color:#8a8880"></i>방침 원문·사례 문서 URL
    <i class="d" style="border-color:#c98500"></i>사업 단어 이름 추측 <i class="d2" style="border-color:#eb6834"></i>SK플래닛 명의 인증서
    <i class="d2" style="border-color:#2a78d6"></i>도메인 등록인 SK플래닛 <i class="d2" style="border-color:#6250d6"></i>IP 등록 정보 SK플래닛</div>
- <div><b>호스트 → 대역</b><i style="border-color:#2a78d6;border-top-width:3px"></i>SK플래닛 대역으로 감 <i style="border-color:#c8c6bf"></i>그 밖의 대역</div>
+ <div><b>호스트 → 대역</b><i style="border-color:#2a78d6;border-top-width:3px"></i>SK플래닛 대역으로 감 <i class="d" style="border-color:#2a78d6;border-top-width:3px"></i>이름 형제(C등급: 같은 도메인·같은 핵심 이름, CDN 뒤·인접 대역 포함) <i style="border-color:#c8c6bf"></i>그 밖의 대역</div>
  <div><b>IP 대역 소유</b><s style="background:#2a78d6"></s>SK플래닛(인증서·도메인 등록인·IP 등록 정보 근거) <s style="background:#1baf7a"></s>SKT·SKB·SK㈜ <s style="background:#9a988f"></s>클라우드·CDN <s style="background:#6250d6"></s>기타
    · <u>주황 테두리</u> = 서로 다른 서비스가 같은 대역을 씀
-   · 호스트 <u>파랑 테두리</u> = 그 대역 안</div>
+   · 호스트 <u>파랑 실선 테두리</u> = A·B등급(근거 또는 대역 안), <u>파랑 점선 테두리</u> = C등급(이름 형제)</div>
 </div>"""
     W_px = 1990
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>층별 관계 상세 — SK플래닛 사례</title>
@@ -329,7 +341,7 @@ white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;gap:8px;a
 .band span{{font-family:"Apple SD Gothic Neo",sans-serif}}
 .band.out_subject{{border-left-color:#2a78d6}}.band.out_skt{{border-left-color:#1baf7a}}.band.out_cloud{{border-left-color:#9a988f}}.band.out_other{{border-left-color:#6250d6}}
 .band.shared{{border-top:2px solid #eb6834;border-right:2px solid #eb6834;border-bottom:2px solid #eb6834;background:#fdf6f1}}
-.host.inband{{border:2px solid #2a78d6}}
+.host.inband{{border:2px solid #2a78d6}}.host.sib{{border:2px dashed #2a78d6}}
 .skp{{color:#1d5fae;font-weight:800}}
 .hub{{position:absolute;background:#0b2a4f;color:#fff;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:22px;font-weight:800}}
 .hub small{{font-size:13px;font-weight:600;color:#cfe0f5;margin-top:6px}}
