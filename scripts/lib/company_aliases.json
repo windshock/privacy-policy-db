@@ -81,7 +81,17 @@
     "예스이십사": "예스24",
     "SKm&service": "SK엠앤서비스",
     "에스케이엠앤서비스": "SK엠앤서비스",
-    "SK엠앤서비스": "SK엠앤서비스"
+    "SK엠앤서비스": "SK엠앤서비스",
+    "AmazonWebServices": "AWS",
+    "AmazonWebServicesKoreaLLC": "AWS",
+    "AmazonWebService": "AWS",
+    "AmazonWebServicesInc": "AWS",
+    "AmazonWebServices(AWSKor)": "AWS",
+    "아마존웹서비시즈코리아": "AWS",
+    "아마존웹서비스코리아": "AWS",
+    "AmazonWebServicesKorea": "AWS",
+    "AmazonWebServices,Inc.": "AWS",
+    "AmazonWebServices,Inc": "AWS"
   },
   "denylist": [
     "따라",

@@ -29,7 +29,24 @@ NOISE = re.compile(r"^[\(\[]|수집하는|이용기간|처리방법|정보항목
                    r"재위탁|삭제|생략|처리광고|피해구제|행태정보|수집목적|보유기간|^\W|https?|^구$|\(구", re.I)
 SECTOR = {"finance": ("금융", "#b7791f"), "manufacturing": ("제조/유통", "#2f855a"), "technology": ("IT/기술", "#2568b8"),
           "telecom": ("통신", "#c05621"), "public": ("공공/기타", "#718096")}
-HOP2_CAP = 12  # 1차 수탁자마다 2차 노드 상한(공통 의존 먼저). 나머지는 묶음 노드 설명에 숫자로
+HOP2_CAP = 10   # 1차 수탁자마다 펼치는 2차 수(허브 정도 순). 나머지는 업무 종류 묶음
+HUB_MIN = 10    # DB 전체에서 맡기는 원청이 이 수 이상이면 허브로 보고 항상 펼친다
+# 업무 문구로 나눈 업무 종류(접을 때 묶음 단위). 위에서부터 먼저 맞는 것
+CATEGORIES = [
+    ("본인인증", r"본인\s*인증|본인\s*확인|휴대폰\s*인증|\bCI\b|\bDI\b|실명"),
+    ("결제·정산", r"결제|정산|PG|출금|이체|카드|과금|빌링|수납|환불|포인트\s*(전환|적립|사용)|자동이체|CMS"),
+    ("고객센터·상담", r"고객\s*센터|상담|콜\s*센터|녹취|민원|VOC|CS\b|문의"),
+    ("클라우드·인프라", r"클라우드|인프라|서버|호스팅|데이터\s*센터|IDC|전산|시스템\s*(운영|구축|관리|유지)|유지\s*보수|데이터\s*보관"),
+    ("발송·마케팅", r"발송|SMS|LMS|문자|메시지|알림톡|푸시|광고|마케팅|이벤트|경품|배송|택배|프로모션"),
+    ("동의 관리·제휴", r"동의\s*(수령|관리)|제휴"),
+]
+
+
+def category(task):
+    for name, pat in CATEGORIES:
+        if re.search(pat, task or "", re.I):
+            return name
+    return "기타"
 KIND = {"outsourcing": "위탁", "third_party_provision": "제공", "sub_outsourcing": "재위탁"}
 
 
@@ -56,6 +73,11 @@ def build():
         if c:
             sector[c] = row.get("sector") or "public"
     nm = lambda oid: oid[4:]
+    degree = defaultdict(set)  # 회사 → 맡기는 원청(DB 전체, 최신 버전)
+    for r in rows:
+        if r["kind"] in ("outsourcing", "sub_outsourcing") and r["to_org_id"] and r["from_org_id"] != r["to_org_id"]:
+            degree[nm(r["to_org_id"])].add(r["from_org_id"])
+    degree = {k: len(v) for k, v in degree.items()}
     ev = lambda r: {"url": cap[r["capture_id"]]["source_url"], "eff": cap[r["capture_id"]]["effective_at"],
                     "task": short(r["task"] or r["purpose"])}
     principals = defaultdict(lambda: {"kinds": set(), "ev": []})
@@ -74,16 +96,16 @@ def build():
         if r["from_org_id"] == S and r["kind"] in ("outsourcing", "sub_outsourcing") and ok(nm(r["to_org_id"])):
             trustees[nm(r["to_org_id"])].append(ev(r))
     hop2 = defaultdict(dict)
-    for t in trustees:
+    for t in set(trustees) | set(proven):
         if f"org:{t}" not in have:
             continue
         for r in rows:
             if r["from_org_id"] == f"org:{t}" and r["kind"] in ("outsourcing", "sub_outsourcing") and ok(nm(r["to_org_id"])):
                 hop2[t].setdefault(nm(r["to_org_id"]), ev(r))
-    return principals, proven, trustees, hop2, have, sector
+    return principals, proven, trustees, hop2, have, sector, degree
 
 
-def graph(principals, proven, trustees, hop2, have, sector):
+def graph(principals, proven, trustees, hop2, have, sector, degree):
     nodes, edges = [], []
     tip = lambda lines: "\n".join(x for x in lines if x)
 
@@ -115,16 +137,26 @@ def graph(principals, proven, trustees, hop2, have, sector):
     nodes.append({"id": "SKP", "label": f"SK플래닛\n원청 {len(principals)} · 수탁자 {len(trustees)}", "level": 2, "shape": "box",
                   "color": "#cf5a33", "font": {"color": "#ffffff", "size": 22}, "margin": 14,
                   "title": "역방향 조회의 중심. 원청이 맡기고, SK플래닛이 다시 맡긴다"})
-    # 1차: 재수탁자(입증) / 2차가 있는 수탁자 / 나머지 수탁자는 묶음
-    shown_tr = {t for t in trustees if t in proven or hop2.get(t)}
-    rest = sorted(set(trustees) - shown_tr)
-    for t in sorted(set(proven) | shown_tr):
+    # 1차: 재수탁자(흐름 입증)와 허브(DB 전체 원청 HUB_MIN 이상)는 항상 펼친다. 나머지는 업무 종류별 묶음.
+    # 자기 방침 확보 여부는 노드 색으로만 보여 주고 접는 기준으로 쓰지 않는다.
+    ids = set()
+    first = sorted(set(proven) | set(trustees))
+    shown = [t for t in first if t in proven or degree.get(t, 0) >= HUB_MIN]
+    folded = defaultdict(list)
+    for t in first:
+        if t not in shown:
+            folded[category((trustees.get(t) or proven.get(t))[0]["task"])].append(t)
+    for t in shown:
         is_p, is_t = t in proven, t in trustees
-        nodes.append({"id": f"T:{t}", "label": t, "level": 3, "shape": "box",
-                      "color": "#9a3412" if is_p else ("#14532d" if f"org:{t}" in have else "#374151"),
+        hub = degree.get(t, 0) >= HUB_MIN
+        ids.add(f"T:{t}")
+        nodes.append({"id": f"T:{t}", "label": t + (f"\n허브 · 원청 {degree[t]}" if hub else ""), "level": 3, "shape": "box",
+                      "color": {"background": "#9a3412" if is_p else ("#14532d" if f"org:{t}" in have else "#374151"),
+                                "border": "#facc15" if hub else "#1f2937"}, "borderWidth": 2.5 if hub else 1,
                       "font": {"color": "#ffffff", "size": 13},
                       "title": tip([("재수탁자(원청 방침에 적힘)" if is_p else "") + (" · " if is_p and is_t else "") +
                                     ("SK플래닛의 수탁자(SK플래닛 방침)" if is_t else ""),
+                                    f"DB 전체에서 맡기는 원청 {degree.get(t, 0)}곳" + (" (허브)" if hub else ""),
                                     "자기 방침 확보" if f"org:{t}" in have else "자기 방침 미확보"])})
         if is_p:
             evs = proven[t]
@@ -135,18 +167,22 @@ def graph(principals, proven, trustees, hop2, have, sector):
             edges.append({"from": "SKP", "to": f"T:{t}", "label": "수탁", "arrows": "to", "width": 1.4, "dashes": True,
                           "color": {"color": "#9ca3af", "opacity": 0.8},
                           "title": evtip(f"SK플래닛 방침: {t}에 위탁 (SK플래닛 자기 고객 정보)", trustees[t])})
-    if rest:
-        nodes.append({"id": "T:rest", "label": f"그 밖의 수탁자\n{len(rest)}곳 (클릭)", "level": 3, "shape": "database",
-                      "color": "#8a6f3d", "font": {"color": "#ffffff", "size": 13}, "group_children": [f"R:{t}" for t in rest],
-                      "title": ", ".join(rest)})
-        edges.append({"from": "SKP", "to": "T:rest", "label": f"{len(rest)}곳", "arrows": "to", "dashes": True, "width": 2,
-                      "color": {"color": "#8a6f3d", "opacity": 0.8}})
-        for t in rest:
-            nodes.append({"id": f"R:{t}", "label": t, "level": 4, "shape": "box", "hidden": True, "color": "#374151",
-                          "font": {"color": "#ffffff", "size": 12}, "title": "SK플래닛의 수탁자 · 자기 방침 미확보"})
-            edges.append({"from": "T:rest", "to": f"R:{t}", "hidden": True, "dashes": True, "arrows": "to",
-                          "color": {"color": "#8a6f3d", "opacity": 0.6},
-                          "title": evtip(f"SK플래닛 방침: {t}에 위탁", trustees[t])})
+    bin_of = {t: f"B:{cat}" for cat, ts in folded.items() for t in ts}
+    for cat, ts in sorted(folded.items(), key=lambda kv: -len(kv[1])):
+        bid = f"B:{cat}"
+        nodes.append({"id": bid, "label": f"▸ {cat} {len(ts)}곳", "level": 3, "shape": "box",
+                      "shapeProperties": {"borderDashes": [4, 3]}, "borderWidth": 1.5,
+                      "color": {"background": "#3b2f1a", "border": "#c9a35b"}, "font": {"color": "#ffffff", "size": 13},
+                      "group_children": [f"R:{t}" for t in ts], "title": f"{cat} 업무로 맡긴 곳(허브 아님): " + ", ".join(ts)})
+        edges.append({"from": "SKP", "to": bid, "label": f"{len(ts)}곳", "arrows": "to", "dashes": True, "width": 1.6,
+                      "color": {"color": "#c9a35b", "opacity": 0.8}})
+        for t in ts:
+            nodes.append({"id": f"R:{t}", "label": t, "level": 4, "shape": "box", "hidden": True,
+                          "color": "#14532d" if f"org:{t}" in have else "#374151", "font": {"color": "#ffffff", "size": 12},
+                          "title": f"{cat} · DB 전체 원청 {degree.get(t, 0)}곳 · " + ("자기 방침 확보" if f"org:{t}" in have else "미확보")})
+            edges.append({"from": bid, "to": f"R:{t}", "hidden": True, "dashes": True, "arrows": "to",
+                          "color": {"color": "#c9a35b", "opacity": 0.6},
+                          "title": evtip(f"{'SK플래닛 방침' if t in trustees else '원청 방침(재수탁)'}: {t}", trustees.get(t) or proven.get(t))})
     # 2차: 수탁자마다 묶음 노드(클릭하면 펼침). 여러 1차가 공통으로 맡기는 곳은 하나의 노드로 합친다
     common = defaultdict(int)
     for t, xs in hop2.items():
@@ -154,31 +190,41 @@ def graph(principals, proven, trustees, hop2, have, sector):
             common[x] += 1
     seen = set()
     for t, xs in sorted(hop2.items()):
-        if f"T:{t}" not in {n["id"] for n in nodes}:
+        if f"T:{t}" in ids:
+            parent, lvl, hidden = f"T:{t}", 4, False
+        elif t in bin_of:
+            parent, lvl, hidden = f"R:{t}", 5, True  # 업무 묶음을 펼치면 함께 나온다
+            next(n for n in nodes if n["id"] == bin_of[t])["group_children"].append(f"A:{t}")
+        else:
             continue
         agg = f"A:{t}"
         kids = []
-        for x, e in sorted(xs.items(), key=lambda kv: (-common[kv[0]], kv[0]))[:HOP2_CAP]:
+        for x, e in sorted(xs.items(), key=lambda kv: (-degree.get(kv[0], 0), kv[0]))[:HOP2_CAP]:
             nid = f"H:{x}"
             kids.append(nid)
             if x not in seen:
                 seen.add(x)
                 label = x + (" ↺" if x == S[4:] else "")
-                nodes.append({"id": nid, "label": label, "level": 5, "shape": "box", "hidden": True,
-                              "color": "#1f2937" if common[x] == 1 else "#4c1d95", "font": {"color": "#e5e7eb", "size": 12},
-                              "title": tip([f"2차 · 1차 {common[x]}곳이 맡김", "SK플래닛으로 되돌아오는 순환" if x == S[4:] else ""])})
+                hub = degree.get(x, 0) >= HUB_MIN
+                nodes.append({"id": nid, "label": label + (f" · 원청 {degree[x]}" if hub else ""), "level": lvl + 1, "shape": "box",
+                              "hidden": True, "color": {"background": "#4c1d95" if common[x] > 1 else "#1f2937",
+                                                        "border": "#facc15" if hub else "#374151"},
+                              "borderWidth": 2 if hub else 1, "font": {"color": "#e5e7eb", "size": 12},
+                              "title": tip([f"2차 · 여기 1차 중 {common[x]}곳이 맡김 · DB 전체 원청 {degree.get(x, 0)}곳",
+                                            "SK플래닛으로 되돌아오는 순환" if x == S[4:] else ""])})
             edges.append({"from": agg, "to": nid, "hidden": True, "dashes": True, "arrows": "to", "width": 1,
                           "color": {"color": "#6b7280", "opacity": 0.7},
                           "title": evtip(f"{t} 방침: {x}에 위탁(기업 관계)", [e])})
         more = len(xs) - len(kids)
-        nodes.append({"id": agg, "label": f"▸ {t}의 수탁자 {len(xs)}곳", "level": 4, "shape": "box",
+        nodes.append({"id": agg, "label": f"▸ {t}의 수탁자 {len(xs)}곳", "level": lvl, "hidden": hidden, "shape": "box",
                       "shapeProperties": {"borderDashes": [4, 3]}, "borderWidth": 1.5,
                       "color": {"background": "#27272a", "border": "#a1a1aa"}, "font": {"color": "#ffffff", "size": 12}, "group_children": kids,
-                      "title": f"{t} 자신의 방침에 나온 수탁자 {len(xs)}곳. 클릭하면 공통 의존이 큰 순서로 {len(kids)}곳을 펼친다"
+                      "title": f"{t} 자신의 방침에 나온 수탁자 {len(xs)}곳. 클릭하면 허브 정도(DB 전체 원청 수) 순으로 {len(kids)}곳을 펼친다"
                                + (f"(나머지 {more}곳은 DB 조회)" if more else "")})
-        edges.append({"from": f"T:{t}", "to": agg, "arrows": "to", "dashes": True, "width": 1.2,
+        edges.append({"from": parent, "to": agg, "arrows": "to", "dashes": True, "width": 1.2, "hidden": hidden,
                       "color": {"color": "#6b7280", "opacity": 0.7}})
     metrics = {"원청": len(principals), "재수탁자(흐름 입증)": len(proven), "SK플래닛 수탁자": len(trustees),
+               "1차 허브(원청 10+)": sum(1 for t in first if degree.get(t, 0) >= HUB_MIN),
                "2차까지 이어진 1차": len([t for t in hop2 if hop2[t]]), "공통 2차(2곳 이상)": sum(1 for v in common.values() if v > 1)}
     return nodes, edges, metrics
 
@@ -223,7 +269,9 @@ h1{{margin:0 0 8px;font-size:24px;font-weight:760}}
 <i style="border-color:#8b7cf6"></i>위탁·제공 둘 다<br><i style="border-color:#f97316"></i>재수탁(원청 방침, 흐름 입증)<br>
 <i class="d" style="border-color:#9ca3af"></i>SK플래닛 수탁(자기 고객 정보)<br><i class="d" style="border-color:#6b7280"></i>2차(수탁자 자신의 방침)<br>
 <s style="background:#9a3412"></s>재수탁자 <s style="background:#14532d"></s>자기 방침 확보 <s style="background:#374151"></s>미확보<br>
-<s style="background:#4c1d95"></s>2차 공통 의존(1차 2곳 이상) · ↺ SK플래닛으로 순환</div>
+<s style="background:#4c1d95"></s>2차 공통 의존(여기 1차 2곳 이상) · ↺ SK플래닛으로 순환<br>
+<s style="background:transparent;border:2px solid #facc15"></s>허브: DB 전체에서 원청 10곳 이상이 맡김(항상 펼침)<br>
+<s style="background:#3b2f1a;border:1px dashed #c9a35b"></s>▸ 업무 종류 묶음(허브 아닌 수탁자, 클릭해 펼침)</div>
 <div id="network"></div>
 <script>
 const NODES = {json.dumps(nodes, ensure_ascii=False)};
@@ -241,7 +289,8 @@ const byId = Object.fromEntries(NODES.map(n => [n.id, n]));
 function setKids(aggId, show) {{
   const kids = byId[aggId].group_children || [];
   nodes.update(kids.map(id => ({{id, hidden: !show}})));
-  edges.update(edges.get({{filter: e => e.from === aggId}}).map(e => ({{id: e.id, hidden: !show}})));
+  edges.update(edges.get({{filter: e => e.from === aggId || (kids.includes(e.to) && byId[e.from] && byId[e.from].id.startsWith('R:'))}}).map(e => ({{id: e.id, hidden: !show}})));
+  if (!show) kids.forEach(k => {{ if (byId[k] && byId[k].group_children) setKids(k, false); }});  // 접을 때는 아래까지 함께 접는다
 }}
 network.on('click', p => {{
   if (!p.nodes.length) return;
@@ -277,9 +326,7 @@ def main():
         pg = b.new_page(viewport={"width": 1800, "height": 1300}, device_scale_factor=2)
         pg.goto(out.as_uri())
         pg.wait_for_timeout(1500)
-        pg.click("#expandAll")
-        pg.wait_for_timeout(300)
-        pg.click("#fit")
+        pg.click("#fit")  # 접힌 기본 화면(허브·재수탁은 펼침, 나머지는 업무 종류 묶음)
         pg.wait_for_timeout(1200)
         pg.screenshot(path=str(out.with_suffix(".png")))
         b.close()
