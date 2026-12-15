@@ -1003,6 +1003,7 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
     """서비스 목록에서 앱 분석 대상을 고른다. 개발사가 상대 기관이나 대상과 맞는 앱만 남기고,
     대상 명의 개발자 페이지의 앱 전체를 더한다(서비스명으로 안 걸리는 곁가지 앱)."""
     from .appstore import app_details, app_ids, name_matches
+    out_dir.mkdir(parents=True, exist_ok=True)
     net = Net(out_dir / "play-cache.jsonl", delay=1.0)  # Play 상세는 장당 ~1MB라 캐시를 따로 둔다
     apps, dev_pages = {}, set()
 
