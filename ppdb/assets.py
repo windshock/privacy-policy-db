@@ -38,9 +38,10 @@ def registered_domain(host: str) -> str:
 class Net:
     """재시도·속도 제한·캐시가 있는 GET. 캐시는 jsonl(같은 URL은 다시 묻지 않는다)."""
 
-    def __init__(self, cache_path: Path, delay=0.3):
+    def __init__(self, cache_path: Path | None, delay=0.3):
+        """cache_path가 None이면 응답 본문을 캐시하지 않는다(큰 페이지는 호출자가 뽑은 값만 따로 저장)."""
         self.cache_path, self.delay, self.cache = cache_path, delay, {}
-        if cache_path.exists():
+        if cache_path and cache_path.exists():
             for line in cache_path.read_text(encoding="utf-8").splitlines():
                 if line.strip():
                     try:
@@ -76,6 +77,8 @@ class Net:
         return None
 
     def _store(self, url, ok, body):
+        if self.cache_path is None:
+            return
         r = {"url": url, "ok": ok, "body": body if ok else None, "error": None if ok else body,
              "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         self.cache[url] = r
@@ -1004,16 +1007,35 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
     대상 명의 개발자 페이지의 앱 전체를 더한다(서비스명으로 안 걸리는 곁가지 앱)."""
     from .appstore import app_details, app_ids, name_matches
     out_dir.mkdir(parents=True, exist_ok=True)
-    net = Net(out_dir / "play-cache.jsonl", delay=1.0)  # Play 상세는 장당 ~1MB라 캐시를 따로 둔다
+    # Play 페이지는 장당 ~1MB라 본문은 캐시하지 않고 뽑은 값(앱 ID 목록, 상세 필드)만 play-parsed.json에 둔다
+    net = Net(None, delay=1.0)
+    pc_path = out_dir / "play-parsed.json"
+    pc = json.loads(pc_path.read_text(encoding="utf-8")) if pc_path.exists() else {"lists": {}, "details": {}}
     apps, dev_pages = {}, set()
 
+    def save():
+        pc_path.write_text(json.dumps(pc, ensure_ascii=False), encoding="utf-8")
+
+    def ids(url):
+        if url not in pc["lists"]:
+            html = net.get(url, as_json=False)
+            if html is None:
+                return []
+            pc["lists"][url] = app_ids(html)
+            save()
+        return pc["lists"][url]
+
     def detail(app_id):
-        url = f"https://play.google.com/store/apps/details?id={app_id}&hl=ko&gl=KR"
-        html = net.get(url, as_json=False) or ""
-        title = re.search(r"<title[^>]*>([^<]+)</title>", html)
-        dev = re.search(r'href="(/store/apps/(?:dev|developer)\?id=[^"]+)"', html)
-        return {"app_id": app_id, "title": title.group(1).replace(" - Google Play 앱", "").strip() if title else None,
-                **app_details(html, url), **play_meta(html), "dev_page": dev.group(1).replace("&amp;", "&") if dev else None}
+        if app_id not in pc["details"]:
+            url = f"https://play.google.com/store/apps/details?id={app_id}&hl=ko&gl=KR"
+            html = net.get(url, as_json=False) or ""
+            title = re.search(r"<title[^>]*>([^<]+)</title>", html)
+            dev = re.search(r'href="(/store/apps/(?:dev|developer)\?id=[^"]+)"', html)
+            pc["details"][app_id] = {"app_id": app_id, "title": title.group(1).replace(" - Google Play 앱", "").strip() if title else None,
+                                     **app_details(html, url), **play_meta(html),
+                                     "dev_page": dev.group(1).replace("&amp;", "&") if dev else None}
+            save()
+        return dict(pc["details"][app_id])
 
     def keep(a, org):
         devn = a.get("developer") or ""
@@ -1024,8 +1046,7 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
         names = [s["service"]] if s["service"] != "(서비스 열 없음)" and not generic_service_column(s["service"]) else []
         label = f"{s['counterparty']} / {s['service']}"
         for q in dict.fromkeys(k for n in names for k in service_keys(n)[:2]):
-            html = net.get(f"https://play.google.com/store/search?q={urllib.parse.quote(q)}&c=apps&hl=ko&gl=KR", as_json=False)
-            for app_id in app_ids(html or "")[:per]:
+            for app_id in ids(f"https://play.google.com/store/search?q={urllib.parse.quote(q)}&c=apps&hl=ko&gl=KR")[:per]:
                 a = apps.get(app_id) or detail(app_id)
                 if keep(a, s["counterparty"]):
                     a.setdefault("services", set()).add(label)
@@ -1035,14 +1056,12 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
                         dev_pages.add(a["dev_page"])
     # 대상 이름으로도 검색한다(서비스 이름으로 안 걸리는 대상 명의 개발자 계정: 예 "SK 플래닛_컬러링")
     for q in dict.fromkeys([*name_variants(subject), "SK planet"]):
-        html = net.get(f"https://play.google.com/store/search?q={urllib.parse.quote(q)}&c=apps&hl=ko&gl=KR", as_json=False)
-        for app_id in app_ids(html or "")[:20]:
+        for app_id in ids(f"https://play.google.com/store/search?q={urllib.parse.quote(q)}&c=apps&hl=ko&gl=KR")[:20]:
             a = apps.get(app_id) or detail(app_id)
             if re.search(OWNER_SKP, a.get("developer") or "") and a.get("dev_page"):
                 dev_pages.add(a["dev_page"])
     for page in sorted(dev_pages):
-        html = net.get("https://play.google.com" + page + "&hl=ko&gl=KR", as_json=False) or ""
-        for app_id in app_ids(html):
+        for app_id in ids("https://play.google.com" + page + "&hl=ko&gl=KR"):
             a = apps.get(app_id) or detail(app_id)
             a.setdefault("services", set())
             a.setdefault("via", set()).add("developer_page")
