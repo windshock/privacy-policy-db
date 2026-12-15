@@ -52,6 +52,7 @@ python3 -m unittest discover tests            # 테스트(합성 픽스처)
 - 추출 정확도(AI 판정, 참고): 정밀도 90.0%(`reports/precision-table-v1-20261214.md`), 재현율 90.7%(`reports/recall-20261214.md`). 사람 확인 목록: `reports/verification-checklist-20261214.md`.
 - SK플래닛을 방침에 적은 조직 18곳(역방향 시드·도메인 검색·앱스토어 조회 결과).
 - SK플래닛 처리 관계 사례의 버전별 기재 이력과 내부 확인 항목: `reports/skplanet-case-timeline-20261214.md`(`ppdb case-timeline`).
+- 한눈에 보기(SK플래닛 사례): `docs/overview/skplanet-overview.html`. 여기서 N차 위탁 네트워크(`skplanet-network.html`)와 관계→서버 탐색기(`skplanet-explorer.html`)로 이어진다. 브라우저로 연다.
 - SK플래닛 사례 22행 판정: `db_confirmed` 4, `business_only` 16, `collection_gap` 2(`reports/skplanet-case-verdicts-20261214.md`).
 - 자세한 수치와 목록: `reports/baseline-20261210.md`.
 
