@@ -411,6 +411,17 @@ class AssetsTest(unittest.TestCase):
         self.assertIn(["가상유 / 뮤직가상벨", "가상텔 / V 가상컬러", "가상텔 / 가상컬러"], groups)
         self.assertFalse(any("가상마트 / 가상마트 멤버십" in g for g in groups))  # 흔한 단어 '멤버십'은 묶지 않는다
 
+    def test_app_priority_prefers_small_or_stale(self):
+        from ppdb.assets import app_priority, installs_floor, play_meta
+        html = '<div>10만+</div><div>다운로드</div><div>업데이트 날짜</div><div>2021. 3. 5.</div>'
+        m = play_meta(html)
+        self.assertEqual(m, {"installs": "10만+", "updated": "2021-03-05"})
+        self.assertEqual(installs_floor("1천+"), 1000)
+        self.assertEqual(app_priority({"installs": "1천+", "updated": "2020-01-01"}, "2026-12-15")[0], 0)
+        self.assertEqual(app_priority({"installs": "1천+", "updated": "2026-11-01"}, "2026-12-15")[1], "소규모")
+        self.assertEqual(app_priority({"installs": "500만+", "updated": "2026-11-01"}, "2026-12-15")[0], 3)
+        self.assertEqual(app_priority({"installs": "500만+", "updated": "2022-01-01"}, "2026-12-15")[1], "방치")
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],

@@ -291,6 +291,17 @@ def cmd_assets_aliases(args):
           "(확정은 case-studies/<case>/service_aliases.json)")
 
 
+def cmd_assets_apps(args):
+    from . import assets
+    conn = db.connect(args.db)
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    res = assets.app_targets(conn, ROOT, args.subject, out, args.date)
+    for a in res["apps"]:
+        print(a["priority"], a["priority_reason"], "|", a["app_id"], "|", a.get("title"), "|", a.get("developer"), "|",
+              a.get("installs"), a.get("updated"), "|", "; ".join(a["services"]) or ",".join(a["via"]))
+    print(len(res["apps"]), "apps ->", out / "app_targets.json")
+
+
 def cmd_assets_bands(args):
     from . import assets
     out = Path(args.out) if args.out else ROOT / "data/assets-private"
@@ -475,6 +486,11 @@ def main(argv=None):
     aal.add_argument("--out")
     aal.add_argument("--date", default=date.today().isoformat())
     aal.set_defaults(func=cmd_assets_aliases)
+    aap = sub.add_parser("assets-apps", help="서비스 목록에서 앱 분석 대상을 고른다(소규모·방치 앱 우선, 대형·최근 관리 앱 제외)")
+    aap.add_argument("--subject", default="SK플래닛")
+    aap.add_argument("--out")
+    aap.add_argument("--date", default=date.today().isoformat())
+    aap.set_defaults(func=cmd_assets_apps)
     abd = sub.add_parser("assets-bands", help="대상이 쓰는 /24(인증서·도메인 등록인·IP 등록 정보)와 그 안의 호스트. WHOIS는 43번 포트라 맥에서 실행")
     abd.add_argument("--out")
     abd.add_argument("--date", default=date.today().isoformat())

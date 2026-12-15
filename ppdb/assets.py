@@ -961,3 +961,89 @@ def service_alias_candidates(svcs, search: dict):
         reasons = sorted({r for pair, rs in why.items() if pair <= set(members) for r in rs})
         out.append({"members": sorted(members), "reasons": reasons})
     return sorted(out, key=lambda g: -len(g["members"]))
+
+
+# 8. 앱 분석 대상 고르기 ------------------------------------------------------------------------------------------
+
+def play_meta(html: str):
+    """Play 상세에서 설치 수 구간과 마지막 업데이트 날짜."""
+    flat = re.sub(r"<[^>]+>", "|", html or "")
+    m = re.search(r"\|([\d.,]+(?:천|만|억)?\+)\|+다운로드", flat)
+    d = re.search(r"업데이트 날짜\|+(\d{4})\. (\d{1,2})\. (\d{1,2})\.", flat)
+    return {"installs": m.group(1) if m else None,
+            "updated": f"{d.group(1)}-{int(d.group(2)):02d}-{int(d.group(3)):02d}" if d else None}
+
+
+def installs_floor(s):
+    if not s:
+        return None
+    m = re.fullmatch(r"([\d.,]+)(천|만|억)?\+", s)
+    if not m:
+        return None
+    return int(float(m.group(1).replace(",", "")) * {"천": 1e3, "만": 1e4, "억": 1e8, None: 1}[m.group(2)])
+
+
+def app_priority(app, as_of: str, small=100_000, big=1_000_000, stale_years=2):
+    """사용자가 적거나 오래 방치된 앱을 먼저 본다. 크고 최근에 관리되는 앱은 이미 알려진 자산이라 뒤로 뺀다."""
+    n = installs_floor(app.get("installs"))
+    upd = app.get("updated")
+    stale = bool(upd and upd < f"{int(as_of[:4]) - stale_years}{as_of[4:]}")
+    if n is not None and n >= big and not stale:
+        return 3, "대형·최근 관리(제외)"
+    if stale and (n is None or n < small):
+        return 0, "소규모·방치"
+    if stale:
+        return 1, "방치"
+    if n is not None and n < small:
+        return 1, "소규모"
+    return 2, "중간"
+
+
+def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5):
+    """서비스 목록에서 앱 분석 대상을 고른다. 개발사가 상대 기관이나 대상과 맞는 앱만 남기고,
+    대상 명의 개발자 페이지의 앱 전체를 더한다(서비스명으로 안 걸리는 곁가지 앱)."""
+    from .appstore import app_details, app_ids, name_matches
+    net = Net(out_dir / "play-cache.jsonl", delay=1.0)  # Play 상세는 장당 ~1MB라 캐시를 따로 둔다
+    apps, dev_pages = {}, set()
+
+    def detail(app_id):
+        url = f"https://play.google.com/store/apps/details?id={app_id}&hl=ko&gl=KR"
+        html = net.get(url, as_json=False) or ""
+        title = re.search(r"<title[^>]*>([^<]+)</title>", html)
+        dev = re.search(r'href="(/store/apps/(?:dev|developer)\?id=[^"]+)"', html)
+        return {"app_id": app_id, "title": title.group(1).replace(" - Google Play 앱", "").strip() if title else None,
+                **app_details(html, url), **play_meta(html), "dev_page": dev.group(1).replace("&amp;", "&") if dev else None}
+
+    def keep(a, org):
+        devn = a.get("developer") or ""
+        return (name_matches(org, devn) or name_matches(subject, devn) or re.search(OWNER_SKP, devn)
+                or org == "SK텔레콤" and re.search(r"sk\s*telecom|에스케이텔레콤", devn, re.I))
+
+    for s in services(conn, subject, root, as_of):
+        names = [s["service"]] if s["service"] != "(서비스 열 없음)" and not generic_service_column(s["service"]) else []
+        label = f"{s['counterparty']} / {s['service']}"
+        for q in dict.fromkeys(k for n in names for k in service_keys(n)[:2]):
+            html = net.get(f"https://play.google.com/store/search?q={urllib.parse.quote(q)}&c=apps&hl=ko&gl=KR", as_json=False)
+            for app_id in app_ids(html or "")[:per]:
+                a = apps.get(app_id) or detail(app_id)
+                if keep(a, s["counterparty"]):
+                    a.setdefault("services", set()).add(label)
+                    a.setdefault("via", set()).add("service")
+                    apps[app_id] = a
+                    if re.search(OWNER_SKP, a.get("developer") or "") and a.get("dev_page"):
+                        dev_pages.add(a["dev_page"])
+    for page in sorted(dev_pages):
+        html = net.get("https://play.google.com" + page + "&hl=ko&gl=KR", as_json=False) or ""
+        for app_id in app_ids(html):
+            a = apps.get(app_id) or detail(app_id)
+            a.setdefault("services", set())
+            a.setdefault("via", set()).add("developer_page")
+            apps[app_id] = a
+    rows = []
+    for a in apps.values():
+        pr, why = app_priority(a, as_of)
+        rows.append({**a, "services": sorted(a["services"]), "via": sorted(a["via"]), "priority": pr, "priority_reason": why})
+    rows.sort(key=lambda r: (r["priority"], installs_floor(r.get("installs")) or 0, r.get("updated") or ""))
+    res = {"as_of": as_of, "apps": rows}
+    (out_dir / "app_targets.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    return res
