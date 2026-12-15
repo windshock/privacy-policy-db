@@ -78,10 +78,23 @@ def build():
             key = f"svc:{org}:{norm_service(s['service'])}"
             label = s["service"]
         if key not in services:
-            services[key] = {"label": label, "org": org, "kinds": set(s["kinds"]),
+            services[key] = {"label": label, "org": org, "kinds": set(s["kinds"]), "name_source": s.get("name_source"),
                              "hostkey": f"{org} / {s['service']}"}
         else:
             services[key]["kinds"] |= set(s["kinds"])
+    # 같은 서비스 묶음: 확정(service_aliases.json)은 실선, 후보(ppdb assets-aliases)는 점선
+    by_label = {sv["hostkey"]: k for k, sv in services.items() if sv.get("hostkey")}
+    conf = ROOT / "case-studies/skplanet/service_aliases.json"
+    cand = ROOT / "data/assets-private/service_alias_candidates.json"
+    groups = [(g["members"], "alias") for g in (json.loads(conf.read_text(encoding="utf-8"))["groups"] if conf.exists() else [])]
+    groups += [(g["members"], "alias_cand") for g in (json.loads(cand.read_text(encoding="utf-8")) if cand.exists() else [])]
+    seen_pairs = set()
+    for members, st in groups:
+        keys = [by_label[m] for m in members if m in by_label]
+        for a, b in zip(keys, keys[1:]):
+            if frozenset((a, b)) not in seen_pairs:
+                seen_pairs.add(frozenset((a, b)))
+                edges.append((a, b, st, ""))
     # 원청 → SK플래닛
     for org, p in principals.items():
         k = p["kinds"]
@@ -268,7 +281,7 @@ def render(principals, services, hosts, bands, edges, cols):
         "entrust": ("#2a78d6", "", 2.2), "provide": ("#eb6834", "", 2.2), "both": ("#6250d6", "", 2.2),
         "policy": ("#8a8880", "", 1.4), "case": ("#8a8880", "4 4", 1.4), "play": ("#2a78d6", "", 1.6),
         "ct_org": ("#eb6834", "7 5", 1.6), "guess": ("#c98500", "2 4", 2.0), "dns": ("#c8c6bf", "", 1.2),
-        "dns_subj": ("#2a78d6", "", 2.4), "operator": ("#16a34a", "", 2.2), "search": ("#86efac", "4 3", 1.4), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
+        "dns_subj": ("#2a78d6", "", 2.4), "alias": ("#0f766e", "", 2.0), "alias_cand": ("#14b8a6", "2 3", 1.6), "operator": ("#16a34a", "", 2.2), "search": ("#86efac", "4 3", 1.4), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
     }
     for a, b, st, _ in edges:
         if a not in coords or b not in coords:

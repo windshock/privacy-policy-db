@@ -277,6 +277,20 @@ def cmd_assets_search(args):
           len(ops), "with subject as operator:", ", ".join(sorted(ops)[:20]))
 
 
+def cmd_assets_aliases(args):
+    from . import assets
+    conn = db.connect(args.db)
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    sp = out / "search.json"
+    search = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else {}
+    groups = assets.service_alias_candidates(assets.services(conn, args.subject, ROOT, args.date), search)
+    (out / "service_alias_candidates.json").write_text(json.dumps(groups, ensure_ascii=False, indent=1), encoding="utf-8")
+    for g in groups:
+        print(" · ".join(g["members"]), "|", "; ".join(g["reasons"]))
+    print(len(groups), "candidate groups ->", out / "service_alias_candidates.json",
+          "(확정은 case-studies/<case>/service_aliases.json)")
+
+
 def cmd_assets_bands(args):
     from . import assets
     out = Path(args.out) if args.out else ROOT / "data/assets-private"
@@ -456,6 +470,11 @@ def main(argv=None):
     ase.add_argument("--out")
     ase.add_argument("--date", default=date.today().isoformat())
     ase.set_defaults(func=cmd_assets_search)
+    aal = sub.add_parser("assets-aliases", help="같은 서비스로 보이는 서비스 노드 묶음 후보(확정은 사람이 service_aliases.json에)")
+    aal.add_argument("--subject", default="SK플래닛")
+    aal.add_argument("--out")
+    aal.add_argument("--date", default=date.today().isoformat())
+    aal.set_defaults(func=cmd_assets_aliases)
     abd = sub.add_parser("assets-bands", help="대상이 쓰는 /24(인증서·도메인 등록인·IP 등록 정보)와 그 안의 호스트. WHOIS는 43번 포트라 맥에서 실행")
     abd.add_argument("--out")
     abd.add_argument("--date", default=date.today().isoformat())

@@ -1,0 +1,4 @@
+{
+  "note": "같은 서비스로 확정한 서비스 노드 묶음. 후보는 python3 -m ppdb assets-aliases가 data/assets-private/service_alias_candidates.json에 만든다. 사람이 확인한 묶음만 여기에 옮긴다. members는 '회사 / 서비스' 표기.",
+  "groups": []
+}

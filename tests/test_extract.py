@@ -396,6 +396,21 @@ class AssetsTest(unittest.TestCase):
         self.assertEqual(assets.operators("본인은 동의합니다. <가상플래닛㈜ 귀중>"), ["가상플래닛"])
         self.assertEqual(assets.operators("가상플래닛㈜가 본인의 개인 정보를 수집·이용하는데"), ["가상플래닛"])
 
+    def test_task_service_terms_and_alias_candidates(self):
+        from ppdb import assets
+        self.assertEqual(assets.task_service_terms("통화 부가서비스(VAS)류, 문자메시지(SMS)류, 스팸차단류, 소리샘류, 컬러링류 등 서비스의 운영"),
+                         ["컬러링", "스팸차단", "소리샘"])
+        self.assertEqual(assets.task_service_terms("가상알림 서비스 운영, 인프라 유지 보수"), ["가상알림"])
+        self.assertTrue(assets.generic_service_column("이동전화, WCDMA, LPWA"))
+        svcs = [{"counterparty": "가상유", "service": "뮤직가상벨"}, {"counterparty": "가상텔", "service": "V 가상컬러"},
+                {"counterparty": "가상텔", "service": "가상컬러"}, {"counterparty": "가상텔", "service": "멤버십"},
+                {"counterparty": "가상마트", "service": "가상마트 멤버십"}]
+        search = {"hosts": {"policy.example.test": {"operator_subject": True,
+                                                    "services": ["가상유 / 뮤직가상벨", "가상텔 / V 가상컬러"]}}}
+        groups = [g["members"] for g in assets.service_alias_candidates(svcs, search)]
+        self.assertIn(["가상유 / 뮤직가상벨", "가상텔 / V 가상컬러", "가상텔 / 가상컬러"], groups)
+        self.assertFalse(any("가상마트 / 가상마트 멤버십" in g for g in groups))  # 흔한 단어 '멤버십'은 묶지 않는다
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],

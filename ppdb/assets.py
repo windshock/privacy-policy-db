@@ -85,8 +85,42 @@ class Net:
 
 # 1. 서비스 목록 ------------------------------------------------------------------------------------------------
 
+# 업무 문구에서 서비스어를 뽑는다: "컬러링 부가서비스 운영", "문자매니저 서비스 운영", "소리샘류, 컬러링류 등 서비스의 운영"
+TASK_SERVICE_RES = [
+    re.compile(r"([가-힣A-Za-z0-9][가-힣A-Za-z0-9 ]{1,14}?)\s*(?:부가\s*)?서비스\s*(?:의\s*)?(?:운영|제공|개발)"),
+    re.compile(r"([가-힣A-Za-z0-9]{2,10})류"),
+]
+GENERIC_TERMS = {"고객", "시스템", "인프라", "가입", "이동전화", "부가", "통화", "서비스", "상품", "개인정보", "모바일", "운영", "관련",
+                 "각종", "제반", "기타", "해당", "회사", "등", "및", "제휴사", "타사", "상기", "당사", "본", "이동전화 서비스", "통화 부가", "VAS", "SMS"}
+
+
+def generic_service_column(svc: str) -> bool:
+    """서비스 칸이 여러 서비스를 묶은 일반 표기인지(예: '이동전화, WCDMA, LPWA, 인터넷 …')."""
+    return svc.count(",") >= 2 or bool(re.search(r"이동전화|WCDMA|LPWA", svc))
+
+
+def task_service_terms(task: str):
+    terms = []
+    for rx in TASK_SERVICE_RES:
+        for m in rx.finditer(task or ""):
+            t = re.sub(r"\s+", " ", m.group(1)).strip()
+            t = re.sub(r"^(이동전화|통화|모바일|각종|제반|및|등|상기)\s+", "", t)
+            t = re.sub(r"(류)?\s*등$|류$|\s+관련$", "", t).strip()
+            words = t.split()
+            if len(words) > 3:
+                t = " ".join(words[-2:])
+            if len(t) >= 2 and t not in GENERIC_TERMS and not re.search(r"(VAS|SMS|\(|\))", t) and t not in terms:
+                terms.append(t)
+    return terms[:4]
+
+
 def services(conn, subject: str, root: Path, as_of: str):
-    """대상 회사가 걸린 주장(최신 버전)의 서비스명과 사례 자산. [{service, counterparty, kind, tasks, capture_ids, case_assets}]"""
+    """대상 회사가 걸린 주장(최신 버전)의 서비스와 사례 자산.
+    [{service, counterparty, kinds, tasks, capture_ids, case_assets, name_source}]
+
+    서비스 이름 출처(name_source): column(표의 서비스 칸) / task(서비스 칸이 없거나 묶음 표기일 때 업무 문구의 서비스어) /
+    case(수동 조사 행) / case+policy(사례 행을 같은 회사의 서비스 칸 없는 방침 주장에 합침) / none(이름 없음).
+    """
     from .query import latest_captures
     from .versions import attachment_parents
     subj = f"org:{canonical_name(subject)}"
@@ -97,31 +131,42 @@ def services(conn, subject: str, root: Path, as_of: str):
              if r["source_url"] in parents and not (parents[r["source_url"]] & latest)}
     latest -= stale
     out = {}
+
+    def entry(key, source):
+        return out.setdefault(key, {"service": key[1], "counterparty": key[0][4:], "kinds": set(), "tasks": set(),
+                                    "capture_ids": set(), "case_assets": [], "name_source": source})
+
     for r in conn.execute("SELECT c.claim_id, c.from_org_id, c.to_org_id, c.kind, c.task, c.purpose, c.origin_detail, c.capture_id "
                           "FROM claim c WHERE c.origin = 'extractor' AND (c.to_org_id = ? OR c.from_org_id = ?)", (subj, subj)):
         if r["capture_id"] not in latest:
             continue
         detail = json.loads(r["origin_detail"]) if (r["origin_detail"] or "").startswith("{") else {}
         other = r["from_org_id"] if r["to_org_id"] == subj else r["to_org_id"]
-        direction = "incoming" if r["to_org_id"] == subj else "outgoing"
-        if direction == "outgoing":
+        if r["to_org_id"] != subj:
             continue  # 대상이 남에게 맡긴 관계는 대상의 서버가 아니다
         svc = (detail.get("service") or "").strip(" ,")
         if detail.get("service_carried") and len(svc) < 3:
             svc = ""
-        key = (other, svc or "(서비스 열 없음)")
-        e = out.setdefault(key, {"service": key[1], "counterparty": other[4:], "kinds": set(), "tasks": set(),
-                                 "capture_ids": set(), "case_assets": []})
-        e["kinds"].add(r["kind"])
-        e["tasks"].add((r["task"] or r["purpose"] or "")[:80])
-        e["capture_ids"].add(r["capture_id"])
+        task = r["task"] or r["purpose"] or ""
+        names = [(svc, "column")] if svc and not generic_service_column(svc) else []
+        if not names:
+            names = [(t, "task") for t in task_service_terms(task)] or [(svc or "(서비스 열 없음)", "column" if svc else "none")]
+        for name, source in names:
+            e = entry((other, name), source)
+            e["kinds"].add(r["kind"])
+            e["tasks"].add(task[:80])
+            e["capture_ids"].add(r["capture_id"])
     case_path = root / "case-studies" / "skplanet" / "case_claims.json"
     if case_path.exists() and canonical_name(subject) == "SK플래닛":
         for row in json.loads(case_path.read_text(encoding="utf-8"))["rows"]:
             for cp in row["counterparties"]:
-                key = (f"org:{canonical_name(cp)}", row["service"])
-                e = out.setdefault(key, {"service": row["service"], "counterparty": canonical_name(cp), "kinds": set(),
-                                         "tasks": set(), "capture_ids": set(), "case_assets": []})
+                org = f"org:{canonical_name(cp)}"
+                unnamed = (org, "(서비스 열 없음)")
+                if unnamed in out:  # 같은 회사의 이름 없는 방침 주장에 사례 서비스명을 붙인다(행복충전 ← SK가스 방침)
+                    e = out.pop(unnamed)
+                    e["service"], e["name_source"] = row["service"], "case+policy"
+                    out[(org, row["service"])] = e
+                e = entry((org, row["service"]), "case")
                 e["kinds"].add(row["kind"] or "후보")
                 e["tasks"].add(row["relation"][:80])
                 e["case_assets"] += row.get("assets", [])
@@ -865,3 +910,54 @@ def service_search(conn, root: Path, subject: str, out_dir: Path, as_of: str, pe
                 f.write(json.dumps({"org_name": subject, "url": u, "title": pg["title"], "operators": pg["operators"],
                                     "found_at": now}, ensure_ascii=False) + "\n")
     return res
+
+
+# 7. 서비스 별칭 후보 ------------------------------------------------------------------------------------------------
+
+def service_alias_candidates(svcs, search: dict):
+    """같은 서비스로 보이는 서비스 노드 묶음 후보. 확정은 사람이 service_aliases.json에 적는다.
+
+    근거: (1) 같은 운영자 페이지(검색 결과에서 운영자가 대상)에 여러 서비스 검색이 도달함
+          (2) 한 서비스의 핵심어가 다른 서비스 이름에 들어 있음(예: 컬러링 ⊂ V 컬러링)
+    """
+    labels = [f"{s['counterparty']} / {s['service']}" for s in svcs
+              if s["service"] != "(서비스 열 없음)" and not generic_service_column(s["service"])]
+    alias_generic = GENERIC_TERMS | {"멤버십", "포인트", "결제", "쿠폰", "기부", "광고", "인증", "보험", "콘텐츠", "플랫폼", "앱"}
+    parent = {l: l for l in labels}
+    why = defaultdict(set)
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b, reason):
+        if a in parent and b in parent and a != b:
+            parent[find(a)] = find(b)
+            why[frozenset((a, b))].add(reason)
+
+    for h, v in search.get("hosts", {}).items():
+        if v.get("operator_subject"):
+            ls = [l for l in v["services"] if l in parent]
+            for a in ls[1:]:
+                union(ls[0], a, f"같은 운영자 페이지 {h}")
+    cores = {l: [c for c in query_variants(l.split(" / ", 1)[1]) if len(c) >= 2] for l in labels}
+    for a in labels:
+        for b in labels:
+            if a < b:
+                na, nb = a.split(" / ", 1)[1], b.split(" / ", 1)[1]
+                shared = [c for c in cores[a] if c in nb and c not in alias_generic and len(c) >= 3] + \
+                         [c for c in cores[b] if c in na and c not in alias_generic and len(c) >= 3]
+                if shared:
+                    union(a, b, f"핵심어 '{shared[0]}' 공유")
+    groups = defaultdict(list)
+    for l in labels:
+        groups[find(l)].append(l)
+    out = []
+    for members in groups.values():
+        if len(members) < 2:
+            continue
+        reasons = sorted({r for pair, rs in why.items() if pair <= set(members) for r in rs})
+        out.append({"members": sorted(members), "reasons": reasons})
+    return sorted(out, key=lambda g: -len(g["members"]))
