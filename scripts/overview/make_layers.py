@@ -154,9 +154,32 @@ def build():
         hosts.setdefault(h, {"ips": v["dns"]["ips"], "owners": v.get("owners", []), "styles": set()})
         hosts[h]["styles"].add("ct_org")
         edges.append((ct_key, f"host:{h}", "ct_org", ""))
+    # 웹 검색(ppdb assets-search)으로 찾은 방침·약관 페이지: 운영자가 SK플래닛이거나 SK플래닛 대역 안인 호스트만
+    sp = ROOT / "data/assets-private/search.json"
+    if sp.exists():
+        S = json.loads(sp.read_text(encoding="utf-8"))
+        op_key = "svc:opsearch"
+        for h, v in S["hosts"].items():
+            g = BJ["hosts"].get(h, {})
+            if not (v["operator_subject"] or g.get("grade") in ("A", "B", "C")):
+                continue
+            hosts.setdefault(h, {"ips": v["dns"]["ips"], "owners": v.get("owners", []), "styles": set()})
+            style = "operator" if v["operator_subject"] else "search"
+            linked = False
+            for lab in v["services"]:
+                key = next((k for k, sv in services.items() if sv.get("hostkey") == lab), None)
+                if key:
+                    edges.append((key, f"host:{h}", style, ""))
+                    linked = True
+            if not linked:
+                if op_key not in services:
+                    services[op_key] = {"label": "SK플래닛 운영자 문형 검색 (약관·방침·동의서)", "org": "", "kinds": {"search"},
+                                        "hostkey": ""}
+                    edges.append(("hub", op_key, "policy", ""))
+                edges.append((op_key, f"host:{h}", style, ""))
     # SK플래닛 대역의 근거 호스트(자사 브랜드 포함)를 대역마다 최대 3개 넣는다. 근거 종류별로 선 모양을 다르게 한다
     seed_key = "svc:seed"
-    seed_style = {"cert": "ct_org", "registrant": "registrant", "ip_owner": "ipowner"}
+    seed_style = {"cert": "ct_org", "registrant": "registrant", "ip_owner": "ipowner", "operator": "operator"}
     added = False
     for band, sb in SUBJECT_BANDS.items():
         for h, kinds in list(sb["seed_hosts"].items())[:3]:
@@ -245,7 +268,7 @@ def render(principals, services, hosts, bands, edges, cols):
         "entrust": ("#2a78d6", "", 2.2), "provide": ("#eb6834", "", 2.2), "both": ("#6250d6", "", 2.2),
         "policy": ("#8a8880", "", 1.4), "case": ("#8a8880", "4 4", 1.4), "play": ("#2a78d6", "", 1.6),
         "ct_org": ("#eb6834", "7 5", 1.6), "guess": ("#c98500", "2 4", 2.0), "dns": ("#c8c6bf", "", 1.2),
-        "dns_subj": ("#2a78d6", "", 2.4), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
+        "dns_subj": ("#2a78d6", "", 2.4), "operator": ("#16a34a", "", 2.2), "search": ("#86efac", "4 3", 1.4), "sibling": ("#2a78d6", "3 4", 2.2), "registrant": ("#2a78d6", "7 5", 1.6), "ipowner": ("#6250d6", "7 5", 1.6),
     }
     for a, b, st, _ in edges:
         if a not in coords or b not in coords:

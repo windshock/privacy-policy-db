@@ -359,3 +359,22 @@ def load_seeds(conn, path: Path):
                          (stable_id("src", org_id, row["url"]), org_id, row["url"], note))
             n += 1
     return n
+
+
+def load_service_search(conn, path: Path):
+    """서비스명 검색으로 찾은, 대상이 운영자로 적힌 방침·약관 페이지를 policy_source(discovered_via=search)로 적재한다."""
+    if not path.exists():
+        return 0
+    from .legacy import ensure_org
+    n = 0
+    with conn:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            org = ensure_org(conn, r["org_name"], "service_search")
+            note = f"service search: '{r.get('title') or ''}' operators={r.get('operators')} ({r.get('found_at')})"
+            conn.execute("INSERT OR IGNORE INTO policy_source (source_id, org_id, url, discovered_via, domain_match, status, note) "
+                         "VALUES (?, ?, ?, 'search', 0, 'candidate', ?)", (stable_id("src", org, r["url"]), org, r["url"], note))
+            n += 1
+    return n

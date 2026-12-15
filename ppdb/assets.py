@@ -510,6 +510,8 @@ def build_bands(hosts: dict, registrants: dict, since: str):
             seeds.append("registrant")
         if SUBJECT_NAME_RE.search(json.dumps(v.get("owners", []), ensure_ascii=False)):
             seeds.append("ip_owner")
+        if v.get("operator_subject"):
+            seeds.append("operator")  # 그 호스트의 방침·약관 본문이 대상을 운영자로 적음
         v["seeds"] = seeds
         if not seeds:
             continue
@@ -600,6 +602,16 @@ def bands_run(out_dir: Path, as_of: str, whois=True):
                                          "sources": [], "ct_org": None, "services": []})
         e["sources"] = sorted(set(e["sources"]) | {"guess"})
         e.setdefault("rows", []).append(f["row"])
+    spath = out_dir / "search.json"
+    if spath.exists():
+        for h, v in json.loads(spath.read_text(encoding="utf-8"))["hosts"].items():
+            e = hosts.setdefault(h, {"ips": v["dns"]["ips"], "cnames": v["dns"].get("cnames", []), "owners": v.get("owners", []),
+                                     "sources": [], "ct_org": None, "services": []})
+            e["sources"] = sorted(set(e["sources"]) | {"search"})
+            e["services"] = sorted(set(e.get("services", [])) | set(v["services"]))
+            e["operator_subject"] = e.get("operator_subject") or v["operator_subject"]
+            if not e.get("owners") and v.get("owners"):
+                e["owners"] = v["owners"]
     cache_path = out_dir / "whois-cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     if whois:
@@ -618,13 +630,13 @@ def bands_run(out_dir: Path, as_of: str, whois=True):
 def render_bands(res) -> str:
     hosts, bands = res["hosts"], res["bands"]
     esc = lambda v: str(v or "").replace("|", "/")
-    seed_n = {k: sum(k in v["seeds"] for v in hosts.values()) for k in ("cert", "registrant", "ip_owner")}
+    seed_n = {k: sum(k in v["seeds"] for v in hosts.values()) for k in ("cert", "registrant", "ip_owner", "operator")}
     by = {g: sorted(h for h, v in hosts.items() if v.get("grade") == g) for g in ("A", "B", "C", "note")}
     lines = [f"# 대상이 쓰는 IP 대역과 근거 등급 ({res['as_of']})", "",
              "세 가지 공개 근거(대상 명의 인증서 {since} 이후 갱신, 도메인 등록인, IP 등록 정보)로 대상이 쓰는 /24를 만들고, "
              "호스트마다 근거 등급을 붙였다. 클라우드·CDN과 사설 IP는 대역에서 뺐다.".format(since=res["since"]), "",
              "| 등급 | 뜻 | 수 |", "|---|---|---|",
-             f"| A | 호스트 자체가 근거(인증서 {seed_n['cert']}, 등록인 {seed_n['registrant']}, IP 등록 정보 {seed_n['ip_owner']}) | {len(by['A'])} |",
+             f"| A | 호스트 자체가 근거(인증서 {seed_n['cert']}, 등록인 {seed_n['registrant']}, IP 등록 정보 {seed_n['ip_owner']}, 방침상 운영자 {seed_n['operator']}) | {len(by['A'])} |",
              f"| B | A와 같은 /24(클라우드·CDN 아님) | {len(by['B'])} |",
              f"| C | 이름 형제(같은 등록 도메인·같은 핵심 이름, 형제가 A·B) | {len(by['C'])} |",
              f"| 참고 | 근거 대역 바로 옆 /24에만 있음(판정에 쓰지 않음) | {len(by['note'])} |", "",
@@ -643,3 +655,212 @@ def render_bands(res) -> str:
               "", "## 공개 DNS에서 사설 IP로 해석되는 호스트", ""]
     lines += [f"- {h}: {', '.join(v['ips'][:2])}" for h, v in sorted(hosts.items()) if v["private_ip"]] or ["- 없음"]
     return "\n".join(lines) + "\n"
+
+
+# 6. 서비스명 웹 검색으로 방침·약관 페이지를 찾아 운영자를 판정한다 ------------------------------------------------------
+
+# 서비스명에서 떼어 낼 일반어(사례와 무관한 공통 규칙). "뮤직벨링" → "벨링", "V컬러링" → "컬러링"
+GENERIC_SVC_WORDS = ["뮤직", "서비스", "스마트", "플러스", "프리미엄", "모바일", "온라인", "플랫폼", "시스템", "구독", "앱",
+                     "T", "V", "SK", "에스케이", "통합", "신규", "기존"]
+POLICY_BODY = re.compile(r"약관|처리\s*방침|개인정보\s*(수집|제공|처리)|이용\s*동의|귀중")
+POLICY_HINT = re.compile(r"privacy|policy|약관|방침|terms|agree|정책|개인정보", re.I)
+SEARCH_SUFFIXES = ("개인정보처리방침", "이용약관")
+# 운영자 문형: "○○ 서비스는 … △△의 … 서비스", "△△(이하 '회사')", "개인정보처리자: △△"
+OPERATOR_PATTERNS = [
+    re.compile(r"서비스는[^.。\n]{0,80}?([가-힣A-Za-z0-9&·]{2,20})\s*(?:\(주\)|㈜|주식회사)?\s*의[^.。\n]{0,40}?서비스"),
+    re.compile(r"([가-힣A-Za-z0-9&·]{2,20})\s*(?:\(주\)|㈜|주식회사)?\s*\(\s*이하\s*[\"'“‘「]?\s*회사"),
+    re.compile(r"(?:개인정보\s*처리자|운영자|운영사|사업자명|회사명|상호)\s*[:：]\s*(?:주식회사|㈜)?\s*([가-힣A-Za-z0-9&·]{2,20})"),
+    # 동의서·약관 문형: "<△△㈜ 귀중>", "△△㈜가 제공하는 콘텐츠", "△△㈜가 본인의 개인 정보를 수집"
+    re.compile(r"<\s*(?:주식회사|㈜)?\s*([가-힣A-Za-z0-9&·]{2,20})\s*(?:\(주\)|㈜|주식회사)?\s*귀중\s*>"),
+    re.compile(r"([가-힣A-Za-z0-9&·]{2,20})\s*(?:\(주\)|㈜|주식회사)?\s*(?:이|가)\s*(?:제공|운영)하는\s"),
+    re.compile(r"([가-힣A-Za-z0-9&·]{2,20})\s*(?:\(주\)|㈜|주식회사)?\s*(?:이|가)\s*(?:본인|이용자|회원)의\s*개인\s*정보를\s*수집"),
+]
+NOT_COMPANY = re.compile(r"^(주식회사|회사|당사|본사|이용자|고객|서비스)$")
+
+
+def query_variants(service: str, limit=3):
+    """서비스명 → 검색어 핵심어들. 전체 이름, 일반어를 뗀 핵심어(앞·뒤 붙은 일반어 포함)."""
+    base = re.sub(r"\(.*?\)", " ", service)
+    out = []
+    for part in re.split(r"[/,·]| - ", base):
+        part = part.strip()
+        if len(part) < 2:
+            continue
+        out.append(part)
+        words = [w for w in part.split() if w not in GENERIC_SVC_WORDS]
+        core = " ".join(words)
+        for g in sorted(GENERIC_SVC_WORDS, key=len, reverse=True):
+            if core.startswith(g) and len(core) - len(g) >= 2:
+                core = core[len(g):].strip()
+            if core.endswith(g) and len(core) - len(g) >= 2:
+                core = core[: -len(g)].strip()
+        if core and core != part and len(core) >= 2:
+            out.append(core)
+    seen, uniq = set(), []
+    for q in out:
+        if q not in seen and not re.fullmatch(r"[\d\s]+", q):
+            seen.add(q)
+            uniq.append(q)
+    return uniq[:limit]
+
+
+def page_text(net: Net, url: str):
+    """정적 HTML 본문(스크립트 제외) 앞부분. 실패하면 None."""
+    raw = net.get(url, as_json=False, retries=2, timeout=20)
+    if not raw:
+        return None
+    raw = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
+    title = re.search(r"<title[^>]*>(.*?)</title>", raw, re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", raw)
+    import html as _html
+    text = re.sub(r"\s+", " ", _html.unescape(text)).strip()
+    return {"title": _html.unescape(title.group(1).strip())[:120] if title else "", "text": text[:20000]}
+
+
+def policy_like(url: str, page) -> bool:
+    """방침·약관·동의서로 보이는 페이지만 운영자 판정에 쓴다(기사 본문의 '○○이 운영하는' 문장 제외)."""
+    if not page:
+        return False
+    head = page["text"][:3000]
+    return bool(POLICY_HINT.search(url + " " + (page.get("title") or ""))) and bool(POLICY_BODY.search(head))
+
+
+def operators(text: str):
+    names = []
+    for pat in OPERATOR_PATTERNS:
+        for m in pat.finditer(text[:8000]):
+            n = re.sub(r"\s+", " ", m.group(1)).strip(" .·")
+            if 2 <= len(n) <= 30 and n not in names and not NOT_COMPANY.match(n):
+                names.append(n)
+    return names[:6]
+
+
+SEARCH_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
+SEARCH_SKIP = re.compile(r"(^|\.)(naver\.com|naver\.net|pstatic\.net|navercorp\.com|w3\.org|google\.com|gstatic\.com|youtube\.com|"
+                         r"apple\.com|schema\.org|facebook\.com|instagram\.com|twitter\.com|x\.com)$", re.I)
+
+
+def naver_search(query: str, limit=15, timeout=20):
+    """네이버 웹 검색 결과 페이지에서 외부 링크를 순서대로 뽑는다. 한국어 서비스명 검색은 DuckDuckGo·Bing보다 정확했다
+    (2026-12-15, '벨링 이용약관' → agree.mobile.nate.com)."""
+    url = f"https://search.naver.com/search.naver?where=web&query={urllib.parse.quote(query)}"
+    req = urllib.request.Request(url, headers={"User-Agent": SEARCH_UA, "Accept-Language": "ko-KR,ko"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        body = resp.read().decode("utf-8", "replace")
+    out, seen = [], set()
+    for m in re.finditer(r'href="(https?://[^"]+)"', body):
+        u = m.group(1).replace("&amp;", "&")
+        h = urllib.parse.urlsplit(u).hostname or ""
+        if not h or SEARCH_SKIP.search(h) or u in seen:
+            continue
+        seen.add(u)
+        out.append({"url": u, "title": ""})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def service_search(conn, root: Path, subject: str, out_dir: Path, as_of: str, per_query=15, pause=2.5):
+    """서비스마다 검색어 변형 × (방침, 약관)으로 검색하고, 방침·약관으로 보이는 결과를 받아 운영자를 판정한다.
+    결과: search.json(호스트·운영자·DNS·IP 소유자), data/discovery/service_search.jsonl(운영자가 대상인 방침 = 수집 대상)."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    net = Net(out_dir / "http-cache.jsonl", delay=0.5)
+    cache_path = out_dir / "search-cache-naver.json"
+    cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    svcs = services(conn, subject, root, as_of)
+    results = []
+    if True:
+        for s in svcs:
+            if s["service"] == "(서비스 열 없음)":
+                continue
+            label = f"{s['counterparty']} / {s['service']}"
+            for core in query_variants(s["service"]):
+                for suf in SEARCH_SUFFIXES:
+                    q = f"{core} {suf}"
+                    if q not in cache:
+                        try:
+                            cache[q] = naver_search(q, limit=per_query)
+                        except Exception as exc:  # 검색 제한 등은 기록만 하고 넘어간다
+                            cache[q] = {"error": str(exc)[:120]}
+                        cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+                        time.sleep(pause)
+                    for r in cache[q] if isinstance(cache[q], list) else []:
+                        if r.get("url") and POLICY_HINT.search((r.get("url") or "") + " " + (r.get("title") or "")):
+                            results.append({"service": label, "query": q, **r})
+    # 운영자 문형 자체로 검색한다(서비스명을 몰라도 대상이 운영자인 약관·방침이 나온다). 대상 이름 표기 × 문형 틀.
+    names = [n for n in name_variants(subject)] + [subject.replace("SK", "SK ")]
+    templates = ["\"{n}㈜ 귀중\"", "\"{n}(주)의\" 서비스 약관", "{n} 이용약관", "{n} 개인정보처리방침", "\"{n}(이하 회사)\"",
+                 "{n} 서비스 이용약관 동의", "{n} 콘텐츠 이용약관"]
+    for n in dict.fromkeys(names):
+        for t in templates:
+            q = t.format(n=n)
+            if q not in cache:
+                try:
+                    cache[q] = naver_search(q, limit=per_query)
+                except Exception as exc:
+                    cache[q] = {"error": str(exc)[:120]}
+                cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+                time.sleep(pause)
+            for r in cache[q] if isinstance(cache[q], list) else []:
+                if r.get("url"):
+                    results.append({"service": f"(운영자 문형 검색: {n})", "query": q, **r})
+    pages = {}
+    for r in results:
+        u = r["url"]
+        if u in pages:
+            continue
+        p = page_text(net, u)
+        ops = operators(p["text"]) if policy_like(u, p) else []
+        pages[u] = {"title": (p or {}).get("title"), "fetched": bool(p), "operators": ops, "policy_like": policy_like(u, p),
+                    "operator_subject": any(SUBJECT_NAME_RE.search(o) for o in ops),
+                    "names_subject": bool(p and SUBJECT_NAME_RE.search(p["text"][:8000]))}
+    # 운영자가 대상인 페이지에서 같은 등록 도메인의 방침·약관 링크를 한 단계 따라간다(예: 서비스 방침 → 이용동의 약관 호스트)
+    from .appstore import anchors
+    for u, pg in list(pages.items()):
+        if not pg["operator_subject"]:
+            continue
+        raw = net.get(u, as_json=False, retries=1, timeout=20) or ""
+        reg = registered_domain(urllib.parse.urlsplit(u).hostname or "")
+        svc = next((r["service"] for r in results if r["url"] == u), "")
+        for href, txt in anchors(raw, u)[:300]:
+            hh = urllib.parse.urlsplit(href).hostname or ""
+            if href in pages or not hh or registered_domain(hh) != reg or not POLICY_HINT.search(href + " " + txt):
+                continue
+            p2 = page_text(net, href)
+            ops = operators(p2["text"]) if policy_like(href, p2) else []
+            pages[href] = {"title": (p2 or {}).get("title"), "fetched": bool(p2), "operators": ops,
+                           "operator_subject": any(SUBJECT_NAME_RE.search(o) for o in ops),
+                           "names_subject": bool(p2 and SUBJECT_NAME_RE.search(p2["text"][:8000])), "via": u}
+            results.append({"service": svc, "query": f"link from {u}", "url": href, "title": txt[:80]})
+    hosts = {}
+    for r in results:
+        h = urllib.parse.urlsplit(r["url"]).hostname
+        if not h or SKIP_DOMAINS.search(h):
+            continue
+        pg = pages[r["url"]]
+        e = hosts.setdefault(h, {"services": set(), "urls": set(), "operator_subject": False, "operators": set(),
+                                 "names_subject": False})
+        e["services"].add(r["service"])
+        e["urls"].add(r["url"])
+        e["operator_subject"] |= pg["operator_subject"]
+        e["names_subject"] |= pg["names_subject"]
+        e["operators"] |= set(pg["operators"])
+    for h, e in hosts.items():
+        d = resolve(net, h)
+        e["dns"] = d
+        e["owners"] = [ip_owner(net, ip) for ip in d["ips"][:2]] if e["operator_subject"] or e["names_subject"] else []
+    res = {"as_of": as_of, "queries": len(cache), "results": len(results), "pages": pages,
+           "hosts": {h: {**e, "services": sorted(e["services"]), "urls": sorted(e["urls"]), "operators": sorted(e["operators"])}
+                     for h, e in hosts.items()}}
+    (out_dir / "search.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    seeds = root / "data/discovery/service_search.jsonl"
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    known = set()
+    if seeds.exists():
+        known = {json.loads(l)["url"] for l in seeds.read_text(encoding="utf-8").splitlines() if l.strip()}
+    with seeds.open("a", encoding="utf-8") as f:
+        for u, pg in pages.items():
+            if pg["operator_subject"] and u not in known:
+                f.write(json.dumps({"org_name": subject, "url": u, "title": pg["title"], "operators": pg["operators"],
+                                    "found_at": now}, ensure_ascii=False) + "\n")
+    return res

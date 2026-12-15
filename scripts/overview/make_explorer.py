@@ -27,10 +27,11 @@ STYLE = {  # 근거 종류 → (표시 이름, 색, 점선)
     "registrant": ("도메인 등록인 SK플래닛", "#38bdf8", True), "ipowner": ("IP 등록 정보 SK플래닛", "#a78bfa", True),
     "dns": ("공개 DNS", "#4b5563", False), "dns_subj": ("SK플래닛 대역으로", "#3b82f6", False),
     "sibling": ("이름 형제(C등급)", "#3b82f6", True),
+    "operator": ("웹 검색 · 약관·방침상 운영자 SK플래닛", "#22c55e", False), "search": ("웹 검색 결과", "#86efac", True),
 }
 FILTER_GROUPS = {  # 체크박스 묶음 → 근거 종류
     "방침·사례": ["policy", "case"], "앱스토어": ["play"], "인증서": ["ct_org"], "도메인 등록인": ["registrant"],
-    "IP 등록 정보": ["ipowner"], "이름 추측": ["guess", "sibling"],
+    "IP 등록 정보": ["ipowner"], "이름 추측": ["guess", "sibling"], "웹 검색·운영자": ["operator", "search"],
 }
 GRADE_COLOR = {"A": "#2563eb", "B": "#0891b2", "C": "#7c3aed", None: "#374151"}
 
@@ -51,9 +52,9 @@ def build():
     for k, sv in services.items():
         if k in folded:
             continue
-        special = k in ("svc:ct", "svc:seed") or k.startswith("svc:case")
+        special = k in ("svc:ct", "svc:seed", "svc:opsearch") or k.startswith("svc:case")
         nodes.append({"id": k, "org": sv["org"], "label": sv["label"][:34], "level": 2, "shape": "box",
-                      "color": "#7c2d12" if k == "svc:ct" else ("#1e40af" if k == "svc:seed" else ("#3f3f46" if special else "#1f2937")),
+                      "color": "#7c2d12" if k == "svc:ct" else ("#1e40af" if k == "svc:seed" else ("#14532d" if k == "svc:opsearch" else ("#3f3f46" if special else "#1f2937"))),
                       "font": {"color": "#fff", "size": 12},
                       "title": f"{sv['label']}\n{sv['org'] or ''} · {', '.join(sorted(sv['kinds']))}".strip()})
     if folded:
@@ -166,7 +167,7 @@ h1{{margin:0 0 6px;font-size:23px;font-weight:760}}
 <div class="controls"><b>근거 등급</b>{''.join(f'<label><input type="checkbox" class="gr" value="{g}" checked> {g}</label>' for g in ("A", "B", "C", "-"))}
 <br><b>근거 종류</b>{groups}
 <br><button id="expandAll">모두 펼치기</button><button id="collapseAll">모두 접기</button><button id="fit">화면 맞춤</button>
-<button id="ex1">예: rbt.nate.com</button><button id="ex2">예: AIR 대역</button><button id="ex3">예: 원청 SK텔레콤</button></div></div>
+<button id="ex1">예: rbt.nate.com</button><button id="ex4">예: 벨링(wappolicy)</button><button id="ex2">예: AIR 대역</button><button id="ex3">예: 원청 SK텔레콤</button></div></div>
 </header>
 <details class="legend"><summary><b style="display:inline">범례</b> (클릭)</summary>{legend}<br><s style="background:#2563eb"></s>A <s style="background:#0891b2"></s>B <s style="background:#7c3aed"></s>C <s style="background:#374151"></s>등급 없음<br>
 <s style="background:#1d4ed8"></s>SK플래닛 대역 <s style="border:2px solid #facc15"></s>몰랐던 자산</details>
@@ -247,6 +248,7 @@ document.getElementById('collapseAll').onclick = () => NODES.filter(n => n.group
 document.getElementById('fit').onclick = () => net.fit({{animation: true}});
 document.getElementById('ex1').onclick = () => {{ net.selectNodes(['host:rbt.nate.com']); highlight('host:rbt.nate.com'); }};
 document.getElementById('ex2').onclick = () => {{ net.selectNodes(['band:211.188.213.0/24']); highlight('band:211.188.213.0/24'); }};
+document.getElementById('ex4').onclick = () => {{ net.selectNodes(['host:wappolicy.nate.com']); highlight('host:wappolicy.nate.com'); }};
 document.getElementById('ex3').onclick = () => {{ net.selectNodes(['org:SK텔레콤']); highlight('org:SK텔레콤'); }};
 net.once('afterDrawing', () => net.fit({{animation: false}}));
 </script></body></html>"""

@@ -385,6 +385,17 @@ class AssetsTest(unittest.TestCase):
         self.assertIsNone(g["www-dev.partner.test"])                   # 흔한 이름
         self.assertEqual(g["lonely.partner.test"], "note")             # 인접 대역만
 
+    def test_service_search_variants_and_operator(self):
+        from ppdb import assets
+        self.assertEqual(assets.query_variants("뮤직벨링"), ["뮤직벨링", "벨링"])
+        self.assertEqual(assets.query_variants("V 컬러링"), ["V 컬러링", "컬러링"])
+        text = "가상벨 콘텐츠 서비스는 컬러링 등 모바일 콘텐츠를 이용하실 수 있는 가상플래닛(주)의 모바일 서비스입니다."
+        self.assertEqual(assets.operators(text), ["가상플래닛"])
+        self.assertEqual(assets.operators("주식회사 가상망(이하 '회사')는"), ["가상망"])
+        self.assertEqual(assets.operators("이 서비스는 고객의 편의를 위한 서비스"), [])
+        self.assertEqual(assets.operators("본인은 동의합니다. <가상플래닛㈜ 귀중>"), ["가상플래닛"])
+        self.assertEqual(assets.operators("가상플래닛㈜가 본인의 개인 정보를 수집·이용하는데"), ["가상플래닛"])
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],

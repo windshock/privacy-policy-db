@@ -57,6 +57,7 @@ def cmd_build(args):
     sources += discover.load_seeds(conn, SEEDS)
     sources += versions.load(conn, VERSION_LINKS)
     sources += appstore.load(conn, ROOT / "data/discovery/appstore.jsonl")
+    sources += discover.load_service_search(conn, ROOT / "data/discovery/service_search.jsonl")
     bundles = collect.load_bundles(conn, collect.CAPTURES, ROOT)
     versions.apply_label_dates(conn, VERSION_LINKS)
     extracted = extract.run(conn, ROOT)
@@ -266,6 +267,16 @@ def cmd_assets_guess(args):
     print(res["tried"], "names tried,", len(res["found"]), "resolved,", len(real), "not wildcard", f"-> {out}/guess.md")
 
 
+def cmd_assets_search(args):
+    from . import assets
+    conn = db.connect(args.db)
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    res = assets.service_search(conn, ROOT, args.subject, out, args.date)
+    ops = [h for h, v in res["hosts"].items() if v["operator_subject"]]
+    print(res["queries"], "queries,", res["results"], "policy-like results,", len(res["hosts"]), "hosts,",
+          len(ops), "with subject as operator:", ", ".join(sorted(ops)[:20]))
+
+
 def cmd_assets_bands(args):
     from . import assets
     out = Path(args.out) if args.out else ROOT / "data/assets-private"
@@ -392,7 +403,7 @@ def main(argv=None):
     co = sub.add_parser("collect", help="방침 페이지를 Playwright로 캡처해 번들을 만든다. 외부 사이트에 요청한다")
     co.add_argument("--company", action="append")
     co.add_argument("--via", action="append", choices=["legacy_header", "footer_link", "known_path", "manual", "version_link", "app_store",
-                                                     "attachment"])
+                                                     "attachment", "search"])
     co.add_argument("--url", action="append", help="policy_source 대신 이 URL을 캡처(--company 하나 필요)")
     co.add_argument("--limit", type=int)
     co.add_argument("--status", action="append", choices=["active", "candidate"])
@@ -440,6 +451,11 @@ def main(argv=None):
     agu.add_argument("case", nargs="?", default="skplanet")
     agu.add_argument("--out")
     agu.set_defaults(func=cmd_assets_guess)
+    ase = sub.add_parser("assets-search", help="서비스명 웹 검색으로 방침·약관 페이지를 찾아 운영자를 판정(운영자가 대상이면 수집 대상 등록)")
+    ase.add_argument("--subject", default="SK플래닛")
+    ase.add_argument("--out")
+    ase.add_argument("--date", default=date.today().isoformat())
+    ase.set_defaults(func=cmd_assets_search)
     abd = sub.add_parser("assets-bands", help="대상이 쓰는 /24(인증서·도메인 등록인·IP 등록 정보)와 그 안의 호스트. WHOIS는 43번 포트라 맥에서 실행")
     abd.add_argument("--out")
     abd.add_argument("--date", default=date.today().isoformat())
