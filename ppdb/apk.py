@@ -87,6 +87,8 @@ def _walk(zf: zipfile.ZipFile, prefix=""):
                 pass
         if re.search(r"\.(png|jpg|jpeg|webp|gif|ogg|mp3|mp4|ttf|otf|wav)$", name, re.I):
             continue
+        if re.search(r"public.?suffix", name, re.I):  # 공개 접미사 목록(수천 개 도메인, 자산 아님)
+            continue
         yield name, data
 
 
