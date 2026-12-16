@@ -594,6 +594,13 @@ def core_name(host: str):
     return reg, core
 
 
+def weak_band(band: dict) -> bool:
+    """근거 호스트가 하나이고 그 근거가 도메인 등록인뿐인 대역. 등록인은 도메인 단위 근거라,
+    서버를 내리고 DNS 레코드만 남은 경우(예: creport.skplanet.co.kr)에도 대역을 연다."""
+    seeds = band.get("seed_hosts", {})
+    return len(seeds) == 1 and list(seeds.values())[0] == ["registrant"]
+
+
 def grade_hosts(hosts: dict, bands: dict):
     """호스트마다 근거 등급을 붙인다(PLAN.md 네 번째 작업 묶음).
 
@@ -613,6 +620,9 @@ def grade_hosts(hosts: dict, bands: dict):
         v["adjacent"] = next((band24(ip) for ip in v.get("ips", []) if band24(ip) in near), None)
         if v.get("seeds"):
             v["grade"], v["grade_reason"] = "A", "+".join(v["seeds"])
+        elif v.get("band") and not v["cdn"] and weak_band(bands.get(v["band"], {})):
+            # 근거가 도메인 등록인 호스트 1건뿐인 대역: 그 레코드가 서버를 내린 뒤 남은 것일 수 있어 B를 주지 않는다
+            v["grade"], v["grade_reason"] = "note", f"{v['band']} (근거가 도메인 등록인 1건뿐인 대역)"
         elif v.get("band") and not v["cdn"]:
             v["grade"], v["grade_reason"] = "B", v["band"]
         else:

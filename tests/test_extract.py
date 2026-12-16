@@ -444,6 +444,12 @@ class AssetsTest(unittest.TestCase):
                 "c": {"app_id": "com.skt.sh", "developer": "SKTelecom"}}
         self.assertEqual(package_prefixes(apps), ["com.skplanet.", "com.skt.skaf."])
 
+    def test_weak_band_registrant_only(self):
+        from ppdb.assets import weak_band
+        self.assertTrue(weak_band({"seed_hosts": {"creport.skplanet.co.kr": ["registrant"]}}))
+        self.assertFalse(weak_band({"seed_hosts": {"a.x.kr": ["registrant"], "b.x.kr": ["registrant"]}}))
+        self.assertFalse(weak_band({"seed_hosts": {"rbt.nate.com": ["cert"]}}))
+
     def test_guess_names_from_business_words(self):
         from ppdb import assets
         hints = {"subject_domains": ["example-p.test"], "affixes": ["admin"],
