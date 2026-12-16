@@ -1191,3 +1191,50 @@ def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5
     res = {"as_of": as_of, "apps": rows}
     (out_dir / "app_targets.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     return res
+
+
+# 9. 레코드만 남은 호스트 후보 ------------------------------------------------------------------------------------------
+
+def latest_cert(net: Net, host: str):
+    """crt.sh에서 이 호스트(정확히 같은 이름 또는 상위 와일드카드)에 발급된 가장 최근 인증서. 대상 서버에는 접속하지 않는다."""
+    parent = host.split(".", 1)[1] if host.count(".") >= 2 else None
+    best = None
+    for q in [host] + ([f"*.{parent}"] if parent else []):
+        for r in net.get(f"https://crt.sh/?q={urllib.parse.quote(q)}&output=json", timeout=120) or []:
+            nb = r.get("not_before") or ""
+            if not best or nb > best["not_before"]:
+                org = re.search(r"O=([^,]+)", r.get("issuer_name") or "")
+                best = {"not_before": nb[:10], "name": r.get("common_name"), "issuer": org.group(1) if org else r.get("issuer_name"),
+                        "id": r.get("id")}
+    return best
+
+
+def stale_records(out_dir: Path, as_of: str, years=2):
+    """대상 근거가 있는(대상 등록 도메인이거나 대상 명의 인증서가 있던) 호스트 중, 공개 DNS는 아직 풀리는데
+    최근 years년 안에 어떤 인증서도 발급되지 않은 것. 서버는 내렸는데 DNS 레코드만 남았을 수 있다(후보, 확인은 내부 대조).
+    대상 명의 인증서가 끊기고 다른 주체의 인증서가 새로 발급된 호스트는 사업 이관으로 본다."""
+    B = json.loads((out_dir / "bands.json").read_text(encoding="utf-8"))
+    subj = set(B["subject_registered_domains"])
+    net = Net(None, delay=2.0)
+    since = f"{int(as_of[:4]) - years}{as_of[4:]}"
+    rows = []
+    for h, v in sorted(B["hosts"].items()):
+        ips = v.get("ips") or []
+        if not ips or v.get("cdn") or any(PRIVATE_RE.match(ip) for ip in ips):
+            continue
+        ct = (v.get("ct_org") or {}).get("last") or ""
+        if registered_domain(h) not in subj and not ct:
+            continue
+        lc = latest_cert(net, h)
+        recent = bool(lc and lc["not_before"] >= since)
+        if recent and ct and ct[:10] < since:
+            status = "이관 추정(대상 명의 인증서는 끊기고 다른 인증서가 최근 발급)"
+        elif recent:
+            status = "운영 중(최근 인증서)"
+        else:
+            status = "레코드만 남은 후보(최근 인증서 없음)"
+        rows.append({"host": h, "ip": ips[0], "grade": v.get("grade"), "subject_cert_last": ct[:10] or None,
+                     "latest_cert": lc, "status": status})
+    res = {"as_of": as_of, "since": since, "rows": rows}
+    (out_dir / "stale_records.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    return res

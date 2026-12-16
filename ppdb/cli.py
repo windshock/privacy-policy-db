@@ -312,6 +312,16 @@ def cmd_assets_apk(args):
     print("->", out / "apk_hosts.json")
 
 
+def cmd_assets_stale(args):
+    from . import assets
+    out = Path(args.out) if args.out else ROOT / "data/assets-private"
+    res = assets.stale_records(out, args.date)
+    for r in res["rows"]:
+        lc = r["latest_cert"] or {}
+        print(r["status"], "|", r["host"], r["ip"], "| 대상 명의 마지막", r["subject_cert_last"], "| 최근 인증서", lc.get("not_before"), lc.get("issuer"))
+    print(len(res["rows"]), "hosts ->", out / "stale_records.json")
+
+
 def cmd_assets_bands(args):
     from . import assets
     out = Path(args.out) if args.out else ROOT / "data/assets-private"
@@ -507,6 +517,10 @@ def main(argv=None):
     apk_p.add_argument("--apk-dir", default="/data/apks")
     apk_p.add_argument("--tools-dir", default="/data/tools")
     apk_p.set_defaults(func=cmd_assets_apk)
+    ast = sub.add_parser("assets-stale", help="대상 근거 호스트 중 DNS는 살아 있는데 최근 인증서가 없는 것(레코드만 남은 후보). crt.sh만 조회")
+    ast.add_argument("--out")
+    ast.add_argument("--date", default=date.today().isoformat())
+    ast.set_defaults(func=cmd_assets_stale)
     abd = sub.add_parser("assets-bands", help="대상이 쓰는 /24(인증서·도메인 등록인·IP 등록 정보)와 그 안의 호스트. WHOIS는 43번 포트라 맥에서 실행")
     abd.add_argument("--out")
     abd.add_argument("--date", default=date.today().isoformat())
