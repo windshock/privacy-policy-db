@@ -1069,17 +1069,23 @@ def wayback_play_ids(net: Net, pc: dict, save, prefix: str, limit=400):
     return pc["lists"][key]
 
 
-def archived_apps(net: Net, pc: dict, save, apps: dict, detail, as_of: str):
+def archived_apps(net: Net, pc: dict, save, apps: dict, detail, as_of: str, miss_limit=15):
     """Play에서 내려간 대상 앱을 Wayback 보관본으로 찾는다. 보관된 상세 페이지의 개발사가 대상일 때만 남긴다."""
     from .appstore import app_details
     for prefix in package_prefixes(apps):
+        misses = 0  # 접두어가 남의 앱으로 가득하면(com.real. 등) 연속 miss_limit개에서 그 접두어를 접는다
         for app_id, (ts, orig) in wayback_play_ids(net, pc, save, prefix).items():
+            if misses >= miss_limit:
+                break
             if app_id in apps:
                 continue
             live = detail(app_id)
             if live.get("title") and live.get("developer"):
                 if OWNER_SKP.search(live["developer"]):
                     apps[app_id] = {**live, "services": set(), "via": {"archive_prefix"}}
+                    misses = 0
+                else:
+                    misses += 1
                 continue  # Play에 살아 있고 다른 개발사 앱이면 대상 아님
             key = f"wb:{app_id}"
             if key not in pc["details"]:
@@ -1096,6 +1102,9 @@ def archived_apps(net: Net, pc: dict, save, apps: dict, detail, as_of: str):
             a = dict(pc["details"][key])
             if OWNER_SKP.search(a.get("developer") or "") or OWNER_SKP.search(a.get("title") or ""):
                 apps[app_id] = {**a, "services": set(), "via": {"archive"}, "delisted": True}
+                misses = 0
+            else:
+                misses += 1
 
 
 def app_targets(conn, root: Path, subject: str, out_dir: Path, as_of: str, per=5, archive=True):
