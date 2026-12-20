@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_85c8fe3d5755c263",
+ "org_id": "org:도이치모터스",
+ "source_id": "src_cbeaf0c1fc27e54a",
+ "requested_url": "https://www.deutschmotors.com/page/Deutsche-Motors-Co-Ltd-Privacy-Policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.deutschmotors.com/page/Deutsche-Motors-Co-Ltd-Privacy-Policy",
+ "http_status": 200,
+ "title": "BMW 공식 딜러 도이치 모터스 |",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.deutschmotors.com/page/Deutsche-Motors-Co-Ltd-Privacy-Policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0574352ee5bcc3ae393268ee32f5446d2fd70bc603d9115e6f3f2348f8a86047",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "0574352ee5bcc3ae393268ee32f5446d2fd70bc603d9115e6f3f2348f8a86047",
+   "bytes": 34743,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ffe7d2ee3173fbfb2ac53881b06a9efef20f7bb70263561d931cd24b2a5cf8fc",
+   "bytes": 21946,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8dc9b7bbf1746f26cbaf9ec2ac388c78fc4026c526404a3425c48dde79bba9ea",
+   "bytes": 59379,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "94e6a2d7b294938d5ba01bec0f8f600c3a6a4bbf72eb6d63ec791322285e2d30",
+   "bytes": 15671,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9f2ae9a350ec7694"
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_1be3fd8d3858e204",
+ "org_id": "org:에이치디현대",
+ "source_id": "src_854043542da96289",
+ "requested_url": "https://hd.com/kr/private/policy/index",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hd.com/kr/private/policy/index",
+ "http_status": 200,
+ "title": "개인정보처리방침 | HD현대",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hd.com/kr/private/policy/index"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4981726b08b909f055f7d4fb002549f14fedc7358bff2ec073c281e96a3dfa57",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "4981726b08b909f055f7d4fb002549f14fedc7358bff2ec073c281e96a3dfa57",
+   "bytes": 15061,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3eef29c687c1edcdf5d674795a5b5c2955f6d8ff69179f26b8cd5d283bc60b4f",
+   "bytes": 1593,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "317a97890bdf05dd21e5138aaebab54b6848e97642aeaec0c9da5ec21699f92f",
+   "bytes": 55639,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "df92738d2f5cbf71f07fee92ea1e061aba855c64406d69629ec1c6656e41693e",
+   "bytes": 14826,
+   "committed": false
+  }
+ }
+}

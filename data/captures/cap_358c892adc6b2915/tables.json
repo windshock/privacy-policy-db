@@ -1,0 +1,161 @@
+[
+ {
+  "frame": 0,
+  "index": 0,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "트위치",
+    "라임라이트",
+    "True International Gateway",
+    "삼성SDS"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 1,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "개정 대상 조항",
+    "개정 내용"
+   ],
+   [
+    "제8조(개인정보 처리의 위탁)",
+    "수탁업체 현행화"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 2,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "KINX Story",
+    "한국의 IX 글로벌 KINX KINX의 서비스 더 새로운 커넥티비티",
+    "한국의 IX 글로벌 KINX KINX의 서비스 더 새로운 커넥티비티"
+   ],
+   [
+    "Service",
+    "IX Peering",
+    "로컬 피어링 리모트 피어링"
+   ],
+   [
+    "Service",
+    "Connectivity",
+    "크로스 커넥트 데이터센터 인터커넥션 글로벌 인터커넥션(홍콩,일본) 차이나 다이렉트 커넥트"
+   ],
+   [
+    "Service",
+    "CloudHub®",
+    "소개 글로벌 에코시스템 사용 시나리오 서비스포털 국내 연결 서비스 - AWS MS Azure GCP Oracle NCP NHN KINX IXcloud"
+   ],
+   [
+    "Service",
+    "Colocation",
+    "코로케이션/호스팅 보안 - 방화벽 웹방화벽 IPS/IDS 바이러스 차단"
+   ],
+   [
+    "Service",
+    "midibus®/CDN",
+    "midibus® 동영상/라이브 스트리밍 midibus commerce 숏폼/라이브 커머스 CDN 웹/모바일 콘텐츠 전송"
+   ],
+   [
+    "Service",
+    "Transit",
+    "국내 트랜짓 국제 트랜짓"
+   ],
+   [
+    "Service",
+    "IXcloud®",
+    "소개 - 서비스 소개 멀티존 오픈스택 컨테이너 - 쿠버네티스 컨테이너 레지스트리 컴퓨트 - 인스턴스 SSD 인스턴스 GPU 인스턴스 오토 스케일링 스토리지 - 볼륨 NAS 스냅샷 백업 파일 클라우드 네트워크 - 네트워크 로드밸런서 CDN KDX 매니지드 서비스 - 소개 마이그레이션 모니터링 월간 리포트 HA 솔루션 보안 - 방화벽 웹방화벽 DDoS 방어 SSL 인증서 관리 DB 보안 IPsec VPN SSL VPN 바이러스 백신 랜섬웨어 차단 웹쉘 탐지 솔루션 - 프라이빗 클라우드 하이브리드 클라우드 블록체인 서비스 요금 | 사용자 매뉴얼"
+   ],
+   [
+    "Infrastructure",
+    "데이터센터 글로벌 PoP 네트워크 토폴로지 IX 트래픽",
+    "데이터센터 글로벌 PoP 네트워크 토폴로지 IX 트래픽"
+   ],
+   [
+    "Reference",
+    "",
+    ""
+   ],
+   [
+    "Resource",
+    "뉴스 라이브러리 인포페이퍼 FAQ",
+    "뉴스 라이브러리 인포페이퍼 FAQ"
+   ],
+   [
+    "Contact",
+    "",
+    ""
+   ],
+   [
+    "Company",
+    "회사소개 IR PR ETHICS CAREER",
+    "회사소개 IR PR ETHICS CAREER"
+   ],
+   [
+    "Tech Blog",
+    "#network #datacenter #cdn",
+    "#network #datacenter #cdn"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 3,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "국내 연결 서비스 - AWS MS Azure GCP Oracle NCP NHN KINX IXcloud"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 4,
+  "caption": null,
+  "header_row": 0,
+  "rows": [
+   [
+    "코로케이션/호스팅",
+    "보안 - 방화벽 웹방화벽 IPS/IDS 바이러스 차단"
+   ]
+  ]
+ },
+ {
+  "frame": 0,
+  "index": 5,
+  "caption": null,
+  "header_row": -1,
+  "rows": [
+   [
+    "소개 - 서비스 소개 멀티존 오픈스택",
+    "컨테이너 - 쿠버네티스 컨테이너 레지스트리"
+   ],
+   [
+    "컴퓨트 - 인스턴스 SSD 인스턴스 GPU 인스턴스 오토 스케일링",
+    "스토리지 - 볼륨 NAS 스냅샷 백업 파일 클라우드"
+   ],
+   [
+    "네트워크 - 네트워크 로드밸런서 CDN KDX",
+    "매니지드 서비스 - 소개 마이그레이션 모니터링 월간 리포트 HA 솔루션"
+   ],
+   [
+    "보안 - 방화벽 웹방화벽 DDoS 방어 SSL 인증서 관리 DB 보안 IPsec VPN SSL VPN 바이러스 백신 랜섬웨어 차단 웹쉘 탐지",
+    "보안 - 방화벽 웹방화벽 DDoS 방어 SSL 인증서 관리 DB 보안 IPsec VPN SSL VPN 바이러스 백신 랜섬웨어 차단 웹쉘 탐지"
+   ],
+   [
+    "솔루션 - 프라이빗 클라우드 하이브리드 클라우드 블록체인 서비스",
+    "요금 | 사용자 매뉴얼"
+   ]
+  ]
+ }
+]

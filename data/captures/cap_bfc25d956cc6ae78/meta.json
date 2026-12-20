@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_bfc25d956cc6ae78",
+ "org_id": "org:대성에너지",
+ "source_id": "src_33c9e089baee3ece",
+ "requested_url": "https://cyber.daesungenergy.com/about/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://cyber.daesungenergy.com/about/privacy",
+ "http_status": 200,
+ "title": "대성에너지 고객센터 > 이용안내 > 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://cyber.daesungenergy.com/about/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "892b5f60eaed1f90c5cb253e5ffb4e766b4d9de6b5e4f1fb634c0acd0d87fadb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "892b5f60eaed1f90c5cb253e5ffb4e766b4d9de6b5e4f1fb634c0acd0d87fadb",
+   "bytes": 34155,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0083cda0a4361f1424079fdd29098519ed60d616a446e9560af85fed7f7d3e3f",
+   "bytes": 34140,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fb5d9640dbf5dd22e5183212f9a439173cbb817715d911553e3fd3ea0854d94c",
+   "bytes": 78320,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "18b6b3ee65b9e0bb62b5257218e08fd21c7abe319b42d741ad140709d3c0c119",
+   "bytes": 18285,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_afe49aa4d36545e7"
+}

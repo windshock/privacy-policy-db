@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_350aea1d122b13dd",
+ "org_id": "org:HD현대중공업",
+ "source_id": "src_23487a2e158af1a9",
+ "requested_url": "https://hd-hhi.com/kr/etc/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:07:52+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hd-hhi.com/kr/etc/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | HD현대중공업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hd-hhi.com/kr/etc/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "60b15d7f4b943f75591766f4ed35238b5e87fda1bb53d0968ff2403898ef83bf",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "60b15d7f4b943f75591766f4ed35238b5e87fda1bb53d0968ff2403898ef83bf",
+   "bytes": 19690,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a29abe583cbf67c78e63e837a7ebaf1c61ff2a5c46f1dfc95e5835e495e43ab4",
+   "bytes": 667,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "5b30edf9db8b71d1841dae87ff1925ba1764a10a5d380645b814671dc44b5486",
+   "bytes": 49507,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6de732804a09e12e1558b386976ee9900e414a636e6b79c7aa58c519c0d99a2d",
+   "bytes": 12182,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4c3df9b3bb5cbc63"
+}

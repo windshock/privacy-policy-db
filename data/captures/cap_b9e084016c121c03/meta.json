@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_b9e084016c121c03",
+ "org_id": "org:신도리코",
+ "source_id": "src_bd8c581df7adb854",
+ "requested_url": "https://www.sindoh.com/privacy-policy?hsLang=ko-kr",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sindoh.com/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sindoh.com/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://platform.twitter.com/widgets/widget_iframe.1227a5674072e080ffb1ba14ac0c1079.html?origin=https%3A%2F%2Fwww.sindoh.com"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a0bda34d3ea43989b0c95bf90c88b789962aa6569fb5249f3648e61dda17f37f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 9,
+ "files": {
+  "text.txt": {
+   "sha256": "a0bda34d3ea43989b0c95bf90c88b789962aa6569fb5249f3648e61dda17f37f",
+   "bytes": 18870,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2b0748109f080424e9fec898183c55cf027827e8483a5981096c10ef7ea90314",
+   "bytes": 5493,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a95b284a03cb15c137b9e9bed555fcec1f4a094cc9cb8f39b20639ce8dd6913b",
+   "bytes": 533040,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "43e3548a38ddb11b0093763871ed80531cd2a5c472956e675fcdcbfe02a281e0",
+   "bytes": 135698,
+   "committed": false
+  }
+ }
+}

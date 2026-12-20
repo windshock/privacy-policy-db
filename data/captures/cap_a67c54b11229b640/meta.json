@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_a67c54b11229b640",
+ "org_id": "org:대구가톨릭대학교의료원",
+ "source_id": "src_3214b812bf690521",
+ "requested_url": "https://www.dcmc.co.kr/content/06customer/08_07.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.dcmc.co.kr/content/06customer/08_07.asp",
+ "http_status": 200,
+ "title": "대구가톨릭대학교병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.dcmc.co.kr/content/06customer/08_07.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "54cbd8e7bda9bf3d988f95b87a7cfa85a96c0b3b408ddd4e20f0b5678c69e8ec",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "54cbd8e7bda9bf3d988f95b87a7cfa85a96c0b3b408ddd4e20f0b5678c69e8ec",
+   "bytes": 69834,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "758d50c5214fbf9886417c649e10bebc50f0fe74a693f306c728143166883f11",
+   "bytes": 53515,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9a5eb4bcb8adb1025908d4f3bba5355bded2380fba0bafea133afe40afb50e89",
+   "bytes": 178105,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8a6603d46067f8d17a338a2052113849896883b22bfc0644e6d9c12331a22a58",
+   "bytes": 36034,
+   "committed": false
+  }
+ }
+}

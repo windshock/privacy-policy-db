@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c3cbfc27630c7cdc",
+ "org_id": "org:엘오티베큠",
+ "source_id": "src_c236d3b6bd165f47",
+ "requested_url": "https://lotvacuum.com/etc/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lotvacuum.com/etc/privacy.php",
+ "http_status": 200,
+ "title": "엘오티베큠",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lotvacuum.com/etc/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0f40f77c6d69cd2949935ca20fc2c412192dd85cb0e087290a2e27d0cf52ea18",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0f40f77c6d69cd2949935ca20fc2c412192dd85cb0e087290a2e27d0cf52ea18",
+   "bytes": 15192,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6502307e3edcb7404b1072c9456fa7053f4e0b9130bf03bc6f9fee0c856360e4",
+   "bytes": 1714,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3653833612e723f70c97f3a9d4648d23cb61fede3115ee042ecd2d0300725ba2",
+   "bytes": 54122,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "97e0d49cc35d553cda6befc3f57914cccae79bcb32148fb91e35d0b06cc04a31",
+   "bytes": 14723,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_18b645ff8a233818"
+}

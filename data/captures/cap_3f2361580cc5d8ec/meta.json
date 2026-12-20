@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_3f2361580cc5d8ec",
+ "org_id": "org:피씨디렉트",
+ "source_id": "src_79634761ce4a6e6e",
+ "requested_url": "http://pcdirect.co.kr/?mode=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:36:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://pcdirect.co.kr/?mode=privacy",
+ "http_status": 200,
+ "title": "피씨디렉트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://pcdirect.co.kr/?mode=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://13078227.fls.doubleclick.net/activityi;dc_pre=CMa37aLQ4pgDFRJFwwYd_6ga7w;src=13078227;type=invmedia;cat=home_0;rcb=9;ord=2150758099419;npa=0;auiddc=123818682.1797791778;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190366354z89105179996za20gzb9105179996zd9105179996xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938466~115938468~120213116~120385422~123322203~125040403~125040411;epver=2;dc_random=1797791778_VcqMtKOno0tCFicQPL5K1ekwBKhvC2i5aQ;_dc_test=1;~oref=http%3A%2F%2Fpcdirect.co.kr%2F%3Fmode%3Dprivacy?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9751a7b7fb3ed6e8fd831f206a51d73b96613ad11dc2656d8fe998ae5fcba702",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "9751a7b7fb3ed6e8fd831f206a51d73b96613ad11dc2656d8fe998ae5fcba702",
+   "bytes": 20587,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "47243a5a94d347f3faceb42862502f484429df99e78ecd6af64af37bb545c4d9",
+   "bytes": 1240763,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8a0d5b5385502cafdca2ff50a385bd0a464dca5cc034a85f50b358c907617d8d",
+   "bytes": 139174,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_7546ee313792dde5"
+}

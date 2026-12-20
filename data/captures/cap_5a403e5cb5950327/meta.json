@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5a403e5cb5950327",
+ "org_id": "org:네이버",
+ "source_id": "src_9fa6b214d21704fe",
+ "requested_url": "https://navercorp.com/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:13:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://navercorp.com/policy/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 l NAVER Corp.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://navercorp.com/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c63af504754c5c68be02a8764a4f1bc900160e51201d3a33ff661d823446ca76",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c63af504754c5c68be02a8764a4f1bc900160e51201d3a33ff661d823446ca76",
+   "bytes": 5055,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a4719fb1cf01829291ca2d51842bbca1767d01a55ee51ed9abf2c17f6f4369a2",
+   "bytes": 1067,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e0b8b3037d811670a0366b20df203e4f4ea9c28691727b7aa088ea335bf811c8",
+   "bytes": 87928,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "939d596f7320f5ace6ea3a522df0510741ee96ac8128f155f5ca4cd338723e84",
+   "bytes": 16164,
+   "committed": false
+  }
+ }
+}

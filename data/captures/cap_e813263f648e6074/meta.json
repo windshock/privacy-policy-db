@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_e813263f648e6074",
+ "org_id": "org:한솔로지스틱스",
+ "source_id": "src_2cced7d79f33b184",
+ "requested_url": "https://hansollogistics.com/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:38:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hansollogistics.com/",
+ "http_status": 200,
+ "title": "한솔로지스틱스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hansollogistics.com/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "b502534684e9554d7e9c241f500a436c9692d6c7135a7a07846ae575002c0833",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "b502534684e9554d7e9c241f500a436c9692d6c7135a7a07846ae575002c0833",
+   "bytes": 9825,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "aa593a5aa9edfde40e99e6cbd2fe42cfee4135f540c4377f0bf96df5cf370d91",
+   "bytes": 87058,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "de12221780d39fc73341ce1c74269babaa5f70d097c65ae8409d71c749527970",
+   "bytes": 60159,
+   "committed": false
+  }
+ }
+}

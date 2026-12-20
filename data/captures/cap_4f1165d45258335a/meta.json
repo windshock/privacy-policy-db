@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_4f1165d45258335a",
+ "org_id": "org:두산",
+ "source_id": "src_a70e1c3144a21a82",
+ "requested_url": "https://www.doosan.com/kr/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.doosan.com/kr/privacy/",
+ "http_status": 504,
+ "title": "doosanenerbility.com | 504: Gateway time-out",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.doosan.com/kr/privacy/"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 504",
+ "text_sha256": "a88ae60ab88194623c5362c48d168c20aadb833e815a7d5e03e4274b43517e56",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a88ae60ab88194623c5362c48d168c20aadb833e815a7d5e03e4274b43517e56",
+   "bytes": 425,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6402eb6758510f565b8278c02e1087b7c0d8d37e179e0f10c2a87ee788cae1f9",
+   "bytes": 6216,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c93a85cd077928c446d7e5200defa27cc142ac052ed160efecc4ac8d108d221f",
+   "bytes": 2536,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_1171460c8eb7a8bf",
+ "org_id": "org:DB손해보험",
+ "source_id": "src_dca0c3a8134f87be",
+ "requested_url": "https://idbins.com/pc/bizxpress/contentTemplet/gid/pi.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:41+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://idbins.com/pc/bizxpress/contentTemplet/gid/pi.jsp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | DB손해보험",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://idbins.com/pc/bizxpress/contentTemplet/gid/pi.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "dfb41d6f7c15b78604b2b81289dc0a52ed1892c0e95e0e741e0c5e1804c1a2af",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "dfb41d6f7c15b78604b2b81289dc0a52ed1892c0e95e0e741e0c5e1804c1a2af",
+   "bytes": 119089,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0a1be54763b1f5aa7b88dbd7afb2e3c9c858cbf433eb952f50558bff6df7c9fd",
+   "bytes": 77304,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d12fac111c168fe93b07b89dbc987dea4441eab18fbec6a427eba831137b4c84",
+   "bytes": 630158,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "85c5b57eb1fc9b98cf8ac43364b91973711cd9116933230b243d6133909a35df",
+   "bytes": 97106,
+   "committed": false
+  }
+ }
+}

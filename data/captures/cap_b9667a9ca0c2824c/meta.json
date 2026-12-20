@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b9667a9ca0c2824c",
+ "org_id": "org:대웅제약",
+ "source_id": "src_7446e8060778f5e5",
+ "requested_url": "https://daewoong.co.kr/ko/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://daewoong.co.kr/ko/policy/privacy",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://daewoong.co.kr/ko/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "269f6c05c508f296e08e49eadfc29e14b8fc46f96fe48aee9dcea7db59ff613d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "269f6c05c508f296e08e49eadfc29e14b8fc46f96fe48aee9dcea7db59ff613d",
+   "bytes": 19685,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "28fe51c6609afed316eabcd422674b29749da7f4477849c49f84e37d8853b9f8",
+   "bytes": 11005,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cedaea8a2d79306c4f552b99b8f930e469114ddc929de8e1e90ab0e054c17743",
+   "bytes": 60914,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3863e0b0e1f050eb6cdb557e514f92d46de7905520eaea4392ca29008f43b5f0",
+   "bytes": 32441,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_06bc54380db99ba0"
+}

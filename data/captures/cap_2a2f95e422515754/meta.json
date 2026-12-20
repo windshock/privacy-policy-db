@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_2a2f95e422515754",
+ "org_id": "org:삼양사",
+ "source_id": "src_e31dd3dbe008b448",
+ "requested_url": "https://samyangcorp.com/kr/guide/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samyangcorp.com/kr/guide/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침ㅣ삼양사",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samyangcorp.com/kr/guide/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8fd72cc96680f7b176afcb37ef90d15228c134f9b24c6cf4cb66e0e12d346470",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8fd72cc96680f7b176afcb37ef90d15228c134f9b24c6cf4cb66e0e12d346470",
+   "bytes": 29706,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "cf243b03703ac13a5462a920ef26b7ca91bc19746b9c9d579ae84eacf49099fe",
+   "bytes": 6567,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "052eb09b7035ae728a3946268ce576a1d1ff77c1acfff488e87bcad9f5951275",
+   "bytes": 145502,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "18c72852c675fc9abeda844dd4ee995b91dc01c78ee4264f5b7b4a7c704081df",
+   "bytes": 19572,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b235882f7de0bfd8"
+}

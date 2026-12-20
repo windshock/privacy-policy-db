@@ -1,0 +1,87 @@
+{
+ "capture_id": "cap_aff4a3cc90f832af",
+ "org_id": "org:디지털리얼티코리아",
+ "source_id": "src_3fbf0b81019886c0",
+ "requested_url": "https://www.digitalrealty.com/ko/about/legal/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:16:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.digitalrealty.com/ko/about/legal/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리 방침 | Digital Realty",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.digitalrealty.com/ko/about/legal/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "https://ss.digitalrealty.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fwww.digitalrealty.com&1p=1"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "https://match.adsrvr.org/track/cei?advertiser_id=4phy5tv&cookie_sync=1&upv=3.0.0&upid=3gaow1p&ref=https%3a%2f%2fwww.digitalrealty.com&redirect=1"
+  },
+  {
+   "index": 6,
+   "url": "https://match.adsrvr.org/track/cmf/google?g_uuid=&gdpr=0&gdpr_consent=&ttd_tdid=ef63cce6-1379-4663-b1ab-c3e222a0df50&google_gid=CAESEBGDmz4uT8xSLCAradd8Qjg&google_cver=1"
+  },
+  {
+   "index": 7,
+   "url": "https://match.adsrvr.org/track/cmf/rubicon?gdpr=0"
+  },
+  {
+   "index": 8,
+   "url": "https://match.adsrvr.org/track/cmf/generic?ttd_pid=bidswitch"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "92d8ed7df971ad349b659f82264c004c9388f5736a8ac67a4061e29ad6e28c5a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,third_party,title",
+ "tables": 0,
+ "warc_responses": 30,
+ "files": {
+  "text.txt": {
+   "sha256": "92d8ed7df971ad349b659f82264c004c9388f5736a8ac67a4061e29ad6e28c5a",
+   "bytes": 39139,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b0506df957ac63cc94a8e9b5338ab21f89fb6156515fe5bcb5650481bb3ddaf1",
+   "bytes": 466307,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "761ef8e8c8274846b5d45d86b4b3b36f94dca812236e4c83f4787db3d7dc0958",
+   "bytes": 215218,
+   "committed": false
+  }
+ }
+}

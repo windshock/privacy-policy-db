@@ -1,0 +1,119 @@
+{
+ "capture_id": "cap_e1362d9d98f7b87f",
+ "org_id": "org:지누스",
+ "source_id": "src_3c58a4a7a7412ed5",
+ "requested_url": "https://zinus.co.kr/service/private.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://zinus.co.kr/service/private.php",
+ "http_status": 200,
+ "title": "지누스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://zinus.co.kr/service/private.php"
+  },
+  {
+   "index": 1,
+   "url": "https://zinus.co.kr/blank.php"
+  },
+  {
+   "index": 2,
+   "url": "https://astg.widerplanet.com/delivery/storage"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  },
+  {
+   "index": 8,
+   "url": "about:blank"
+  },
+  {
+   "index": 9,
+   "url": "about:blank"
+  },
+  {
+   "index": 10,
+   "url": "about:blank"
+  },
+  {
+   "index": 11,
+   "url": "about:blank"
+  },
+  {
+   "index": 12,
+   "url": "about:blank"
+  },
+  {
+   "index": 13,
+   "url": "about:blank"
+  },
+  {
+   "index": 14,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-0626733c3709c62fe0d4eb0415186c39-s1797791480.567056%7Cetc%7Cwebview-1flsg2l&qsc=l5yh2r"
+  },
+  {
+   "index": 15,
+   "url": "https://gum.criteo.com/syncframe?topUrl=zinus.co.kr&origin=onetag&ceid=ecdf1a3a-79e6-4079-aff7-2a9926acec61&page_view_id=97d022f4-b407-413c-9334-bf8867bf5cde#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22zinus.co.kr%22,%22topUrl%22:%22zinus.co.kr%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%2261f346f9-daa1-4e94-b3fa-f8a10896c03a%22}"
+  },
+  {
+   "index": 16,
+   "url": "https://kakaodata.com/?u=&d=m&t=self&s=2853&l=zinus.co.kr&c=&fbc=&pg=undefined&cu=https%3A%2F%2Fzinus.co.kr%2Fservice%2Fprivate.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "691529434b65bc2019b3544d31bbac96e1547755f7f9a8db863a3e81a0a85fbf",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 15,
+ "files": {
+  "text.txt": {
+   "sha256": "691529434b65bc2019b3544d31bbac96e1547755f7f9a8db863a3e81a0a85fbf",
+   "bytes": 22830,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "56dabdf2c4a8a20c15831d72f14fd9d7da90cbb15114e86c182fe667b590ff38",
+   "bytes": 107938,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "427f6f2d1a86f6a1118e93ffd7fd4ef7ef577156d3c0b7cf596413c82057c34e",
+   "bytes": 34783,
+   "committed": false
+  }
+ }
+}

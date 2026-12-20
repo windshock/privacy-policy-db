@@ -1,0 +1,13 @@
+{
+ "capture_id": "cap_dafcfa15fed5d0df",
+ "org_id": "org:Google",
+ "source_id": "src_a6652dabac8b087a",
+ "requested_url": "https://www.google.com/intl/ko/policies/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:07:51+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "method": "playwright",
+ "status": "failed",
+ "failure_reason": "HardTimeout: 180s 제한 초과(작업 프로세스 종료)",
+ "files": {}
+}

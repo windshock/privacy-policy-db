@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_0542c0724a3940e4",
+ "org_id": "org:포스코홀딩스",
+ "source_id": "src_9d1da6b20e50f20b",
+ "requested_url": "https://posco-inc.com/hs91a1-front/app/privacy-policy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:35:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://posco-inc.com/hs91a1-front/app/privacy-policy.html",
+ "http_status": 200,
+ "title": "포스코홀딩스 | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://posco-inc.com/hs91a1-front/app/privacy-policy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "003c8039dfe6f65e17ec49b2bad3bd8b109615a3d536c99703d1a59b81c5ebe5",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "003c8039dfe6f65e17ec49b2bad3bd8b109615a3d536c99703d1a59b81c5ebe5",
+   "bytes": 77597,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "dcb8b4607e8da3b6af9872494b0c1bc45deb531f68551c80726da2bb25756156",
+   "bytes": 8330,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b6d2dae4d76db4362bfb4bb78f64b0738346a3f8b2c347e740f6b21ee761f896",
+   "bytes": 254474,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bf13a57a232098eefca024fabe0c723b47a10baefba89c284b1499471804facb",
+   "bytes": 114587,
+   "committed": false
+  }
+ }
+}

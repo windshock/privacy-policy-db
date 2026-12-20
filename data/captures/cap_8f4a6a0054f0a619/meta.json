@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8f4a6a0054f0a619",
+ "org_id": "org:원익큐엔씨",
+ "source_id": "src_2a10eb80baf2b45f",
+ "requested_url": "https://wonikqnc.com/ko/etc/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:28:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://wonikqnc.com/ko/etc/privacy.php",
+ "http_status": 200,
+ "title": "원익큐엔씨",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://wonikqnc.com/ko/etc/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "03bacaf442a08b134cbe0fd5a258f54d11d18f4a904cc46229da17fab28e954e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "03bacaf442a08b134cbe0fd5a258f54d11d18f4a904cc46229da17fab28e954e",
+   "bytes": 16942,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9f0d6af42571879c5d91edabf2fbb0f0af3a7e7018abe8070b7b5d2bdbfc4ae6",
+   "bytes": 6133,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a4aa19a151b05b5d810250992f98aef0a0ab6363f70384c0cb2ecc3e32b8084f",
+   "bytes": 52547,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c972b355a419455ad799fa9620c750a8c6703e0314292ccbb1ae10bc45970e7d",
+   "bytes": 11870,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c69109005f185039"
+}

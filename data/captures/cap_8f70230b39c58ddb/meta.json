@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8f70230b39c58ddb",
+ "org_id": "org:KT알파",
+ "source_id": "src_5f3e347e07261360",
+ "requested_url": "https://ktalpha.com/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:08:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ktalpha.com/etc/privacy",
+ "http_status": 200,
+ "title": "kt alpha 기업 홈페이지에 오신 것을 환영합니다.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ktalpha.com/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "af31a83a236731e033ea9a86418b0e8fe676773df62a56358e2aa8e81f600e14",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "af31a83a236731e033ea9a86418b0e8fe676773df62a56358e2aa8e81f600e14",
+   "bytes": 25017,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "53683eddd5d8bd3848eed47cfbb4e95c88845f72c0fae5e182016b5995bb6717",
+   "bytes": 1676,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e28afa3cebb484a1ff02ef4c187521facbe71a7cc1fa6ddde21c4aa69e874268",
+   "bytes": 59902,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2c1ce18660f867527b70f687f9e3d339eefee37bdfbc77654fd6a012811f9cfa",
+   "bytes": 14939,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6cb5054f2ffa7339"
+}

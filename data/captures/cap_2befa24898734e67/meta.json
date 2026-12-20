@@ -1,0 +1,68 @@
+{
+ "capture_id": "cap_2befa24898734e67",
+ "org_id": "org:이비카드",
+ "source_id": "src_535846b3e572ef1d",
+ "requested_url": "https://www.cashbee.co.kr/cb/customer/psnlInfProssMth.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:29:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cashbee.co.kr/cb/customer/psnlInfProssMth.do",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cashbee.co.kr/cb/customer/psnlInfProssMth.do"
+  },
+  {
+   "index": 1,
+   "url": "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html"
+  },
+  {
+   "index": 2,
+   "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-8816026197117762&output=html&adk=1812271804&adf=3025194257&abgtt=1&lmt=1797791394&plat=9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fwww.cashbee.co.kr%2Fcb%2Fcustomer%2FpsnlInfProssMth.do&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE0NS4wLjc2MzIuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjk5LjAuMC4wIl0sWyJIZWFkbGVzc0Nocm9tZSIsIjE0NS4wLjc2MzIuNiJdLFsiQ2hyb21pdW0iLCIxNDUuMC43NjMyLjYiXV0sMF0.&dt=1797791394749&bpp=14&bdt=311&idt=135&shv=r20261217&mjsv=m202612100101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=2798565968840&frm=20&pv=2&u_tz=0&u_his=2&u_h=900&u_w=1280&u_ah=900&u_aw=1280&u_cd=24&u_sd=1&dmc=8&adx=-12245933&ady=-12245933&biw=1280&bih=900&scr_x=0&scr_y=0&eid=95413381%2C95413958%2C95414174%2C95414189%2C95409677%2C95390277%2C95412266&oid=2&pvsid=6170691587835907&tmod=575308305&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C900%2C1280%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&plas=135x707_l%7C135x707_r&bz=1&ifi=1&uci=a!1&fsb=1&dtd=156"
+  },
+  {
+   "index": 3,
+   "url": "https://www.google.com/recaptcha/api2/aframe"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "295dc80c1ffe6e8c3c98db3365c0638b3ad611814b3eeab05714e82f1f935e78",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "295dc80c1ffe6e8c3c98db3365c0638b3ad611814b3eeab05714e82f1f935e78",
+   "bytes": 30660,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1f65b4977286baadde723ff2cd2ce66c46f084d59feada93f9be5c3dea6edf79",
+   "bytes": 10663,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2f81f2ed82e8e25b3fdaf040fcad5ff65a789dd8011d8c6b522ca4e531aadbe8",
+   "bytes": 159279,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b6c1a6ebd0cc2e253e09f180f79c97687d34f3e8ff8ad18d4c624e2511b821f2",
+   "bytes": 56575,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a4910e95aac288ca"
+}

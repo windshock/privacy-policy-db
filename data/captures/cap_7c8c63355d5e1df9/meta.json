@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_7c8c63355d5e1df9",
+ "org_id": "org:SK에너지",
+ "source_id": "src_105b85cfa07127c1",
+ "requested_url": "https://www.skenergy.com/business/enclean/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:10:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.skenergy.com/business/enclean/policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 < 엔크린 보너스 카드 < Service < Business < SK에너지",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.skenergy.com/business/enclean/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4423789eb5e2a13acf808644803ef06df110a45a52c6e0acc774498e16f135ef",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "4423789eb5e2a13acf808644803ef06df110a45a52c6e0acc774498e16f135ef",
+   "bytes": 21771,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "efc6f25ce1556f74acc6a9b950f5d6c39f3b6a8b0e438489041f39a0865d5424",
+   "bytes": 8606,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ca6234880ffeedbd8c635a8fd2caacff688febcad7eacaea8faf790bff3924c6",
+   "bytes": 121126,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a4bb56a3d79a4d084b4b0096e26ea3db0c9151fb94eeb9a654de1c484f5ac071",
+   "bytes": 23425,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4f8c0232111d2c4f"
+}

@@ -1,0 +1,75 @@
+{
+ "capture_id": "cap_6db6849c98dfb873",
+ "org_id": "org:팍스넷",
+ "source_id": "src_8995878a74c7eda8",
+ "requested_url": "http://member.paxnet.co.kr/rpan/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:35:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://member.paxnet.co.kr/rpan/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 팍스넷/모네타 정책 - 팍스넷 증권포털",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://member.paxnet.co.kr/rpan/privacy"
+  },
+  {
+   "index": 1,
+   "url": "https://image.paxnet.co.kr/rpan/common/html/header_top_ad.html"
+  },
+  {
+   "index": 2,
+   "url": "https://www.googletagmanager.com/ns.html?id=GTM-P3CGMK2"
+  },
+  {
+   "index": 3,
+   "url": "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html"
+  },
+  {
+   "index": 4,
+   "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-2758719027479137&output=html&adk=1812271804&adf=3025194257&abgtt=13&lmt=1797791728&plaf=2%3A2%2C7%3A2&plat=3%3A128%2C4%3A128%2C8%3A128%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fmember.paxnet.co.kr%2Frpan%2Fprivacy&pra=5&aiof=14&asro=0&aimartd=4&aieuf=1&aicrs=1&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE0NS4wLjc2MzIuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjk5LjAuMC4wIl0sWyJIZWFkbGVzc0Nocm9tZSIsIjE0NS4wLjc2MzIuNiJdLFsiQ2hyb21pdW0iLCIxNDUuMC43NjMyLjYiXV0sMF0.&dt=1797791728412&bpp=14&bdt=475&idt=123&shv=r20261217&mjsv=m202612100101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=7306749960518&frm=20&pv=2&u_tz=0&u_his=2&u_h=900&u_w=1280&u_ah=900&u_aw=1280&u_cd=24&u_sd=1&dmc=8&adx=-12245933&ady=-12245933&biw=1280&bih=900&scr_x=0&scr_y=0&eid=95413380%2C95413959%2C95414175%2C95414186%2C95412078%2C95412872%2C95340253%2C95340255&oid=2&pvsid=5004268699479549&tmod=182129940&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C900%2C1280%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=145"
+  },
+  {
+   "index": 5,
+   "url": "https://www.google.com/recaptcha/api2/aframe"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8dc6dc8c1bed4d1f9741bc7723e4f12ad46ce54d5e63ed1ed405d000a4d574b9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 12,
+ "files": {
+  "text.txt": {
+   "sha256": "8dc6dc8c1bed4d1f9741bc7723e4f12ad46ce54d5e63ed1ed405d000a4d574b9",
+   "bytes": 22502,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e343e2e15d4827f997fdacf184aecd47e354b39a014664134d5e49df4a7c61e5",
+   "bytes": 4871,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a73e1c44e5c360d9c11680042c8d1e315407923bd5866e51f97504e053ea958d",
+   "bytes": 307155,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d1d58322c3c79464e4daa2d828f08c74b01389a423f21e24a626c36c697e03ab",
+   "bytes": 77766,
+   "committed": false
+  }
+ }
+}

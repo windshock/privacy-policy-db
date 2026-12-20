@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_edb1e69a780e52cf",
+ "org_id": "org:애드포러스",
+ "source_id": "src_e9cc2f3e5e4567da",
+ "requested_url": "https://www.adforus.co.kr/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.adforus.co.kr/privacy.html",
+ "http_status": 200,
+ "title": "개인정보처리방침ㅣ애드포러스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.adforus.co.kr/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2a20ef79ea38ffa4b6bc13a8a19336d267e0d549f7aac2022997d17688665f41",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "2a20ef79ea38ffa4b6bc13a8a19336d267e0d549f7aac2022997d17688665f41",
+   "bytes": 13326,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3a504d2aafbafa616d5eedfeb5bcb8916eb967ef010e535b2ce20ea673931808",
+   "bytes": 15613,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "496935170bbf7a0c67f5964f7078a31b21ece6a7a610ccca6c7938f3212dca04",
+   "bytes": 5839,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_26e34d1f2391f792"
+}

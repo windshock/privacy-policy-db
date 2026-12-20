@@ -1,0 +1,72 @@
+{
+ "capture_id": "cap_56dbe6f28763cebf",
+ "org_id": "org:신세계I&C",
+ "source_id": "src_bbf3f8074ab6d6c9",
+ "requested_url": "https://shinsegae-inc.com/etc/privacy/homepage.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://shinsegae-inc.com/etc/privacy/homepage.do",
+ "http_status": 200,
+ "title": "홈페이지 개인정보처리방침 | 개인정보처리방침 | 신세계아이앤씨",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://shinsegae-inc.com/etc/privacy/homepage.do"
+  },
+  {
+   "index": 1,
+   "url": "chrome-error://chromewebdata/"
+  },
+  {
+   "index": 2,
+   "url": "chrome-error://chromewebdata/"
+  },
+  {
+   "index": 3,
+   "url": "chrome-error://chromewebdata/"
+  },
+  {
+   "index": 4,
+   "url": "https://www.google.com/recaptcha/api2/aframe"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8a03eb0cb9728418d82240bda087fa98da856e9ffbbee92826110df9b7596bc0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 6,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "8a03eb0cb9728418d82240bda087fa98da856e9ffbbee92826110df9b7596bc0",
+   "bytes": 11900,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "91ce50529121df8642c360fd9922d892371dea1f0330aee626300f3dc53ccec4",
+   "bytes": 2818,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "86d4b734c52a87f0f61a47e34a90cca13099c698056f372c68491090a5bb26a5",
+   "bytes": 51683,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8ef4b93013f6003c7ff38423f0a4eaf299fb5be3316363f6ad94e6345ec17250",
+   "bytes": 27773,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3c0bb7c7be0577b3"
+}

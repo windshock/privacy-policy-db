@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_cfbbb8d878fcbedb",
+ "org_id": "org:삼성웰스토리",
+ "source_id": "src_e6972b286246538a",
+ "requested_url": "http://samsungwelstory.com/footer/policy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:19:53+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://samsungwelstory.com/footer/policy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 삼성웰스토리",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://samsungwelstory.com/footer/policy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c7f4775b4f3dfdf4066e218f179bf4566b797facf608f9bbd8ffc0348df95f79",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c7f4775b4f3dfdf4066e218f179bf4566b797facf608f9bbd8ffc0348df95f79",
+   "bytes": 89691,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "dc481a66b872f541a2d542007598bd723377170f55ea27f635b5aa51c4291c61",
+   "bytes": 971,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "edfceae0454f70eab7878b7e8d6d6adbb303241659bc93cf3a8066dff5ee2bee",
+   "bytes": 212426,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0eb15e7a54d906cf95cdd8e1fcb9779a19e68ab07b529be543e6f596879211a3",
+   "bytes": 27209,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_393c7529715f671f"
+}

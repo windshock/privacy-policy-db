@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_325ffc688fc0e7fe",
+ "org_id": "org:메가존클라우드",
+ "source_id": "src_f237d2556dbc8035",
+ "requested_url": "https://megazone.com/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:17:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.megazone.com/production/mzc/privacy/20/ko.html",
+ "http_status": 200,
+ "title": "메가존클라우드 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.megazone.com/production/mzc/privacy/20/ko.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5c7e164fe1188813476c1cff6bbd7043373e4ac76378643250da27339b240bb7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 59,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5c7e164fe1188813476c1cff6bbd7043373e4ac76378643250da27339b240bb7",
+   "bytes": 63481,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "64c18e3e62ec98e8b3056ca65a5331cea872e2fbdd60ec644354162f360d94cb",
+   "bytes": 42481,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e6b838b8ceaa772e737a5bb1383214ec2674916dfc2f647ec40538d3cf2a2480",
+   "bytes": 485159,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b58ba99b719f7b7929b65bca9534edbf92df46ba9469f7a87aa603f818351bbc",
+   "bytes": 32309,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9fc47e33d27769e0"
+}

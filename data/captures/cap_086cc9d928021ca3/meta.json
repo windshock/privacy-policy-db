@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_086cc9d928021ca3",
+ "org_id": "org:지니어스컴",
+ "source_id": "src_4a48abc830647f3c",
+ "requested_url": "https://www.genians.co.kr/notice/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.genians.co.kr/notice/privacy",
+ "http_status": 200,
+ "title": "지니언스 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.genians.co.kr/notice/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d38bc74765cd4d05e4f03cad5d2d5453252e560fea69075d5e04ab510ed82b0a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "d38bc74765cd4d05e4f03cad5d2d5453252e560fea69075d5e04ab510ed82b0a",
+   "bytes": 21906,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0077070c476665c5a10c6ce9fb74b10e900978a01d94c06f4013f9381585dc9f",
+   "bytes": 6931,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6205be928ddee2087385f1de4818dbcb91a68f67f3e020f6022ccb14bb1f3f85",
+   "bytes": 181504,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9ea8f690ab64c7e7832fe35db518c21a50513a8d54d89e80b5aba8ea2afdb6db",
+   "bytes": 60970,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_48debb0d281ada9d"
+}

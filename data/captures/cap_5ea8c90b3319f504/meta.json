@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5ea8c90b3319f504",
+ "org_id": "org:에스티아이",
+ "source_id": "src_13962df9d7c81077",
+ "requested_url": "https://www.sti.co.kr/kr/contactus/privacy_policy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:24:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.sti.co.kr/kr/contactus/privacy_policy.php",
+ "http_status": 200,
+ "title": "개인정보취급방침 | STI",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.sti.co.kr/kr/contactus/privacy_policy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8b260866f4bf8dc34068b4de6d8fc4b280b5688ce3e5d2f0d954d6b130805c57",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8b260866f4bf8dc34068b4de6d8fc4b280b5688ce3e5d2f0d954d6b130805c57",
+   "bytes": 3369,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4121ab4bd382bf62e824b3d0912c8361fa81d4cf3d6f75da079d22be2f25858c",
+   "bytes": 14027,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9466b526cf3347fe9d0fbf523a1e4d0cff2dee750c64fce206a8a9d974b9f83a",
+   "bytes": 4753,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6760111996a3a6df"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_1d8f78a580cb724d",
+ "org_id": "org:행복나래",
+ "source_id": "src_406b4d59c71ffcaa",
+ "requested_url": "https://happyalliance.org/policy",
+ "url_basis": "manual",
+ "collected_at": "2026-12-20T18:39:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://happyalliance.org/policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 행복얼라이언스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://happyalliance.org/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "67b04b02609c88fca0b9a492ca138b3dc4782c18f1895a0dbabe5c40ba5661ad",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "67b04b02609c88fca0b9a492ca138b3dc4782c18f1895a0dbabe5c40ba5661ad",
+   "bytes": 21626,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "32322aac81aa08474c65cd365569e0a4d0cbebd9d0de2b2a863681cd33bdb6a4",
+   "bytes": 5450,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a3b60dc955b6f6d7fa31f4359bb3a4ee6fb7264d2ed61554b13676b7ff66e1f9",
+   "bytes": 54397,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ccbbeb8c187fb8196db0bec4370aea616ba0a3dd2beb5b0a5475b8400bca6ae6",
+   "bytes": 13569,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_cc48eec7b0775f98"
+}

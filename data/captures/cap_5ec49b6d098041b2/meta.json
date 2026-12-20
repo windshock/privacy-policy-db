@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5ec49b6d098041b2",
+ "org_id": "org:엠씨넥스",
+ "source_id": "src_ea0fb2f851e74b72",
+ "requested_url": "https://www.mcnex.com/ko/privacy/05.UT02.01",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.mcnex.com/ko/privacy/05.UT02.01",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 엠씨넥스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.mcnex.com/ko/privacy/05.UT02.01"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0d5ac8e673cd2fdbe078fe52bf0afc650b3778db410c88421adcd0bea26baf73",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,subject_rights,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0d5ac8e673cd2fdbe078fe52bf0afc650b3778db410c88421adcd0bea26baf73",
+   "bytes": 7360,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ad4802ec57bcc615c3e30615b7d1275eb8e13c365b6cf9ea76d4219f44f84bdc",
+   "bytes": 29497,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "188022b131cb48d3f9cf0d2a5d6f54ec71b778f60f95fc9dd0e15af8eb072c05",
+   "bytes": 9013,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_76cc766d3f80b869"
+}

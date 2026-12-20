@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_40ff2ead9f093b8c",
+ "org_id": "org:처리광고사업자",
+ "source_id": "src_d5ad4ea1751da580",
+ "requested_url": "https://www.ftc.go.kr/www/contents.do?key=449",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ftc.go.kr/www/contents.do?key=449",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 공정거래위원회",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ftc.go.kr/www/contents.do?key=449"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "30cf4661201b11f9f891f736e8a88912afb37e9e5266e4c8ab4492524bf84a7c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "30cf4661201b11f9f891f736e8a88912afb37e9e5266e4c8ab4492524bf84a7c",
+   "bytes": 56318,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "15add92a567bd81fe87e2d0f7bd09c1f1928d2d92a939c0cfc15954eb1ce772c",
+   "bytes": 30853,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "450bc126619dd64d4dc45725941170286ea3a4c261e1a9b22485456db3ef173d",
+   "bytes": 371981,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bc82f1bc66131c9bf726ba26ba8b77a592fbac043d8a23bcd9f50178aaa2b0ca",
+   "bytes": 35618,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e5001a63a5e8e6a2"
+}

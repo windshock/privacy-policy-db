@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_18369cafbdd41a69",
+ "org_id": "org:모두의후원",
+ "source_id": "src_ba3ab4d825f86844",
+ "requested_url": "https://modugive.com/html/etc02.asp",
+ "url_basis": "manual",
+ "collected_at": "2026-12-20T18:18:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://modugive.com/html/etc02.asp",
+ "http_status": 200,
+ "title": "모두의 후원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://modugive.com/html/etc02.asp"
+  },
+  {
+   "index": 1,
+   "url": "https://www.youtube.com/embed/UWoMYaHBRqI?autoplay=1&mute=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8dece0a2c95c3cfbc9784eb55f6cc8e5e93502a6b90b634a3b6266c96f6f1de1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 10,
+ "files": {
+  "text.txt": {
+   "sha256": "8dece0a2c95c3cfbc9784eb55f6cc8e5e93502a6b90b634a3b6266c96f6f1de1",
+   "bytes": 19659,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "717e9e1b2874d17da43f4783ff658f3216ce5e00fdddeba36610c2439d5d4b28",
+   "bytes": 552266,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6d3d55b12798feb75d0270fc28cd2672f5b8f0e615f0f0562e005e1446c17889",
+   "bytes": 2085877,
+   "committed": false
+  }
+ }
+}

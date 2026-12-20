@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_fb7f272c7ad8bfd2",
+ "org_id": "org:휴스틸",
+ "source_id": "src_de2d449fac128855",
+ "requested_url": "https://www.husteel.com/kor/popup/info.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:41:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.husteel.com/main.hu",
+ "http_status": 200,
+ "title": "휴스틸",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.husteel.com/main.hu"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1959112bdb7d4472cd0f10505f06e2de9dc41b7de2435b8e64ed580733632b95",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "1959112bdb7d4472cd0f10505f06e2de9dc41b7de2435b8e64ed580733632b95",
+   "bytes": 2771,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "db8ec6cefaa4dfde10dcaa236fb9823a1b9a6e31b9f186e0b1b701122895827f",
+   "bytes": 41148,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "cb5d12c256aedea762e033abb9673a541452e6f8319b994a365e55d3dca4d1da",
+   "bytes": 9898,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5d385dc94aa18729"
+}

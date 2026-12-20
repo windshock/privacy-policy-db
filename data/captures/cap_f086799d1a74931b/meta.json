@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_f086799d1a74931b",
+ "org_id": "org:송원산업",
+ "source_id": "src_1c1cf2b1e3e5fdbf",
+ "requested_url": "https://songwon.com/website-privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://songwon.com/website-privacy-policy",
+ "http_status": 200,
+ "title": "SONGWON Industrial Group - Privacy Policy & Disclaimer",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://songwon.com/website-privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a67c3533f3cbea568045ccf02688908d3b5d7222fe02279f14b0773802a80294",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 17,
+ "files": {
+  "text.txt": {
+   "sha256": "a67c3533f3cbea568045ccf02688908d3b5d7222fe02279f14b0773802a80294",
+   "bytes": 48983,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "09ee7a8365ee1dc39d3bc56bd6331f20d3e9899f13e5eebf44a7122129ab3982",
+   "bytes": 2037,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "39754dfadfa538e84b17986134bd34aef049839fb247d1b847fe2e3dac012d55",
+   "bytes": 419819,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bc716b3af75ecb97269ed4ff2aa3daddcb71bb76500c0d4e9f496b9e0a50a338",
+   "bytes": 127943,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_57101a8b834d677a"
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_0a45f55c630365fd",
+ "org_id": "org:쏘카",
+ "source_id": "src_f12b45b95eb797e3",
+ "requested_url": "https://socar-docs.zendesk.com/hc/ko/articles/360048398254",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://socar-docs.zendesk.com/hc/ko/articles/360048398254-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8-%EC%8B%9C%ED%96%89%EC%9D%BC%EC%9E%90-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://socar-docs.zendesk.com/hc/ko/articles/360048398254-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8-%EC%8B%9C%ED%96%89%EC%9D%BC%EC%9E%90-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8a19cae9e7bac07af85f77a0353fff8475400db36fcd15911fc77c7c9a394284",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 19,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8a19cae9e7bac07af85f77a0353fff8475400db36fcd15911fc77c7c9a394284",
+   "bytes": 26737,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f86ff2962ab208b7ab48468bc3ba4dcbba0eb9fece8760c76f7261e451e1850f",
+   "bytes": 13255,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2f863e39cb5a66b3a25614f02826f009f7eff499dace39992fba6b3d5675d770",
+   "bytes": 124229,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e6b3b24800f2eb6246ef13c2ba67450309a8050009f396d987c90eacaae77050",
+   "bytes": 17169,
+   "committed": false
+  }
+ }
+}

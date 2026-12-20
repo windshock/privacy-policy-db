@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ce07fb355d1bdca5",
+ "org_id": "org:데이콤크로싱",
+ "source_id": "src_def38bb7e563cbad",
+ "requested_url": "https://dacomcrossing.co.kr/ajax/ajax.privacy_t1.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dacomcrossing.co.kr/ajax/ajax.privacy_t1.php",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dacomcrossing.co.kr/ajax/ajax.privacy_t1.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "7803e1903f14b0f92ed596f352bf2e5469f6e1ef93c08572471efec26c177a76",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "7803e1903f14b0f92ed596f352bf2e5469f6e1ef93c08572471efec26c177a76",
+   "bytes": 12676,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "db47fca28b04687e18d24738ec05830b86b5127471c6cfbe24633bad2b23997e",
+   "bytes": 343,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "df08cf588cbe8bbe6c0536b36c331f669b141a12e588bedbd2de5893c661e1ec",
+   "bytes": 35884,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ccebba5ca0c6c6531603e5d027c35d2d0f8343c97dee95177c4d415ac18dd183",
+   "bytes": 6612,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d4f29f8e48f252c2"
+}

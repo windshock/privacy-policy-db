@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_410a1e8ae13efaf6",
+ "org_id": "org:CJENM커머스부문",
+ "source_id": "src_e1b82a3faa1e9907",
+ "requested_url": "https://base.cjonstyle.com/p/footer/contents/personalInfoProcPolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://base.cjonstyle.com/p/footer/contents/personalInfoProcPolicy",
+ "http_status": 200,
+ "title": "CJ ONSTYLE",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://base.cjonstyle.com/p/footer/contents/personalInfoProcPolicy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f7ebad37a6c369c9fbec01e3be44204b9c8e80831932254dd544721542382a65",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 10,
+ "files": {
+  "text.txt": {
+   "sha256": "f7ebad37a6c369c9fbec01e3be44204b9c8e80831932254dd544721542382a65",
+   "bytes": 50276,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ec998029097229ccde17f62c083999da8a8f545a7cdc18045f41880eea9fc09c",
+   "bytes": 26111,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "95ae01a6c7bbbd8d3283695caab03fe6164d0438308053788ed92b8c5363b476",
+   "bytes": 90744,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2c24822f3673c6678fcfa7abe84e037272572ba2eadfb1101f140b341061611d",
+   "bytes": 29060,
+   "committed": false
+  }
+ }
+}

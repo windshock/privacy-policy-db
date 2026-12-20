@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5c169127a01f4bbb",
+ "org_id": "org:에스엠엔터테인먼트",
+ "source_id": "src_503e0ad3f83b8778",
+ "requested_url": "https://www.smtown.com/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:24:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.smtown.com/policy/privacy",
+ "http_status": 200,
+ "title": "MUSIC NATION SMTOWN",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.smtown.com/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a57de03f556958c9e5c7f371747a6dbbd990739ed476aeb0700fdb0cdac8dc8b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "a57de03f556958c9e5c7f371747a6dbbd990739ed476aeb0700fdb0cdac8dc8b",
+   "bytes": 31845,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8bc505646ff83f2a5a6b4163adf99ceb8b41bb6183a435210389afb3b353c25f",
+   "bytes": 50548,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ec4d395d9a89f195bc738dc8eaab3e75a2a30961947c4f9d55a4263446204f34",
+   "bytes": 15211,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dfa890bc34b95b49"
+}

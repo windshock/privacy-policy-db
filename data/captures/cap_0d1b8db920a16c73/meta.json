@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_0d1b8db920a16c73",
+ "org_id": "org:케이티엠오에스남부",
+ "source_id": "src_03ad74f5f9f25372",
+ "requested_url": "https://www.ktmos.co.kr/shop_info/privacy.htm",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ktmos.co.kr/shop_info/privacy.htm",
+ "http_status": 200,
+ "title": "KT MOS 남부",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ktmos.co.kr/shop_info/privacy.htm"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a37bb23f6ca7b408979dd419b8146e8dac0bc137f63346661902bc4f03452c3b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a37bb23f6ca7b408979dd419b8146e8dac0bc137f63346661902bc4f03452c3b",
+   "bytes": 22265,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "791e5f93ced39effa6f73ca862af993750728987b303308ce449432c509dc22f",
+   "bytes": 3609,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e7a64deaa3e459caf895cda747b863d7ea93da7c580c960d65ce7abf1ffb5cd6",
+   "bytes": 62287,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "51951bf6f658a7f449c1963ef8b9179a5ed327d733b533273f1e0f325fabfb44",
+   "bytes": 15711,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_844da4e889193bb4"
+}

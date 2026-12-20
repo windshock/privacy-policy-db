@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_19181ed37b0884d5",
+ "org_id": "org:디에스단석",
+ "source_id": "src_4e7786bad18e32b0",
+ "requested_url": "https://dsdansuk.com/privacy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:16:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dsdansuk.com/privacy/privacy/",
+ "http_status": 200,
+ "title": "DS단석",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dsdansuk.com/privacy/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2247507f03cd15cb060f0225677115132444dc6216033f11beec9d9f84ab1cac",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "2247507f03cd15cb060f0225677115132444dc6216033f11beec9d9f84ab1cac",
+   "bytes": 8618,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f0a69a12d1776205888b8a0e9a1205320cf56562d05549468c914d3bbf7262dc",
+   "bytes": 1953,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4f4e581bb528d6476027fd2be30b61a746c9f9d7f74af753167bbc7f037f9689",
+   "bytes": 38658,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "74567112fed5f9e53b0cb37374808eadf422c10ce4418f6cbcd00736273b0112",
+   "bytes": 9754,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ab452b93263d35a5"
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_308ae15d5e73a026",
+ "org_id": "org:온다",
+ "source_id": "src_ae899e04cfb8884a",
+ "requested_url": "https://onda.me/ko/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:27:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://onda.me/ko/privacy-policy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | ONDA",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://onda.me/ko/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3e152caaf6fd0e713b6cfc30930ed58b3a4959dc26b526b4d30b06069fcd02f3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 15,
+ "files": {
+  "text.txt": {
+   "sha256": "3e152caaf6fd0e713b6cfc30930ed58b3a4959dc26b526b4d30b06069fcd02f3",
+   "bytes": 19672,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1979364cc4f1826d057197598256d5d7dbcd59fd4102997b11137008891bee78",
+   "bytes": 12472,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1319cbd0e942cb4aa054e054acbcf1e3102a671a4eab6a3c8e40f6150cf8e6f1",
+   "bytes": 155532,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a6d3ea2cdc16081fef28e1b2636c7f4cf7e64464fb42ac623a925bdd081955ef",
+   "bytes": 291900,
+   "committed": false
+  }
+ }
+}

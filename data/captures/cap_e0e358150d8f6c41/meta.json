@@ -1,0 +1,109 @@
+{
+ "capture_id": "cap_e0e358150d8f6c41",
+ "org_id": "org:케이카",
+ "source_id": "src_39899d01be6af453",
+ "requested_url": "https://www.kcar.com/ci/atcl/ftAtcl?subCd=ATCL004",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.kcar.com/ci/atcl/ftAtcl?subCd=ATCL004",
+ "http_status": 200,
+ "title": "이용약관 | K Car(케이카)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kcar.com/ci/atcl/ftAtcl?subCd=ATCL004"
+  },
+  {
+   "index": 1,
+   "url": "https://tsn.dmcmedia.co.kr/dmcadcdn/dmctag.html"
+  },
+  {
+   "index": 2,
+   "url": "https://googleads.g.doubleclick.net/pagead/html/r20261217/r20190131/zrt_lookup.html"
+  },
+  {
+   "index": 3,
+   "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-2133973286747582&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1797791584&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32%2C43%3A32%2C44%3A32&format=0x0&url=https%3A%2F%2Fwww.kcar.com%2Fci%2Fatcl%2FftAtcl%3FsubCd%3DATCL004&pra=5&aiof=14&asro=0&aimartd=4&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE0NS4wLjc2MzIuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJOb3Q6QS1CcmFuZCIsIjk5LjAuMC4wIl0sWyJIZWFkbGVzc0Nocm9tZSIsIjE0NS4wLjc2MzIuNiJdLFsiQ2hyb21pdW0iLCIxNDUuMC43NjMyLjYiXV0sMF0.&dt=1797791583513&bpp=114&bdt=215&idt=574&shv=r20261217&mjsv=m202612100101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=4776913036159&frm=20&pv=2&u_tz=0&u_his=2&u_h=900&u_w=1280&u_ah=900&u_aw=1280&u_cd=24&u_sd=1&dmc=8&adx=-12245933&ady=-12245933&biw=1280&bih=900&scr_x=0&scr_y=0&eid=95409939%2C95413098%2C95413381%2C95413959%2C95414176%2C95414189%2C95390278&oid=2&pvsid=176995295970288&tmod=1205102373&uas=0&nvt=1&fsapi=1&fc=1920&brdim=0%2C0%2C0%2C0%2C1280%2C0%2C1280%2C900%2C1280%2C900&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&pgls=CAs.&ifi=1&uci=a!1&fsb=1&dtd=595"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  },
+  {
+   "index": 8,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 9,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.kcar.com&origin=onetag&ceid=881fdb86-ba84-4597-9b77-83b61ff22d17&page_view_id=3efd176f-9bf1-482c-b8bd-dcd577b32461&gdpr=0&gdpr_consent=#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22kcar.com%22,%22topUrl%22:%22www.kcar.com%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%221327c528-dfea-488f-a722-48d05d396761%22}"
+  },
+  {
+   "index": 10,
+   "url": "about:blank"
+  },
+  {
+   "index": 11,
+   "url": "https://kcar.gitple.biz/inapp-web/gitple-frame.html"
+  },
+  {
+   "index": 12,
+   "url": "https://kcar.gitple.biz/inapp/"
+  },
+  {
+   "index": 13,
+   "url": "https://www.google.com/recaptcha/api2/aframe"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "02fd559792c8700de7acb32105c75fe166bf835c650c7e453c02bca5b77689b5",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 30,
+ "warc_responses": 59,
+ "files": {
+  "text.txt": {
+   "sha256": "02fd559792c8700de7acb32105c75fe166bf835c650c7e453c02bca5b77689b5",
+   "bytes": 121631,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "65b91e796d41cc9fa71e6a5f8477c4a373b91707273cefe14e5e31b200c92282",
+   "bytes": 40228,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eefb76b111af5b2c10beae89e8fdbe1fbdc0253099ea7ffa6b6b512105c9d1ed",
+   "bytes": 2721104,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3058900719b9feecadbfff89198d7857a9cbb85f20da5755170fd550e6247d7c",
+   "bytes": 485636,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_7e41b797b765615b"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_4f3662251beea1c9",
+ "org_id": "org:한진",
+ "source_id": "src_786ce54d04a11eef",
+ "requested_url": "https://www.hanjin.com/eng/CMS/SiteMap/SiteMap.do?mCode=MN013",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:38:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanjin.com/eng/CMS/SiteMap/SiteMap.do?mCode=MN013",
+ "http_status": 200,
+ "title": "HANJIN Logistics Corporation>Etc>Sitemap",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanjin.com/eng/CMS/SiteMap/SiteMap.do?mCode=MN013"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5f5160d92d1efaf38095574533e1680ce70cd53c27f53f830b405243b212e199",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "5f5160d92d1efaf38095574533e1680ce70cd53c27f53f830b405243b212e199",
+   "bytes": 5655,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "12780648dcd7c14310022b3e70374921d5e56f8e37369903f0ff89a40c2a1805",
+   "bytes": 61659,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4fa87ac0ae4b5f3de2e450f27dc5c89df82b162c51160c8698557e18580df943",
+   "bytes": 12474,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3ba2480a64bd2d82"
+}

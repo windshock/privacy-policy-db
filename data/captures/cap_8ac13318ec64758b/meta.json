@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8ac13318ec64758b",
+ "org_id": "org:태광산업",
+ "source_id": "src_9049c8937b4fe356",
+ "requested_url": "http://taekwang.co.kr/others/info.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://taekwang.co.kr/others/info.asp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 태광산업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://taekwang.co.kr/others/info.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "138495e630f124c4576d340be1479a7881a5e82c3568ea2be5c67f98e1637b4a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "138495e630f124c4576d340be1479a7881a5e82c3568ea2be5c67f98e1637b4a",
+   "bytes": 11979,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e45f2a4ef2901df8a22a0934380b1e23165ceafb4b770e71b2cb2d5a2a7d3082",
+   "bytes": 718,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6b2104dcb34b88d5e70bfd13442f8d0bd911e7ee138375b5aca6151330e5f07f",
+   "bytes": 25066,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "64cd1aa60aecfc37d1d2df9a2df08d5412c597a54d3736bc30c82a011d488a64",
+   "bytes": 8268,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_47614c005047f89c"
+}

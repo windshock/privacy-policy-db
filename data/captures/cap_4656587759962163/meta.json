@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_4656587759962163",
+ "org_id": "org:한국무브넥스",
+ "source_id": "src_ec978dd2f41483e5",
+ "requested_url": "https://koreamovenex.com/dh/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:36:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://koreamovenex.com/dh/privacy",
+ "http_status": 200,
+ "title": "한국무브넥스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://koreamovenex.com/dh/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cd6f66f839805991c73016f790ae26ddf1585ffbd2f7bc0857d238bd6f29a049",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "cd6f66f839805991c73016f790ae26ddf1585ffbd2f7bc0857d238bd6f29a049",
+   "bytes": 14860,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d232c9ce709177aa1056a050d5cf86ab24d0031d04b0a813bbb60d5dae092da9",
+   "bytes": 1370,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f4f194cfe3a385acb2afa1131befe9b9e8c2d74a84e685a105e73b9234d06c80",
+   "bytes": 44486,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e0c83d6cad25d89d49e701e817f3020a52c9082a769c13f8f4e80c2605cffc8a",
+   "bytes": 12339,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_851032d62f3e4df0"
+}

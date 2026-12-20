@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c06ca7c76233868d",
+ "org_id": "org:아모에스넷",
+ "source_id": "src_508fb9ed6ee46283",
+ "requested_url": "https://amo-snet.co.kr/privacy-policy-2/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://amo-snet.co.kr/privacy-policy-2/",
+ "http_status": 200,
+ "title": "개인정보보호정책 – AMO-SNET",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://amo-snet.co.kr/privacy-policy-2/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9a6b143ac6963e9d0ca532cba10a91df13a56b6f180c3dacbf427f627e76f8af",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "9a6b143ac6963e9d0ca532cba10a91df13a56b6f180c3dacbf427f627e76f8af",
+   "bytes": 34959,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "39482059a4d6b97c39f3d95a2a349a336dec98fead4cb587103d99f6ea8a087b",
+   "bytes": 95913,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "892dd1617ec9762a381474e5426207e1c553ded10667bf4038e8141af767785e",
+   "bytes": 25893,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_bb870c7cdb7c1424"
+}

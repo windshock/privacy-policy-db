@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_44daa3b7527cfd8e",
+ "org_id": "org:아토리서치",
+ "source_id": "src_518afcb1546b0ee0",
+ "requested_url": "https://atto-research.com/pop/privacy-popup.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:38+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://atto-research.com/pop/privacy-popup.html",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://atto-research.com/pop/privacy-popup.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3643e76c7bf5851868eabe0453957a81a0530f45758e44e47a4313ef177f298f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3643e76c7bf5851868eabe0453957a81a0530f45758e44e47a4313ef177f298f",
+   "bytes": 9665,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9dbb9c53a83d2c20b4e998d7036b72e54b5dcc2a259c95b3a56592d958950333",
+   "bytes": 13071,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1058f82a25ecdd7c5a8a9381dd339bd0533cce780fa8f73cd34cb9771644d7f0",
+   "bytes": 4855,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6d6c28536501163f"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_aa7bf654f6be464e",
+ "org_id": "org:체리부로",
+ "source_id": "src_5a69b7064ae82d2f",
+ "requested_url": "https://cherrybro.com/3172/개인정보-취급방침/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://cherrybro.com/3172/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%B7%A8%EA%B8%89%EB%B0%A9%EC%B9%A8/",
+ "http_status": 500,
+ "title": "개인정보 취급방침 - 체리부로",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://cherrybro.com/3172/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%B7%A8%EA%B8%89%EB%B0%A9%EC%B9%A8/"
+  }
+ ],
+ "status": "ok",
+ "http_status_note": "HTTP 500이지만 본문이 방침으로 판정됨",
+ "text_sha256": "e8aaee7b32f02a6d7f62865743eccdc1c3221fab1f07e5808e37d89f334d0d73",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e8aaee7b32f02a6d7f62865743eccdc1c3221fab1f07e5808e37d89f334d0d73",
+   "bytes": 6542,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "59798612b292663e45c48b8081bf9953504250cb7d622946a67e67de71f68b1c",
+   "bytes": 194425,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f1a4adb6258781793116230dc661bee4b85b75ad95664fed16a709612b542ebd",
+   "bytes": 31603,
+   "committed": false
+  }
+ }
+}

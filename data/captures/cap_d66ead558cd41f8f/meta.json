@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d66ead558cd41f8f",
+ "org_id": "org:세진중공업",
+ "source_id": "src_49f3c8446bc689c1",
+ "requested_url": "https://sejinheavy.com/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sejinheavy.com/privacy.asp",
+ "http_status": 200,
+ "title": "개인정보처리방침 | SEJIN HEAVY INDUSTRIES",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sejinheavy.com/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "50c97d73a1eeb3c751234d3382e3dc0e6de347f54c5728e4c2959400278cf357",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "50c97d73a1eeb3c751234d3382e3dc0e6de347f54c5728e4c2959400278cf357",
+   "bytes": 9596,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "dbde7a7ad70c281a71cd27003945ac35e288cc7c1676ea142bd69134e303eba3",
+   "bytes": 31927,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "da0e26d398dd93784d9414ab638d91b45bcb72a1853aa6f01fbed7e451ffbe50",
+   "bytes": 9269,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c58dae86bb41f457"
+}

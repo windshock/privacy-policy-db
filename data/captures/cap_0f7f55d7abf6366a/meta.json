@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_0f7f55d7abf6366a",
+ "org_id": "org:영진약품",
+ "source_id": "src_d1be01cd33633480",
+ "requested_url": "https://yungjin.co.kr/kr/utility/site-privacy-policy/index",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://yungjin.co.kr/kr/utility/site-privacy-policy/index",
+ "http_status": 200,
+ "title": "영진약품",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://yungjin.co.kr/kr/utility/site-privacy-policy/index"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "107a068565c1c50acd0625d9ec85ea2e7c3034a20467c6e9420ad22a792fde09",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "107a068565c1c50acd0625d9ec85ea2e7c3034a20467c6e9420ad22a792fde09",
+   "bytes": 21729,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "942b70275129cc55851cf2ead924bdc7a53d0e0a4a5e0f8b5744c33c164e8467",
+   "bytes": 7951,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1519ac4a2159a221bbad56a2597baf58b26d226c41108b6a723ec1eaad6e6626",
+   "bytes": 109238,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8e392b96c25050f5e9f9ff0c15a933abedc48894bbb1a42dfd3f6b60f9e61711",
+   "bytes": 15441,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5b6789b8ff82d2dd"
+}

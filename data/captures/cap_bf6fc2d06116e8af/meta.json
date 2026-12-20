@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_bf6fc2d06116e8af",
+ "org_id": "org:엔시스템",
+ "source_id": "src_092f455a292cc193",
+ "requested_url": "https://www.n-system.co.kr/개인정보취급방침",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:46+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.n-system.co.kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B7%A8%EA%B8%89%EB%B0%A9%EC%B9%A8/",
+ "http_status": 200,
+ "title": "개인정보취급방침 - (주)엔시스템",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.n-system.co.kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B7%A8%EA%B8%89%EB%B0%A9%EC%B9%A8/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2263c08170decb39b9207e4dca137c7c277861ae6674c27b2b4dfca322b31684",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "2263c08170decb39b9207e4dca137c7c277861ae6674c27b2b4dfca322b31684",
+   "bytes": 4089,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c324f6f26a79ab5985d460cb0cf52a30b3921f27de2a8084e3f07e1588c64b33",
+   "bytes": 132,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "53a9def3425ff40b3057a91517b4e9ef3e3501e785ac3139f7937de56c5337ae",
+   "bytes": 64583,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "58910b46f93e3492f5452c188bd824f6b852e6acb166668b163b965e633287e6",
+   "bytes": 15743,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_620a2847fb26c67f"
+}

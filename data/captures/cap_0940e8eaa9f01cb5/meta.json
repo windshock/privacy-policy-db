@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_0940e8eaa9f01cb5",
+ "org_id": "org:에스제이지세종",
+ "source_id": "src_f7f5fb902d6e90ef",
+ "requested_url": "https://sjg-sejong.com/pipp.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:24:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sjg-sejong.com/pipp.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 | SJG 세종",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sjg-sejong.com/pipp.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "70144ffa67568e194826923d724956b0f9b880c0a870075220a8529749cf8461",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "70144ffa67568e194826923d724956b0f9b880c0a870075220a8529749cf8461",
+   "bytes": 11256,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e356331246fba7193efa952ed4a01b1ca62fd42aba8779f8426f1adc6fe8e5ee",
+   "bytes": 44109,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "89a7d788cab03b70784eec6a42945c1ceee570e04835b1d3fe5e4424bd315733",
+   "bytes": 9661,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a1e7fee1cd36a408"
+}

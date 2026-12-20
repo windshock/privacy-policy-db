@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_3739c04d32085aaf",
+ "org_id": "org:NICE",
+ "source_id": "src_93195c046938ce33",
+ "requested_url": "https://nice.co.kr/ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:10:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nice.co.kr/ko/privacy",
+ "http_status": 403,
+ "title": "Attention Required! | Cloudflare",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nice.co.kr/ko/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "dd56e3dc92c154f6913009be9c2721ef526d2a2eb924c4d6b7978a4c466909a5",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "dd56e3dc92c154f6913009be9c2721ef526d2a2eb924c4d6b7978a4c466909a5",
+   "bytes": 736,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "81ace5945d786b5581a8df36e2000712135279b7b9abbf245d682a964bed9b1b",
+   "bytes": 6155,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e4a7b4bed17d65af9c65c8fa8f852d6271f22d97716e24225f077af83333f13e",
+   "bytes": 4609,
+   "committed": false
+  }
+ }
+}

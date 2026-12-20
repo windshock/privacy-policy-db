@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_58f80bac1416a39d",
+ "org_id": "org:금호건설",
+ "source_id": "src_4f3eef9a1f3f9f19",
+ "requested_url": "https://www.kumhoenc.com/etc/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:12:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kumhoenc.com/etc/privacy.asp",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 금호건설",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kumhoenc.com/etc/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "010cc4acb03ad8bd7da9bd2e8701ef90f11872bbcb7ec5ca5c4bd27012ec98f7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "010cc4acb03ad8bd7da9bd2e8701ef90f11872bbcb7ec5ca5c4bd27012ec98f7",
+   "bytes": 17143,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "65d9918133d75dbf88ff47bfd9ee3f16f8f6ccfb5bf256eb1f0c497b66ab2eef",
+   "bytes": 1533,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fbc780708b6bcdd19cd769004d14a7cf9584b5c54ae5aa2799d3f45388e76df4",
+   "bytes": 43762,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ea643fe835ea8e77f582a8b7577d8e3e2f4b363c342331f7811754547746a4ac",
+   "bytes": 8957,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ac411da4d4dc4c75"
+}

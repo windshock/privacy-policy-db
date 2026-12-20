@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_b36059201ccb89e2",
+ "org_id": "org:엘앤에프",
+ "source_id": "src_8df23e7c5516c826",
+ "requested_url": "https://landf.co.kr/company/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://landf.co.kr/company/privacy.html",
+ "http_status": 200,
+ "title": "(주)엘앤에프",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://landf.co.kr/company/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "606f86b0906ca3b9c99539b3297c5aab6b0a618602e1b56fc7a276b5baf9027d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "606f86b0906ca3b9c99539b3297c5aab6b0a618602e1b56fc7a276b5baf9027d",
+   "bytes": 25851,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0af5f5c2d79dd30c5a3c2dec9c7cb2842f7629b3be38bb624140ce5927ad134c",
+   "bytes": 10790,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b4bd2e2a593b12138c7ed2d948440c1f1c865071fc253cdf06d0b3fbdad1af97",
+   "bytes": 67983,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c949fd8589fc73c17011f6337577eca8c03310872a9c0480cbb5094432fa5a3c",
+   "bytes": 15487,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3156c9dd5fb41e38"
+}

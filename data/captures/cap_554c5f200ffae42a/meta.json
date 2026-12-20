@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_554c5f200ffae42a",
+ "org_id": "org:딜라이브",
+ "source_id": "src_39c21157a0cef54b",
+ "requested_url": "https://dlive.kr/front/footer/footer/PrivacyAction.do?method=view",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:16:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dlive.kr/front/footer/footer/PrivacyAction.do?method=view",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - ㈜딜라이브",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dlive.kr/front/footer/footer/PrivacyAction.do?method=view"
+  },
+  {
+   "index": 1,
+   "url": "https://dlive.kr/blank_print.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1b746d2d4274e6ce4cf34d6ebe7066b71915071d3463358a5cd26a9076bd2b5f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "1b746d2d4274e6ce4cf34d6ebe7066b71915071d3463358a5cd26a9076bd2b5f",
+   "bytes": 35407,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8d62296cc88e564808f24f72ad0afe4ca69bd448a3e4a392dfac562744144a68",
+   "bytes": 24783,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "253c5cb07b0412d589df8f8db07cd66f8565fd427c882cbe9248e46a618b4260",
+   "bytes": 72833,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4582e7ed0e7b303e1f2a162e770bfc3559739f43dd64672f15694542a48055a2",
+   "bytes": 15607,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_14ec28a69e634605"
+}

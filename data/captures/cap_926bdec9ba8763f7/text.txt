@@ -1,0 +1,657 @@
+Skip to main content
+
+Seegene
+
+OUR COMPANY
+
+About Seegene
+
+Technology
+
+Global Network
+
+Technology-Sharing Initiative
+
+STAgora™
+
+PRODUCTS
+
+Overview
+
+Assays
+
+Extraction
+
+Instruments
+
+Software
+
+eDoc
+
+MEDIA
+
+Media Center
+
+INVESTORS
+
+Earnings Release
+
+Financial Statement
+
+SUSTAINABILITY
+
+ESG Overview
+
+Environmental
+
+Social
+
+Governance
+
+Reports & Certifications
+
+Contact UsSearch
+Global
+
+Global (Global)
+
+Brazil (Brasil)
+
+France (France)
+
+Germany (Deutschland)
+
+Italy (Italia)
+
+Korea (대한민국)
+
+Mexico (México)
+
+Middle East (الأوسط الشرق)
+
+United States (United States)
+
+Search this site
+
+Discover related topics
+
+Multiplex PCR
+
+Technology-Sharing
+
+Assays
+
+STAgora
+
+CURECA
+
+Home
+
+Privacy Policy
+
+Privacy Policy
+
+Last Revised
+
+Aug 11, 2026
+
+Aug 11, 2026
+
+Nov 25, 2025
+
+PRIVACY NOTICE
+
+Seegene, Inc. (“Seegene”, “we”, “our” or “us”) is committed to protecting your Personal Data (as defined below). This privacy notice (“Notice”) explains how we process Personal Data in relation to your access and use of our official website(s),including, but not limited to:
+
+- visitors to our website(s), mobile applications, and other online properties (the “Sites”);
+
+- individuals who contact us; and
+
+- representatives of our business partners, customers, and vendors.
+
+Official Websites
+
+Republic of Korea
+
+kr.seegene.com
+
+Global (English)
+
+www.seegene.com
+
+Germany
+
+de.seegene.com
+
+France
+
+fr.seegene.com
+
+Mexico
+
+mx.seegene.com
+
+Italy
+
+arrowdiagnostics.seegene.com
+
+Where we obtain Personal Data from third parties, we will provide the information required under applicable laws and regulations, unless prohibited or exempted by law.
+
+In this Notice, “Personal Data” means any data that can be used, directly or indirectly, to identify a person as an individual, either alone or in combination with other additional information.
+
+PLEASE NOTE: Do not provide Personal Data about others unless you are authorized to do so and have informed them about this Notice. Where required by law, we may provide relevant information to the individual concerned.
+
+Where applicable, the Regulation (EU) 2016/679 of the European Parliament and of the Council (“GDPR”) may apply to our processing, including where we offer goods or services to individuals in the European Economic Area (“EEA”) or monitor their behavior on our Sites. Additional region-specific disclosures are available here:
+
+California, USA
+
+Republic of Korea (대한민국)
+
+1.	TYPES OF PERSONAL DATA WE COLLECT
+
+We collect the following categories of Personal Data about Sites visitors, clients, prospective clients, suppliers, and other third parties.
+
+Category
+
+Types of Personal Data Collected
+
+Basic
+
+Name, country, region, email, address, job title, company, institution;
+
+technical data, such as IP address, browser type and operating system that are strictly necessary for providing services through the Sites; and
+
+analytics and advertising cookies.
+
+PLEASE NOTE: We do not intend to collect health data through the Sites. If you choose to provide health-related information (e.g., via free-text fields), we will handle it in accordance with applicable law and may delete it where it is not necessary.
+
+2. PURPOSES AND LEGAL BASIS FOR WHICH WE PROCESS PERSONAL DATA
+
+Category
+
+Types of Personal Data
+
+Purpose
+
+Legal Basis
+
+Basic
+
+Name, country, region, email address, job title, company/institution
+
+To respond to inquiries or requests submitted through the Sites or other channels, including handing general questions and customer support matters, IR or other website-related inquiries.
+
+Legitimate interests
+
+– GDPR Art. 6(1)(f)
+
+To evaluate, process, and manage business-related inquiries, such as requests for quotations, entering into agreements, or other commercial discussions, including taking steps at your request prior to entering into a contract.
+
+Performance of a contract or pre-contractual steps, where the inquiry relates to a potential or existing contractual relationships
+
+– GDPR Art. 6(1)(b)
+
+To provide you with newsletters, marketing materials, and promotional information, and to place or use advertising and analytics cookies, where required under applicable law,
+
+Consent
+
+- GDPR Art. 6(1)(a)
+
+Technical data, such as IP address, browser type and operating system that are strictly necessary for providing services through the Sites
+
+To operate, maintain, secure, and improve the Sites; to ensure network and information security; to detect and prevent fraud, abuse, or technical issues; and to generate aggregated usage statistics where applicable.
+
+Legitimate interests
+
+– GDPR Art. 6(1)(f)
+
+Analytics and advertising cookies
+
+To measure website usage, understand how visitors interact with the Sites, improve content and user experience, and, where applicable, deliver or measure marketing and advertising campaigns.
+
+Consent
+
+- GDPR Art. 6(1)(a)
+
+3. HOW WE SHARE PERSONAL DATA
+
+We may share your Personal Data with the following categories of recipients:
+
+Recipient
+
+Purpose
+
+IT systems or software service providers
+
+To provide you with services, such as website hosting, data analysis, information technology and related infrastructure provision, customer service, email delivery, and other services.
+
+Public or Government authorities
+
+To comply with applicable laws and regulations, which may include laws and regulations outside your country of residence, or for other legal reasons. This may include transparency reporting to applicable governmental institutions (or government-designated private institutions) for compliance purposes.
+
+Our affiliates and distribution partners
+
+To manage our business relationship, fulfill requests, or comply with legal obligations.
+
+4. HOW LONG DO WE STORE PERSONAL DATA
+
+We retain Personal Data only for as long as necessary for the purposes described in this Notice and in accordance with applicable legal and regulatory requirements. The retention period is determined based on: (i) the purpose of processing, (ii) the nature and sensitivity of the data, (iii) the duration of our relationship with you (e.g., inquiry handling or contractual relationship), (iv) applicable legal or regulatory retention obligations, and (v) the time limits for bringing or defending legal claims.
+
+By way of example:
+
+Inquiry and business communication records are generally retained for 3 years after the last interaction to respond to follow-up requests and manage our business relationship.
+
+Security-related logs are generally retained for 12 months unless required for incident investigation and response.
+
+Cookie and analytics data are retained in accordance with our Cookie Notice (e.g., up to 14 months for Google Analytics settings, where applicable).
+
+When retention is no longer necessary, we securely delete or anonymize the data.
+
+5. INTERNATIONAL TRANSFER
+
+Your Personal Data may be transferred to, and processed in, countries other than the country in which you are resident. These countries may have data protection laws that are different to the laws of your country. Transfers may occur to South Korea and other countries where our affiliates, service providers, cloud infrastructure, analytics providers, or support teams are located.
+
+Where Personal Data is transferred outside the EEA, the UK, or Switzerland, we rely on applicable transfer mechanisms and safeguards as required by applicable data protection laws. These may include adequacy decisions, the EU Standard Contractual Clauses, the UK Addendum/IDTA, or other appropriate safeguards, as applicable. We also implement supplementary measures where appropriate, such as encryption in transit and at rest, access controls, and contractual restrictions.
+
+6. DATA SUBJECT RIGHTS
+
+You have the following rights in relation to your Personal Data we hold:
+
+Right
+
+Details
+
+Be informed
+
+You are entitled to to know, or be notified about, the collection and use of your Personal Data.
+
+Access*
+
+You can ask for confirmation as to whether your Personal Data is being processed and (if so) request a copy of your Personal Data.
+
+Rectification
+
+You can require us to correct any mistakes in your Personal Data.
+
+Restriction**
+
+You can require us to restrict the processing of your Personal Data.
+
+Portability
+
+You can request to receive, or transmit to a third party, your Personal Data in a structured, commonly used, and machine-readable format.
+
+Objection*
+
+If we are processing your Personal Data based on our legitimate interest, you can object such processing on grounds relating to your particular situation.
+
+Erasure
+
+(Right to be forgotten)*
+
+You can request that we delete your Personal Data.
+
+[Note]: Your right to be forgotten may be limited when we need to retain your Personal Data in order to comply with a legal obligation or to establish, exercise, or defend legal claims.
+
+Withdrawing Consent
+
+If you have consented to our processing of your Personal Data, you can withdraw your consent at any time, free of charge.
+
+* Your request may be denied if we reasonably believe that it may adversely affect the rights and freedoms of others or we have justifiable legal grounds to deny it, including, but not limited to, as legal compliance, public interest, and archiving purposes.
+
+** After your Personal Data is restricted per your request, it may be lifted for the establishment, exercise or defense of legal claims or for the protection of the rights of another natural or legal person or for reasons of important public interest. In such case, we will notify you in advance.
+
+PLEASE NOTE: We respond to requests within one month (subject to extensions permitted by law). We may need to verify your identity.
+
+If you are located in the European Union, the United Kingdom, or Switzerland, you may also exercise your data subject rights through Prighter Group and its local partners, which we have appointed as our privacy representative in these jurisdictions.
+
+To submit a privacy-related request through our representative, please visit the following Trust Center:
+
+Prighter Trust Center
+
+https://app.prighter.com/portal/seegene
+
+In addition, You may object at any time to the processing of your Personal Data for direct marketing, including profiling related to direct marketing. Where applicable, you also have the right not to be subject to a decision based solely on automated processing that produces legal or similarly significant effects.
+
+If you are in the EEA, you also have the right to lodge a complaint with the local data protection authority when you believe that we have not complied with applicable data protection laws in relation to processing your Personal Data. You can lodge a complaint with the authority in the country of your habitual residence, place of work, or place of the alleged infringement: Our Members | European Data Protection Board
+
+7. DATA SECURITY
+
+We have implemented technical and organizational measures to safeguard the Personal Data in our custody and control. It includes the following:
+
+[Administrative Measures]
+
+Promptly responding to changes in laws/regulations and strengthening management standards.
+
+Establishing policies and guidelines, providing regular training on information security and personal data protection.
+
+Minimizing the number of personnel authorized to process Personal Data.
+
+[Technical Measures]
+
+Access control for systems processing Personal Data (individual accounts, passwords, restricted authority, access logs, monitoring).
+
+Encryption of Personal Data during storage and transmission (e.g., industry-standard hashing and salting techniques).
+
+Protection against hacking or viruses through antivirus programs, intrusion detection/prevention, and 24-hour monitoring.
+
+Ongoing application of appropriate measures in response to new security technologies.
+
+[Physical Measures]
+
+Designating data centers and storage rooms as controlled areas with restricted access.
+
+We will do our best to keep our systems, websites, and information secure from unauthorized access or misuse. However, because the internet is an open network, we cannot guarantee that any information you send to us or that we store will be completely safe from being accessed by others.
+
+You also play an important role in keeping your Personal Data secure. Please do not share your username, password, or any other login information with anyone. We also recommend that you use different passwords for different websites or apps. If you think your username or password may have been compromised, please contact us using the details below.
+
+8.	MINORS
+
+The Sites are not intended for individuals under the age of 16, unless a lower or higher age threshold applies under applicable local law, in which case such threshold will apply. We do not knowingly collect Personal Data from children. Where appropriate, we may implement reasonable measures to verify age and to prevent the collection of Personal Data from children.
+
+If you are under the applicable age threshold, please do not provide any Personal Data. If we become aware that we have collected Personal Data from a child without appropriate authorization, we will take steps to delete such information promptly. If you believe that a child has provided Personal Data to us, please contact us using the details below in the Section 12 of this Notice.
+
+9. COOKIES AND SIMILAR TECHNOLOGIES
+
+9.1 Cookies.
+
+We use cookies and similar technologies (such as web beacons, pixels, and log files) to collect and use information about your interactions with our Sites. These technologies allow us to operate the Sites, improve performance, analyze user behavior, and, where permitted, provide personalized content and advertising.
+
+9.2 Types of Cookies We Use
+
+We use the following categories of cookies:
+
+(A) Strictly Necessary Cookies. These cookies are essential for the operation of the Sites and cannot be switched off. They are used for core functionalities such as security, network management, and accessibility.
+
+Legal basis: Legitimate interests (GDPR Art. 6(1)(f)) or necessity for service provision.
+
+(B) Functional Cookies. These cookies enable enhanced functionality and personalization (e.g., remembering user preferences).
+
+Legal basis: Consent (GDPR Art. 6(1)(a)), where required under applicable law; or legitimate interests (GDPR Art. 6(1)(f)) where such cookies are strictly limited to user-requested functionalities and do not significantly impact user privacy.
+
+(C) Analytics Cookies. These cookies allow us to measure and analyze how visitors use the Sites, including traffic patterns and usage trends, in order to improve our services.
+
+Legal basis: Consent (GDPR Art. 6(1)(a)), where required under applicable law.
+
+(D) Advertising and Targeting Cookies. These cookies may be used to deliver relevant advertisements and to measure the effectiveness of advertising campaigns. They may track browsing behavior across websites.
+
+Legal basis: Consent (GDPR Art. 6(1)(a)).
+
+9.3 Google Analytics and Behavioral Information
+
+We use Google Analytics, a web analytics service provided by Google LLC, to collect information such as:
+
+Page visit records
+
+Number of visitors
+
+Session duration
+
+Number of page views
+
+Browser and device information
+
+IP address (processed in a truncated or anonymized form where applicable)
+
+This information helps us understand user behavior, improve services, and optimize website performance. We configure Google Analytics to minimize data collection, including where applicable:
+
+IP anonymization
+
+Limited retention settings
+
+Deactivation of unnecessary advertising features
+
+Retention: Data collected via Google Analytics is retained for up to 14 months.
+
+PLEASE NOTE: Behavioral information collected through cookies may be treated as Personal Data under applicable data protection laws where it can be linked to an identifiable individual.
+
+9.4 Legal Basis and Consent (EEA/UK/Switzerland)
+
+Where required by applicable law (including in the EEA, UK, and Switzerland), we will request your prior consent before placing non-essential cookies (such as analytics and advertising cookies) on your device. You can manage or withdraw your cookie preferences at any time through our Cookie Preference Center.
+Cookie Settings
+Strictly necessary cookies will be used without consent where permitted by law.
+
+9.5 How to Control or Block Cookies
+
+You have the right to decide whether to accept or reject cookies. You may:
+
+Adjust your browser settings to block or delete cookies; or
+
+Use our Cookie Preference Center to manage your preferences.
+
+Please note that blocking certain cookies may affect the functionality of the Sites.
+
+Browser-based controls include:
+
+[Edge]
+
+1) Open Settings → Cookies and site permissions
+
+2) Select Manage and delete cookies and site data
+
+3) Configure permissions
+
+[Chrome]
+
+1) Open Settings → Privacy and security
+
+2) Select Cookies and other site data
+
+3) Configure settings
+
+[Chrome (Android)]
+
+1) Settings → Site settings
+
+2) Cookies → Allow or block
+
+[Safari (iOS)]
+
+1) Settings → Safari
+
+2) Configure cookie preferences
+
+※ You may also install the Google Analytics opt-out browser add-on:
+
+https://tools.google.com/dlpage/gaoptout
+
+9.6 Cross-Border Transfers
+
+Cookie-related data may be transferred to and processed in countries outside your country of residence, including the United States, where our third-party service providers (such as Google) operate. Where required by law, we rely on appropriate safeguards (such as Standard Contractual Clauses) to protect such transfers.
+
+9.7 Further Information
+
+For more detailed information about the cookies we use, including cookie names, providers, and retention periods, please refer to our Cookie Notice.
+
+10. REPRESENTATIVE FOR DATA SUBJECTS IN THE EU, UK AND SWITZERLAND
+
+We value your privacy and your rights as a data subject and have therefore appointed Prighter Group with its local partners as our privacy representative and your point of contact for the following regions:
+
+EU GDPR Representative
+
+EU GDPR Rep
+
+UK GDPR Representative
+
+UK GDPR Rep
+
+Swiss FADP Representative
+
+Swiss DSG REP
+
+Prighter gives you an easy way to exercise your privacy-related rights (e.g. requests to access or erase personal data). If you want to contact us via our representative, Prighter or make use of your data subject rights, please visit the following website: https://app.prighter.com/portal/seegene
+
+11. CHANGES TO THIS NOTICE
+
+We may update this Notice from time to time as our services and privacy practices change, or as required by law. If updated, we will post a notice of the changes and the updated Notice will take effect seven (7) days after the date of posting. However, if the proposed changes are significant, we will provide 30-day notice in advance.
+
+The effective date of the current Notice is posted below, and we encourage you to visit our Sites periodically to stay informed about our privacy practices. We will post the updated version of the Notice on our Sites.
+
+12. CONTACT
+
+If you have any questions or comments regarding the Notice or wish to exercise your rights, please contact us here:
+
+Chief Privacy Officer
+
+25F, 209, Jamsil-ro, Songpa-gu
+
+Seoul, 05552, Republic of Korea
+
+Email: dataprotection@seegene.com
+
+If you are located in the European Union, the United Kingdom, or Switzerland, you may also contact Prighter Group and its local partners, which act as our appointed privacy representative in these jurisdictions.
+
+Privacy-related inquiries and requests may be submitted through the following Trust Center:
+
+Prighter Trust Center
+
+https://app.prighter.com/portal/seegene
+
+Revision Date of Privacy Policy: 11 Aug 2026
+
+OUR COMPANY
+
+About Seegene
+
+Technology
+
+Global Network
+
+Technology-Sharing Initiative
+
+STAgora™
+
+PRODUCTS
+
+Overview
+
+Assays
+
+Extraction
+
+Instruments
+
+Software
+
+eDoc
+
+MEDIA
+
+Media Center
+
+INVESTORS
+
+Earnings Release
+
+Financial Statement
+
+SUSTAINABILITY
+
+ESG Overview
+
+Environmental
+
+Social
+
+Governance
+
+Reports & Certifications
+
+Contact Us
+
+Seegene
+
+Privacy Policy
+
+Terms of Use
+
+Cookie Policy
+
+Accessibility
+
+Subscribe to our newsletter
+SUBSCRIBE NOW
+
+Not all Seegene products and technologies described on this website may be available in your country, as commercial availability is subject to local laws and regulatory requirements. Please contact the local Seegene representative of your country for further details and product availability. Access to or use of the information provided on this website may be restricted or prohibited in the country of your origin due to applicable legal, regulatory, registration, or usage requirements. We do not take any responsibility for non-compliance with such local requirements.
+
+©2026 Seegene Inc. All rights reserved.
+
+Family Site
+
+Seegene Medical Foundation
+
+BREX
+
+Dhandy Mecha
+
+Pentaworks
+
+theme
+
+우리는 소셜 미디어 기능의 제공과 데이터 분석 및 본 사이트가 올바로 동작하고 개인화된 콘텐츠와 광고를 제공하기 위해 쿠키를 사용하고 있습니다. 회사 사이트에 대한 귀하의 사용 정보를 회사의 소셜 미디어, 광고 및 분석 협력사와 공유합니다. 쿠키 정책 개인정보 처리방침
+
+쿠키 설정 모두 거부 모든 쿠키 허용
+
+회사 로고
+
+사생활 보호
+
+필수 쿠키
+
+성능 관련 쿠키
+
+광고 쿠키
+
+사생활 보호
+
+어떤 웹사이트를 방문하더라도 해당 웹사이트는 주로 쿠키 형태로 브라우저에 정보를 저장하거나 검색할 수 있습니다. 이러한 정보는 귀하, 귀하의 기본 설정 또는 귀하의 기기에 관한 것일 수 있으며, 주로 사이트가 예상대로 작동하도록 하는 데 사용됩니다. 이 정보는 일반적으로 귀하를 직접 식별하지는 않지만, 보다 개인화된 웹 경험을 제공할 수 있습니다. 당사는 귀하의 개인정보 보호 권리를 존중하므로 일부 유형의 쿠키를 허용하지 않도록 선택할 수 있습니다. 자세한 내용을 확인하고 기본 설정을 변경하려면 각 카테고리 제목을 클릭하십시오. 일부 유형의 쿠키를 차단하면 사이트 이용 경험 및 당사가 제공할 수 있는 서비스에 영향을 미칠 수 있습니다.
+
+쿠키 정책개인정보 처리방침
+
+필수 쿠키
+
+항상 활성화
+
+이 쿠키는 웹사이트의 기능을 위해 필수적이며, 회사 시스템 내에서 종료할 수 없습니다. 이 쿠키는 개인정보 선호도, 로그인 또는 양식 작성과 같은 서비스 요청에 해당하는 귀하의 행위에 따라서만 주로 설정됩니다. 귀하의 브라우저에서 이 쿠키를 차단하거나 쿠키에 대해 알림 설정을 할 수 있지만, 이 경우 해당 사이트의 일부 기능이 동작하지 않을 수 있습니다.
+
+쿠키 세부 정보
+
+성능 관련 쿠키
+
+성능 관련 쿠키
+
+이 쿠키는 방문자 수, 데이터 트래픽 정보를 확인해 회사 사이트의 성능을 측정하고 개선할 수 있도록 합니다. 또한 가장 인기가 많거나 인기가 적은 페이지를 확인하며 방문자가 사이트를 이동하는 방법을 확인할 수 있도록 합니다. 쿠키가 수집하는 모든 정보는 누적되며 익명 처리됩니다. 쿠키를 허용하지 않으면 귀하가 회사 사이트에 방문한 시기를 알 수 없습니다.
+
+쿠키 세부 정보
+
+광고 쿠키
+
+광고 쿠키
+
+이 쿠키는 회사의 광고 협력사가 회사 사이트에 설정한 것입니다. 해당 협력사는 귀하의 관심사에 대한 프로파일을 만들고 다른 사이트에서도 관련 광고를 표시하기 위해 이 쿠키를 사용합니다. 이 쿠키는 귀하의 브라우저와 기기를 식별함으로써 동작합니다. 이 쿠키를 허용하지 않으면 다른 웹사이트에서 회사가 제공하는 맞춤형 광고를 경험할 수 없습니다.
+
+쿠키 세부 정보
+
+Back Button
+쿠키 목록
+
+Filter Button
+
+Consent Leg.Interest
+
+checkbox label label
+
+checkbox label label
+
+checkbox label label
+
+Clear
+
+checkbox label label
+
+Apply Cancel
+
+내 선택 확인
+모두 거부 모두 허용
+
+Powered by Onetrust

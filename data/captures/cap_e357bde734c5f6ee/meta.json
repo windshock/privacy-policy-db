@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e357bde734c5f6ee",
+ "org_id": "org:고려대학교구로병원",
+ "source_id": "src_0d11c89b1e7e9a2a",
+ "requested_url": "https://guro.kumc.or.kr/kr/service/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:59+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://guro.kumc.or.kr/kr/service/privacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://guro.kumc.or.kr/kr/service/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5a29ca0e6d21192465fde6b0fb0ab1c595bac84502d8b57ce9d7e76728cf3cc7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "5a29ca0e6d21192465fde6b0fb0ab1c595bac84502d8b57ce9d7e76728cf3cc7",
+   "bytes": 41689,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b1381c2ae308b92969ca1c7976a6fce4033770f4f7a50604377651b9f7cc2a11",
+   "bytes": 9125,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9daa728d76b46f34d072c66305cf9825ad1d512b9231f48fcf89093139fe83d7",
+   "bytes": 154043,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "34dfdb5812cc18e32aa49d57315fc4678cf137c4d339a738ace2c2a93902298c",
+   "bytes": 7049,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_532324459d469f44"
+}

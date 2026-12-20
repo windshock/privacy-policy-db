@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_76b672c4523621d9",
+ "org_id": "org:줌인터넷",
+ "source_id": "src_18d07a8478e20df6",
+ "requested_url": "https://estaid.ai:443/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://estaid.ai/privacy",
+ "http_status": 200,
+ "title": "요청하신 페이지를 찾을 수 없습니다.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://estaid.ai/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3dcfcf990cd96a8b6e274e973d842689c02a5bad853f21097456e6a5c6efc16f",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='요청하신 페이지'",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3dcfcf990cd96a8b6e274e973d842689c02a5bad853f21097456e6a5c6efc16f",
+   "bytes": 482,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eca3255e6eddeb0f2a641d5e90e5c6369f7c0742570a9f05f8c6c83051b25a28",
+   "bytes": 2780,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dab3be79ece2217309d995dbcef4ac7dc032a9cbb581e06ade80c51065b667e0",
+   "bytes": 1976,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3c8a4385ea686ced"
+}

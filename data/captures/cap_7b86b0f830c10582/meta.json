@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_7b86b0f830c10582",
+ "org_id": "org:힐링페이퍼",
+ "source_id": "src_f746b241a9f4642d",
+ "requested_url": "https://healingpaper.notion.site/231020-237d9338d3d4811b8c44cc3164a5540f",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:41:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://healingpaper.notion.site/hr-privacy-policy-recruitment",
+ "http_status": 200,
+ "title": "입사지원자 개인정보 처리방침(261001~)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://healingpaper.notion.site/hr-privacy-policy-recruitment"
+  },
+  {
+   "index": 1,
+   "url": "https://aif.notion.com/aif-production.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "435f0bd7d7fc4783a4cec69f9ef7db67529a7885e9f73bf8f76ca9f4896ac5fd",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 47,
+ "files": {
+  "text.txt": {
+   "sha256": "435f0bd7d7fc4783a4cec69f9ef7db67529a7885e9f73bf8f76ca9f4896ac5fd",
+   "bytes": 5517,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f7c0940109604a8cfaff3bf9db5c3add50a0038abd4975b6f89b047f9b45a830",
+   "bytes": 3460,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "30ff59dcd0d3ef361f904254f2de48c6607c9092efe90b5187ece91828bbecdb",
+   "bytes": 121768,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e2fb3ed96c5db8e73b9484f4850712599e68f7c4dd422ff0c86a2436774f6741",
+   "bytes": 898349,
+   "committed": false
+  }
+ }
+}

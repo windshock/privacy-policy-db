@@ -1,0 +1,108 @@
+{
+ "capture_id": "cap_55436fe1adbfa9ab",
+ "org_id": "org:롯데렌탈",
+ "source_id": "src_124aa738d591161d",
+ "requested_url": "https://www.lotterentacar.net/hp/kor/terms/personalInfo.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:16:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lotterentacar.net/hp/kor/terms/personalInfo.do",
+ "http_status": 200,
+ "title": "롯데렌터카",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lotterentacar.net/hp/kor/terms/personalInfo.do"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://astg.widerplanet.com/delivery/storage"
+  },
+  {
+   "index": 3,
+   "url": "https://lotterental.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.lotterentacar.net"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  },
+  {
+   "index": 8,
+   "url": "about:blank"
+  },
+  {
+   "index": 9,
+   "url": "about:blank"
+  },
+  {
+   "index": 10,
+   "url": "about:blank"
+  },
+  {
+   "index": 11,
+   "url": "about:blank"
+  },
+  {
+   "index": 12,
+   "url": "about:blank"
+  },
+  {
+   "index": 13,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-8fda79f4cc3ce244ccb9d090e209eefa-s1797790618.491524%7Cetc%7Cwebview-504wfb&qsc=13qpt43"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a280519c7f60a88997b908f346c0525e018e67ae168612f11de7f7c1b73b3c1c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "a280519c7f60a88997b908f346c0525e018e67ae168612f11de7f7c1b73b3c1c",
+   "bytes": 79199,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "040f6effd6b4c5c9db9ecfd5b9cce385b9ff3c359c7c4db33fdf722b41aacb75",
+   "bytes": 48549,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "383f9491b53191cf68a19c9de61705f345e61b78483825ab4e4f4f667a0c6090",
+   "bytes": 1649587,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b4f5dc4740dfc03c4b0322e7458559c9bcedf499184fd8bf144ebb3dae38b1c3",
+   "bytes": 77209,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e85bb38e5605ff2c"
+}

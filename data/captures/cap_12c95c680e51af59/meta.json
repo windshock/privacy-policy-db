@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_12c95c680e51af59",
+ "org_id": "org:대우건설",
+ "source_id": "src_7d14f84d6c00a5f8",
+ "requested_url": "https://daewooenc.com/guide/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://daewooenc.com/guide/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 이용안내 | 대우건설",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://daewooenc.com/guide/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a331d32b0df6bc808ead6463451e7f33c6ccda8a9535338acc2fd97b9a64a96f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a331d32b0df6bc808ead6463451e7f33c6ccda8a9535338acc2fd97b9a64a96f",
+   "bytes": 14299,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e0fe80f803999a341f893015fff608197dc7791e9109644d99876d9817787d8c",
+   "bytes": 319,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d406102e99e129a49d54cb563ffaa9494c23a8aeb6c74784587d66a57e455530",
+   "bytes": 53739,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2e28ca4c92b589387a01da82b5acb84791678dc1083e8ef58e80b3bf682eb59c",
+   "bytes": 13877,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d402c09d706e6cb8"
+}

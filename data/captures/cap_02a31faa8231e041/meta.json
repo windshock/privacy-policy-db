@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_02a31faa8231e041",
+ "org_id": "org:에코프로머티리얼즈",
+ "source_id": "src_d876b7cf3bef336c",
+ "requested_url": "https://ecopro.co.kr/privacy_policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:32+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ecopro.co.kr/privacy_policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | EcoPro",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ecopro.co.kr/privacy_policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fe3cc951d4d24e84a75cc518ea7f402304d403ae34e405dc3fb6d5de72ceaf3a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "fe3cc951d4d24e84a75cc518ea7f402304d403ae34e405dc3fb6d5de72ceaf3a",
+   "bytes": 20338,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "016b1b1dee2c74ee7f7f3b94df03fce92efef923b5900ac25435404d37f00e2e",
+   "bytes": 463,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "22fc43bf8df923758917c705835679beb51956a97a288ea7dfe26d1be2880663",
+   "bytes": 62622,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bc60924a262b5473dd6413e71481e2095b8eac949713e7f08097309f49441c29",
+   "bytes": 12215,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_1a814446ef1ca9fa"
+}

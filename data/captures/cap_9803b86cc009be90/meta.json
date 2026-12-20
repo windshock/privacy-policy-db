@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_9803b86cc009be90",
+ "org_id": "org:데브시스터즈",
+ "source_id": "src_58c9d8fe01297df7",
+ "requested_url": "https://policy.devsisters.com/ko/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:08+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://policy.devsisters.com/ko/privacy/?date=2026-06-02",
+ "http_status": 200,
+ "title": "Devsisters Policies | 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://policy.devsisters.com/ko/privacy/?date=2026-06-02"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "068f1a3062b161df9b868f921e51ee50aa74e712dd2c38e56ce9c407088b4677",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "068f1a3062b161df9b868f921e51ee50aa74e712dd2c38e56ce9c407088b4677",
+   "bytes": 28039,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "07168171a4109a92ebb301b43e96e71ac027350280135e46d4e0d235f2c7f77a",
+   "bytes": 8696,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9878d03fc9693d0dfa6d6f7fd65661735890362471560a584944dcba1012370c",
+   "bytes": 92033,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e5e9d05c64ed5404873fd16779b70cf5730dd1ac3c3f9a425b3c755132192b6e",
+   "bytes": 259321,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_78841b42b186aed8"
+}

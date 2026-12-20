@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_bdd97899f2f47210",
+ "org_id": "org:CJENM커머스부문",
+ "source_id": "src_64bc73f8ed8e1e0e",
+ "requested_url": "https://base.cjonstyle.com/p/customercenter/noticeList?bbsNo=85279",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://base.cjonstyle.com/p/customercenter/noticeList?bbsNo=85279",
+ "http_status": 200,
+ "title": "취향공감 라이브쇼핑 - CJ ONSTYLE",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://base.cjonstyle.com/p/customercenter/noticeList?bbsNo=85279"
+  },
+  {
+   "index": 1,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 2,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-304041311b26743ef13f57529994c4ea-s1797789869.82629%7Cetc%7Cwebview-7irbx&qsc=1t7s2yf"
+  },
+  {
+   "index": 3,
+   "url": "https://gum.criteo.com/syncframe?topUrl=base.cjonstyle.com&origin=onetag&ceid=874509bf-24ea-4f53-95f3-95d143cef258&page_view_id=675f3558-2fa1-458a-a2e1-c1aac92d0513#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22cjonstyle.com%22,%22topUrl%22:%22base.cjonstyle.com%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22710e8051-aae9-4d2b-84fd-8f7cd7750cfa%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c7c755a31a595811f8deea77be9fc7d05c3fc3b4360de3ff058e7a0680da4759",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=officer,outsourcing,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 32,
+ "files": {
+  "text.txt": {
+   "sha256": "c7c755a31a595811f8deea77be9fc7d05c3fc3b4360de3ff058e7a0680da4759",
+   "bytes": 15588,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8281e33c36d578de1be6030285e9a2f4bd0788a799c546202d1ffd450175859c",
+   "bytes": 2101,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a82a8d04ae99c7b9438d7c8464e8cc68c8088f3f76296e5edc083542319473e5",
+   "bytes": 256004,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9849e95036028f5a46d01f27f0af4370518b4c475191f95f8c95a8cfb5437629",
+   "bytes": 70849,
+   "committed": false
+  }
+ }
+}

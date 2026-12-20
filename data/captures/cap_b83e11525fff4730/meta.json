@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b83e11525fff4730",
+ "org_id": "org:인하대학교의과대학부속병원",
+ "source_id": "src_b72ce80f43d66ae6",
+ "requested_url": "https://inha.com/page/about/notice/168412",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:30:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://inha.com/page/about/notice/168412",
+ "http_status": 200,
+ "title": "인하대병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://inha.com/page/about/notice/168412"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "399f03b9642aebda9332dec102dc77e9d94d5c00efa7ec1b14afcd0d53a37358",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,purpose,retention,subject_rights,title",
+ "tables": 2,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "399f03b9642aebda9332dec102dc77e9d94d5c00efa7ec1b14afcd0d53a37358",
+   "bytes": 10033,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "601ce2cf3b3a8c597e563fe72db9aea91c0030bb6f2c09acec02f9359f6c8cdf",
+   "bytes": 2975,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eaba2b69ad3c3ccffc73e9e7a7c700242eec506f382f7c68db00cfc4c17f86bc",
+   "bytes": 56542,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4c7038db72128ee3b73a195a5d2ac7cfe13121294751a84d77b8c3327977ab82",
+   "bytes": 15827,
+   "committed": false
+  }
+ }
+}

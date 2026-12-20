@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_432f022b99e23709",
+ "org_id": "org:제이더블유중외제약",
+ "source_id": "src_ab5aee91e8f3b836",
+ "requested_url": "https://jw-pharma.co.kr/pharma/ko/util/privacy.jsp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:30:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://jw-pharma.co.kr/pharma/ko/util/privacy.jsp",
+ "http_status": 200,
+ "title": "JW중외제약",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://jw-pharma.co.kr/pharma/ko/util/privacy.jsp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "dd3c960ee4b8919763fa945970b4ac8934fd89c214961bef57d678dd42fb77a3",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "dd3c960ee4b8919763fa945970b4ac8934fd89c214961bef57d678dd42fb77a3",
+   "bytes": 12173,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e2078afafa4370d9dd58bc477617d7bbee521a057cb8c6cd728912be145a90ad",
+   "bytes": 2920,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "30cc4f4137b45446b638cfe58176ebeacc6cef6df3fe05d91f30cfafa158e513",
+   "bytes": 32129,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d282a1509b3e0e649d17af9a3f8913d70ecd65cf82375c57e499ee268b400307",
+   "bytes": 10274,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b4cc93b3bf76c7f5"
+}

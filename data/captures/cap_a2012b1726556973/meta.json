@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_a2012b1726556973",
+ "org_id": "org:삼성서울병원",
+ "source_id": "src_51f57a1fda67fafc",
+ "requested_url": "https://samsunghospital.com/home/member/protect.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:19:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samsunghospital.com/home/member/protect.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 삼성서울병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samsunghospital.com/home/member/protect.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9fcbba749a1b3093b2cb5993848e0831dff56c5a2ef133de4764ef1479420442",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 42,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "9fcbba749a1b3093b2cb5993848e0831dff56c5a2ef133de4764ef1479420442",
+   "bytes": 156732,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4b58dc5932da1cb5862ad03da60705d2d24171245dd580e7d55114a854b9b23a",
+   "bytes": 113298,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "966264f5f13d6bcda71c22d60d8d8200f9ba5e822adc2727070dca8d561a9c6a",
+   "bytes": 323397,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "86b2f7da427355978b4e7542afb26a8cde29f630a704a73b544de2d2f32bdcc7",
+   "bytes": 63444,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_0d2d6ddf1366fe96"
+}

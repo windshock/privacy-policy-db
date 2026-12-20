@@ -1,0 +1,116 @@
+{
+ "capture_id": "cap_af9dbc1144a51951",
+ "org_id": "org:위닉스",
+ "source_id": "src_dc3e1c2905cb6148",
+ "requested_url": "https://winix.com/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:28:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://winix.com/terms/privacy",
+ "http_status": 200,
+ "title": "위닉스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://winix.com/terms/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 3,
+   "url": "https://astg.widerplanet.com/delivery/storage"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  },
+  {
+   "index": 5,
+   "url": "about:blank"
+  },
+  {
+   "index": 6,
+   "url": "about:blank"
+  },
+  {
+   "index": 7,
+   "url": "about:blank"
+  },
+  {
+   "index": 8,
+   "url": "about:blank"
+  },
+  {
+   "index": 9,
+   "url": "about:blank"
+  },
+  {
+   "index": 10,
+   "url": "about:blank"
+  },
+  {
+   "index": 11,
+   "url": "about:blank"
+  },
+  {
+   "index": 12,
+   "url": "about:blank"
+  },
+  {
+   "index": 13,
+   "url": "https://astg.widerplanet.com/delivery/storage?request_id=null&wp_uid=2-bd4917ee0e722c1b3b55fe6bf673086f-s1797791335.836022%7Cetc%7Cwebview-urlapl&qsc=1vifcog"
+  },
+  {
+   "index": 14,
+   "url": "https://gum.criteo.com/syncframe?topUrl=winix.com&origin=onetag&ceid=c1684cff-9781-4322-b092-6f8df84aace7&page_view_id=80389dd4-3b86-401b-a74d-6da7c4f24b38#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22winix.com%22,%22topUrl%22:%22winix.com%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%223314e9f8-ccbb-4a99-9ce2-90f5e31dc5ab%22}"
+  },
+  {
+   "index": 15,
+   "url": "https://widget2.vreview.tv/overlay-widget"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6b552cc261cabea81bbc3d26c2183fe1b3902cf3d0f0891ebad8622efc992baf",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 17,
+ "files": {
+  "text.txt": {
+   "sha256": "6b552cc261cabea81bbc3d26c2183fe1b3902cf3d0f0891ebad8622efc992baf",
+   "bytes": 18336,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9f039a50349f3c8efbb31c65444898ee0c918930e47deb4f87742b865e592008",
+   "bytes": 4358,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "5d4710d567379513cd3fe89ace77d094e9320a567fb21e3e9fdc07d15a29c892",
+   "bytes": 555541,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8ae24873ec3732c7d84ef6f0bbe84205c8d6dcb54708433ca2778b3240ca5f3e",
+   "bytes": 196934,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dbfe69a843f48d9a"
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_76301eaab23648ed",
+ "org_id": "org:넷플릭스서비시스코리아",
+ "source_id": "src_f19739428d700250",
+ "requested_url": "https://help.netflix.com/legal/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:13:52+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://help.netflix.com/legal/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 넷플릭스 고객 센터",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://help.netflix.com/legal/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5bb5de209220fd0985ad14af2367721271d2032d4e6cdeb9cae94b902c425a1c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=officer,outsourcing,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 11,
+ "files": {
+  "text.txt": {
+   "sha256": "5bb5de209220fd0985ad14af2367721271d2032d4e6cdeb9cae94b902c425a1c",
+   "bytes": 71708,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7c80dd31118c8adf65f03e3f668cada3ef781410b2b55404320ba26b2b658aef",
+   "bytes": 339620,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "38d51b8a208e0066a49f7626b628080bd75dd8c36001e7b0f3a8e52b35a0ae47",
+   "bytes": 86689,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9e230631200a860b"
+}

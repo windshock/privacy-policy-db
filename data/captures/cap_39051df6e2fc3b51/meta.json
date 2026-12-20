@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_39051df6e2fc3b51",
+ "org_id": "org:계양전기",
+ "source_id": "src_6d3b1c97cf722f09",
+ "requested_url": "https://keyang.co.kr/front/term/privacy_policy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://keyang.co.kr/front/term/privacy_policy.do",
+ "http_status": 200,
+ "title": "계양전기",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://keyang.co.kr/front/term/privacy_policy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "34e3b8ee1dbf49f3afd284209250ace62f2ef1f10bd4325006c21f69647ba3f0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "34e3b8ee1dbf49f3afd284209250ace62f2ef1f10bd4325006c21f69647ba3f0",
+   "bytes": 20321,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6d18f650e2167e76d21677755aa8d01acc0f213dde59e5d811a6e371b870ccca",
+   "bytes": 48189,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ad61bce4e8307f8bed270a22d5ba285894e027250038959de93eb932756f53c0",
+   "bytes": 11127,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3857315f130e118e"
+}

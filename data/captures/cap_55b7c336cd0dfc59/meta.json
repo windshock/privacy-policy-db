@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_55b7c336cd0dfc59",
+ "org_id": "org:인카금융서비스",
+ "source_id": "src_15fe605c715fcfcd",
+ "requested_url": "https://incar.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:30:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://incar.co.kr/privacy",
+ "http_status": 200,
+ "title": "인카금융서비스(주) - 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://incar.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "385368ed8d064c0b3549eb7759da479a337f4c08ce9531c6c09319c9e4b12331",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "385368ed8d064c0b3549eb7759da479a337f4c08ce9531c6c09319c9e4b12331",
+   "bytes": 33967,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c2a0dc5d8caf6991b39142a9d198b74c21889ba822c194eb4995d3bd400c4dd0",
+   "bytes": 5640,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "17d63c209386e993b6a5cbbcd2365454a4c17c9247734ac69fcd133914ae957d",
+   "bytes": 56060,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "566d9d683d83eded63c29209b03e14d34bbf9c1827aa258e2f5e74f15e4fc6f1",
+   "bytes": 16940,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b852ed2968823f9f"
+}

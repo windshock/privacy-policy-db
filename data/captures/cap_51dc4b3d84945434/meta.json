@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_51dc4b3d84945434",
+ "org_id": "org:동원산업",
+ "source_id": "src_5649bc1737145697",
+ "requested_url": "https://www.dongwon.com/kr/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.dongwon.com/kr/policy/privacy",
+ "http_status": 200,
+ "title": "동원그룹",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.dongwon.com/kr/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4c9ff870ec4b5d9368920dd04e26b1df01c2a5da78a385c39dd42a25ce5f363a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "4c9ff870ec4b5d9368920dd04e26b1df01c2a5da78a385c39dd42a25ce5f363a",
+   "bytes": 14252,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a1c6e58753025a21b89021db3083842eee948ecde6bebc8c943ca1da22a15800",
+   "bytes": 263,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4f2c65c302eb35cfb048a61cfab738a9c1ee12fdfc391e38b7ffcdc809a8a215",
+   "bytes": 62342,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "13b9b31d6d30992aa6f83a7eef12718e9f4eb3c4e20c7a38ec09997ea42fc90e",
+   "bytes": 18650,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_5d8c29b3256a8677",
+ "org_id": "org:홈앤쇼핑",
+ "source_id": "src_1af2e52b530d6868",
+ "requested_url": "https://www.hnsmall.com/contents/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:40:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.hnsmall.com/contents/privacy.do",
+ "http_status": 200,
+ "title": "HOME & SHOPPING",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hnsmall.com/contents/privacy.do"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://www.googletagmanager.com/ns.html?id=GTM-WKD8898"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a54f320d2c3538813ff06db1e2fee4861191f1558111107f295f4d2a6aa1ce52",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 17,
+ "files": {
+  "text.txt": {
+   "sha256": "a54f320d2c3538813ff06db1e2fee4861191f1558111107f295f4d2a6aa1ce52",
+   "bytes": 64994,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5cb5dc51de1bfacd2c39d5a328cdf50b02b89238a009eb69f8e7caeb69960aa1",
+   "bytes": 30006,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1f0e51cf63e2aa76aeff4b4e1b1b925ba630cb4d96c0f673c2f65277a28ba5d1",
+   "bytes": 195805,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d630c473f20f0e9e47593d2ec94df94a666faf08ee6e8b0e8906272ddcffbc8c",
+   "bytes": 54032,
+   "committed": false
+  }
+ }
+}

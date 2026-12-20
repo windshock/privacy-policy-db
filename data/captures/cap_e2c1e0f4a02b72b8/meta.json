@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e2c1e0f4a02b72b8",
+ "org_id": "org:녹십자",
+ "source_id": "src_4236aac422941256",
+ "requested_url": "https://www.gcbiopharma.com/kor/util_private.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:13:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.gcbiopharma.com/kor/util_private.do",
+ "http_status": 200,
+ "title": "GC녹십자",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.gcbiopharma.com/kor/util_private.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "03aff7d81e020ca7cf64ada93a83cbcc6a8509a09eebb7f7256ee7d42974f59d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "03aff7d81e020ca7cf64ada93a83cbcc6a8509a09eebb7f7256ee7d42974f59d",
+   "bytes": 13817,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1dfadd049aa0a3d0dd24c9ea0b4f095996a6ab027d83b733f7113f5fbde88c36",
+   "bytes": 1241,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "278bd29d3428dcd0d24e5aa99195e85e5da22cf2f72634abb0eb7aed2d6e3283",
+   "bytes": 34013,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c8c5af8ddff4a28730d99be17045eb9b3b9ad2e13efee1b41d153005ea870d64",
+   "bytes": 10392,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f8830203eab4da20"
+}

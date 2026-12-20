@@ -1,0 +1,71 @@
+{
+ "capture_id": "cap_3dd2e4d42bf5d0c3",
+ "org_id": "org:한진정보통신",
+ "source_id": "src_a85e4ad13d995025",
+ "requested_url": "https://www.hist.co.kr/terms/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:38:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hist.co.kr/terms/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 한진정보통신",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hist.co.kr/terms/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdVgUIrAAAAALKbV--9NxNLPXp83r6cFR9w1Mn3&co=aHR0cHM6Ly93d3cuaGlzdC5jby5rcjo0NDM.&hl=ko&v=tbQJ9eKDPgXn3mt5uira3Ok9&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=13wphzl0vn0t"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "80ad2d4326d02c374980f6a11a6c30f5c9ecda3db8e243c8691242e08d5da412",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "80ad2d4326d02c374980f6a11a6c30f5c9ecda3db8e243c8691242e08d5da412",
+   "bytes": 15402,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8d790f1afdddefaa747cb5589277ca1059091a0ad858a306f1b7daeb1dbb7d21",
+   "bytes": 5039,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d642ad35d1e93df824d08072a96b0eb5da89d3e9b51d65f1e06a1f6e21f0abcf",
+   "bytes": 589537,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "60c13170e187bcdddcf5cf12252a186f2b55574815eaaab492222d81615ce8bd",
+   "bytes": 115559,
+   "committed": false
+  }
+ }
+}

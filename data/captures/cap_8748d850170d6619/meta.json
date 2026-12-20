@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8748d850170d6619",
+ "org_id": "org:대림",
+ "source_id": "src_e751903a1b75d2ae",
+ "requested_url": "https://daelim.co.kr/ko/pc/pr-room/news-details.do?seq=1322",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://daelim.co.kr/ko/pc/pr-room/news-details.do?seq=1322",
+ "http_status": 200,
+ "title": "대림 > 홍보센터 > 회사소식",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://daelim.co.kr/ko/pc/pr-room/news-details.do?seq=1322"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4cb8705a1e238cb2e633465999dc3f3b10c99fd6aaa03f01826a02b37300c582",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=officer,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "4cb8705a1e238cb2e633465999dc3f3b10c99fd6aaa03f01826a02b37300c582",
+   "bytes": 3928,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fa4026e34f11c92be1f41c87c55052cd7644b80007c7d5f488ac8100cdcc3e0a",
+   "bytes": 29471,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2910f1bea69dadd740784dc86061152095319d1921802b716302b1a424d580e7",
+   "bytes": 8445,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_78a11c6cdfb80108"
+}

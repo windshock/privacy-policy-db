@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_9d4cd256c72eed96",
+ "org_id": "org:ktcs",
+ "source_id": "src_2c46c8754fd956bf",
+ "requested_url": "https://ktcs.co.kr/privacyPolicy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:26+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ktcs.co.kr/privacyPolicy.do",
+ "http_status": 200,
+ "title": "kt cs - 고객중심 AX 파트너",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ktcs.co.kr/privacyPolicy.do"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a027b64c21d1204244c16f939b2e7e3420f53a537f050b2028bcce1414a8ccd6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 14,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "a027b64c21d1204244c16f939b2e7e3420f53a537f050b2028bcce1414a8ccd6",
+   "bytes": 30679,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "54ec6f39053329576ebb1afffe4dd4c42d1542185913da6b55a33954b3eff982",
+   "bytes": 12573,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4d58e279da309c67d695ea21d73d0dad14d4e049222b6fdc36da630879e2267c",
+   "bytes": 94771,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e15e94e40463053e11cb470d27e7a0bc371cf401dfb2b57e18fc4233edad3719",
+   "bytes": 16911,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_cc0114035469a081"
+}

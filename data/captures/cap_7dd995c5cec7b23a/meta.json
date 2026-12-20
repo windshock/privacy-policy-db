@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_7dd995c5cec7b23a",
+ "org_id": "org:한국아이비엠",
+ "source_id": "src_10f816495cf69093",
+ "requested_url": "https://www.ibm.com/kr-ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:37:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.ibm.com/kr-ko/privacy",
+ "http_status": 200,
+ "title": "IBM 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ibm.com/kr-ko/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "67d1762814114a74db8658d67e301c3bf57f8fb580a8a6c55704644a9917eb2d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 11,
+ "files": {
+  "text.txt": {
+   "sha256": "67d1762814114a74db8658d67e301c3bf57f8fb580a8a6c55704644a9917eb2d",
+   "bytes": 49429,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "78a433eca0062cb81d7dff031caff7971c00663a4ce4a996f112d6e70eaada4d",
+   "bytes": 531790,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6cdad801f8e2ee89308a0751f278700aad960e5300a10e4f3cf2afb476158eaf",
+   "bytes": 70523,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_fdc4c344f36a1f22"
+}

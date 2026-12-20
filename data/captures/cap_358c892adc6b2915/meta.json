@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_358c892adc6b2915",
+ "org_id": "org:케이아이엔엑스",
+ "source_id": "src_fd50787b4f1e3ad2",
+ "requested_url": "https://www.kinx.net/resource/news/?mod=document&uid=349",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:32:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.kinx.net/resource/news/?mod=document&uid=349",
+ "http_status": 200,
+ "title": "KINX 「개인정보처리방침」 개정 안내 | 뉴스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.kinx.net/resource/news/?mod=document&uid=349"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e26bcc2544aa58db80d4a08a352c50b960536818441b82c1feb03ddf421fc5b8",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=outsourcing,title",
+ "tables": 6,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "e26bcc2544aa58db80d4a08a352c50b960536818441b82c1feb03ddf421fc5b8",
+   "bytes": 8126,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aad185987ead2158164f5b8eb25a690adbbdc9d88d7fcbed99b061ed2f308780",
+   "bytes": 4254,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6e7e750d65445b146b9f529ade67f85a6ebd4c45213a02e4f4c9c6976a864f4d",
+   "bytes": 141167,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a5fb3e393862ee4bed284d145c093c36c821ce84ba0ed13851ba333ebbaaca01",
+   "bytes": 32783,
+   "committed": false
+  }
+ }
+}

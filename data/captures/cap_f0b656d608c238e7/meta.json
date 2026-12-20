@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f0b656d608c238e7",
+ "org_id": "org:한국신용데이터",
+ "source_id": "src_2cd156024f4225e4",
+ "requested_url": "https://cashnote.kr/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:37:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://cashnote.kr/privacy/",
+ "http_status": 200,
+ "title": "캐시노트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://cashnote.kr/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2edb63bbad007937fc339c41f8c915632d3a8a61adb0a1da0fd2719624fe5c2f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 130,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "2edb63bbad007937fc339c41f8c915632d3a8a61adb0a1da0fd2719624fe5c2f",
+   "bytes": 496609,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f19d29c14bd3735733a3d164429ad3d665da2d048a7b7d7669688a6a40bf817b",
+   "bytes": 442499,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6211d84bcc37a28f6c42e226d24491ccf06bcd7b48efbf7d1f3427baf8d9ccd9",
+   "bytes": 2162728,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "aec0ececefcee8a9e8324067f737b51278ee8d5df52d5ef34df14057b61fbec0",
+   "bytes": 337422,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_081bef4fdd46a7e0"
+}

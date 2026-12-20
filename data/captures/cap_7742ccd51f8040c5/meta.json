@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_7742ccd51f8040c5",
+ "org_id": "org:롯데에너지머티리얼즈",
+ "source_id": "src_5b7ce65fda24b6f3",
+ "requested_url": "https://lotteenergymaterials.com/utility/notice_detail.do?seq=7",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:17:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lotteenergymaterials.com/utility/notice_detail.do?seq=7",
+ "http_status": 403,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lotteenergymaterials.com/utility/notice_detail.do?seq=7"
+  },
+  {
+   "index": 1,
+   "url": "https://lotteenergymaterials.com/_Incapsula_Resource?CWUDNSAI=23&xinfo=50-14113714-0%200NNN%20RT%281797790629601%20106%29%20q%280%20-1%20-1%200%29%20r%280%20-1%29%20B15%2811%2c25498519%2c0%29%20U24&incident_id=7752000150107665877-108335302099600370&edet=15&cinfo=0b000000&rpinfo=0&cip=211.188.214.200&mth=GET"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "d914fcb0c4fcea063828431d3a0cf5f21286e615e87bd1ed1ff7e03da2c58f21",
+ "doc_quality": "error_page",
+ "quality_basis": "heuristic-v2: terms=-; error='Access Denied'",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "d914fcb0c4fcea063828431d3a0cf5f21286e615e87bd1ed1ff7e03da2c58f21",
+   "bytes": 854,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "fd872eadd4b6a9bc1d4ee976780413dc0f154ac64dbf21eff3bff2870fc0acd3",
+   "bytes": 10821,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "45cf5fdae02bbf60bc9de85650b1a0b2a0efd8ee3e40c86a257719d9dc2354bf",
+   "bytes": 6868,
+   "committed": false
+  }
+ }
+}

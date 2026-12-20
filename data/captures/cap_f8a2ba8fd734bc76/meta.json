@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f8a2ba8fd734bc76",
+ "org_id": "org:팬오션",
+ "source_id": "src_56f516847c5db67e",
+ "requested_url": "https://panocean.com/kor/Policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:35:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://panocean.com/kor/Policy",
+ "http_status": 200,
+ "title": "팬오션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://panocean.com/kor/Policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "23c70bb76a994943b48909229f7cb6f8bcc174b0f5a4e7477a863e4b93283082",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "23c70bb76a994943b48909229f7cb6f8bcc174b0f5a4e7477a863e4b93283082",
+   "bytes": 18080,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2457211741d927ae76ed5302edd419d4fe61bac7953ea12c96135fffb76de3a2",
+   "bytes": 659,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b42d09a5d3765b6651d20bd571d07cfcfeab5d1b63ba4524ac3d4be1a91b0fb6",
+   "bytes": 47920,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bab7ada938b35caf547e8a059a5959938fb3f64a7828d553cb65472fa2475d88",
+   "bytes": 10115,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c2ea65f53196c0d5"
+}

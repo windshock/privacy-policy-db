@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5ff6f93062daeba3",
+ "org_id": "org:인제대학교부산백병원",
+ "source_id": "src_2edba6b2c1fd154d",
+ "requested_url": "https://www.paik.ac.kr/paik/user/bbs/BMSR00070/view.do?menuNo=200152",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:30:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.paik.ac.kr/paik/user/bbs/BMSR00070/view.do?menuNo=200152",
+ "http_status": 200,
+ "title": "인제대학교 백중앙의료원 | 개인정보처리방침(의료원)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.paik.ac.kr/paik/user/bbs/BMSR00070/view.do?menuNo=200152"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c671239bc2e44388c7d410e06e6b161917b897efee6dd90f2e107d140838880b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c671239bc2e44388c7d410e06e6b161917b897efee6dd90f2e107d140838880b",
+   "bytes": 18581,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c6736f182d0c1dfd9b99af4811fc4b3782b15e8ee01afdb3beadbfd9daca307b",
+   "bytes": 1143,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "5338642610555044898e942cd6e0ae6d7152a0759af688a31afe616112972864",
+   "bytes": 68043,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "27bc8fd652dbc85c8ca09a98fed1a07b11eaeede8cc87ecd6edb2f358d71340f",
+   "bytes": 14580,
+   "committed": false
+  }
+ }
+}

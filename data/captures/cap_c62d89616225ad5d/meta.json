@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_c62d89616225ad5d",
+ "org_id": "org:한국제지",
+ "source_id": "src_417d1b0ccc226385",
+ "requested_url": "http://www.hankukpaper.com/en/cs/policiesPrivacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:37:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://www.hankukpaper.com/en/cs/policiesPrivacy.do",
+ "http_status": 200,
+ "title": "Privacy Policy | Hankuk Paper",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://www.hankukpaper.com/en/cs/policiesPrivacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9f7d3ac1802c8877f3d1721819c54a3500d967357bd3c59688410c03451f81df",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "9f7d3ac1802c8877f3d1721819c54a3500d967357bd3c59688410c03451f81df",
+   "bytes": 15715,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bcfb0edfd875f14264d7d43fc7d22b01268cb5bb12ce9e7d74b907e063b97e88",
+   "bytes": 45389,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8b69b4464330665df7de3a15cd283884701358ea671fcfd3c07d2e015936b922",
+   "bytes": 11382,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_e424f8d20d02155e",
+ "org_id": "org:엘아이지넥스원",
+ "source_id": "src_90cbcfad994bc56a",
+ "requested_url": "https://www.ligdefenseaerospace.com/etc/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:57+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ligdefenseaerospace.com/etc/privacy.do",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - LIG Defense&Aerospace",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ligdefenseaerospace.com/etc/privacy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "36b3cf91772d84c365bb631a04684a7835228688b7918b4b7789e43e3549ecec",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "36b3cf91772d84c365bb631a04684a7835228688b7918b4b7789e43e3549ecec",
+   "bytes": 20665,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f9156f196fb2beb3ae3e2e74f5a249e48a5ca93c2b8820fd56db206909d01045",
+   "bytes": 7554,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8c572efaab835a236653669278705b4c79c93077d99eb586d3d19a9325be18a5",
+   "bytes": 105726,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0273126e1802a67a57344d2dc42db52ee89a193519ac3cec402b8112c21f6c3a",
+   "bytes": 13247,
+   "committed": false
+  }
+ }
+}

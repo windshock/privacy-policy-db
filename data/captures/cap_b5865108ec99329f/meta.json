@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_b5865108ec99329f",
+ "org_id": "org:롯데컬처웍스",
+ "source_id": "src_2a7ad55b03cea4c1",
+ "requested_url": "https://www.lottecinema.co.kr/NLCHS/Etc/IndividualInfomationHandlingPolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:17:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lottecinema.co.kr/NLCHS/Etc/IndividualInfomationHandlingPolicy",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 롯데시네마",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lottecinema.co.kr/NLCHS/Etc/IndividualInfomationHandlingPolicy"
+  },
+  {
+   "index": 1,
+   "url": "https://tsn.dmcmedia.co.kr/dmcadcdn/dmctag.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cc76d6367cb1cbc70e5e2ff58050945e9b9ff20f399ba8b94c9c4488231708ff",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 525,
+ "warc_responses": 11,
+ "files": {
+  "text.txt": {
+   "sha256": "cc76d6367cb1cbc70e5e2ff58050945e9b9ff20f399ba8b94c9c4488231708ff",
+   "bytes": 2781378,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8ff8fba1f0c486dc891eaa31b68f9313eccdfb97b0bbe389c435c1f2723ea414",
+   "bytes": 528242,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c5892a2d481a870863b73385f7f574d2ea7eb3a8e2a50b37a900fb0f23a58a25",
+   "bytes": 5461717,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3b63c7793d18d4fb08704b7d09f2d8fb211ae35892da37fdcaaf9f194c7cbf71",
+   "bytes": 816903,
+   "committed": false
+  }
+ }
+}

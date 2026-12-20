@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_2eff6bd078758f60",
+ "org_id": "org:세종텔레콤",
+ "source_id": "src_ec02bee374b60f52",
+ "requested_url": "https://sejongtelecom.net/page/privacy_info",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:37+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sejongtelecom.net/page/privacy_info",
+ "http_status": 200,
+ "title": "세종텔레콤",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sejongtelecom.net/page/privacy_info"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2f9e367d6b3bb1cf961ca68bb90f75c6d495fe88df0b4fb0ee16ee7685e922b9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "2f9e367d6b3bb1cf961ca68bb90f75c6d495fe88df0b4fb0ee16ee7685e922b9",
+   "bytes": 8786,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ce625c353298f2504c3fe7b82a7aecec6e7f3cd5281537ef81beb36a16db6879",
+   "bytes": 54759,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "89b431e4ba563a60d9df4af43391ce41f616a0d0c1aca2b826077c07948bef64",
+   "bytes": 8638,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_2db10560f215f023"
+}

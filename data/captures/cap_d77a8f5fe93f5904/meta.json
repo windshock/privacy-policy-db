@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_d77a8f5fe93f5904",
+ "org_id": "org:11번가",
+ "source_id": "src_f4a0c92e9578ae99",
+ "requested_url": "http://privacy.11st.co.kr/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:03:40+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.11st.co.kr/",
+ "http_status": 200,
+ "title": "Document",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.11st.co.kr/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "41eb62eef3cee5b519b1f1eb6c42032341a2a39d0f7c112a85b8f85d625c81df",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "41eb62eef3cee5b519b1f1eb6c42032341a2a39d0f7c112a85b8f85d625c81df",
+   "bytes": 111177,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e4f6ea96c1859363a2bfbb8bbd5b42448a8d99e699f3c0dcaaf29230f548b73a",
+   "bytes": 104984,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1e6f041404fcee9be147c3a17fc0b17e57022b0851364ef677234fedd58ad7f5",
+   "bytes": 287192,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "71ffca5d7953a23a52d84cae062611644718a97dc4fe8d2d33a05c49e3049ea5",
+   "bytes": 43783,
+   "committed": false
+  }
+ }
+}

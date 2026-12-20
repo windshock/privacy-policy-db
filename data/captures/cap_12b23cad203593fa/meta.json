@@ -1,0 +1,63 @@
+{
+ "capture_id": "cap_12b23cad203593fa",
+ "org_id": "org:한샘",
+ "source_id": "src_b16a0a365db26f7a",
+ "requested_url": "https://mall.hanssem.com/customer/customerPrivacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:37:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://mall.hanssem.com/customer/customerPrivacy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 한샘몰",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://mall.hanssem.com/customer/customerPrivacy.do"
+  },
+  {
+   "index": 1,
+   "url": "https://pixelfnt-us.dsp-api.moloco.com/v1/cm/init?source=MOLOCO_PIXEL?mlc_cm"
+  },
+  {
+   "index": 2,
+   "url": "https://11178624.fls.doubleclick.net/activityi;dc_pre=CMTr6tHQ4pgDFf4EdwQdLiwYMA;src=11178624;type=invmedia;cat=mallh0;rcb=7;ord=9520046647565;npa=0;auiddc=983710414.1797791877;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KFA;gtm=45fe6cg1v9190475218z89256400756za200xeaxf1;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=115938465~115938468~120213116~120385422~123322203~124411062~124896446~125040403~125040411;epver=2;dc_random=1797791877_ZtccWan9ao692nreEPx-yu-cJNEoZhZmjw;_dc_test=1;~oref=https%3A%2F%2Fmall.hanssem.com%2Fcustomer%2FcustomerPrivacy.do?"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "66469b68280f0b80b06d29b74cd88d5b7362e7fd3efbea3c597a0438058ce6da",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 22,
+ "warc_responses": 26,
+ "files": {
+  "text.txt": {
+   "sha256": "66469b68280f0b80b06d29b74cd88d5b7362e7fd3efbea3c597a0438058ce6da",
+   "bytes": 106151,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "214c029ed75c70018e5386e97af889984eaaf835d98e8034ef8eca9480b747d4",
+   "bytes": 34243,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b463689a89b4c5e0be0d4f44b1fd282f7c585688ea06b7bf82d017ea3cb24abc",
+   "bytes": 333483,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9f489c4e9f9f12007ba6d2d71b50f6dd48f62fd01dff94d255f67954277ee53a",
+   "bytes": 120000,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_6d2dbd160c6c0437",
+ "org_id": "org:서한",
+ "source_id": "src_87f621761b223d36",
+ "requested_url": "https://seohaninnobility.co.kr/dh/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://seohaninnobility.co.kr/dh/privacy",
+ "http_status": 200,
+ "title": "서한이노빌리티",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://seohaninnobility.co.kr/dh/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bf919182233dd0ea7316b1e1e57b18d59ad3cee9de21f0b96362c0c48349cc3f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "bf919182233dd0ea7316b1e1e57b18d59ad3cee9de21f0b96362c0c48349cc3f",
+   "bytes": 14920,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "596707b68e154c3bcbd247a630a355801154598bba98c25e1ab848d1c0a28481",
+   "bytes": 1365,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2a548c4353932d093c348b12e7926ab160fbee7a7cd973dd366d8f9cd64a5e38",
+   "bytes": 35815,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6ba4a08ec5ca7432f59d267dd3e2ab23ce6cc767c3270f6d9f54f3b76cf371b5",
+   "bytes": 10847,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c73bb7a2fa1aa89e"
+}

@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_a555171ab8a72e44",
+ "org_id": "org:분당서울대학교병원",
+ "source_id": "src_49f18fc675271a8e",
+ "requested_url": "https://snubh.org/member/privacy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:18:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "TimeoutError: Page.goto: Timeout 30000ms exceeded.",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "63fdcc77104e4975a0739e2fe377c61c7f798030c904ee014de77d71a336da1d",
+   "bytes": 301,
+   "committed": false
+  }
+ }
+}

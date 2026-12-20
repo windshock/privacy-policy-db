@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_fdd0c1beba0ee305",
+ "org_id": "org:고려아연",
+ "source_id": "src_65f987427e2e76b4",
+ "requested_url": "https://www.koreazinc.co.kr/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:12:01+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.koreazinc.co.kr/privacy-policy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침-250304 – 고려아연",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.koreazinc.co.kr/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5a57c711226495802e1c94e2eb60929d5c40177e2cf329aa80e6136a42e3653c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5a57c711226495802e1c94e2eb60929d5c40177e2cf329aa80e6136a42e3653c",
+   "bytes": 16728,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6f960c21acde57448fdf43910c74f2026a69f475881539d53a6863e5102fc6b3",
+   "bytes": 80588,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "02191c9ca555abac3e8bacc2f83859f90426eb340e79101677d6ad79af098f65",
+   "bytes": 17061,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_93fac645b3eb1922"
+}

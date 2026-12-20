@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3d981d734444e308",
+ "org_id": "org:리치앤코",
+ "source_id": "src_baf5b90c2437eea7",
+ "requested_url": "https://goodrich.co.kr/policy/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:17:46+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://goodrich.co.kr/policy/privacy",
+ "http_status": 200,
+ "title": "굿리치㈜",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://goodrich.co.kr/policy/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "333904f66ff225277b8403b51d3be6fb8ba9ef179c2eef21528170d0a1f72044",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "333904f66ff225277b8403b51d3be6fb8ba9ef179c2eef21528170d0a1f72044",
+   "bytes": 50047,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "ab7d16e8c8fee6d33141ee6bd7dbbb94476b90de25a3f985cd3ee8cbfa8c8f4b",
+   "bytes": 7663,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d0c422105681ed290cb332f9ae124f263a1239524fb718dbaed577073ecfbc30",
+   "bytes": 61412,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fcf40a29fef8f038da57f023bf2991e6a3fd9d5047198081ba770480d84dea7a",
+   "bytes": 2888,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_38d0594b90818727"
+}

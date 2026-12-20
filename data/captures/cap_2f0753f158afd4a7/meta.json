@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_2f0753f158afd4a7",
+ "org_id": "org:오리온",
+ "source_id": "src_ce6f2e61ebe3126a",
+ "requested_url": "https://www.orionworld.com/terms/101",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:27:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.orionworld.com/terms/101",
+ "http_status": 200,
+ "title": "오리온",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.orionworld.com/terms/101"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "28552d6b1a9612036b3020a8d6a74956f7ba5aabd13942c820696bf29d1cce36",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "28552d6b1a9612036b3020a8d6a74956f7ba5aabd13942c820696bf29d1cce36",
+   "bytes": 16201,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a0368b4d48e502d5decd07568c3a03a7a64d371fe720430f0bb06194bdf318d5",
+   "bytes": 403,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9b35d2bcb431d228aa4251b64b569185d3c199046c6a9c516e2fedee4766de5a",
+   "bytes": 59405,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "74c310eca184ca407397eb58b53fd279bfe4a4144e806919f7b511d8a2974e17",
+   "bytes": 11404,
+   "committed": false
+  }
+ }
+}

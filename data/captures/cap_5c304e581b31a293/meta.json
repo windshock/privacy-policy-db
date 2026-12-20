@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_5c304e581b31a293",
+ "org_id": "org:효성티앤씨",
+ "source_id": "src_64148f5ab04f7ff6",
+ "requested_url": "https://www.hyosungtnc.com/kr/privacy-policy/info-graphic",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:41:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyosungtnc.com/kr/privacy-policy/info-graphic",
+ "http_status": 200,
+ "title": "효성티앤씨",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyosungtnc.com/kr/privacy-policy/info-graphic"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "565c0c8e005b98c0972821eb91b953aa44b0a9525fd81009283e3e0c224070b4",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "565c0c8e005b98c0972821eb91b953aa44b0a9525fd81009283e3e0c224070b4",
+   "bytes": 5289,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4baaeae5b76704bbbe040a318b26296a614c383bb22cedd14e7fb88b49e410ee",
+   "bytes": 904,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "633e33ab6e0bef6266b56440a7debc33af99501b3e03b8cd21acadc059fddcee",
+   "bytes": 158968,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "90ed87c0c2aa9cf7b792fc9c55e1323ce0f7efcd3c8c1b510dd433f812d51d74",
+   "bytes": 11766,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_38082d16cd1a1b6f"
+}

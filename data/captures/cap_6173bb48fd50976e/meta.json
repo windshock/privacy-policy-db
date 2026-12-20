@@ -1,0 +1,65 @@
+{
+ "capture_id": "cap_6173bb48fd50976e",
+ "org_id": "org:BC카드",
+ "source_id": "src_9d85fd1f4cb12ae2",
+ "requested_url": "https://www.bccard.com/app/card/ContentsLinkActn.do?pgm_id=ind0492",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.bccard.com/app/card/ContentsLinkActn.do?pgm_id=ind0492",
+ "http_status": 200,
+ "title": null,
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.bccard.com/app/card/ContentsLinkActn.do?pgm_id=ind0492",
+   "error": "frame 내용 없음"
+  },
+  {
+   "index": 1,
+   "url": ""
+  },
+  {
+   "index": 2,
+   "url": "https://bccard.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.bccard.com"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "빈 본문",
+ "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c1d4494094b7790947f0d2fd6b78735c99e818e8aa57b40e08f62b8bae7ae1d9",
+   "bytes": 214455,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dc9f23c63d065046b39fdefd6879ef1d8d352314f798b9d6fe211c5ce9b0851c",
+   "bytes": 41709,
+   "committed": false
+  }
+ }
+}

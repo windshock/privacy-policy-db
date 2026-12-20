@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_babcee141bbbbd9e",
+ "org_id": "org:엘앤에프",
+ "source_id": "src_4f70a76fb5c05949",
+ "requested_url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=291&page=1&action=read&column=&keyword=",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=291&page=1&action=read&column=&keyword=",
+ "http_status": 200,
+ "title": "(주)엘앤에프",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=291&page=1&action=read&column=&keyword="
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0991acfc05d690bc5e04f77304bcce7a739d76223abca190ac5be8e648f2fc3c",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0991acfc05d690bc5e04f77304bcce7a739d76223abca190ac5be8e648f2fc3c",
+   "bytes": 4875,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6f529fdc5992ab9c315aab07506ab68dcf7f3b068c0cabedda7c99c8d19ccbe3",
+   "bytes": 10280,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f15ea0c3b1d2ec009ddb6e232d58905d8536a82bf5e2c3c674c1a260f239f746",
+   "bytes": 38506,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c4e0aaceb58fd7bc4e4cd55fc66dbf4909ea1fec3cc17e04633728c7d1bfc282",
+   "bytes": 8383,
+   "committed": false
+  }
+ }
+}

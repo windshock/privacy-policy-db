@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_1aa1699a07371c0d",
+ "org_id": "org:엘지디스플레이",
+ "source_id": "src_88f125e4c4a9cfad",
+ "requested_url": "https://www.lgdisplay.com/kor/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.lgdisplay.com/kor/privacy",
+ "http_status": 200,
+ "title": "LG디스플레이",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.lgdisplay.com/kor/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ed44e6074aac91c0f7aedf59174908c5eddbccf65b9aea996313ac2e7d455961",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "ed44e6074aac91c0f7aedf59174908c5eddbccf65b9aea996313ac2e7d455961",
+   "bytes": 18946,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9aa8671670ceb47f2a963a1c3dd2970e49ec5096cee1cd187bbc70316b8800a1",
+   "bytes": 2104,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4e492c1c539ac393b442d2a0f057cf0ca18240b238b0a7defebbeb4ae9d2e354",
+   "bytes": 225308,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d167907527d53b99b04d52f015f141b5c11d2152b1b8b0de2db2c47f53709e73",
+   "bytes": 7466,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b486d67103b06e0b"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_2ec76c2fbe1c9089",
+ "org_id": "org:에이피시스템",
+ "source_id": "src_3d45e9e558709396",
+ "requested_url": "https://apsystems.co.kr/etc/policy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://apsystems.co.kr/etc/policy.asp",
+ "http_status": 406,
+ "title": "WebKnight Application Firewall Alert",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://apsystems.co.kr/etc/policy.asp"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 406",
+ "text_sha256": "dacba9a5b828d3821116d87f2043f99f2650f1ade7b675a7048eb13d95c1f2d1",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "dacba9a5b828d3821116d87f2043f99f2650f1ade7b675a7048eb13d95c1f2d1",
+   "bytes": 560,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "75821a5fa74248f416ff39d480cbed3b9e7aae2e6b43174edfaa5cc49fd1314a",
+   "bytes": 664,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c0faf198c29ba219f2720da429bda8d9246d701d8c25d253241569432ca273b3",
+   "bytes": 1212,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "74113211ef480f41f906b5f247a5c5c6274fab6bc941a012cc5a8a06e51392de",
+   "bytes": 1309,
+   "committed": false
+  }
+ }
+}

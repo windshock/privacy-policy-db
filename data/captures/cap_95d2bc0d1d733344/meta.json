@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_95d2bc0d1d733344",
+ "org_id": "org:에쓰-오일(S-OIL)",
+ "source_id": "src_e8b6fdef228e9453",
+ "requested_url": "https://s-oil.com/etc/Privacy.aspx",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:03+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://s-oil.com/etc/Privacy.aspx",
+ "http_status": 200,
+ "title": "개인정보처리방침 < S-OIL",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://s-oil.com/etc/Privacy.aspx"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a7928fa1360ad84117167b5f8801567eb6c8deb8de8b9614398d81f350e856af",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "a7928fa1360ad84117167b5f8801567eb6c8deb8de8b9614398d81f350e856af",
+   "bytes": 34424,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6b813e8bb5a03fd17207e498db22297094640e022ed54abb45d4c5c09d460eb1",
+   "bytes": 3367,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0d352bf16d25cdbaaec7985c7bda23fb13be257066cd79de93ebbc7a0bb76546",
+   "bytes": 98385,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d8f85b4cdca3b4d0d235ef823b67ca89af7c44d5916dd8c783a0194ded33b766",
+   "bytes": 22823,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_40917275e913b946",
+ "org_id": "org:케이비아이동국실업",
+ "source_id": "src_7326f47104e6b3d9",
+ "requested_url": "https://kbidongkook.com/?c=user&mcd=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:32:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kbidongkook.com/?c=user&mcd=privacy",
+ "http_status": 200,
+ "title": "KBI동국실업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kbidongkook.com/?c=user&mcd=privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "269e852ea9698563a26cae72f02b41fe2c2f5d37168dfb3a0f00d17898301b2e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "269e852ea9698563a26cae72f02b41fe2c2f5d37168dfb3a0f00d17898301b2e",
+   "bytes": 9342,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a336cd87ee16a865d6753235c19cc2060511204a66e942c2c648425cf7d8913a",
+   "bytes": 35674,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6eeaced1f9b4ff41cf237cdf97e0deec3a622a572c8720626f40d1c165629080",
+   "bytes": 8221,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9c75312f86c77a1d"
+}

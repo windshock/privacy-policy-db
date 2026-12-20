@@ -1,0 +1,72 @@
+{
+ "capture_id": "cap_d483e2cf132af0bf",
+ "org_id": "org:가온전선",
+ "source_id": "src_0833ff693e2cf8a9",
+ "requested_url": "https://gaoncable.com/policy/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://gaoncable.com/policy/privacy.html",
+ "http_status": 200,
+ "title": "가온전선",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://gaoncable.com/policy/privacy.html"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "about:blank"
+  },
+  {
+   "index": 3,
+   "url": "about:blank"
+  },
+  {
+   "index": 4,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "fde32ee880dd60bce9aa049e59c0228793be5a448d1e2a93b3685fff57ce8d5e",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "fde32ee880dd60bce9aa049e59c0228793be5a448d1e2a93b3685fff57ce8d5e",
+   "bytes": 3736,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ff0c3738c9e1075d371c9f42985bccd71b38183f56211472503ff0a06345f5ac",
+   "bytes": 65933,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "75b689ab9082323546397947afad9e205906e5a6b0948545e67b0fbf80836339",
+   "bytes": 17242,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f396b6836f9d445f"
+}

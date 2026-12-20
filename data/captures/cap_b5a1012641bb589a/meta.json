@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b5a1012641bb589a",
+ "org_id": "org:지니뮤직",
+ "source_id": "src_fa64dd194337089f",
+ "requested_url": "https://www.genie.co.kr/guide/userPrivacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.genie.co.kr/guide/userPrivacy",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.genie.co.kr/guide/userPrivacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "601e1acfaaa997543aab07f78c16be79739448019a2d8090ff3b57b149526fba",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 15,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "601e1acfaaa997543aab07f78c16be79739448019a2d8090ff3b57b149526fba",
+   "bytes": 38838,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aa9f1a2d526b828cb71634193eb638709fc8a281ba42beeb67b0c7e32999fc99",
+   "bytes": 22940,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e359674daa3cc96fa2ae454f1b18fe158f4a9189f38609b07db23b09d1eac543",
+   "bytes": 145486,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "000a9840ac6f58562fc0ac193505f528906ab091d1138f5de9af663b32fad89a",
+   "bytes": 38952,
+   "committed": false
+  }
+ }
+}

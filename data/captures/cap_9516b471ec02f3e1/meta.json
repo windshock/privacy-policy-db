@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_9516b471ec02f3e1",
+ "org_id": "org:대림",
+ "source_id": "src_33d21ffe4f1b4586",
+ "requested_url": "https://daelim.co.kr/ko/pc/privacy-policy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:13+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://daelim.co.kr/ko/pc/privacy-policy.do",
+ "http_status": 200,
+ "title": "대림 > 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://daelim.co.kr/ko/pc/privacy-policy.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "729e9230e7f46efa0109b63defd44f6316ae4619bf73c5a2ebe44527ea5746b1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 45,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "729e9230e7f46efa0109b63defd44f6316ae4619bf73c5a2ebe44527ea5746b1",
+   "bytes": 211226,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7533017d72922ee3536122a6e95fc87c086b6eee92a59020aff2b1f9a57ba0c3",
+   "bytes": 35576,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9c8ec74e7296147411dad39b04da335ea7d476b6066bbc5664da8b9d2b5cadca",
+   "bytes": 538957,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d3b493cbb24544d7958894ea251dda07df901629ad083a13837bfe9d48e65fcd",
+   "bytes": 86806,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9e0697c636f385fd"
+}

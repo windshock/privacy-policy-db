@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_8ae0d7f9cd17f139",
+ "org_id": "org:스푼라디오",
+ "source_id": "src_ad58c58a872a6944",
+ "requested_url": "https://www.spooncast.net/kr/service/privacypolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.spooncast.net/kr/service/privacypolicy",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.spooncast.net/kr/service/privacypolicy"
+  },
+  {
+   "index": 1,
+   "url": "https://spoon-privacy.oopy.io/static/terms/kr/privacypolicy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "420dbccbb275cd07e5f153d72ace833c2c316bcbd7cbf77aad0c14563b9663c9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 31,
+ "files": {
+  "text.txt": {
+   "sha256": "420dbccbb275cd07e5f153d72ace833c2c316bcbd7cbf77aad0c14563b9663c9",
+   "bytes": 42900,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e1ecf7ddb039c2f3e2e3dd3b6307a22e4fe6c075e5f13fb5a981f65ee287b3a5",
+   "bytes": 19197,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "6297de60e72b8a5e7570b860963793269046ae8404d964264c547482887142be",
+   "bytes": 928403,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2267f37012220617769ed07e682221c1f714ab1b962473735c17b6d049b2c8b7",
+   "bytes": 222532,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_106624566c9a2641"
+}

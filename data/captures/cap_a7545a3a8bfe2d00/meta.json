@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_a7545a3a8bfe2d00",
+ "org_id": "org:신한카드",
+ "source_id": "src_6ed3b3ab27260647",
+ "requested_url": "https://www.shinhancard.com/pconts/html/helpdesk/privacyPolicy/CONFM90100/CONFM90100R01.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:33+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.shinhancard.com/pconts/html/helpdesk/privacyPolicy/CONFM90100/2014880_2386.html",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 고객센터 | 신한카드",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.shinhancard.com/pconts/html/helpdesk/privacyPolicy/CONFM90100/2014880_2386.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "390d743e71db0513891825869009bc015bd40bae6d6ea264667e5a9b46fe1a5c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 2,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "390d743e71db0513891825869009bc015bd40bae6d6ea264667e5a9b46fe1a5c",
+   "bytes": 74836,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e4039f67ce598ba8386a5939564375858f12ef83b78d59fefa80c615c13d2127",
+   "bytes": 2070,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8a1137de7c378b5ed02015262726c1e136d3b3df0385f1a204a3fce32622626b",
+   "bytes": 247773,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dba52e7b02ce47553c62e037c98f545b0d3a2f1c39c785b7653ae02aa71e8852",
+   "bytes": 79098,
+   "committed": false
+  }
+ }
+}

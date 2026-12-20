@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_a120e8e0a1a3a5f9",
+ "org_id": "org:코스맥스",
+ "source_id": "src_71f512358384ceb9",
+ "requested_url": "https://www.cosmax.com/ko-KR/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.cosmax.com/ko-KR/privacy-policy",
+ "http_status": 403,
+ "title": "잠시만 기다리십시오…",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cosmax.com/ko-KR/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ubozv/0x4AAAAAAADnOjc0PNeA8qVm/light/fbE/new/normal?lang=auto&cpfb=Cogt_K5V6Rpn8AW1Y9q8pV-6uk0HmCnSCi1kZIcNfUiP7NzKHhBwx9kAM3-8qTDZ3e_EK3dXBe85WS7mf8RAc0c6qYxdRw6Cz16ZMBu59YrZnnSecapXQxk7lVxjUiNccl4SEAd40ScEE5bicpAZINPtlNKiFhjDfiqaJ-57m_v90Bbj"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "2f42e575e3f21cb9af497ffbd7e5e80225a4bf88cb28bddfde5c3e9d6b3665dd",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "2f42e575e3f21cb9af497ffbd7e5e80225a4bf88cb28bddfde5c3e9d6b3665dd",
+   "bytes": 422,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "62888bc8725fc7cc89303e6f5840eb7f439d38e239bc2c1eadad9806900b3fb4",
+   "bytes": 901085,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a8bc4399cd2e2b2adb23a87e44138a0eeaece28c47e72188f45cbdf4fe844189",
+   "bytes": 1647608,
+   "committed": false
+  }
+ }
+}

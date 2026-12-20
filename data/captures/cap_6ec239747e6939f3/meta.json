@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_6ec239747e6939f3",
+ "org_id": "org:인포뱅크",
+ "source_id": "src_c14999badd3e15db",
+ "requested_url": "https://www.infobank.net/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:30:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.infobank.net/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.infobank.net/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "213620ae2edf577f4ff02c9f403996768b22e90b02d04119f8e64f45179064e0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "213620ae2edf577f4ff02c9f403996768b22e90b02d04119f8e64f45179064e0",
+   "bytes": 13169,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f0c53a402480c70551a42534c6087f14dd824372c814d31473c437a6795d99d6",
+   "bytes": 5100,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "553e4fb6350ac169e600f4f4c5145b44786764fcb4407ad58e0f7ed9c8407718",
+   "bytes": 205465,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f835d17fe320aa5d5311034781ed8bc570d60ab21ed667e9c5439370414c02d8",
+   "bytes": 42766,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c48bf1e57aae3c35"
+}

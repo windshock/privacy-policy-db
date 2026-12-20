@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_289f1130fc4e9b71",
+ "org_id": "org:이마트",
+ "source_id": "src_64e56ebcd415ecb2",
+ "requested_url": "https://store.emart.com/member/personal_info.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:29:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://store.emart.com/member/personal_info.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 > 홈",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://store.emart.com/member/personal_info.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c41f5c6be7d05e2d7e384331ea47373dc17fae16627ccbd1cf06bb558f3ef2b8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 13,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "c41f5c6be7d05e2d7e384331ea47373dc17fae16627ccbd1cf06bb558f3ef2b8",
+   "bytes": 54970,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f23287761c24f1ea62f2df66efe30931fd857e8e81a2daf5801661a7924b3c33",
+   "bytes": 39003,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9d841176b8dfdf38328fc438f161a57d351c3b211199fbc1d09d98fd48982760",
+   "bytes": 119375,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "5a1bd1da0adf0d536f47f05cc2551a776e67dbb6614c37f7ac3e7aabca7d4f07",
+   "bytes": 37052,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_11798d2f1ab7acb3"
+}

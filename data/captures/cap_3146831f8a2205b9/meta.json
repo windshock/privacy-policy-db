@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3146831f8a2205b9",
+ "org_id": "org:퀀텀비트",
+ "source_id": "src_9547e871c79518bc",
+ "requested_url": "http://quantumscience.co.kr/PUPE/homepage/Member_Reg/ats_privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://quantumscience.co.kr/PUPE/homepage/Member_Reg/ats_privacy.asp",
+ "http_status": 200,
+ "title": "퀀텀과학전문학원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://quantumscience.co.kr/PUPE/homepage/Member_Reg/ats_privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4d147a2238eb2a97fad9e114291b5e019b081dcb9d0a129892c4fcd61720f82e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4d147a2238eb2a97fad9e114291b5e019b081dcb9d0a129892c4fcd61720f82e",
+   "bytes": 25724,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "155f6b6df8c7db45269fd67b07b82f53a92fcc7b16bebe8cfd570b55316cb166",
+   "bytes": 74355,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "681b6c29002e5e1d73cb074fdd118c0f86a7272294bf20f0b4b247d1beecbb74",
+   "bytes": 68935,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "827c5e5dfff157877160bf7b800231c546f24f759e8f23ce36012cbb48da0474",
+   "bytes": 17276,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_8103ef024bdd78f5"
+}

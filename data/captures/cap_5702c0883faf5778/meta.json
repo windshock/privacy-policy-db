@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_5702c0883faf5778",
+ "org_id": "org:엔에이치엔",
+ "source_id": "src_b6557812a43413ce",
+ "requested_url": "https://nhn.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://nhn.com/privacy",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://nhn.com/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:srcdoc"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ee9c8dfc8275ba97c933db732f38ffe83adc50947574e0fe27e38d2f2ae5281d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "ee9c8dfc8275ba97c933db732f38ffe83adc50947574e0fe27e38d2f2ae5281d",
+   "bytes": 20082,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a1826f3df0d1aa54a30f14b5d3275f605e6d2626149d33eb7f905bef5d57659f",
+   "bytes": 2059,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2e4c9c9822ad793b3c805c5f8d4c87dfdcfad67e40629a173f930ab629907274",
+   "bytes": 77935,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8cc805ff51ca156185d89b650ea98362f1d41198b18ee630a36ad8cf04f65781",
+   "bytes": 14223,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_cc86531b66522d2a"
+}

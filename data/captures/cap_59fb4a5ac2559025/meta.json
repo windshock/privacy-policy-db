@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_59fb4a5ac2559025",
+ "org_id": "org:효성중공업",
+ "source_id": "src_6b1ead28f0ffc121",
+ "requested_url": "https://www.hyosungheavyindustries.com/kr/etc/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:41:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyosungheavyindustries.com/kr/etc/privacy-policy",
+ "http_status": 200,
+ "title": "효성 중공업",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyosungheavyindustries.com/kr/etc/privacy-policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "179a5e3f1c3fd63b1cd4bfa9ed3084c089ff465648f15f3148b494dee337a4ed",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "179a5e3f1c3fd63b1cd4bfa9ed3084c089ff465648f15f3148b494dee337a4ed",
+   "bytes": 25410,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "7fc7d286eb60b486a86540d86e148e33446ff6185fa024723d5fcbcb9a224256",
+   "bytes": 2656,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cb5dc051144975343e047ebc20611bad4ad14e6645d11facff06730ba311c6e2",
+   "bytes": 94874,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0f9e2dd8e4ea596f8cee28f36b22322c19c6e1dd87b05ca9f1d27d7c5516b772",
+   "bytes": 17306,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5e758308478e8f48"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_dbf7daae23987bf1",
+ "org_id": "org:동국제강",
+ "source_id": "src_cec3bb14fee3ece7",
+ "requested_url": "https://dongkuksteel.com/ko/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dongkuksteel.com/ko/etc/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 동국제강",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dongkuksteel.com/ko/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "20d777f30bdb7a2189524585b5fce7afcbf9f92b3c54b8ec7cad1df04d36bc4b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 33,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "20d777f30bdb7a2189524585b5fce7afcbf9f92b3c54b8ec7cad1df04d36bc4b",
+   "bytes": 65196,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a06d6b119bf4a99582ab8e50661f1a86ff659b6a3a539e5d6b53d426bae717f8",
+   "bytes": 28052,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d18503ce21040d0b4fe0e1e0f5ab8bb83190db9e67533dabfc88e84cbbd7ed5a",
+   "bytes": 165697,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "06e733b8d2686aafe723ce9fad2b3fd2274f2139ab3c0ab0b17bb49fa77be8c6",
+   "bytes": 21504,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f605c403b4d22b0e"
+}

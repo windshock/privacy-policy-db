@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_a018d176a8f1671b",
+ "org_id": "org:CMB",
+ "source_id": "src_0df507c809e07570",
+ "requested_url": "https://www.cmb.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:38+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cmb.co.kr/privacy",
+ "http_status": 200,
+ "title": "CMB 공식 홈페이지",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cmb.co.kr/privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6b6941efa2e253f9ad07281aa4109187897ce07bbdfc72eb8545ca098ba68c09",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "6b6941efa2e253f9ad07281aa4109187897ce07bbdfc72eb8545ca098ba68c09",
+   "bytes": 25272,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "da2cc795d7c568d584957ed4909788fc5edec1c6fea94b421fc9a86182015e27",
+   "bytes": 16772,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bf753af7ba924e7045f13862e56e592989101877ce346a428ee2f59b660445e0",
+   "bytes": 339705,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6b9671408b456455874ed2ae70dd1b167d95cb5ef4577409e0e6d32010588656",
+   "bytes": 62268,
+   "committed": false
+  }
+ }
+}

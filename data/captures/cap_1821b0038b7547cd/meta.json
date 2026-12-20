@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_1821b0038b7547cd",
+ "org_id": "org:텐센트코리아",
+ "source_id": "src_4359b24799716db9",
+ "requested_url": "https://www.tencent.com/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:48+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.tencent.com/privacy-policy/",
+ "http_status": 567,
+ "title": "Access Restricted",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.tencent.com/privacy-policy/"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 567",
+ "text_sha256": "4d7ddbf08b2d9172ffc197354c18bdce0739daab5cfc274381b4721eb6c769ab",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "4d7ddbf08b2d9172ffc197354c18bdce0739daab5cfc274381b4721eb6c769ab",
+   "bytes": 401,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b7869d53c4110239fd0fd561122f8cc91f379e5b19600b18627462ec22a28198",
+   "bytes": 7913,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "94f4fb6c694b60dca9027deaee9a038eb0ee2290f13f539a7dd967820bfd33e7",
+   "bytes": 3917,
+   "committed": false
+  }
+ }
+}

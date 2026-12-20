@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_96fd7a9c8f243d59",
+ "org_id": "org:컴투스",
+ "source_id": "src_48ec585acd178a72",
+ "requested_url": "https://terms.withhive.com/terms/policy/view/M121/T3",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:32:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://terms.withhive.com/terms/policy/view/M121/T3",
+ "http_status": 200,
+ "title": "Terms",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://terms.withhive.com/terms/policy/view/M121/T3"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "01c8d4578ce29d3bebfe219953484dfe6a43c4e68919109508364e8339ce69db",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "01c8d4578ce29d3bebfe219953484dfe6a43c4e68919109508364e8339ce69db",
+   "bytes": 27058,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e38a802bd5ced8168521f7bca3a298112c15b7cc4c77c32b983f3821fdfa88bb",
+   "bytes": 9396610,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fe7072b5e16235bf00192f810ce91881307a3208c69d87d32309838b2e5d426c",
+   "bytes": 781038,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_89fcc3568cf921bb"
+}

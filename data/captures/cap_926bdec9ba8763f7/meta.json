@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_926bdec9ba8763f7",
+ "org_id": "org:씨젠",
+ "source_id": "src_c6f5f94acdef007a",
+ "requested_url": "https://www.seegene.com/util/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:07+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.seegene.com/util/privacy-policy",
+ "http_status": 200,
+ "title": "Privacy Policy | POLICIES | Seegene",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.seegene.com/util/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "44ba85fd06a7a00dc247c9837a01d0629ff9ed542f6c90e696a8d30b4dd353ea",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 5,
+ "warc_responses": 24,
+ "files": {
+  "text.txt": {
+   "sha256": "44ba85fd06a7a00dc247c9837a01d0629ff9ed542f6c90e696a8d30b4dd353ea",
+   "bytes": 24101,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3dd90c53476c59506211d853b912bcfc0318c33b3e83c3fd0ef16c838361a148",
+   "bytes": 5319,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "163bc6bf0f2986fdd7771cda47d4dfa5672d4e679925e02b292b1a9b6ca9cbc8",
+   "bytes": 321038,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f0c607635933fe38e8a947fe4a152cc8648339324200110f4b94833e871bac43",
+   "bytes": 118511,
+   "committed": false
+  }
+ }
+}

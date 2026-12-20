@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_5c188d2b24491cb2",
+ "org_id": "org:골프존",
+ "source_id": "src_4761fe26ab1a0656",
+ "requested_url": "https://policy.golfzon.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:12:05+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://policy.golfzon.com/privacy",
+ "http_status": 200,
+ "title": "골프존 : 우리는 세상에 없던 골프를 만듭니다",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://policy.golfzon.com/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5dc9587c3312e7eafe12ae2c75f2b8d0f29f889a36ff15bfd6a79afd9daba874",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "5dc9587c3312e7eafe12ae2c75f2b8d0f29f889a36ff15bfd6a79afd9daba874",
+   "bytes": 24745,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8643d3ac3e646360e0b8a71a0f0d211634bb26698c7c451c0da54dbac335d4e2",
+   "bytes": 52463,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4a2110d3b4d2a0bf0c79d85c0a3854323a477fdf56547b44e15d4a72b2d8d3a3",
+   "bytes": 11609,
+   "committed": false
+  }
+ }
+}

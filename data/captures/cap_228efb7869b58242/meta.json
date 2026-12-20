@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_228efb7869b58242",
+ "org_id": "org:부킹닷컴",
+ "source_id": "src_d373fda8f2c1c0cc",
+ "requested_url": "https://www.booking.com/content/privacy.ko.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:18:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.booking.com/content/privacy.ko.html",
+ "http_status": 200,
+ "title": "Booking.com: 개인정보처리방침.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.booking.com/content/privacy.ko.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "16a792ca5e07742a35a7a50362644f6dc263bd79a175b6a615d6ea702e7dcfa9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,retention,third_party,title",
+ "tables": 10,
+ "warc_responses": 13,
+ "files": {
+  "text.txt": {
+   "sha256": "16a792ca5e07742a35a7a50362644f6dc263bd79a175b6a615d6ea702e7dcfa9",
+   "bytes": 101815,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e89f29934f9bf9b1d79509f36756fc6cfc81eeba240bd62ec0317fc3443296e4",
+   "bytes": 24578,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "673d3e11a4f6ac858b682656db463f2433ed8ce781478ce10fcee10e0bce2862",
+   "bytes": 809659,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8a39bc08bcf25f87c52e99ed99a337af839afe24c595fffb54d8f4e607d235f3",
+   "bytes": 473979,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_35f1ffe078756465"
+}

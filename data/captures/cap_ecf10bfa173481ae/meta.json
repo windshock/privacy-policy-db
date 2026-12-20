@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_ecf10bfa173481ae",
+ "org_id": "org:크몽",
+ "source_id": "src_a3a0214c5d40f60b",
+ "requested_url": "https://kmong.com/support/customer-center/categories/28/latest",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://kmong.com/support/customer-center/posts/822",
+ "http_status": 200,
+ "title": "크몽 개인정보 처리방침 2026. 11. 30. ver",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://kmong.com/support/customer-center/posts/822"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "07cf7317d0148b598645598fdf036a144629beb562a958d78f8d3e0d0cee7e18",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 14,
+ "warc_responses": 38,
+ "files": {
+  "text.txt": {
+   "sha256": "07cf7317d0148b598645598fdf036a144629beb562a958d78f8d3e0d0cee7e18",
+   "bytes": 60700,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "60c402a8acc30de22c520b6707eac2700e70b5a568631b929b2a585bba3db593",
+   "bytes": 34697,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bc66584b69360c495d7ec63f01e10fc1c03b82c6ba2737c7ca3ffd5d24e777b1",
+   "bytes": 703377,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2f3935b9c3fc6b239d92f72df17c812285fd2732306865c8b7917dc3d0ffd92c",
+   "bytes": 138063,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_970f4b18c6be6da9"
+}

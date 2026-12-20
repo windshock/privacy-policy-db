@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_a5c1d3e3c23a3c71",
+ "org_id": "org:케이티아이에스",
+ "source_id": "src_03a13a6314c24d83",
+ "requested_url": "https://ktis.co.kr/privateInfoPolicyRevision11",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ktis.co.kr/privateInfoPolicyRevision11",
+ "http_status": 200,
+ "title": "kt is - No.1 고객서비스 전문 기업 케이티아이에스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ktis.co.kr/privateInfoPolicyRevision11"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5aaeafac43cdfb26e05dc77d605f32902f5ee31b1ec68924182e884f80d3728a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "5aaeafac43cdfb26e05dc77d605f32902f5ee31b1ec68924182e884f80d3728a",
+   "bytes": 15552,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6ea4de446b7abe71e50778949cedf26f522163f5579f0585c0efe2e7d0c7dfe0",
+   "bytes": 4591,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "edc0e6da44787bd32507515284a77d28706eba540c1cc98b249ee137b1d5af8a",
+   "bytes": 77995,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "f145ff3dae304fc4d69f914bddb5c5490b836dd7285c80c4d75d9712c0520a57",
+   "bytes": 10851,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f83db0253450aa34"
+}

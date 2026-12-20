@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e7e5a7fcbb84340c",
+ "org_id": "org:위버스컴퍼니",
+ "source_id": "src_50b7b814d3a945a4",
+ "requested_url": "https://privacy.weverse.io/business/biz_privacy_policy_ko.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:29:01+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://privacy.weverse.io/business/biz_privacy_policy_ko.html",
+ "http_status": 200,
+ "title": "Weverse Company Business PRIVACY POLICY",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://privacy.weverse.io/business/biz_privacy_policy_ko.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0174c82acef7e6d76fa76bb6c2e11b6f498168f86e2d576a3044ff8db68a6d9b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0174c82acef7e6d76fa76bb6c2e11b6f498168f86e2d576a3044ff8db68a6d9b",
+   "bytes": 49554,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4c1ba16749cf7f0b70d516489882c8acdd0357408988464a69a07c0c143fbb00",
+   "bytes": 8781,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c53a57e2668111727baad736bb07c79578344858c25a125805191f4f97badea9",
+   "bytes": 99219,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9357087d5cef9acd6355642370dd41f5e374bdca806c323c1f75bf0b81acf69e",
+   "bytes": 19727,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e0dd9eeb8ef9967e"
+}

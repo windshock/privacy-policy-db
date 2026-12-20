@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d3a9aaca6ce289e0",
+ "org_id": "org:BGF리테일",
+ "source_id": "src_86922c05705c03c5",
+ "requested_url": "https://www.pocketcu.co.kr/policy/policy/pc/privacyPolicy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://cu.bgfretail.com/policy/policy/pc/privacyPolicy",
+ "http_status": 200,
+ "title": "NICE TO CU",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://cu.bgfretail.com/policy/policy/pc/privacyPolicy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8fdce05523f848bb829e60db14b54c20d12d792bc54b3ca974c9dadacbf6ae15",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 31,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "8fdce05523f848bb829e60db14b54c20d12d792bc54b3ca974c9dadacbf6ae15",
+   "bytes": 158934,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "e1df73f9d2372efd627c454fce26572cc43b4c281b5411ef125612f408914b24",
+   "bytes": 150159,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b8f6f283484cd72b78268527a68b57f2310593cc7045c249ce650c9361e8aa3f",
+   "bytes": 365204,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "045e19841ee833cd5bfac29be139df6bea539340281b0dc96409c93f0eb59149",
+   "bytes": 66891,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9a90d643d6247379"
+}

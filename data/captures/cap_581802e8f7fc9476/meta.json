@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_581802e8f7fc9476",
+ "org_id": "org:에스케이바이오사이언스",
+ "source_id": "src_9dc9416016f3c8ef",
+ "requested_url": "https://www.skbioscience.com:443/kr/policy/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:24:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.skbioscience.com/kr/policy/policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.skbioscience.com/kr/policy/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e3244383a6ba2097ae71b5873b0b588ab76a21ab981ea706a267ed21dafa6607",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 17,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e3244383a6ba2097ae71b5873b0b588ab76a21ab981ea706a267ed21dafa6607",
+   "bytes": 92939,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b2d953818e70ba04880f5ad66466d09cf82490b7472c4692f35974c185f82cb1",
+   "bytes": 37149,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0df1b26cb0e5d41f8f74584c38829697a6440fb09af1d59e3ae042d86f749732",
+   "bytes": 140789,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "22c5d07106182736e500dbe97577b6a3e7a88e374c36c9ff07cbfe8a07a0a6a8",
+   "bytes": 28331,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_44281f128945436b"
+}

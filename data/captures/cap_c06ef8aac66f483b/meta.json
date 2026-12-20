@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c06ef8aac66f483b",
+ "org_id": "org:영남대학교의료원",
+ "source_id": "src_398676d8a0a49255",
+ "requested_url": "https://yumc.ac.kr/PageLink.do?link=yumc/06_etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://yumc.ac.kr/PageLink.do?link=yumc/06_etc/privacy",
+ "http_status": 200,
+ "title": "영남대학교병원 - 사이트맵 - 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://yumc.ac.kr/PageLink.do?link=yumc/06_etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a1badf721defd00d0792fb561c63b1d967756d8e52f3f71c48f6b1af0e793f73",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "a1badf721defd00d0792fb561c63b1d967756d8e52f3f71c48f6b1af0e793f73",
+   "bytes": 47384,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "f7b54fd0ecfcc85da40aad1499544ce88a51486d3186d475b7b3b3559c32259c",
+   "bytes": 20305,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "041f1df4000f5748389079d862c4e773545caae2122c3f1721875cd1aa3fd704",
+   "bytes": 106749,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "e13ea44194745289a540b4dd7dbe3f4239ba6e64aaba340d70e5e0566aacb9c4",
+   "bytes": 46531,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_55721bad8d3001a6"
+}

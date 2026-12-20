@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_f428a0404d341099",
+ "org_id": "org:XCorp.",
+ "source_id": "src_51b61f0e07e79655",
+ "requested_url": "https://x.com/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:23+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://x.com/ko/privacy",
+ "http_status": 200,
+ "title": "X 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://x.com/ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f7b10cad9eed073a04e6a2a92eef95bf3f412dfdf7a67c1a81581d0ffbdc9f7e",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f7b10cad9eed073a04e6a2a92eef95bf3f412dfdf7a67c1a81581d0ffbdc9f7e",
+   "bytes": 43951,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a13a9a23be6bf4250669f98d9ad7d0187507ce0e2aeb078f5d3e46b27387870d",
+   "bytes": 287569,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b5a6ebf156fa9fd98360d8bcfa12e70f37f0dee31ce3e9b4efc9607c21088d6e",
+   "bytes": 61150,
+   "committed": false
+  }
+ }
+}

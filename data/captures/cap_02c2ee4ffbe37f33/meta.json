@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_02c2ee4ffbe37f33",
+ "org_id": "org:아이티엠반도체",
+ "source_id": "src_0e536afc050b2ded",
+ "requested_url": "https://www.it-m.co.kr/home/sub.php?menukey=107",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:28+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.it-m.co.kr/home/sub.php?menukey=107",
+ "http_status": 200,
+ "title": "ITM Semiconductor Co., Ltd. - World's Leading Company",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.it-m.co.kr/home/sub.php?menukey=107"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e484da6c24dbe457ae520eef5dbb851e54127b904d8e9fc56e6e29d60fc133f7",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "e484da6c24dbe457ae520eef5dbb851e54127b904d8e9fc56e6e29d60fc133f7",
+   "bytes": 14414,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2b29e8cf6db690107cc19958fe1b4adc69211c2b9915d676faaa6223d51c7fb0",
+   "bytes": 37848,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "efb3bcd36926d49f820a22fdf9180399ee8cdb2efb0233a9a24cad0cf2fef6f6",
+   "bytes": 9534,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d842b35fff0e216c"
+}

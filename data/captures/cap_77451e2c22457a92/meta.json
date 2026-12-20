@@ -1,0 +1,63 @@
+{
+ "capture_id": "cap_77451e2c22457a92",
+ "org_id": "org:KT",
+ "source_id": "src_1290cf5e32cd5c9d",
+ "requested_url": "https://inside.kt.com/html/privacycenter/privacy102.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:08:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://inside.kt.com/html/privacycenter/privacy102.html",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | KT",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://inside.kt.com/html/privacycenter/privacy102.html"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://gum.criteo.com/syncframe?topUrl=inside.kt.com&origin=onetag&ceid=cd49a5db-7f8e-4df7-8422-2747d484bf8e&page_view_id=8f603153-a668-486f-a173-e4efed858ed7#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22kt.com%22,%22topUrl%22:%22inside.kt.com%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22b244ff8c-53b1-4fbd-8855-1ee7e6b2a0c1%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "5443050a807b1adb1fc07c676ffbaae01a61656fba6dc0161c54b3d2a04f3b3d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 39,
+ "warc_responses": 16,
+ "files": {
+  "text.txt": {
+   "sha256": "5443050a807b1adb1fc07c676ffbaae01a61656fba6dc0161c54b3d2a04f3b3d",
+   "bytes": 570874,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0303d94e3ca2f2d43d237bf8531cb6f94a6820608db83dd37fe9de3b26b12297",
+   "bytes": 347827,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "25851f9e0e0e6a5c771710462a87b0f81d3f6d4ad6f265a8236c3d0ad91a36bb",
+   "bytes": 1131918,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fe0029587566a4949d64223b9a572f4fabfe6a0ce82e2bdc41676fe7955e5dd8",
+   "bytes": 173694,
+   "committed": false
+  }
+ }
+}

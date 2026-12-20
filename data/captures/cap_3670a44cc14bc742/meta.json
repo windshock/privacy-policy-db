@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3670a44cc14bc742",
+ "org_id": "org:카카오모빌리티",
+ "source_id": "src_2359a071e0887003",
+ "requested_url": "https://policy.kakaomobility.com/viewer/?pageCode=PRIVACY_POLICY",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:31:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://policy.kakaomobility.com/viewer/?pageCode=PRIVACY_POLICY",
+ "http_status": 200,
+ "title": "카카오모빌리티 개인정보처리방침 | 카카오모빌리티",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://policy.kakaomobility.com/viewer/?pageCode=PRIVACY_POLICY"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d3340237c593f3d2eefa2951a890a5183b9e44bdc03e830a2fca59e483a1abd6",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d3340237c593f3d2eefa2951a890a5183b9e44bdc03e830a2fca59e483a1abd6",
+   "bytes": 30223,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6206ec1b443a512323f27d39a4fe32897f66bf7bfae4e19a8ebf5fc9d2751bae",
+   "bytes": 1815,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a9626de4f208596cdb4dc487c9aec870729d6d66983f7bafe1abe746c590d794",
+   "bytes": 92084,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c030adc55d9d622cfa27f6a131ac3d8a5dadf39b60928a4f821f325aeefeae2e",
+   "bytes": 12071,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b98723eefc87f054"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ef7a4064dd90adcf",
+ "org_id": "org:컴투스",
+ "source_id": "src_45336a066ccd56b6",
+ "requested_url": "https://terms.withhive.com/terms/policy/view/M87/T50",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:32:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://terms.withhive.com/terms/policy/view/M87/T50",
+ "http_status": 200,
+ "title": "Terms",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://terms.withhive.com/terms/policy/view/M87/T50"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8103cdbacee5cf553a9c501971b2fb101f18c52faa711fb972307abfee88f7ac",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8103cdbacee5cf553a9c501971b2fb101f18c52faa711fb972307abfee88f7ac",
+   "bytes": 39390,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "1eaca435d065870151d5af321f757d092870f5f084a62bd7fe39e1513f4e7dcb",
+   "bytes": 22647,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9b15f53edcbd8cb4975f1c8abf423fcd64e8cff0419605549f1857a0d389c084",
+   "bytes": 6871329,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b32c0d19a24088cb111ab5e490b852e2018d3fda0c1bebedc6ff063e1ce223e3",
+   "bytes": 669817,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_dc3002c596812919"
+}

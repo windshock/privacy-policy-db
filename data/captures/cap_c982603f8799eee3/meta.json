@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_c982603f8799eee3",
+ "org_id": "org:윤텔",
+ "source_id": "src_77cd754619885faa",
+ "requested_url": "https://www.intel.co.kr/content/www/kr/ko/privacy/intel-privacy-notice.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:29:16+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.intel.co.kr/content/www/kr/ko/privacy/intel-privacy-notice.html",
+ "http_status": 200,
+ "title": "인텔 개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.intel.co.kr/content/www/kr/ko/privacy/intel-privacy-notice.html"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "031104b5b093288cf82d13e073604bebb7d6ce3db26c197d12991e3e38044364",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 0,
+ "warc_responses": 14,
+ "files": {
+  "text.txt": {
+   "sha256": "031104b5b093288cf82d13e073604bebb7d6ce3db26c197d12991e3e38044364",
+   "bytes": 50284,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "7f67d911eece3c98b9f3c6578ad5cb072ac57b1066174335bf50682eac051241",
+   "bytes": 780233,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c9d695c9ff76fc9d8348a5ca64c0b9488436828b36afffbe54acf1faeb02024a",
+   "bytes": 214585,
+   "committed": false
+  }
+ }
+}

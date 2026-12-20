@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e161c190fc224bd0",
+ "org_id": "org:하이브",
+ "source_id": "src_57929dd001741f0b",
+ "requested_url": "https://hybecorp.com/ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:36:36+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://hybecorp.com/ko/privacy",
+ "http_status": 200,
+ "title": "HYBE",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://hybecorp.com/ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "af9ea37645d62effb2ac39091631504da5a3a5de21ddc39619df9b1a0238a7a8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 7,
+ "files": {
+  "text.txt": {
+   "sha256": "af9ea37645d62effb2ac39091631504da5a3a5de21ddc39619df9b1a0238a7a8",
+   "bytes": 63867,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9b9a9b807615d3d8a950cd257e15a3a3b52f36fafd5d4492fb521c929aec3ef9",
+   "bytes": 14988,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "dd278176b98c61209866e062c4a2ac7ed5e3a4d14deec2b80ee902fc9f499922",
+   "bytes": 108135,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6224d6b4609c8e7ec2d3926dcdb7bd8a1d17534ae6230f0f0e7afb5e72bebfe3",
+   "bytes": 54976,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_87e80e300fb747f1"
+}

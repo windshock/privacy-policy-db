@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_bac11d14df69082a",
+ "org_id": "org:코리아써키트",
+ "source_id": "src_97b7284aa3c562ee",
+ "requested_url": "https://koreacircuit.imweb.me/?mode=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:31+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://koreacircuit.imweb.me/?mode=privacy",
+ "http_status": 200,
+ "title": "코리아써키트",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://koreacircuit.imweb.me/?mode=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "915e602abd7222781fb0c7dfee9bcd540c8972708d860e137c5137f3bb77c411",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,title",
+ "tables": 1,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "915e602abd7222781fb0c7dfee9bcd540c8972708d860e137c5137f3bb77c411",
+   "bytes": 14126,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "94faf96723150ea8043978d40a7a79eea544d83642b9339a0c535471e68b02dd",
+   "bytes": 576,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f590817fa65dc773acf846dd5dd2d8f11436a3e11222eb36cdcb847a30d82a7c",
+   "bytes": 623670,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c7bc186f819faf94a41a8714ba8dc501fbd5aaf1164b21fcfae009e98263ba07",
+   "bytes": 110485,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4aecd9d98b2b63fb"
+}

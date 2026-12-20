@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8d02e3aca4cba22b",
+ "org_id": "org:원익홀딩스",
+ "source_id": "src_3d3b1027fc99e0c0",
+ "requested_url": "https://wonik.com/pages/info/privacy.html",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:28:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://wonik.com/pages/info/privacy.html",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 원익",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://wonik.com/pages/info/privacy.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "da01822d747e529f8b56aba47c7de89c25b8decd5e1df2daf7321be21d248845",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 7,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "da01822d747e529f8b56aba47c7de89c25b8decd5e1df2daf7321be21d248845",
+   "bytes": 13342,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2420f6dab3fdd01daddb8d12dd5d6d16cba826e34073c6336ff56c4b9d86dd9b",
+   "bytes": 3836,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "e8f13d394604d845422e1d934fd3228e5a75c2f17402ea21b2b014d91be165a6",
+   "bytes": 44205,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a45cefd50a3c12ee3e4a040c9e4244bddcef7abd3ad67d71968505561f6866d8",
+   "bytes": 9574,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_083dd06847e59438"
+}

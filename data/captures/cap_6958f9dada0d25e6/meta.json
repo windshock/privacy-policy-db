@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_6958f9dada0d25e6",
+ "org_id": "org:숭실대학교",
+ "source_id": "src_76d14d9c5e94327c",
+ "requested_url": "https://ssu.ac.kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:01+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ssu.ac.kr/main/%ea%b0%9c%ec%9d%b8%ec%a0%95%eb%b3%b4%ec%b2%98%eb%a6%ac%eb%b0%a9%ec%b9%a8/",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 숭실대학교",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ssu.ac.kr/main/%ea%b0%9c%ec%9d%b8%ec%a0%95%eb%b3%b4%ec%b2%98%eb%a6%ac%eb%b0%a9%ec%b9%a8/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6bfe47882bb2e7e2c92246bf2693a6cd075d9ebb386978fc201fdcbc417e73db",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "6bfe47882bb2e7e2c92246bf2693a6cd075d9ebb386978fc201fdcbc417e73db",
+   "bytes": 31944,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "77f8e7ed9be7444dcbef50223db3b433eedb0c784e05b3291d9d71e07e49a08c",
+   "bytes": 15901,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b2d0056d4afbfb215b0c0fb9b4e960a9b0807c78243a70370da18eaea93e8fdd",
+   "bytes": 107922,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8ad5856f6668a833a1b0a343ea730ac37885ca8a88f063c00768b5e5e830aebd",
+   "bytes": 19144,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_3bf4d98911accc0d"
+}

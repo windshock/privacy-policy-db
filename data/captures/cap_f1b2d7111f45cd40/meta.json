@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f1b2d7111f45cd40",
+ "org_id": "org:커리어넷",
+ "source_id": "src_a9d981a5ecdef498",
+ "requested_url": "https://career.co.kr/help/Notice_View.asp?idx=55",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:32:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://career.co.kr/help/Notice_View.asp?idx=55",
+ "http_status": 200,
+ "title": "커리어 - 취업이 이뤄진다, 이직이 이뤄진다.",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://career.co.kr/help/Notice_View.asp?idx=55"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8059e774e894c48a07f491f6d65bb4ced6b17bd5a13cd887a98a0296d98c8685",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8059e774e894c48a07f491f6d65bb4ced6b17bd5a13cd887a98a0296d98c8685",
+   "bytes": 3412,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "bd9702b705e6f01b54f7878fe155ebd9f3092340c388dd4241f9704a95856c5e",
+   "bytes": 45618,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "494ca0d5253aa86cc718f8225c0b6910c1e4640ff8ef6f455ae21ed3479c04e4",
+   "bytes": 12737,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5bbb2a318cebbc57"
+}

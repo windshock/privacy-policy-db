@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_6b57b4d0f085b87e",
+ "org_id": "org:삼성이앤에이",
+ "source_id": "src_ad94f8eed2ab74de",
+ "requested_url": "https://samsungena.com/en/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:19:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://samsungena.com/en/privacy",
+ "http_status": 200,
+ "title": "Privacy PolicyㅣSAMSUNG E&A",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://samsungena.com/en/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1b4d5b353d6fda1ef86b605709ab7f714db9028350f6d0c372f8c40938b3eb18",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=outsourcing",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "1b4d5b353d6fda1ef86b605709ab7f714db9028350f6d0c372f8c40938b3eb18",
+   "bytes": 21293,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "85923f1be359b218611db78f4e526cdd4182f18b6d7e1e8a87934732f730c2d2",
+   "bytes": 3014,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d2b695776608d70fe2abfaa48d3d3d1333cf1258fe7add9869cc109c99692036",
+   "bytes": 91536,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "0eed75b4ef4b5589418fd52708d09de23dff9440ac522afe073a9452474a3756",
+   "bytes": 16937,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_d76219519e6651cd"
+}

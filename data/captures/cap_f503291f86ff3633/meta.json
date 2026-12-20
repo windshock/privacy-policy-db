@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f503291f86ff3633",
+ "org_id": "org:이노션",
+ "source_id": "src_0905539cb9a77ddf",
+ "requested_url": "https://www.innocean.com/ww-ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:29:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.innocean.com/ww-ko/privacy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | INNOCEAN 이노션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.innocean.com/ww-ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3bac04c8a422df24c818c92c18bbe700f50b947a7a8556a4868684e54be51a6f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 6,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "3bac04c8a422df24c818c92c18bbe700f50b947a7a8556a4868684e54be51a6f",
+   "bytes": 25091,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "eaf443041bffa84eec448f22d383fe79a25abe14eb4f3791c125abb0e78abfd7",
+   "bytes": 7731,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2a5fc137a3dd6813ff1c94aaf7bef3bc9fb48170e3052060e278883cb8654a4f",
+   "bytes": 612295,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "cbbdaeea124aadb2d84026fe31473fdd487696045ddb01a4ec86063d081f5c0e",
+   "bytes": 83756,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_464c0011a5e4f504"
+}

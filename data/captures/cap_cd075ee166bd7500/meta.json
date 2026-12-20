@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_cd075ee166bd7500",
+ "org_id": "org:오스템임플란트",
+ "source_id": "src_9572b89e73faa56d",
+ "requested_url": "https://member.osstem.com/privacy-policy?type=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:27:10+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://member.osstem.com/privacy-policy?type=privacy",
+ "http_status": 200,
+ "title": "Osstem",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://member.osstem.com/privacy-policy?type=privacy"
+  },
+  {
+   "index": 1,
+   "url": "https://tv.osstem.com/iframe/newsTicker"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9a13761e109d9dbfd769f40cfa07476e5f3940358eb34b9da61498c94eac1d65",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 25,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "9a13761e109d9dbfd769f40cfa07476e5f3940358eb34b9da61498c94eac1d65",
+   "bytes": 39851,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "052addab7091329313b4d295a259da0919e98e46f6dc57ed7083a07ce581973b",
+   "bytes": 24748,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "90b2f65a45e52da367beb867c1b7174fe39170b3334c4d56f5d47251a2b12f8f",
+   "bytes": 135059,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d589608739a3f8984ff372e4d116f688810b9b5b2f12480048696939d126ab01",
+   "bytes": 20712,
+   "committed": false
+  }
+ }
+}

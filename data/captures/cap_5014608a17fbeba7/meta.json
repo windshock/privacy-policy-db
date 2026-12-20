@@ -1,0 +1,67 @@
+{
+ "capture_id": "cap_5014608a17fbeba7",
+ "org_id": "org:나스미디어",
+ "source_id": "src_0db15e5ff050f4a8",
+ "requested_url": "https://www.nasmedia.co.kr/개인정보처리방침/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:12:52+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.nasmedia.co.kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 케이티 나스미디어 - kt nasmedia",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.nasmedia.co.kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8/"
+  },
+  {
+   "index": 1,
+   "url": "https://www.nasmedia.co.kr/%EA%B4%91%EA%B3%A0%EB%AC%B8%EC%9D%98/?iframe"
+  },
+  {
+   "index": 2,
+   "url": "https://player.vimeo.com/video/386661161?controls=0&muted=1&autoplay=1&autopause=0&loop=1&background=1"
+  },
+  {
+   "index": 3,
+   "url": "https://player.vimeo.com/video/386661161?controls=0&muted=1&autoplay=1&autopause=0&loop=1&background=1"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "a87ca69a48d3b70a5a7c9110f675b55c47beba32ad86391b5e8c8c093829f73f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 36,
+ "files": {
+  "text.txt": {
+   "sha256": "a87ca69a48d3b70a5a7c9110f675b55c47beba32ad86391b5e8c8c093829f73f",
+   "bytes": 38386,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37d063b5d8851ff254c9f891c5cafbe0b61776ddf95df93bc22564e18e5bd85c",
+   "bytes": 11626,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c11ba30d172ea5e8e70cf6643496a66d72a003c958dad0ea683be8e3a0754128",
+   "bytes": 410487,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9328122349cbb54704c92628df77c81c81591f77d6139713090c89301fc30738",
+   "bytes": 1407111,
+   "committed": false
+  }
+ }
+}

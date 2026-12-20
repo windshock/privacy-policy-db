@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d5589207d65e4fec",
+ "org_id": "org:동방",
+ "source_id": "src_317c7a9d83ee0cbe",
+ "requested_url": "https://dongbang.co.kr/rules/privacy.php?date=250601",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:15:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://dongbang.co.kr/rules/privacy.php?date=250601",
+ "http_status": 200,
+ "title": "(주)동방",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://dongbang.co.kr/rules/privacy.php?date=250601"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "304e0052d00ca60d0a1122f1ac25843e1421d14ccc14a496729fc3d134c88eb9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "304e0052d00ca60d0a1122f1ac25843e1421d14ccc14a496729fc3d134c88eb9",
+   "bytes": 10169,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "03e04705286bb19602802babf83613f5aed951448549f0b4fbccac35b894fd41",
+   "bytes": 2720,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "91f369e2cd75088ee2d6269c303105cd6ae4da5eb8ca40387c3c150036b61df6",
+   "bytes": 32134,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c6f9c0a706be8898607b64b54f3ec7aba94d793ec33179a7394baf82e7f1a49b",
+   "bytes": 8615,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4d8bf607c02e89fb"
+}

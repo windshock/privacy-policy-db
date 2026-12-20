@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_595d4d8065cd8d07",
+ "org_id": "org:테크빌교육",
+ "source_id": "src_0bd2d65089f82060",
+ "requested_url": "https://www.tekville.com:443/?mod=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.tekville.com/?mod=privacy",
+ "http_status": 200,
+ "title": "테크빌교육 - 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.tekville.com/?mod=privacy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "08701521ccc3b4663aff7b4583ed8d7342fd330a6c2eb34f6bbabd269f861df4",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "08701521ccc3b4663aff7b4583ed8d7342fd330a6c2eb34f6bbabd269f861df4",
+   "bytes": 12368,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6b0208311e28e14100fddd4f88764a7686e42541e146af1ea3ad3c4f54be9296",
+   "bytes": 942,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a31ff589d8ad0cec77b389b2a0e255d65aadc2aeee076a1f96a500120258ddca",
+   "bytes": 54573,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "703570c618bd4e990003de0afd59da41d079fa4f889937fd9e0753e2198b89ac",
+   "bytes": 12037,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_75c537a6321d65b7"
+}

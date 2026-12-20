@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_34e1ee79762de345",
+ "org_id": "org:롯데쇼핑",
+ "source_id": "src_55550e336722f1d7",
+ "requested_url": "https://lotteshopping.com/etc/personalinfo",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:17:00+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://lotteshopping.com/etc/personalinfo",
+ "http_status": 200,
+ "title": "Pardon Our Interruption",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://lotteshopping.com/etc/personalinfo"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4544bde19d359d2a96af23932a26672fdd1b6ebccd9cbec895856eb784ace0b7",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "4544bde19d359d2a96af23932a26672fdd1b6ebccd9cbec895856eb784ace0b7",
+   "bytes": 625,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f56953f38081a860592e25816fdfcd3d53ed60ecad82b0b41d517e2fd24b7fbd",
+   "bytes": 6137,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a03ae6a85fc1626e6dd16e2769bd576f548ce9d8decc9ae36178f12243f80e6f",
+   "bytes": 4040,
+   "committed": false
+  }
+ }
+}

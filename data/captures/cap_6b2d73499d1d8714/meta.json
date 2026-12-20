@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_6b2d73499d1d8714",
+ "org_id": "org:케이티클라우드",
+ "source_id": "src_99e298981d72d93b",
+ "requested_url": "https://www.ktcloud.com/privacy-policy?lan=kor",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:22+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ktcloud.com/privacy-policy?lan=kor",
+ "http_status": 200,
+ "title": "kt cloud (케이티클라우드)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ktcloud.com/privacy-policy?lan=kor"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "41ce0fe0059ae9d0af3ae30cd07fff9d083c7204e1526be891e5b78c7bfd1b03",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "41ce0fe0059ae9d0af3ae30cd07fff9d083c7204e1526be891e5b78c7bfd1b03",
+   "bytes": 15224,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "948973dae3fb0ba90de4fc7e5ef86dacce540386c6da8cb08452f116596a167e",
+   "bytes": 4444,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2fc23a11a7f2f2db42ad450875d3b35960cc7b9cb1d65d464e8cf897b2b8a470",
+   "bytes": 90255,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "030a561e0957efbdef7e3d36927aefe27b3235db45681839d48c93f7931372c4",
+   "bytes": 1815,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_8248b2f1a12c3831"
+}

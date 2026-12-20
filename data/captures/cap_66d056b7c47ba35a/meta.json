@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_66d056b7c47ba35a",
+ "org_id": "org:엘앤에프",
+ "source_id": "src_1c7839aa664398f0",
+ "requested_url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=268&page=1&action=read&column=&keyword=",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:59+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=268&page=1&action=read&column=&keyword=",
+ "http_status": 200,
+ "title": "(주)엘앤에프",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://landf.co.kr/company/notice_1.html?n=&board_db=tk_notice&num=268&page=1&action=read&column=&keyword="
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "13100a7bde815468e30b48389fabc7bd11043321d461b3e3462ae5be15a15e6d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 9,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "13100a7bde815468e30b48389fabc7bd11043321d461b3e3462ae5be15a15e6d",
+   "bytes": 10657,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "9cf756aa08eed8faee9575ef54d659863593ae954a2a8754f008e7277be37e42",
+   "bytes": 27290,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a1f62a12472dba7da7a728e38c415bf0a3e89e5f0e72d095897488571dbe6be3",
+   "bytes": 129812,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a71f419e46ba54802ee6e6da62e13d93f46b46883599a35630e912bd250d614b",
+   "bytes": 48619,
+   "committed": false
+  }
+ }
+}

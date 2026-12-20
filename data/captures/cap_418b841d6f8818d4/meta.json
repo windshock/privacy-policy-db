@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_418b841d6f8818d4",
+ "org_id": "org:케이티엠오에스북부",
+ "source_id": "src_cd21f8ab4c90ca0d",
+ "requested_url": "https://ktmos.com/etc/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ktmos.com/etc/privacy",
+ "http_status": 200,
+ "title": "(주)kt MOS",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ktmos.com/etc/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0b912de4bca28881668f93c8ecf20e52fa56042bf31bfaff6eb87a3d5abbdb90",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "0b912de4bca28881668f93c8ecf20e52fa56042bf31bfaff6eb87a3d5abbdb90",
+   "bytes": 11983,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "c11f52426895ec552c0428d12835a39640245766a40e5488e98165006de88827",
+   "bytes": 1550,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "adc736b1e86a0211c80ae8489aef720fcabe14de73b0740ae38edce95f147e11",
+   "bytes": 18646,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "25082df465b9e7ba9b88ff7304fbe576ecfa1564526c2701cc3fdeca9a4ea516",
+   "bytes": 1257,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_c5bfd941ead1c407"
+}

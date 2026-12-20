@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_7aadb5aa0108327f",
+ "org_id": "org:STX",
+ "source_id": "src_7d1ad12c53fe1b4b",
+ "requested_url": "http://stx.co.kr/terms/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:17+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://stx.co.kr/",
+ "http_status": 200,
+ "title": "STX",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://stx.co.kr/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "adb0af870cb13e8337d9c7a54072fb445ba9c379302fdf0826185b2de1de6891",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "adb0af870cb13e8337d9c7a54072fb445ba9c379302fdf0826185b2de1de6891",
+   "bytes": 6377,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "2b0cdd6330c710acb89521f7fbd9a9625f2ebaf7af3d107cf7b1d0fa15520482",
+   "bytes": 84286,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "1fd7028ac2822a6b1f7a3bbfd05f2d239a24a7786fccc342b802dbdc2cc942a7",
+   "bytes": 18876,
+   "committed": false
+  }
+ }
+}

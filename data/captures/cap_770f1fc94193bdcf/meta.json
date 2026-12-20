@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_770f1fc94193bdcf",
+ "org_id": "org:우리카드",
+ "source_id": "src_8e0cf62d25925946",
+ "requested_url": "https://pc.wooricard.com/dcpc/yh1/cct/cct12/psninfprotplcy/H1CCT212S08.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:27:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://pc.wooricard.com/dcpc/yh1/cct/cct12/psninfprotplcy/H1CCT212S08.do",
+ "http_status": 200,
+ "title": "개인정보보호정책 > 개인정보처리방침 | 우리카드(개인)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://pc.wooricard.com/dcpc/yh1/cct/cct12/psninfprotplcy/H1CCT212S08.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f0856d3a86b42a109734a135362cd4dc3da3e857d0f72ee2b6ab921466a0083b",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "f0856d3a86b42a109734a135362cd4dc3da3e857d0f72ee2b6ab921466a0083b",
+   "bytes": 59405,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "51e7c17bb9273bf9288e77a7125e6ef1f7b462cbb95f3200db9adefc431b8775",
+   "bytes": 17285,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "d4f161b9972f6a0784798a6cb8ca905f161efea795cd6fd076f96da8f25a18a5",
+   "bytes": 162893,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "81498ac736610e9ac96485f6dbac5984b118ad17fba1d312e18242c487528833",
+   "bytes": 325550,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_f1e1c35c308310ab",
+ "org_id": "org:예스24",
+ "source_id": "src_6963dded5545eb58",
+ "requested_url": "https://m.yes24.com/Momo/Member/clause_privacy.aspx",
+ "url_basis": "manual",
+ "collected_at": "2026-12-20T18:26:56+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://m.yes24.com/Momo/Member/clause_privacy.aspx",
+ "http_status": 200,
+ "title": "개인정보 처리방침 - 예스24",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://m.yes24.com/Momo/Member/clause_privacy.aspx"
+  },
+  {
+   "index": 1,
+   "url": "https://image.yes24.com/static/m/content/xds-serve.html?v=20250922"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f6fe337c6baecac971390fbb99e6314bbefba6060b0791ef8e93d67ce17053a1",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 8,
+ "files": {
+  "text.txt": {
+   "sha256": "f6fe337c6baecac971390fbb99e6314bbefba6060b0791ef8e93d67ce17053a1",
+   "bytes": 45625,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "0177e0e33bc213b3ea6e447400ab38500cd92d30676310577d433bd6b56d0df0",
+   "bytes": 33708,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "0eb734d195a7bb5a45c6862785cc967250a25206ea0fa91e1be0a15c34a215df",
+   "bytes": 135143,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6e54b2a4ed722ccf0dd73e37af124e58a602f7bf966aceaadfb4dc76daff36af",
+   "bytes": 31397,
+   "committed": false
+  }
+ }
+}

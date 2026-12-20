@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_8a682f8db0e537b2",
+ "org_id": "org:인천항만공사",
+ "source_id": "src_50f8a01b6b3999ae",
+ "requested_url": "https://www.icpa.or.kr/content/view.do?menuKey=589&contentKey=133",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:30:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.icpa.or.kr/content/view.do?menuKey=589&contentKey=133",
+ "http_status": 200,
+ "title": "인천항만공사 > 기타페이지 > 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.icpa.or.kr/content/view.do?menuKey=589&contentKey=133"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f7cb00bb84f3bcba23a34738c649a7956ebdc02fb18db9890e76b0b9c63091c0",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 10,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "f7cb00bb84f3bcba23a34738c649a7956ebdc02fb18db9890e76b0b9c63091c0",
+   "bytes": 58806,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "237466ce3a61055c997192b601374e23b859774fc5735316963ade84ec95c1fe",
+   "bytes": 11831,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "14e59c35690c644b9edb9c698d97b14ff81735ce251ea8d29c36795bc7e3c5ac",
+   "bytes": 182030,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "3640a8bd0108846e89cf73c8f9ab80f66bc827a23873947b3787bd7eefe77fb6",
+   "bytes": 35624,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_77b7f9a92da9c686"
+}

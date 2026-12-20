@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_d6c02ce2df963855",
+ "org_id": "org:현대이지웰",
+ "source_id": "src_04e5694e45698d43",
+ "requested_url": "https://www.hyundaiezwel.com/etc/privacy.ez",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:40:02+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyundaiezwel.com/etc/privacy.ez",
+ "http_status": 200,
+ "title": "메인 | 현대이지웰",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyundaiezwel.com/etc/privacy.ez"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "9e372063e40a8ad175e54c6b1afaa089f651afb341596b4aa6b84041e1c75bd9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 41,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "9e372063e40a8ad175e54c6b1afaa089f651afb341596b4aa6b84041e1c75bd9",
+   "bytes": 117097,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "5ced76f574c9155dba12f5e9b179e46e514d16a145a29b258ad9e40c41443f58",
+   "bytes": 21174,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1f453d680ad026171f2ce5172eefb1ea006b410620cf205cc6eab729d97e3302",
+   "bytes": 391527,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c689029873f5a060d21eeb51f3dceeea26bfd6eeb24f7462c71f778dbdea37a4",
+   "bytes": 40426,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6a77a2802a5cc7c3"
+}

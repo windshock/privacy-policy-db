@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_84486dc3a45b0b85",
+ "org_id": "org:유니드",
+ "source_id": "src_d78df84dfd697742",
+ "requested_url": "https://unid.co.kr/kr/etc/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:29:06+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://unid.co.kr/kr/etc/privacy.php",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://unid.co.kr/kr/etc/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3bdf8eaf60a805b0344b797ad13bf72fb4b9ef972ec9907902076163342313d8",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3bdf8eaf60a805b0344b797ad13bf72fb4b9ef972ec9907902076163342313d8",
+   "bytes": 15882,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "af08de78c42f361bfc0fef58bd9106d69e3d7c54927e942a712e16cf4a7d87ff",
+   "bytes": 43392,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8f7015f9ce0ae3bd284618438ae1707b28cabff08abd26e5a8f4fce151325b60",
+   "bytes": 5748,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_5bf0c2ff83a9daa6"
+}

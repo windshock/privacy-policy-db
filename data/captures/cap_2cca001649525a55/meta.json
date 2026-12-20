@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_2cca001649525a55",
+ "org_id": "org:알루코",
+ "source_id": "src_484ded2071fc7ad3",
+ "requested_url": "https://aluko.co.kr/ko/page/site/policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:43+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://aluko.co.kr/ko/page/site/policy",
+ "http_status": 200,
+ "title": "개인정보 | 알루코",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://aluko.co.kr/ko/page/site/policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c07d59b81dc320f7dcc096bce678d9e1774e6284d53dcaa86df489f3c921161f",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,third_party,title",
+ "tables": 4,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c07d59b81dc320f7dcc096bce678d9e1774e6284d53dcaa86df489f3c921161f",
+   "bytes": 12020,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "aa96ec7098a63346ad69a2cb602d107c867dae1d6fc7fa83010dad4287753021",
+   "bytes": 1799,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b3aa5fafab606b25ea497cc8a6148cb07f3f10658fb515d579d889fd58fee64a",
+   "bytes": 39636,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ef350c72e54c01fb6e795b2467d4d522d221d49ccc4e53e39c97062c24117f56",
+   "bytes": 9021,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_96944afc23ca2089"
+}

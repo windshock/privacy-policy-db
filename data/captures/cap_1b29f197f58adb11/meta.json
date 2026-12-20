@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_1b29f197f58adb11",
+ "org_id": "org:에스지씨이앤씨",
+ "source_id": "src_1fa795f890df68f2",
+ "requested_url": "https://sgcenc.co.kr/privacy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:24:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sgcenc.co.kr/privacy.php",
+ "http_status": 200,
+ "title": "SGC E&C",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sgcenc.co.kr/privacy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "144cbe783b5868b113ce7da422a3470450f8a37c7b245753d049ebd53e2b34da",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "144cbe783b5868b113ce7da422a3470450f8a37c7b245753d049ebd53e2b34da",
+   "bytes": 11655,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "63180599c3a0188358829a522f113ed4eaa580c5bbcd6bdb3ef04dec306d330f",
+   "bytes": 36760,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "30e957b75e89b95e863e0256e26af86bf7bf47dd3f478ae7bbb653a0e6d216ce",
+   "bytes": 9137,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_eec1f974e780f437"
+}

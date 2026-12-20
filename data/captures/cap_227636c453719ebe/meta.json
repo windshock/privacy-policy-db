@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_227636c453719ebe",
+ "org_id": "org:에프원시큐리티",
+ "source_id": "src_d5c194ce044de4bf",
+ "requested_url": "https://f1security.co.kr/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:35+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://f1security.co.kr/privacy-policy/",
+ "http_status": 200,
+ "title": "개인정보 처리방침 · 에프원시큐리티",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://f1security.co.kr/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "d0eb6f0395d4f2099af10a1d7426a0cf7bd262b46040381f65addb6f0b44af0e",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "d0eb6f0395d4f2099af10a1d7426a0cf7bd262b46040381f65addb6f0b44af0e",
+   "bytes": 9004,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ae7b25ecbc8d85b5de4b749a90858181aa0cccad6923afd597680a07103e70ae",
+   "bytes": 19231,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9b42e6eaa6e896ff24880bdff5608680757c3208d93ec72f6084fa85539340de",
+   "bytes": 6897,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_96bef9e04ec83c25"
+}

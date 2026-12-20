@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_96d476451d02aa3d",
+ "org_id": "org:오토허브셀카",
+ "source_id": "src_c701d81a411ba614",
+ "requested_url": "https://autohub.co.kr/terms/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:27:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://autohub.co.kr/terms/privacy.asp",
+ "http_status": 200,
+ "title": "오토허브 - 비교할수록 자동차는 AUTOHUB",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://autohub.co.kr/terms/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "f217ef9729d8fa73d262d5eb35c5d95e9463631d6011c62df121afd9cfb78cbc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "f217ef9729d8fa73d262d5eb35c5d95e9463631d6011c62df121afd9cfb78cbc",
+   "bytes": 19738,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "3c701fde66818a7132c1d6feddd4ef16bfadbd3798879de80fa3e02f23ead149",
+   "bytes": 391,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "c31ebb1fe7700784abd092bdc3541468fbc2b2445d940bb4257f9e503d64e196",
+   "bytes": 35742,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "8ad45cf62c9da01d760dde7101e1dbfbeb8499e3b2a1f3291c75db0ca599fa68",
+   "bytes": 12479,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b25342c0ea078b2d"
+}

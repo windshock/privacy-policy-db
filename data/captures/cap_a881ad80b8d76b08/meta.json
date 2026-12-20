@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_a881ad80b8d76b08",
+ "org_id": "org:코스콤",
+ "source_id": "src_91757354e670009a",
+ "requested_url": "https://koscom.co.kr/portal/main/contents.do?menuNo=200648",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:33:45+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://koscom.co.kr/portal/main/contents.do?menuNo=200648",
+ "http_status": 200,
+ "title": "개인정보 처리방침<이용안내<koscom",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://koscom.co.kr/portal/main/contents.do?menuNo=200648"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4bebfa114d15923eaee931b612d90d309efe22dc7c0b9713488bc57f5f4a88ca",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "4bebfa114d15923eaee931b612d90d309efe22dc7c0b9713488bc57f5f4a88ca",
+   "bytes": 30183,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a159d7fd9092a8ec9425aa3721466b1cb39150307bb5d955ad014c61fb24a6e6",
+   "bytes": 17782,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4fbfa0c44ff60dbb8cff9ee89aa6858143a6f15afb8376873130742bbcaa5f12",
+   "bytes": 64483,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "fcb13bace4719ab24114a6829194826338134e87dfc7079f6d56d3aa5a961ddd",
+   "bytes": 15922,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e3cf302542f8fb10",
+ "org_id": "org:영풍",
+ "source_id": "src_1dea2d32445360a8",
+ "requested_url": "https://www.ypzinc.co.kr/site/main/content/privacy-policy-261012",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:41+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.ypzinc.co.kr/site/main/content/privacy-policy-261012",
+ "http_status": 200,
+ "title": "영풍",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ypzinc.co.kr/site/main/content/privacy-policy-261012"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "1fce8aeff6d76404da0513e86ca52548b8ab9a9f821fff04cbf57753e148a9ac",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "1fce8aeff6d76404da0513e86ca52548b8ab9a9f821fff04cbf57753e148a9ac",
+   "bytes": 18796,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "8c7b2adfab9190c4a04d027634baa007165af3f911431985907853dad64f0b07",
+   "bytes": 6447,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "b22399fd1e890591a8984ba012c5ecf646e7154bc5a28a38b61c0ae1a31df719",
+   "bytes": 78314,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "7d9019432f1ab3897ad20e3f80f1cbc6c74d56589a48dd2115ddbdf636af3145",
+   "bytes": 16332,
+   "committed": false
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_348430274319315e",
+ "org_id": "org:신세계푸드",
+ "source_id": "src_79d5778fd9fc5903",
+ "requested_url": "https://shinsegaefood.com/privacy/privacy.sf",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://shinsegaefood.com/privacy/privacy.sf",
+ "http_status": 200,
+ "title": "개인정보처리방침 - SHINSEGAE FOOD",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://shinsegaefood.com/privacy/privacy.sf"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "385ef15fd9a3e4aa3573d247fc8d8408a0e842bb285a145c00e821266a14a703",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 5,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "385ef15fd9a3e4aa3573d247fc8d8408a0e842bb285a145c00e821266a14a703",
+   "bytes": 21211,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "fcc44dcc07638a26f7bdc975f0c4ed8471e517db8ee8e1dc08f6bfb5ac3076b1",
+   "bytes": 3065,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "4539351ae52747765339b4a4881d72d5b547e0232004ab63300a0325cd65827e",
+   "bytes": 43532,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "70921252ab93ee5d80bab7d25b0a67e9770c7cdf16fe57f49cc3f322dc8a0d24",
+   "bytes": 14532,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_69659cb2f92dac8a"
+}

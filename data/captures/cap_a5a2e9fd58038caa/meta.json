@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_a5a2e9fd58038caa",
+ "org_id": "org:SK루브리컨츠",
+ "source_id": "src_bb5ea4363e9ae500",
+ "requested_url": "https://www.skzic.com/ibuilder.do?menu_idx=39",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:10:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.skzic.com/ibuilder.do?menu_idx=39",
+ "http_status": 200,
+ "title": "::: SK ZIC ::: - 소리가 좋은 엔진오일 > 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.skzic.com/ibuilder.do?menu_idx=39"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8c5996094a68a07677b53f214af3eea40ef49aeb070c5520422fb28120a563d8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 55,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "8c5996094a68a07677b53f214af3eea40ef49aeb070c5520422fb28120a563d8",
+   "bytes": 100726,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d93b9a5d863a85441a0dcc8c6d38ffa3e71ab028d49c3d55a97fd5423109b9f3",
+   "bytes": 32072,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "865463a3037611ca49acd96ce9fc26201de706c577e6e8742831752de1e86a91",
+   "bytes": 188331,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "2fa642b2636f4a7a7b90076870a907070b70c3bab3b7cacbed86d152469fd217",
+   "bytes": 21946,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_2d4baaeac794194f"
+}

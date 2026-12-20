@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_29e2fe1bba4dfa2d",
+ "org_id": "org:CJ올리브네트웍스",
+ "source_id": "src_680793e8abfb018f",
+ "requested_url": "https://www.cjolivenetworks.co.kr/util/privacy_hg/privacy_statement_hg",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:34+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.cjolivenetworks.co.kr/util/privacy_hg/privacy_statement_hg",
+ "http_status": 200,
+ "title": "개인정보처리방침 | CJ올리브네트웍스",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.cjolivenetworks.co.kr/util/privacy_hg/privacy_statement_hg"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "24b427f3ee29d16706071c3de5ae7d903a6dd840fa8e9b600d2e810629085d17",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "24b427f3ee29d16706071c3de5ae7d903a6dd840fa8e9b600d2e810629085d17",
+   "bytes": 16282,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "75d655e372e7e1ed9cfec0a307e42f36348a1f9e99cd470e689f82c244a49e2e",
+   "bytes": 1833,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "f479e56e65abc5f6c07d70b3d47d54552859add2f8ac7f7fcbb0027ced7bb15c",
+   "bytes": 78108,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "91336eb029478affe1e063de74d26de089b3d3401cb6da9efd1ef0b125f7a7b0",
+   "bytes": 15097,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_a561e4a73be3a71e"
+}

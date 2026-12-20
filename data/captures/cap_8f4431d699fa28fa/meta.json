@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_8f4431d699fa28fa",
+ "org_id": "org:해성디에스",
+ "source_id": "src_f6b3bc4e49f0ce8c",
+ "requested_url": "https://haesungds.co.kr/other/privacy.php?ptype=view&idx=1453&code=privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:38:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://haesungds.co.kr/other/privacy.php?ptype=view&idx=1453&code=privacy",
+ "http_status": 200,
+ "title": "HAESUNG DS",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://haesungds.co.kr/other/privacy.php?ptype=view&idx=1453&code=privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "165e90a6aab6901b92f4d3d29690d810ed0d713754016aa4d9f8756e784c7c52",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 3,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "165e90a6aab6901b92f4d3d29690d810ed0d713754016aa4d9f8756e784c7c52",
+   "bytes": 19181,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "99a7289e0a1865b94d8d840ce9eb8bb46b00e3cb8337101e86745a20a0eccc22",
+   "bytes": 2494,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1721a8cc8b397d8ffe50478c9396641015c0f395191bb462ed4dd605b420490c",
+   "bytes": 101328,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dfac446574cf2863b07ec62ba68de1261e093827703283cdd0d9ea4d45b544b9",
+   "bytes": 23655,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_b84ec8c31279134b"
+}

@@ -1,0 +1,28 @@
+{
+ "capture_id": "cap_d6354983572f0205",
+ "org_id": "org:대한제분",
+ "source_id": "src_8ecd59954af056ee",
+ "requested_url": "https://www.dhflour.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:39+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "status": "failed",
+ "failure_reason": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.dhflour.co.kr/privacy",
+ "warc_responses": 0,
+ "files": {
+  "raw/capture.warc.gz": {
+   "sha256": "304a1820f4b98723fa9965fc5c197a1a98f6db56b2b3efb0799d51ffe907e541",
+   "bytes": 303,
+   "committed": false
+  }
+ }
+}

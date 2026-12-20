@@ -1,0 +1,72 @@
+{
+ "capture_id": "cap_2723c84cf9e4c632",
+ "org_id": "org:에이치씨엔",
+ "source_id": "src_95e8ae8410a30860",
+ "requested_url": "https://www.hcn.co.kr/etc/BD_selectPrivcyPlicy.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:25:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hcn.co.kr/etc/BD_selectPrivcyPlicy.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 : kt HCN 공식 홈페이지 > 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hcn.co.kr/etc/BD_selectPrivcyPlicy.do"
+  },
+  {
+   "index": 1,
+   "url": "https://kn.acrosspf.com/ads_1.0.2.ad?ad_ids=rb-adn-1-4f02918b518b5af462e5d3cbcfec7c2a&u=101031&t=Home&o=&p=&i=&r=92724745167"
+  },
+  {
+   "index": 2,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.hcn.co.kr&origin=onetag&ceid=e0c666e6-eafe-445d-909e-8916edb4669b&page_view_id=d80d9b52-b77d-4d54-a9b6-3167664dfbe9#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22hcn.co.kr%22,%22topUrl%22:%22www.hcn.co.kr%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22da69493e-23c2-4a21-a8c9-6c587f71a422%22}"
+  },
+  {
+   "index": 3,
+   "url": "https://chat-static.happytalkio.com/button?siteId=4000001175&siteName=%EC%BC%80%EC%9D%B4%ED%8B%B0%EC%97%90%EC%9D%B4%EC%B9%98%EC%94%A8%EC%97%94&categoryId=105478&divisionId=105479&params=&partnerId=&shopId="
+  },
+  {
+   "index": 4,
+   "url": "https://kn.acrosspf.com/ads_3.0.1.ad?ad_ids=rb-adn-1-4f02918b518b5af462e5d3cbcfec7c2a&u=110173&t=home&ts=83909930820"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8ab63238c25e5ad460bf36089261d5deaae167b94d0f6b375e26a9c5dda6ffc8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 18,
+ "warc_responses": 12,
+ "files": {
+  "text.txt": {
+   "sha256": "8ab63238c25e5ad460bf36089261d5deaae167b94d0f6b375e26a9c5dda6ffc8",
+   "bytes": 46643,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2d1d7b63c4d1183ac076020d7a2543b765d4fe2710adbc27a4713e16fb7ec377",
+   "bytes": 31541,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8dc7729be3a04dd1001dcd334cf1541d080d3059baca0bcfdf601965578a29b4",
+   "bytes": 469464,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "818bcc712a4e9268542f6a08d80a881e75cee4a9776ce990bf692b70157bad63",
+   "bytes": 50578,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_0d7bec0e9d8769a4"
+}

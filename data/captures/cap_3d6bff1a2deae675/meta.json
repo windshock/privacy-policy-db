@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_3d6bff1a2deae675",
+ "org_id": "org:현대건설",
+ "source_id": "src_383727eea912bf30",
+ "requested_url": "https://www.hdec.kr/kr/etc/policy.aspx",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:39:18+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hdec.kr/kr/etc/policy.aspx",
+ "http_status": 200,
+ "title": "",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hdec.kr/kr/etc/policy.aspx"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "41a3055462c946ae578220ce436435b5047d6259d4e1abb6ac9824c9a52df446",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "41a3055462c946ae578220ce436435b5047d6259d4e1abb6ac9824c9a52df446",
+   "bytes": 25474,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "a3323ddd989fa3d732d4307f5a9ffcda145f04893f02f82fbb13a906bec22ce1",
+   "bytes": 2355,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "21d07625fc8b67ee812c8108e2864bdeb6cc23af1169c7c8fbc2fcb073f70627",
+   "bytes": 130147,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "dd9b456cf1685b3d938b80c11f739f8047b024705c868ea7a5d89c1b3ce969be",
+   "bytes": 20239,
+   "committed": false
+  }
+ }
+}

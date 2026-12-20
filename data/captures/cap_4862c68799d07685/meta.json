@@ -1,0 +1,64 @@
+{
+ "capture_id": "cap_4862c68799d07685",
+ "org_id": "org:솔루엠",
+ "source_id": "src_9f0e4a96422034c2",
+ "requested_url": "https://www.solum-group.com/utility/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:49+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.solum-group.com/utility/privacy-policy",
+ "http_status": 200,
+ "title": "Privacy Policy | SOLUM",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.solum-group.com/utility/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  },
+  {
+   "index": 2,
+   "url": "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "437f0e18e66da0d4947fb47fad50aef4880c3fc7022b05dc3d1b3f694906ef79",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "437f0e18e66da0d4947fb47fad50aef4880c3fc7022b05dc3d1b3f694906ef79",
+   "bytes": 25629,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "a704c10b26a3978a1a3ade666f7ead2df17503eab2e4b5205b3960772d6cac1e",
+   "bytes": 426866,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "58162807843638745cc6939669c7ddf767bc8330198978d1fba1eba3bee56aa7",
+   "bytes": 160920,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_9848eb1c3772e627"
+}

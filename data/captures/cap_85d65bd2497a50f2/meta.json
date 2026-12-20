@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_85d65bd2497a50f2",
+ "org_id": "org:씨씨에스충북방송",
+ "source_id": "src_deb2ed723f4c1532",
+ "requested_url": "https://ccstv.co.kr/sMember/pTermsPrivate.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:22:55+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ccstv.co.kr/sMember/pTermsPrivate.php",
+ "http_status": 200,
+ "title": "CCS 충북방송 : 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ccstv.co.kr/sMember/pTermsPrivate.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0051c08b67bf86d409c3cef3ad471d6eb219e8d167ee10c69e2a2438eff5d57a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "0051c08b67bf86d409c3cef3ad471d6eb219e8d167ee10c69e2a2438eff5d57a",
+   "bytes": 20549,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "df7bf3bcbd6d1a0320b38bdcf49cedbfcf77d3fdbe76ac1fc129431b92dae3f0",
+   "bytes": 9401,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "207dbf61c3447aa15f07e8f02dcbb907a0a7ae9e36e993817592117bfb37037c",
+   "bytes": 114815,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "6d82e08f408a53aa40ed7df39f028269fe71301bc36d3dc35b5ed203bc1e7c10",
+   "bytes": 46326,
+   "committed": false
+  }
+ }
+}

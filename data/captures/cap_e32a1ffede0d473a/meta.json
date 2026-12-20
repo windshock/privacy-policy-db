@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e32a1ffede0d473a",
+ "org_id": "org:현대코퍼레이션",
+ "source_id": "src_46a7a9daa9cbd295",
+ "requested_url": "https://www.hyundaicorp.com/privacy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:40:09+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hyundaicorp.com/privacy/",
+ "http_status": 200,
+ "title": "현대코퍼레이션 주식회사 개인정보 처리방침 | 현대코퍼레이션",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hyundaicorp.com/privacy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c7cbf1a5d9a3cd91554cb1f67b99da63df68a0ac249e5f1b3521a96c60ca951a",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "c7cbf1a5d9a3cd91554cb1f67b99da63df68a0ac249e5f1b3521a96c60ca951a",
+   "bytes": 15313,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "18ff3216baaa85642f06ad49ee5e965f8e09591ae3988afc54e019b537930d56",
+   "bytes": 1063,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "62ba7417933e1dfce50fdba49ebb987f9daba267f98babd1b66eaf2477477e72",
+   "bytes": 83966,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "9106f2ded3f51957b7139e2b8aa12d24e9ded19d47538e7004c2cd05dc6e4784",
+   "bytes": 16464,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e8cffe37d781c9c8"
+}

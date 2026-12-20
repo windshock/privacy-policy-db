@@ -1,0 +1,55 @@
+{
+ "capture_id": "cap_b5032bfd12ecb2bb",
+ "org_id": "org:우리카드",
+ "source_id": "src_91aa782af872b9c4",
+ "requested_url": "https://pc.wooricard.com/dcpc/yh1/cct/cct12/psninfprclinadv/H1CCT212S00.do",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:27:54+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://pc.wooricard.com/dcpc/yh1/cct/cct12/psninfprclinadv/H1CCT212S00.do",
+ "http_status": 200,
+ "title": "개인정보처리방침 안내 | 우리카드(개인)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://pc.wooricard.com/dcpc/yh1/cct/cct12/psninfprclinadv/H1CCT212S00.do"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "02e134f9249e9ffc7ffc5e070012ce530785ab960585d0cc630a753d8078e0d8",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=third_party,title",
+ "tables": 1,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "02e134f9249e9ffc7ffc5e070012ce530785ab960585d0cc630a753d8078e0d8",
+   "bytes": 11013,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b2df176b95c6429a0337d6fdb4ff6811e0223ffdcc52a89e1e78751fa3bc0e95",
+   "bytes": 1125,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "9a1185d796b158b18f4bcebaa253b3ad13d907a50f53badbb271070607e67845",
+   "bytes": 91228,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "aa694f4ecedb345dc0c2b67d23cbe62681a10702184ce07324fdc9c44aecb11e",
+   "bytes": 25357,
+   "committed": false
+  }
+ }
+}

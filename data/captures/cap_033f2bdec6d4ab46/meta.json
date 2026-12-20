@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_033f2bdec6d4ab46",
+ "org_id": "org:크리스에프앤씨",
+ "source_id": "src_01375be62367b315",
+ "requested_url": "http://www.creas.co.kr/privacy/privacy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:19+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "http://www.creas.co.kr/privacy/privacy.asp",
+ "http_status": 200,
+ "title": "PRIVACY | CREAS F&C",
+ "frames": [
+  {
+   "index": 0,
+   "url": "http://www.creas.co.kr/privacy/privacy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "33e02ae3f1a3ffcfa47c344f202395b4e84b73ab05b249cf38106ef68eab830d",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,outsourcing,purpose,retention,third_party,title",
+ "tables": 1,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "33e02ae3f1a3ffcfa47c344f202395b4e84b73ab05b249cf38106ef68eab830d",
+   "bytes": 17711,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "2d14e0f6b8cc8eff9c9b677f199c719a42a724fd27c428bf9cec5e0056e2a51b",
+   "bytes": 1622,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "aea990b66ba2716bac481fdf4166a096096314c0153e5fee5c0dccfbab6b1295",
+   "bytes": 29109,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "a3a7916dae6bf4bf82ebbcceac0f0ef72298c5c662c4a21f2cccafcfd85a22fc",
+   "bytes": 10819,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_75fb065b51e530a1"
+}

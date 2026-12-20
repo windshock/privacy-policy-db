@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c297c5f7edd95341",
+ "org_id": "org:홈플러스",
+ "source_id": "src_6075fb4c65cb54be",
+ "requested_url": "https://my.homeplus.co.kr/setting/auth/ghsPrivate",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:40:47+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://my.homeplus.co.kr/setting/auth/ghsPrivate",
+ "http_status": 200,
+ "title": "개인정보 처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://my.homeplus.co.kr/setting/auth/ghsPrivate"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "ffc3bc5325a15d818f1badfec66af522b3cd6ff035c81051cc3b458040db7cde",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 29,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "ffc3bc5325a15d818f1badfec66af522b3cd6ff035c81051cc3b458040db7cde",
+   "bytes": 60183,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b3b90015b7ad4e92852a26ae0c592b76224e1ae728da7a6569e6a75704ba33ec",
+   "bytes": 21706,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3a29c5a1e0d09490b553b67155fbdc7298c57ad4642bf8781d97703c26571fd1",
+   "bytes": 113118,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c74b5865a49a76d1d18c4e181d032c043031bc259c7a0f72112a8c77dbbc23f9",
+   "bytes": 29691,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_390293bbed841928"
+}

@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_c2f0781ce38f6393",
+ "org_id": "org:국보디자인",
+ "source_id": "src_be7687a160a80695",
+ "requested_url": "https://ikukbo.com/ko/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:12:14+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ikukbo.com/ko/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 | 국보디자인",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ikukbo.com/ko/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "deb0621fd43fc7970515cf3dc259a38e7d262748cfc1088cc6de7c7f047d1ebd",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "deb0621fd43fc7970515cf3dc259a38e7d262748cfc1088cc6de7c7f047d1ebd",
+   "bytes": 3718,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8a9bd0698ae1fa773db7d98fd609b4c1082b366f3bb64cf19cb5227e93160585",
+   "bytes": 96210,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "60b35abf4bd63136b2581df69b2b3c9f9e799f4a9d33ad52d9384c7e3ffbfa08",
+   "bytes": 33046,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_42b0dc5734cdf423"
+}

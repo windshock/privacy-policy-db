@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_24bd9108a5c1f431",
+ "org_id": "org:큐에셋",
+ "source_id": "src_3609b66aff8e8643",
+ "requested_url": "https://www.ellic.edu.au/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:34:04+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://www.ellic.edu.au/privacy-policy/",
+ "http_status": 403,
+ "title": "잠시만 기다리십시오…",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ellic.edu.au/privacy-policy/"
+  },
+  {
+   "index": 1,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ss68i/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=CjHROQhRCFuUHnhV10hy4itmQkpXqaRM0eD1zEwJk5spISjgZ-G5Y9JEolUl_WnRx_aAlI26HMp_JjBkXdUwT7bN80pBzJgRqj2yt7bBglJgVxPrpTuDpqJdbqRdLrLcyWtHA6v3ealgfdscFiInCryKTDsnfJ2jJjzCBfRLZA9YXHau"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "2be58371278d575de028a5937b1c299aa21a359ff542b854747bd75bb8ab0bb3",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "2be58371278d575de028a5937b1c299aa21a359ff542b854747bd75bb8ab0bb3",
+   "bytes": 428,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1f0d1507e162df016e1082b1fd4a8562fb7657a02642a7c85cf8ab5fdf52c656",
+   "bytes": 900744,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "288d65ad3c55e42c7eb2685c51957e4ca712c662eb601a27d33886228abfc695",
+   "bytes": 1809135,
+   "committed": false
+  }
+ }
+}

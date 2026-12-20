@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_0915595a17a72848",
+ "org_id": "org:LG전자",
+ "source_id": "src_d44b980de5c4cab9",
+ "requested_url": "https://account.lge.co.kr/terms/lge/idvView?tmsId=EVENT_LGCOM",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:09:41+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://account.lge.co.kr/terms/lge/idvView?tmsId=EVENT_LGCOM",
+ "http_status": 200,
+ "title": "이벤트 개인정보 처리방침 | LG전자",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://account.lge.co.kr/terms/lge/idvView?tmsId=EVENT_LGCOM"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "6cf6137772b9a9d99bdeaa183630606bf1c21d0482de820376bfbb7b03b1c11e",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "6cf6137772b9a9d99bdeaa183630606bf1c21d0482de820376bfbb7b03b1c11e",
+   "bytes": 1649,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ea1cee11516c87556d5665810a94c93bb24274b440ec77db1e055dedae78ae1f",
+   "bytes": 17054,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "48dc06f96dc2499761ed9f02375571099e5da42d31cf899c3ea8fb3d6afdee22",
+   "bytes": 3638,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4b38094bcc920bd8"
+}

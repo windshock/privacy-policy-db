@@ -1,0 +1,60 @@
+{
+ "capture_id": "cap_a7ffa09ec243faae",
+ "org_id": "org:무신사",
+ "source_id": "src_3297275ba58cad72",
+ "requested_url": "https://www.musinsa.com/member/join/agreement/privacy-policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:18:15+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://member.one.musinsa.com/agreement/privacy-policy",
+ "http_status": 200,
+ "title": "개인정보 처리방침 | 무신사",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://member.one.musinsa.com/agreement/privacy-policy"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "4151f9d00decf76e39899aebf830ab81c55b4ae4952aeb457f3f11b1f101fb19",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 24,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "4151f9d00decf76e39899aebf830ab81c55b4ae4952aeb457f3f11b1f101fb19",
+   "bytes": 128518,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "d89cc193102a303ccc72218886c4b265f7c5078102ab96f76da1c254d8d4b953",
+   "bytes": 44698,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "175da6f1bbaec27dd98b78ebf2264802c0f49c3cd8fa39a6a57daa99cdb16e18",
+   "bytes": 1700820,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "ce5db3c7aed693741acae80e0a775065ba5dbe9ef0ef7bce9c390ca6165ea887",
+   "bytes": 192281,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_365b88476dc5b8c8"
+}

@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_040412da91a2f136",
+ "org_id": "org:한국케이블텔레콤",
+ "source_id": "src_81688f6be54d236f",
+ "requested_url": "https://tplro.com/main/policy?action=personal",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:37:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://tplro.com/main/policy?action=personal",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 티플로",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://tplro.com/main/policy?action=personal"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2511882409405c7f04ff9a1210a03b1aa1c80c12453ebd2ba965e354b28a8dd9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 8,
+ "warc_responses": 6,
+ "files": {
+  "text.txt": {
+   "sha256": "2511882409405c7f04ff9a1210a03b1aa1c80c12453ebd2ba965e354b28a8dd9",
+   "bytes": 20569,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "54d8cdc8afcd939be9cd622f2f0633062f9e195a8d3fc23429d9dc3ff2dd65f0",
+   "bytes": 5481,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "3aecc1267dc0a43110d2d86581f5d8ac8d00ecab85b4cd0ae1eb7279c6f6e0cc",
+   "bytes": 78225,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "438cc2e144805c985bf41913c505b56cfeaa8c75b19c70ba6734333b2f0c5e39",
+   "bytes": 29418,
+   "committed": false
+  }
+ }
+}

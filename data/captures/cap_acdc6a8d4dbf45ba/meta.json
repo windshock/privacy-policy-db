@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_acdc6a8d4dbf45ba",
+ "org_id": "org:대원산업",
+ "source_id": "src_2bdce9dd30c0ebca",
+ "requested_url": "https://www.dwsu.co.kr:443/ko/privacy-policy/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:14:30+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.dwsu.co.kr/ko/privacy-policy/",
+ "http_status": 200,
+ "title": "대원산업 / 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.dwsu.co.kr/ko/privacy-policy/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "2dd6ca54ae860fe3f2e0955e91783c82f7b0b63982b2e520d15b008be1a215bb",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "2dd6ca54ae860fe3f2e0955e91783c82f7b0b63982b2e520d15b008be1a215bb",
+   "bytes": 10547,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "eaae9a7d9b23c06be10bf9e53a5a5662bc1c43f9f3ab7c9142cc1d3543b13f90",
+   "bytes": 47476,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "bcd2163cc68b53978113d5a1c060c9208d1490a7ad8f4e82b526c227cfd06190",
+   "bytes": 28070,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f46bbe21b12cf543"
+}

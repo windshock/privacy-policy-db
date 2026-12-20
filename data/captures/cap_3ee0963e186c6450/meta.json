@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_3ee0963e186c6450",
+ "org_id": "org:씨티알모빌리티",
+ "source_id": "src_9fa6d3f83ad0ea46",
+ "requested_url": "https://ctrmobility.co.kr/privacy_policy.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:11+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://ctrmobility.co.kr/privacy_policy.php",
+ "http_status": 200,
+ "title": "CTR Mobility",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://ctrmobility.co.kr/privacy_policy.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "0b949dfe65efae79e014411dd4b9c560d2d3f9fd375f0ff478cf6b4fcd9f7dcc",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 1,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "0b949dfe65efae79e014411dd4b9c560d2d3f9fd375f0ff478cf6b4fcd9f7dcc",
+   "bytes": 13445,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b59e098a8c8d79906816aaa1b8e099e501bb5a544301967d5303c9751cd83443",
+   "bytes": 459,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "544eb3cb8c6d81a135a3bd451c5494eb528f4f9fa185e820892ab970db678e7e",
+   "bytes": 33083,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "850ad45d611cd6d52fe61a3c74b3d4c0f068a36bc8c1bb3ac176c0108efa5cce",
+   "bytes": 10701,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_158fe812d06da28d"
+}

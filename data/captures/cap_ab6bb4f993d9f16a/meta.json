@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_ab6bb4f993d9f16a",
+ "org_id": "org:원주세브란스기독병원",
+ "source_id": "src_63e4a97a6ff372c4",
+ "requested_url": "https://www.ywmc.or.kr/web/www/individual_policy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:28:12+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.ywmc.or.kr/web/www/individual_policy",
+ "http_status": 200,
+ "title": "개인정보처리방침 - 원주세브란스기독병원",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.ywmc.or.kr/web/www/individual_policy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "cd5badc5aaef6a9cb501a63043093c019ec2f936d6aac55757f6f3323a8445b8",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 11,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "cd5badc5aaef6a9cb501a63043093c019ec2f936d6aac55757f6f3323a8445b8",
+   "bytes": 38801,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "b26453b446e525d97f2a7fa23b7efbd0570ddc5b6736e9ff4aea7867cdfabed7",
+   "bytes": 22069,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "ce975f69bbf2b8635611756957da0f7f507309379e6d0d1c4683339d7f48433d",
+   "bytes": 115661,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "48f413e4c600c2221136159b0940486ecf6722f0ca0a6cd67482a49e1b9498d3",
+   "bytes": 25915,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_6fc876d549834671"
+}

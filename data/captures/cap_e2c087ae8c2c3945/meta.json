@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_e2c087ae8c2c3945",
+ "org_id": "org:엠케이전자",
+ "source_id": "src_dc8f2cdc8e4a0709",
+ "requested_url": "https://www.mke.co.kr/theme/basic/policy/sub01.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:26:25+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.mke.co.kr/theme/basic/policy/sub01.php",
+ "http_status": 200,
+ "title": "MK Electron",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.mke.co.kr/theme/basic/policy/sub01.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "3014821e8e7f95ff668cd30c97238df45b3cc12c566d5b6b9ffa064b032a25c9",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "3014821e8e7f95ff668cd30c97238df45b3cc12c566d5b6b9ffa064b032a25c9",
+   "bytes": 7463,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "33535cfb27d3ab5082aa14d124b0d036010efedb4cc482ff0eada49f4c0e7182",
+   "bytes": 41618,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "78232b6d10960fc1f65c2300f35b6b91d7df93786ff0f4cca90462b6063afef2",
+   "bytes": 10329,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_698e0113a23dbb9e"
+}

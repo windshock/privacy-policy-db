@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_45806abf4d56030e",
+ "org_id": "org:남광토건",
+ "source_id": "src_31b0ef0102b29efb",
+ "requested_url": "https://namkwang.co.kr/privacy",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:12:58+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://namkwang.co.kr/privacy",
+ "http_status": 200,
+ "title": "개인정보처리방침 < 고객지원 - 남광토건",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://namkwang.co.kr/privacy"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "8d0ee4c9b56d0d9951b4c3214100f4ddc6176117a5ee791933bbf93cad12d9cf",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 0,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "8d0ee4c9b56d0d9951b4c3214100f4ddc6176117a5ee791933bbf93cad12d9cf",
+   "bytes": 14207,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "1b7883ee9de1cb9affc22f12153ff1868c029561a8865bba99cfbb4e7536dc5f",
+   "bytes": 38229,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b5a25448ac922893ac1337d7ecfbb670716000cc39a7eccb0b7ce75281169947",
+   "bytes": 10257,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_4620b7cd8499efa1"
+}

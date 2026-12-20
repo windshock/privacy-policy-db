@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_133f072cfde3a59a",
+ "org_id": "org:SUN&L",
+ "source_id": "src_5c9ad93588a7b6ed",
+ "requested_url": "https://sunandl.com/kor/개인정보처리방침/",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:11:21+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://sunandl.com/kor/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8/",
+ "http_status": 200,
+ "title": "SUN&L 선앤엘 » 개인정보처리방침",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://sunandl.com/kor/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8/"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c80dd6dd7c51f6a19f9e5001fc87ac43a105d961949c080451acdb7e27015857",
+ "doc_quality": "unknown",
+ "quality_basis": "heuristic-v2: terms=outsourcing,retention,third_party,title",
+ "tables": 0,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c80dd6dd7c51f6a19f9e5001fc87ac43a105d961949c080451acdb7e27015857",
+   "bytes": 10215,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "8b1486bc637e32d22a3db25b4e390a5122eafa2f6ccb1f60c55615683d6f668b",
+   "bytes": 68914,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "cce5e8d8c238a3179d814da0b205a6e0b664dad9368dccfc15b7a47786139035",
+   "bytes": 11411,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_e66a6b3d432146e8"
+}

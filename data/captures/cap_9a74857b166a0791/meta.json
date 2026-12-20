@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_9a74857b166a0791",
+ "org_id": "org:한국중부발전",
+ "source_id": "src_2324662d08a6a768",
+ "requested_url": "https://www.komipo.co.kr/fr/content/128/main.do?mnCd=FN130201",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:37:24+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.komipo.co.kr/fr/content/128/main.do?mnCd=FN130201",
+ "http_status": 200,
+ "title": "개인정보처리방침 < 개인정보처리방침 < ETC < 한국중부발전(주)",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.komipo.co.kr/fr/content/128/main.do?mnCd=FN130201"
+  },
+  {
+   "index": 1,
+   "url": "about:blank"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "bc6b33d4e7164f933204b7ca618d8c0da2ed5d05db2c8e1cffa7779520418c4c",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 12,
+ "warc_responses": 4,
+ "files": {
+  "text.txt": {
+   "sha256": "bc6b33d4e7164f933204b7ca618d8c0da2ed5d05db2c8e1cffa7779520418c4c",
+   "bytes": 46849,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "4308713fb8531c4d0f2b79d360b993b47746bc8a39d1f3ba658d9e01eda0aaa6",
+   "bytes": 17988,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "862f1478f801f7e5022ce7ce554216c7d69f86b61110e0b4989e510218f97399",
+   "bytes": 327116,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "d7099533b57f8bc5898046e260cb1ee63c95e7c16450caac1ffbc1485d9cdab8",
+   "bytes": 46347,
+   "committed": false
+  }
+ }
+}

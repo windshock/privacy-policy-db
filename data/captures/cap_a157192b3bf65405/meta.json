@@ -1,0 +1,59 @@
+{
+ "capture_id": "cap_a157192b3bf65405",
+ "org_id": "org:하나투어",
+ "source_id": "src_0b87395eb21a1732",
+ "requested_url": "https://www.hanatour.com/els/prv/CHPC0PRV0005M200",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:36:29+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.hanatour.com/els/prv/CHPC0PRV0005M200",
+ "http_status": 200,
+ "title": "하나투어 : 꿈꾸는 대로, 펼쳐지다",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.hanatour.com/els/prv/CHPC0PRV0005M200"
+  },
+  {
+   "index": 1,
+   "url": "https://gum.criteo.com/syncframe?topUrl=www.hanatour.com&origin=onetag&ceid=1b022206-a29d-4334-b536-d3fbf7837d4f&page_view_id=fe4ef64a-42a9-4799-a456-2e6b02c58efb#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22hanatour.com%22,%22topUrl%22:%22www.hanatour.com%22,%22version%22:%225_54_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0,%22requestId%22:%22b4763386-4ae1-44fd-bed9-d6b6c30576e5%22}"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "77145839660a0a1c04955c9d98eebe733c8cfeaba9fe9dfa76a7a9e43422662e",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=officer,title",
+ "tables": 0,
+ "warc_responses": 37,
+ "files": {
+  "text.txt": {
+   "sha256": "77145839660a0a1c04955c9d98eebe733c8cfeaba9fe9dfa76a7a9e43422662e",
+   "bytes": 13674,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "81e303d0bf4ac45f25a0978d8aaf43a9e9f9669c1cb6c80f319e6c517ce4c37b",
+   "bytes": 807211,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "59cd0ae16a00ce440cb3b51105ecd2394aa3cb1e357ca77582c1e62121558aa7",
+   "bytes": 1273865,
+   "committed": false
+  }
+ }
+}

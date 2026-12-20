@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_85bbf27ff2dd0b8f",
+ "org_id": "org:DL건설",
+ "source_id": "src_c592ed46e4262cd6",
+ "requested_url": "https://dlconstruction.co.kr/zOthers/Protect_policy.asp",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:04:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://www.dlconstruction.co.kr/zOthers/Protect_policy.asp",
+ "http_status": 200,
+ "title": ":: DL건설",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://www.dlconstruction.co.kr/zOthers/Protect_policy.asp"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "c84bb89775f4afc1618fcc1bb151e76aeef7fd4d0d7d62515451f3aeb83d01ff",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,third_party,title",
+ "tables": 4,
+ "warc_responses": 2,
+ "files": {
+  "text.txt": {
+   "sha256": "c84bb89775f4afc1618fcc1bb151e76aeef7fd4d0d7d62515451f3aeb83d01ff",
+   "bytes": 18910,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "090f061de789f0b68af594ca5884e1dc22791024541917b342e1fa44dd1cc130",
+   "bytes": 3173,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "52f68e8225caed48fa77aebba211f934d2e685f5f081a9c3e2d767bab930d49e",
+   "bytes": 52349,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "4c8133a1f66d297e2ca70bc2d28c9f0186bf4dae547e0b35380d2a46aa0f5f5e",
+   "bytes": 14353,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_f5a82080472aa353"
+}

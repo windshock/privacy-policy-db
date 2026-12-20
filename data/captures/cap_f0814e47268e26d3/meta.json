@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_f0814e47268e26d3",
+ "org_id": "org:서흥",
+ "source_id": "src_5e91d8a3e1646343",
+ "requested_url": "https://suheung.com/sub/private.php",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:21:20+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://suheung.com/sub/private.php",
+ "http_status": 200,
+ "title": "Suheung",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://suheung.com/sub/private.php"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "aad32751cc1b4185d1b6268dbb3a82f00f70a61b5cb917dc26734da3b5a11553",
+ "doc_quality": "policy",
+ "quality_basis": "heuristic-v2: terms=destruction,officer,outsourcing,purpose,retention,subject_rights,title",
+ "tables": 1,
+ "warc_responses": 1,
+ "files": {
+  "text.txt": {
+   "sha256": "aad32751cc1b4185d1b6268dbb3a82f00f70a61b5cb917dc26734da3b5a11553",
+   "bytes": 13412,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "990f0fc204adf3f8410265a2f683bc43454c946f7609d79ff4f3065ad43ac3de",
+   "bytes": 2334,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "37c7575d5e45c5600b6ed8c9623a5eb0812acab9351c1c1ba697e966167036a2",
+   "bytes": 52952,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "83a54cfe41b188965564eb235d44dc12c54c8b708a9ca0118692559000ac7049",
+   "bytes": 11678,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_ffe8d0d824461f1a"
+}

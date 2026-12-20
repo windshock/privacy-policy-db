@@ -1,0 +1,61 @@
+{
+ "capture_id": "cap_11017f4cc6d8d77f",
+ "org_id": "org:네이버제트",
+ "source_id": "src_2f7c8456f778a15b",
+ "requested_url": "https://support.zepeto.me/hc/articles/360050411493",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:13:27+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "networkidle": false,
+ "final_url": "https://support.zepeto.me/hc/articles/360050411493",
+ "http_status": 403,
+ "title": "잠시만 기다리십시오…",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://support.zepeto.me/hc/articles/360050411493"
+  },
+  {
+   "index": 1,
+   "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/kqsb2/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=ColyHY4853M-K7OVOPaxw0NVuD5VR7zrtYr4v9pCVHifZRnXNXb-djCYvYOZTyo31DlYEiu9VwqZ52bzbs2XMVYoip03W8izztFUxNvqHLLOHxpZVaXeJogmIo9wdkVTX56dMA3krQbGJQ_EMlDXEQe44kIwQisKM0q92Nr_RccWiQfj"
+  }
+ ],
+ "status": "failed",
+ "failure_reason": "HTTP 403",
+ "text_sha256": "eb43c7cb917cd17654bd394a153f0fa84cdbc2f66f571bf877be868cb7955911",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 0,
+ "warc_responses": 5,
+ "files": {
+  "text.txt": {
+   "sha256": "eb43c7cb917cd17654bd394a153f0fa84cdbc2f66f571bf877be868cb7955911",
+   "bytes": 431,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "bytes": 3,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "afeb3a340fed1619b3d090a75830c00a95697541332279a1d3d0db779421b5d2",
+   "bytes": 902721,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "b34fb7920032293d26cea30994861f913918683405844628f319346ee272b3f3",
+   "bytes": 1811106,
+   "committed": false
+  }
+ }
+}

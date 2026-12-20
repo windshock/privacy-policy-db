@@ -1,0 +1,56 @@
+{
+ "capture_id": "cap_375dd0f1ca0aac43",
+ "org_id": "org:알리바바코리아",
+ "source_id": "src_c4ed33c73d2b948d",
+ "requested_url": "https://campaign.aliexpress.com/wow/gcp/app-redirect-terms/index",
+ "url_basis": "discovered",
+ "collected_at": "2026-12-20T18:23:44+00:00",
+ "collector_version": "ppdb-collect/0.1.0",
+ "browser": "145.0.7632.6",
+ "method": "playwright",
+ "warc_scope": [
+  "document",
+  "fetch",
+  "pdf",
+  "xhr"
+ ],
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36 ppdb-collect/0.1.0",
+ "final_url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html",
+ "http_status": 200,
+ "title": "AliExpress.com Privacy Policy",
+ "frames": [
+  {
+   "index": 0,
+   "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress201909171350_82407.html"
+  }
+ ],
+ "status": "ok",
+ "text_sha256": "e91e120448880be0bdbc09dd8b191be7d44308f15637f0d9c81dd0c74f59ff25",
+ "doc_quality": "not_policy",
+ "quality_basis": "heuristic-v2: terms=-",
+ "tables": 6,
+ "warc_responses": 3,
+ "files": {
+  "text.txt": {
+   "sha256": "e91e120448880be0bdbc09dd8b191be7d44308f15637f0d9c81dd0c74f59ff25",
+   "bytes": 73631,
+   "committed": true
+  },
+  "tables.json": {
+   "sha256": "6562f46224257f5653a2b507488935a1292ea20df1bd6c541e94caad5064c86f",
+   "bytes": 16416,
+   "committed": true
+  },
+  "raw/dom.html": {
+   "sha256": "cf49467cf20f61c4903e51cfe908d912a05440a15319bbadac4d08e2b33f401a",
+   "bytes": 551571,
+   "committed": false
+  },
+  "raw/capture.warc.gz": {
+   "sha256": "c00f4c46cc5a34b1c6ea2ac835c0a65642be487a697fc317cf1104232b612d2f",
+   "bytes": 99822,
+   "committed": false
+  }
+ },
+ "dedup_of": "cap_49ff62cfac96ab26"
+}
